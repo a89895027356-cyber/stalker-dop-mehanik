@@ -34,7 +34,7 @@ jobs:
                   s=p.read_text(encoding="utf-8-sig")
                   if "\ufffd" in s or "\x00" in s:
                       raise ValueError("replacement or NUL character found")
-                  s=re.sub(r'encoding=["\\']UTF-8["\\']', 'encoding="windows-1251"', s, count=1, flags=re.I)
+                  s=re.sub(r"""encoding=["']UTF-8["']""", 'encoding="windows-1251"', s, count=1, flags=re.I)
                   s=s.replace("\u200b","").replace("\u200c","").replace("\u200d","").replace("\ufeff","")
                   b=s.encode("cp1251",errors="strict")
                   decoded=b.decode("cp1251")
