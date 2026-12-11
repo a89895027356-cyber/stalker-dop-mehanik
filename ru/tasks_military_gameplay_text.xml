@@ -1,177 +1,177 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="tasks_military_0">
-  <text>Найти свободовца Миклуху.</text>
+  <text>РќР°Р№С‚Рё СЃРІРѕР±РѕРґРѕРІС†Р° РњРёРєР»СѓС…Сѓ.</text>
   </string>
  <string id="tasks_military_1">
-  <text>Найти свободовца Миклуху.</text>
+  <text>РќР°Р№С‚Рё СЃРІРѕР±РѕРґРѕРІС†Р° РњРёРєР»СѓС…Сѓ.</text>
   </string>
  <string id="tasks_military_2">
-  <text>Найти свободовца Миклуху на Радаре.</text>
+  <text>РќР°Р№С‚Рё СЃРІРѕР±РѕРґРѕРІС†Р° РњРёРєР»СѓС…Сѓ РЅР° Р Р°РґР°СЂРµ.</text>
   </string>
  <string id="tasks_military_3">
-  <text>Сообщить о его местонахождении Скряге.</text>
+  <text>РЎРѕРѕР±С‰РёС‚СЊ Рѕ РµРіРѕ РјРµСЃС‚РѕРЅР°С…РѕР¶РґРµРЅРёРё РЎРєСЂСЏРіРµ.</text>
   </string>
  <string id="tasks_military_4">
-  <text>Скряг</text>
+  <text>РЎРєСЂСЏРі</text>
   </string>
  <string id="tasks_military_5">
-  <text>Встретиться со сталкером по кличке Алан на Радаре.</text>
+  <text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃРѕ СЃС‚Р°Р»РєРµСЂРѕРј РїРѕ РєР»РёС‡РєРµ РђР»Р°РЅ РЅР° Р Р°РґР°СЂРµ.</text>
   </string>
  <string id="tasks_military_6">
-  <text>Встретиться со сталкером по кличке Алан на Радаре.</text>
+  <text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃРѕ СЃС‚Р°Р»РєРµСЂРѕРј РїРѕ РєР»РёС‡РєРµ РђР»Р°РЅ РЅР° Р Р°РґР°СЂРµ.</text>
   </string>
  <string id="tasks_military_7">
-  <text>Встретиться со сталкером по кличке Алан на Радаре.</text>
+  <text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃРѕ СЃС‚Р°Р»РєРµСЂРѕРј РїРѕ РєР»РёС‡РєРµ РђР»Р°РЅ РЅР° Р Р°РґР°СЂРµ.</text>
   </string>
  <string id="tasks_military_8">
-  <text>Алан</text>
+  <text>РђР»Р°РЅ</text>
   </string>
  <string id="tasks_military_9">
-  <text>Пробраться с Аланом в Припять.</text>
+  <text>РџСЂРѕР±СЂР°С‚СЊСЃСЏ СЃ РђР»Р°РЅРѕРј РІ РџСЂРёРїСЏС‚СЊ.</text>
   </string>
  <string id="tasks_military_10">
-  <text>Пробраться с Аланом в Припять.</text>
+  <text>РџСЂРѕР±СЂР°С‚СЊСЃСЏ СЃ РђР»Р°РЅРѕРј РІ РџСЂРёРїСЏС‚СЊ.</text>
   </string>
  <string id="tasks_military_11">
-  <text>Пробраться с Аланом в Припять.</text>
+  <text>РџСЂРѕР±СЂР°С‚СЊСЃСЏ СЃ РђР»Р°РЅРѕРј РІ РџСЂРёРїСЏС‚СЊ.</text>
   </string>
  <string id="tasks_military_12">
-  <text>Алан</text>
+  <text>РђР»Р°РЅ</text>
   </string>
  <string id="tasks_military_13">
-  <text>Поговорить с Аланом.</text>
+  <text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РђР»Р°РЅРѕРј.</text>
   </string>
  <string id="tasks_military_14">
-  <text>Поговорить с Аланом.</text>
+  <text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РђР»Р°РЅРѕРј.</text>
   </string>
  <string id="tasks_military_15">
-  <text>Поговорить с Аланом.</text>
+  <text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РђР»Р°РЅРѕРј.</text>
   </string>
  <string id="tasks_military_16">
-  <text>Алан</text>
+  <text>РђР»Р°РЅ</text>
   </string>
  <string id="tasks_military_17">
-  <text>Найти ПДА Счастливчика</text>
+  <text>РќР°Р№С‚Рё РџР”Рђ РЎС‡Р°СЃС‚Р»РёРІС‡РёРєР°</text>
   </string>
  <string id="tasks_military_18">
-  <text>Найти ПДА Счастливчика</text>
+  <text>РќР°Р№С‚Рё РџР”Рђ РЎС‡Р°СЃС‚Р»РёРІС‡РёРєР°</text>
   </string>
  <string id="tasks_military_19">
-  <text>Найти ПДА Счастливчика</text>
+  <text>РќР°Р№С‚Рё РџР”Рђ РЎС‡Р°СЃС‚Р»РёРІС‡РёРєР°</text>
   </string>
  <string id="tasks_military_20">
-  <text>Сигнал ПДА Счастливчика</text>
+  <text>РЎРёРіРЅР°Р» РџР”Рђ РЎС‡Р°СЃС‚Р»РёРІС‡РёРєР°</text>
   </string>
  <string id="tasks_military_21">
-  <text>Возвратить ПДА владельцу</text>
+  <text>Р’РѕР·РІСЂР°С‚РёС‚СЊ РџР”Рђ РІР»Р°РґРµР»СЊС†Сѓ</text>
   </string>
  <string id="tasks_military_22">
-  <text>Счастливчик</text>
+  <text>РЎС‡Р°СЃС‚Р»РёРІС‡РёРє</text>
   </string>
  <string id="tasks_military_23">
-  <text>Показать Юрию данные из ноутбука Ворона.</text>
+  <text>РџРѕРєР°Р·Р°С‚СЊ Р®СЂРёСЋ РґР°РЅРЅС‹Рµ РёР· РЅРѕСѓС‚Р±СѓРєР° Р’РѕСЂРѕРЅР°.</text>
   </string>
  <string id="tasks_military_24">
-  <text>Показать Юрию данные из ноутбука.</text>
+  <text>РџРѕРєР°Р·Р°С‚СЊ Р®СЂРёСЋ РґР°РЅРЅС‹Рµ РёР· РЅРѕСѓС‚Р±СѓРєР°.</text>
   </string>
  <string id="tasks_military_25">
-  <text>Показать Юрию данные из ноутбука.</text>
+  <text>РџРѕРєР°Р·Р°С‚СЊ Р®СЂРёСЋ РґР°РЅРЅС‹Рµ РёР· РЅРѕСѓС‚Р±СѓРєР°.</text>
   </string>
  <string id="tasks_military_26">
-  <text>Лидер Искателей</text>
+  <text>Р›РёРґРµСЂ РСЃРєР°С‚РµР»РµР№</text>
   </string>
  <string id="tasks_military_27">
-  <text>Освободить Ворона из плена</text>
+  <text>РћСЃРІРѕР±РѕРґРёС‚СЊ Р’РѕСЂРѕРЅР° РёР· РїР»РµРЅР°</text>
   </string>
  <string id="tasks_military_28">
-  <text>Освободить Ворона из плена</text>
+  <text>РћСЃРІРѕР±РѕРґРёС‚СЊ Р’РѕСЂРѕРЅР° РёР· РїР»РµРЅР°</text>
   </string>
  <string id="tasks_military_29">
-  <text>Уничтожить отряд "Сила Монолита"</text>
+  <text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РѕС‚СЂСЏРґ "РЎРёР»Р° РњРѕРЅРѕР»РёС‚Р°"</text>
   </string>
  <string id="tasks_military_30">
-  <text>Лидер отряда</text>
+  <text>Р›РёРґРµСЂ РѕС‚СЂСЏРґР°</text>
   </string>
  <string id="tasks_military_31">
-  <text>Поговорить с Вороном</text>
+  <text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ Р’РѕСЂРѕРЅРѕРј</text>
   </string>
  <string id="tasks_military_32">
-  <text>Ворон</text>
+  <text>Р’РѕСЂРѕРЅ</text>
   </string>
  <string id="tasks_military_33">
-  <text>Казнить Ворона</text>
+  <text>РљР°Р·РЅРёС‚СЊ Р’РѕСЂРѕРЅР°</text>
   </string>
  <string id="tasks_military_34">
-  <text>Казнить Ворона</text>
+  <text>РљР°Р·РЅРёС‚СЊ Р’РѕСЂРѕРЅР°</text>
   </string>
  <string id="tasks_military_35">
-  <text>Казнить Ворона</text>
+  <text>РљР°Р·РЅРёС‚СЊ Р’РѕСЂРѕРЅР°</text>
   </string>
  <string id="tasks_military_36">
-  <text>Ворон</text>
+  <text>Р’РѕСЂРѕРЅ</text>
   </string>
  <string id="tasks_military_37">
-  <text>Доложить Ахиллу о выполнении</text>
+  <text>Р”РѕР»РѕР¶РёС‚СЊ РђС…РёР»Р»Сѓ Рѕ РІС‹РїРѕР»РЅРµРЅРёРё</text>
   </string>
  <string id="tasks_military_38">
-  <text>Ахилл</text>
+  <text>РђС…РёР»Р»</text>
   </string>
  <string id="tasks_military_39">
-  <text>Найти второй сегмент "Золотого Шара"</text>
+  <text>РќР°Р№С‚Рё РІС‚РѕСЂРѕР№ СЃРµРіРјРµРЅС‚ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_40">
-  <text>Найти второй сегмент "Золотого Шара"</text>
+  <text>РќР°Р№С‚Рё РІС‚РѕСЂРѕР№ СЃРµРіРјРµРЅС‚ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_41">
-  <text>Найти второй сегмент "Золотого Шара"</text>
+  <text>РќР°Р№С‚Рё РІС‚РѕСЂРѕР№ СЃРµРіРјРµРЅС‚ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_42">
-  <text>Ахиллес</text>
+  <text>РђС…РёР»Р»РµСЃ</text>
   </string>
  <string id="tasks_military_43">
-  <text>Добыть информацию о третьем сегменте "Золотого Шара"</text>
+  <text>Р”РѕР±С‹С‚СЊ РёРЅС„РѕСЂРјР°С†РёСЋ Рѕ С‚СЂРµС‚СЊРµРј СЃРµРіРјРµРЅС‚Рµ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_44">
-  <text>Добыть информацию о третьем сегменте "Золотого Шара"</text>
+  <text>Р”РѕР±С‹С‚СЊ РёРЅС„РѕСЂРјР°С†РёСЋ Рѕ С‚СЂРµС‚СЊРµРј СЃРµРіРјРµРЅС‚Рµ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_45">
-  <text>Тайник Ахиллеса</text>
+  <text>РўР°Р№РЅРёРє РђС…РёР»Р»РµСЃР°</text>
   </string>
  <string id="tasks_military_46">
-  <text>Добыть информацию о местонахождении третьего сегмента</text>
+  <text>Р”РѕР±С‹С‚СЊ РёРЅС„РѕСЂРјР°С†РёСЋ Рѕ РјРµСЃС‚РѕРЅР°С…РѕР¶РґРµРЅРёРё С‚СЂРµС‚СЊРµРіРѕ СЃРµРіРјРµРЅС‚Р°</text>
   </string>
  <string id="tasks_military_47">
-  <text>Основание монолита</text>
+  <text>РћСЃРЅРѕРІР°РЅРёРµ РјРѕРЅРѕР»РёС‚Р°</text>
   </string>
  <string id="tasks_military_48">
-  <text>Найти третий сегмент "Золотого Шара"</text>
+  <text>РќР°Р№С‚Рё С‚СЂРµС‚РёР№ СЃРµРіРјРµРЅС‚ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_49">
-  <text>Найти третий сегмент "Золотого Шара"</text>
+  <text>РќР°Р№С‚Рё С‚СЂРµС‚РёР№ СЃРµРіРјРµРЅС‚ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_50">
-  <text>Получить третий сегмент "Золотого Шара"</text>
+  <text>РџРѕР»СѓС‡РёС‚СЊ С‚СЂРµС‚РёР№ СЃРµРіРјРµРЅС‚ "Р—РѕР»РѕС‚РѕРіРѕ РЁР°СЂР°"</text>
   </string>
  <string id="tasks_military_51">
-  <text>Третья часть Золотого шара</text>
+  <text>РўСЂРµС‚СЊСЏ С‡Р°СЃС‚СЊ Р—РѕР»РѕС‚РѕРіРѕ С€Р°СЂР°</text>
   </string>
  <string id="tasks_military_52">
-  <text>Помочь отряду "Сила"</text>
+  <text>РџРѕРјРѕС‡СЊ РѕС‚СЂСЏРґСѓ "РЎРёР»Р°"</text>
   </string>
  <string id="tasks_military_53">
-  <text>Помочь отряду "Сила"</text>
+  <text>РџРѕРјРѕС‡СЊ РѕС‚СЂСЏРґСѓ "РЎРёР»Р°"</text>
   </string>
  <string id="tasks_military_54">
-  <text>Взять из арсенала "Монолита" пять Гаусс-винтовок и боеприпасы к ним</text>
+  <text>Р’Р·СЏС‚СЊ РёР· Р°СЂСЃРµРЅР°Р»Р° "РњРѕРЅРѕР»РёС‚Р°" РїСЏС‚СЊ Р“Р°СѓСЃСЃ-РІРёРЅС‚РѕРІРѕРє Рё Р±РѕРµРїСЂРёРїР°СЃС‹ Рє РЅРёРј</text>
   </string>
  <string id="tasks_military_55">
-  <text>База Монолита</text>
+  <text>Р‘Р°Р·Р° РњРѕРЅРѕР»РёС‚Р°</text>
   </string>
  <string id="tasks_military_56">
-  <text>Отдать оружие и боеприасы Ахиллу</text>
+  <text>РћС‚РґР°С‚СЊ РѕСЂСѓР¶РёРµ Рё Р±РѕРµРїСЂРёР°СЃС‹ РђС…РёР»Р»Сѓ</text>
   </string>
  <string id="tasks_military_57">
-  <text>Ахилл</text>
+  <text>РђС…РёР»Р»</text>
   </string>
  </string_table>
