@@ -1,0 +1,67 @@
+name: Build Russian CP1251 localization
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/build-rus-cp1251.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Russian source
+        uses: actions/checkout@v4
+        with:
+          ref: radiophobia3-rus-installable-cp1251
+          path: source
+      - name: Convert and validate all XML files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, json, zipfile, xml.etree.ElementTree as ET, sys
+          src=Path("source/gamedata/config/text/rus")
+          out=Path("package/gamedata/config/text/rus")
+          out.mkdir(parents=True, exist_ok=True)
+          files=sorted(src.glob("*.xml"))
+          report={"source":"radiophobia3-rus-installable-cp1251","file_count":len(files),"files":[],"errors":[],"warnings":[]}
+          if len(files)!=183:
+              report["errors"].append(f"Expected 183 XML files, found {len(files)}")
+          for p in files:
+              try:
+                  s=p.read_text(encoding="utf-8-sig")
+                  if "\ufffd" in s or "\x00" in s:
+                      raise ValueError("replacement or NUL character found")
+                  s=re.sub(r'encoding=["\\']UTF-8["\\']', 'encoding="windows-1251"', s, count=1, flags=re.I)
+                  s=s.replace("\u200b","").replace("\u200c","").replace("\u200d","").replace("\ufeff","")
+                  b=s.encode("cp1251",errors="strict")
+                  decoded=b.decode("cp1251")
+                  root=ET.fromstring(decoded)
+                  ids=[e.attrib["id"] for e in root.iter("string") if "id" in e.attrib]
+                  dup=sorted({x for x in ids if ids.count(x)>1})
+                  if dup: report["warnings"].append({"file":p.name,"duplicate_ids":dup})
+                  (out/p.name).write_bytes(b)
+                  report["files"].append({"name":p.name,"bytes":len(b),"string_ids":len(ids),"duplicate_ids":dup})
+              except Exception as e:
+                  report["errors"].append(f"{p.name}: {type(e).__name__}: {e}")
+          Path("localization-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          if report["errors"]:
+              print(json.dumps(report,ensure_ascii=False,indent=2))
+              sys.exit(1)
+          with zipfile.ZipFile("radiophobia3-russian-localization-cp1251.zip","w",zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in sorted(out.glob("*.xml")):
+                  z.write(p,p.relative_to("package"))
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - name: Upload final ZIP and audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radiophobia3-russian-localization-cp1251
+          path: |
+            radiophobia3-russian-localization-cp1251.zip
+            localization-audit.json
+          if-no-files-found: warn
+          retention-days: 30
