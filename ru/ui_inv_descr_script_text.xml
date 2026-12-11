@@ -1,89 +1,89 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
 	<string id="descr_condition">
-		<text>Состояние</text>
+		<text>РЎРѕСЃС‚РѕСЏРЅРёРµ</text>
 	</string>
 	<string id="descr_cost">
-		<text>Цена</text>
+		<text>Р¦РµРЅР°</text>
 	</string>
 	<string id="descr_rub">
-		<text>рублей</text>
+		<text>СЂСѓР±Р»РµР№</text>
 	</string>
 	<string id="descr_weight">
-		<text>Вес</text>
+		<text>Р’РµСЃ</text>
 	</string>
 	<string id="descr_kg">
-		<text>кг</text>
+		<text>РєРі</text>
 	</string>
 	<string id="descr_weight_power">
-		<text>Переносимый вес</text>
+		<text>РџРµСЂРµРЅРѕСЃРёРјС‹Р№ РІРµСЃ</text>
 	</string>
 	<string id="descr_damage">
-		<text>Убойность оружия</text>
+		<text>РЈР±РѕР№РЅРѕСЃС‚СЊ РѕСЂСѓР¶РёСЏ</text>
 	</string>
 	<string id="descr_damage_ammo">
-		<text>Убойность патронов</text>
+		<text>РЈР±РѕР№РЅРѕСЃС‚СЊ РїР°С‚СЂРѕРЅРѕРІ</text>
 	</string>
 	<string id="descr_distance">
-		<text>Дальность</text>
+		<text>Р”Р°Р»СЊРЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="descr_knife_distance">
-		<text>Дистанция удара</text>
+		<text>Р”РёСЃС‚Р°РЅС†РёСЏ СѓРґР°СЂР°</text>
 	</string>
 	<string id="descr_radius">
-		<text>Опасный радиус</text>
+		<text>РћРїР°СЃРЅС‹Р№ СЂР°РґРёСѓСЃ</text>
 	</string>
 	<string id="descr_meters">
-		<text>метров</text>
+		<text>РјРµС‚СЂРѕРІ</text>
 	</string>
 	<string id="descr_rate">
-		<text>Скорострельность</text>
+		<text>РЎРєРѕСЂРѕСЃС‚СЂРµР»СЊРЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="descr_speed">
-		<text>в/мин</text>
+		<text>РІ/РјРёРЅ</text>
 	</string>
 	<string id="descr_mag_size">
-		<text>Вместимость</text>
+		<text>Р’РјРµСЃС‚РёРјРѕСЃС‚СЊ</text>
 	</string>
 	<string id="descr_ammo">
-		<text>патронов</text>
+		<text>РїР°С‚СЂРѕРЅРѕРІ</text>
 	</string>
 	<string id="descr_wear_per_use">
-		<text>Износ за использование</text>
+		<text>РР·РЅРѕСЃ Р·Р° РёСЃРїРѕР»СЊР·РѕРІР°РЅРёРµ</text>
 	</string>
 	<string id="descr_wear_per_shot">
-		<text>Износ за выстрел</text>
+		<text>РР·РЅРѕСЃ Р·Р° РІС‹СЃС‚СЂРµР»</text>
 	</string>
 	<string id="descr_accuracy">
-		<text>Точность</text>
+		<text>РўРѕС‡РЅРѕСЃС‚СЊ</text>
 	</string>
 
 	<string id="descr_ammo_weapon">
-		<text>Боеприпасы</text>
+		<text>Р‘РѕРµРїСЂРёРїР°СЃС‹</text>
 	</string>
 	<string id="descr_scope">
-		<text>Прицел</text>
+		<text>РџСЂРёС†РµР»</text>
 	</string>
 	<string id="descr_scopes">
-		<text>Прицелы</text>
+		<text>РџСЂРёС†РµР»С‹</text>
 	</string>
 	<string id="descr_silencer">
-		<text>Глушитель</text>
+		<text>Р“Р»СѓС€РёС‚РµР»СЊ</text>
 	</string>
 	<string id="descr_pg">
-		<text>Подствольный гранатомет</text>
+		<text>РџРѕРґСЃС‚РІРѕР»СЊРЅС‹Р№ РіСЂР°РЅР°С‚РѕРјРµС‚</text>
 	</string>
 	
 	<string id="descr_time">
-		<text>Время действия</text>
+		<text>Р’СЂРµРјСЏ РґРµР№СЃС‚РІРёСЏ</text>
 	</string>
 	<string id="descr_seconds">
-		<text>секунд</text>
+		<text>СЃРµРєСѓРЅРґ</text>
 	</string>
 	
 	
 	<string id="descr_intox">
-		<text>Интоксикация</text>
+		<text>РРЅС‚РѕРєСЃРёРєР°С†РёСЏ</text>
 	</string>
 
 </string_table>
