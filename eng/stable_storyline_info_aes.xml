@@ -1,0 +1,21 @@
+	<string id="aes_military_task">
+		<text>Operation Monolith</text>
+	</string>
+	<string id="aes_military_task_head">
+		<text>Situation</text>
+	</string>
+	<string id="aes_soldier_info">
+		<text>Military Action Plan\n \n
+		%c[0,255,255,255]Personnel:\n
+		%c[0,255,255,255]Operation Commander: %c[0,170,170,170]callsign Quartet\n
+		%c[0,255,255,255]Air Assault Units: %c[0,170,170,170]Sapsan, Korshun, Yastreb, Pustelga, Sokol, Grif, Lun.\n
+		%c[0,255,255,255]Sniper Team: %c[0,170,170,170]Sova\n \n
+		%c[0,255,255,255]Support:\n
+		%c[0,255,255,255]Air: %c[0,170,170,170]018, 030, 031, 48, 49, 52, 51, 64, 65, 097, 098\n
+		%c[0,255,255,255]Ground: %c[0,170,170,170]Armadillo 1, Armadillo 2, Armadillo 3\n \n
+		%c[0,255,255,255]Situation: %c[0,170,170,170]Possible strong resistance in the vicinity of the bridge (23,45), gate (26,78) and the road along the main building of the station (12, 23-53, 76). The enemy is likely to deploy heavy weaponry.\n
+		%c[0,255,255,255]Enemy Personnel: %c[0,170,170,170]70-100\n
+		%c[0,255,255,255]Armored Vehicles: %c[0,170,170,170]none\n
+		Possible heavy sniper cover from the enemy.\n \n
+		%c[0,255,255,255]Weather Conditions: %c[0,170,170,170]Visibility - 700, possible previously unencountered anomalies.</text>
+	</string>

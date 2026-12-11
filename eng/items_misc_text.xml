@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="mobile_changer_desc">
+  <text>Телепортатор</text>
+  </string>
+ <string id="mobile_changer_name">
+  <text>Телепортатор</text>
+  </string>
+ <string id="mobile_changer_15_d">
+  <text>Znakhar's Journal</text>
+  </string>
+ <string id="mobile_changer_15_n">
+  <text>Znakhar's Journal</text>
+  </string>
+ </string_table>

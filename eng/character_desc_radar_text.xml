@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="voron_name">
+    <text>Raven</text>
+  </string>
+  <string id="rad_sila_ahill_name">
+    <text>Keeper Of The Achilles</text>
+  </string>
+  <string id="rad_sila_paladin_1_name">
+    <text>Paladin Theseus</text>
+  </string>
+  <string id="rad_sila_paladin_2_name">
+    <text>Paladin Asclepius</text>
+  </string>
+  <string id="rad_sila_paladin_3_name">
+    <text>Paladin Bronte</text>
+  </string>
+  <string id="rad_sila_paladin_4_name">
+    <text>Paladin Arg</text>
+  </string>
+  <string id="razved_sila_1_name">
+    <text>Scout</text>
+  </string>
+  <string id="razved_sila_2_name">
+    <text>Scout</text>
+  </string>
+  <string id="mikluha_name">
+    <text>Miklukho</text>
+  </string>
+</string_table>

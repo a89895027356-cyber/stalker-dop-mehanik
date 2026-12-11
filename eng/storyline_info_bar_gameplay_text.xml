@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="descr_night_sniper">
+  <text>Find and neutralize the Mysterious Sniper. Spotted at night at the tower near the Duty base.</text>
+  </string>
+ <string id="storyline_info_bar_0">
+  <text>The group's agent should be back from the Army Warehouses soon. We need to go out to meet him, because recently it has become dangerous on the road from the warehouses.</text>
+  </string>
+ <string id="storyline_info_bar_1">
+  <text>It is necessary to find and kill a stalker named Basta. He should be in Yantar.</text>
+  </string>
+ <string id="storyline_info_bar_2">
+  <text>Find and deliver the "Fern Flower" to the doctor Vardock. It was seen in a small forest behind a swamp at the Garbage, the approximate location is marked on your map.</text>
+  </string>
+ <string id="storyline_info_bar_3">
+  <text>Yuri told me about a stalker at Yantar who resembles a lost Seeker scout, called Trofim. It is necessary to investigate and confirm if this stalker is Trofim, as he may have information about the fate of the Seeker expedition.</text>
+  </string>
+ <string id="storyline_info_bar_4">
+  <text>Yuri: "This Raven is a suspicious type... We don't know where he went, but we need to find out if he was involved in the deaths of our guys. Here's the deal: search his hideout, it's in an old rusty KAMAZ truck parked on the outskirts of the Bar, where the road to the Army Warehouses begins."</text>
+  </string>
+ <string id="storyline_info_bar_5">
+  <text>A laptop with encrypted data was found in Raven's cache. Yuri has advised me to go see the Barkeep, he may know someone able to decrypt the data.</text>
+  </string>
+ <string id="storyline_info_bar_6">
+  <text>A laptop with encrypted data was found in Raven's cache. Yuri has advised me to go see the Barkeep, he may know someone able to decrypt the data. The barkeep, in turn, pointed to a Freedom computer whiz named Lucky, to be found at the Army warehouses.</text>
+  </string>
+ <string id="storyline_info_bar_7">
+  <text>The barkeep said he will grant me access to his back room, but only if I bring him the "Crystal Thorn", "Night Star" and "Flash" artifacts.</text>
+  </string>
+ <string id="storyline_info_bar_8">
+  <text>The identity of the thief who stole a valuable artifact from the scientists is known to the Informant, but he'll only talk if he gets the "Urchin", "Crystal" and "Soul" artifacts.</text>
+  </string>
+ <string id="storyline_info_bar_9">
+  <text>General Voronin from Duty told me that some unknown individual plans to detonate explosives in crowded places at the Bar, unless people repent their sins. I have been contracted to find the terrorist and stop him. Captain Ivantsov, head of Duty guard, may have some information on this case.</text>
+  </string>
+ <string id="storyline_info_bar_10">
+  <text>We need to check one of the landfill piles at the Garbage. The photo shows the place where the cache is most likely to be located.</text>
+  </string>
+ <string id="storyline_info_bar_11">
+  <text>The old gas station in the Dark Valley has a stash hidden somewhere nearby, high up and out of sight.</text>
+  </string>
+ <string id="storyline_info_bar_12">
+  <text>The Rostok Industrial Sector - a wild and dangerous place, lone stalkers rarely wander out here. However, that doesn't stop some dare-devils from trying. One of them managed to stash some valuables in the grass near a ladder.</text>
+  </string>
+ <string id="storyline_info_bar_13">
+  <text>In the vicinity of the Yantar plant, teeming with zombies and mutants, someone managed to stash his valuables on some old construction vehicle. Well, at least his things are well guarded!</text>
+  </string>
+ <string id="storyline_info_bar_14">
+  <text>A dead village, now occupied by new settlers of the bloodsucking variety, and I'm not talking about bandits... Who knows what's hidden in one of the houses? Stalkers rarely go in there, for this reason it's a perfect place for a stash.</text>
+  </string>
+ <string id="storyline_info_bar_15">
+  <text>"All right, listen to me: go to the Garbage, to the depot. There you will find the foundation of an old rail crane, examine it carefully."</text>
+  </string>
+ <string id="storyline_info_bar_16">
+  <text>"Not bad, stalker, since you're so good at finding rare artifacts, you'll have no issue finding my stash. It is located in the Dark Valley. There is a swamp, an island on it, and a tree on the island. Under the tree you'll find the cache."</text>
+  </string>
+ <string id="storyline_info_bar_17">
+  <text>"Let's think, what could I give you.. Okay, I remember. So: in Yantar, on the approach to the plant, there are these old garages- "shells" I call them. Look between them, and you'll find something."</text>
+  </string>
+ <string id="storyline_info_bar_18">
+  <text>"Go to the Army Warehouses, there's a bus stop next to the road. From that, follow the path to the lost village, the one that everyone avoids. Just don't go in there, I don't want your death on my conscience and the stash is not even there... Instead, keep your eyes peeled for a fallen tree near that path, then look under it."</text>
+  </string>
+ <string id="storyline_info_bar_19">
+  <text>"You will find my last hiding place at Rostok, on the roof of one of the hangars that has a radiation hot-spot inside"</text>
+  </string>
+ <string id="storyline_info_bar_20">
+  <text>Caesar-11\nNYAA MCTORP</text>
+  </string>
+ </string_table>

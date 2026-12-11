@@ -1,0 +1,1282 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<string_table>
+
+<!--
+	ITEMS
+-->
+
+	<string id="st_knife_m1">
+		<text>"Serega the Maniac's" Knife</text>
+	</string>
+	<string id="knife_m1_desc">
+		<text>A hunting knife with a razor sharp blade. A curious engraving on the handle reads: "Serega the Maniac".\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="flash_01_name">
+		<text>Flash Drive</text>
+	</string>
+	<string id="flash_01_desc">
+		<text>An ordinary USB stick, compatible with the USB port on most PDAs used in the Zone.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="doc_01_name">
+		<text>ZNOY-13 Documents #1</text>
+	</string>
+	<string id="doc_01_desc">
+		<text>A document pile titled "Project ZNOY-13", filled with various graphs, formulas and notes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="doc_02_name">
+		<text>ZNOY-13 Documents #2</text>
+	</string>
+	<string id="doc_02_desc">
+		<text>A document pile titled "Project ZNOY-13", filled with various graphs, formulas and notes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="case_01_name">
+		<text>ZNOY-13 Hermetic Case #1</text>
+	</string>
+	<string id="case_02_name">
+		<text>ZNOY-13 Hermetic Case #2</text>
+	</string>
+	<string id="case_01_desc">
+		<text>A hermetically sealed case containing a number of test tube samples housing unknown substances. The inscription on the case reads "ZNOY-13".\n \n
+		I should show this to Zhuravlenko...
+		\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="case_02_desc">
+		<text>A hermetically sealed case containing a number of test tube samples housing unknown substances. The inscription on the case reads "ZNOY-13".\n \n
+		I should show this to Sakharov...
+		\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="pda_01_name">
+		<text>PDA</text>
+	</string>
+	<string id="pda_01_desc">
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Capt. Barykin"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"Reconnaissance Squad"\n
+		%c[0,255,255,255]"Re: %c[0,170,170,170]Locate and neutralize the runaway scientists"\n \n
+		"According to personnel records, two scientists attached to the expeditionary force are currently unaccounted for. One of them managed to disappear in the wilderness during routine measurements. The other one got seriously wounded during the escape attempt but successfully evaded pursuit. The missing personnel are on foot, with limited equipment and no self-defense capability. It is likely they are still within the AO, so you are to conduct a sweep of the area. Ascertain their whereabouts. We need positive IDs on suspected bodies and termination should they be found alive. Rules of engagement are fire at will against the primaries and any collateral opposing forces."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="pda_02_desc">
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Col. Musorenko"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"Reconnaissance Squad"\n
+		%c[0,255,255,255]"Re: %c[0,170,170,170]Obtain data on the "ZNOY-13" research project"\n \n
+		"You will be airdropped by helo in the vicinity of the Yantar area. Once you regroup on the ground, your objective will be to reach the X-16 clandestine complex. It is impossible to penetrate the vicinity of the lab without an experienced guide, so we have secured the cooperation of a Freedom operative who is familiar with the area and will RV with you at grid X-ray 215 Yankee 102. Once you breach the objective, conduct a search of the premises for any documentation related to the "ZNOY-13" research project. Once you are confident you have conducted a thorough sweep of the premises, return to the extraction point and send a long range encrypted radio transmission to notify HQ. Utilize red smoke to mark the landing site for evac."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="pda_03_desc">
+		<text>Enter correct login and password to access the terminal.\n \n
+		Login: ********\n
+		Password: ********
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="pda_04_desc">
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Konstantin Outrage"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"The chastisers"\n
+		%c[0,255,255,255]Re: %c[0,170,170,170]"Public execution"\n \n
+		"Everything's falling into place. The Military believe us and are convinced we know nothing about "ZNOY-13". Soon, we will have the money and when the Military sees the execution video, the Duty base will be gone. After these matters have been dealt with we'll turn our attention over to Lukash as well.\n \n
+		Now, I need you to record some type of savage reprisal video involving "Duty" soldiers wasting a few helpless soldiers. Don't forget to burn the Duty uniform after the execution. I don't have to explain what may happen if it is found, do I?\n \n
+		I'll stay at Yantar, by the entrance to the X-16 lab. The Military informed me of a possible Merc raid inbound towards the facility. It seems that someone's offering big money to have something retrieved down there. No other explanation for Mercs knowing about "ZNOY-13". I also suspect Musorenko is not putting everything he knows into words."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="pda_05_desc">
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Col. Musorenko"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"Assault Detachment"\n
+		%c[0,255,255,255]Re: %c[0,170,170,170]"Capture the "ZNOY-13" samples case"\n \n
+		"According to the intel obtained from stalkers of the Freedom faction, they did not make it in time to retrieve the case from Plahov. They asserted that a group of well-armed mercenaries had intercepted Plahov at the exit from the X-16 lab, fully aware of the case retrieved from within. The mercs threatened Plahov to give up the case containing the "ZNOY-13" specimens and disappeared heading East. Your mission is to intercept and eliminate this squad before they exfiltrate from the Zone with the case.\n \n
+		As per latest intelligence data, a group of mercenaries has been spotted fairly recently around the Wild Territory with one of them reportedly carrying a case. It is imperative you seize the case by any means necessary. This is now your primary objective. All manner of lethal force is authorized and you're cleared hot against any op-for activity. Once you retrieve the case, evacuate the "ZNOY-13" samples to our science field team based at the Agroprom Research Institute ASAP."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!--
+	CHARACTER NAMES
+-->
+
+	<string id="killer_commander_name">
+		<text>General Vlasov</text>
+	</string>
+
+	<string id="ecolog_01_name">
+		<text>Zamyslov</text>
+	</string>
+
+	<string id="ecolog_02_name">
+		<text>Zhuravlenko</text>
+	</string>
+
+	<string id="neytral_02_name">
+		<text>Serega the Maniac</text>
+	</string>
+
+	<string id="bespredel_name">
+		<text>Kostya "Outrage"</text>
+	</string>
+
+<!--
+	BARTENDER DIALOGUE
+-->
+
+	<string id="barmen_tell_0">
+		<text>Did you hear any news during my absence?</text>
+	</string>
+	<string id="barmen_tell_1">
+		<text>There's something I was going to tell you, but I got tied up with something. Do you remember the turmoil with the Military at "Agroprom"?</text>
+	</string>
+	<string id="barmen_tell_2">
+		<text>Yes, I do. So what?</text>
+	</string>
+	<string id="barmen_tell_3">
+		<text>Well, they're back over there searching for something again. Keep darting about and annoying the stalkers. One of the neutrals stopped by and told me. The other day our guys from Duty attempted to poke their noses into the Agroprom tunnels for some artifacts... You know, the "Fruit punch" bears delicious "Micas", and "Electro" keeps throwing "Sparklers" all over... So, apparently, the military gave it to them hard over there. Three good guys got killed at once... A squad was sent to retrieve the bodies and give them a decent burial, out of respect, and they never made it back either. So, I'm thinking, how about you take a look over there and scope out the situation? You're the only reliable, experienced guy I have on hand right about now, and I need a decent pair of eyes over there.</text>
+	</string>
+	<string id="barmen_tell_4">
+		<text>Sure, I will. But some ammo would come in handy.</text>
+	</string>
+	<string id="barmen_tell_5">
+		<text>Thank you, Stalker, I appreciate this! Of course, I can spare plenty of boxes, what caliber are you after?</text>
+	</string>
+	<string id="barmen_tell_6">
+		<text>NATO, 5.56.</text>
+	</string>
+	<string id="barmen_tell_7">
+		<text>The local specialty, 5.45.</text>
+	</string>
+	<string id="barmen_tell_8">
+		<text>PAB or SP, 9x39.</text>
+	</string>
+	<string id="barmen_tell_9">
+		<text>There you are, this enough? Ah, what the hell, take one more for good luck. So, head over to Agroprom, rendezvous with a Duty squad camped around there. They've been sent to conduct recon of the situation, talk to them. Let them fill you in on what they've observed and maybe they'll clarify the matter.</text>
+	</string>
+	<string id="barmen_tell_10">
+		<text>Sir, yes sir!</text>
+	</string>
+	<string id="barmen_tell_11">
+		<text>You know, Barkeep, maybe some other time - I have my hands full now.</text>
+	</string>
+
+<!-- dialog s ohrannikom na stoyanke dolgovcev -->
+
+	<string id="agr_dolg_ohrannik_hello_0">
+		<text>Fuck off!</text>
+	</string>
+
+<!-- dialog s novichkom na stoyanke dolgovcev -->
+
+	<string id="agr_dolg_molodoy_hello_0">
+		<text>Hello, stalker! What are you doing out here?</text>
+	</string>
+	<string id="agr_dolg_molodoy_tell_0">
+		<text>I'm here on behalf of the Barkeep. He sent me to find out what the fuck's been going on around here.</text>
+	</string>
+	<string id="agr_dolg_molodoy_tell_1">
+		<text>Ha-ha-ha... Damn, I feel safer already! Well, look around, Sherlock! Fuckin' starship troopers came over and wasted all my fellas... That's what the fuck is going on around here! Instead of reinforcements, all I get is some guy who's gonna ask a bunch of questions to confirm what is obvious?!</text>
+	</string>
+	<string id="agr_dolg_molodoy_tell_2">
+		<text>Watch your language, man!</text>
+	</string>
+	<string id="agr_dolg_molodoy_tell_3">
+		<text>Screw you! Get the fuck outta here, jack-off!</text>
+	</string>
+
+<!-- dialog s glavnym na stoyanke dolgovcev -->
+
+	<string id="agr_dolg_glavnyi_hello_0">
+		<text>Greetings!</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_0">
+		<text>Welcome, stalker.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_1">
+		<text>Don't let the guys get to you. It's the first time they got in a mess like that and they are just doing their best to cope. Don't be surprised if they're a bit resentful and unsociable right now.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_2">
+		<text>I suppose you're the recon squad that has been sent for the missing stalkers?</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_3">
+		<text>That's ok, I understand. You have come for the missing squad, haven't you?</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_4">
+		<text>Yes. They went down in there, military raid got them real good. We don't have the numbers around here to contend with them.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_5">
+		<text>Military raid? Why? Are they searching for something down there again?</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_6">
+		<text>To be perfectly frank with you, I don't give a shit what they're after. We only came here to get our boys back. You're welcome to poke around and find out, we ain't gonna stop you. We'll be heading back to base to resupply and get reinforcements anyway, but one sharpshooter will remain behind just to observe troop movements. Shame we couldn't manage to retrieve the bodies of our comrades, but I just don't want to risk any more of our lads at this point... \n \nRight, enough chatter, we've gotta make preparations. If you make up your mind to go into the tunnels, speak to my sniper first. He's around here somewhere.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_7">
+		<text>I will.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_8">
+		<text>Maybe later.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_9">
+		<text>I'll let him know you're coming, then. He doesn't talk to strangers.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_10">
+		<text>Good.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_11">
+		<text>No way! It ain't normal at all to be that impudent! I'd treat'em to a couple of punches, but don't want to soil my hands.</text>
+	</string>
+	<string id="agr_dolg_glavnyi_tell_12">
+		<text>You are beside yourself too, as far as I see.</text>
+	</string>
+
+<!-- dialog so snayperom dolgovcev na Agroprome -->
+
+	<string id="agr_dolg_sniper_tell_0">
+		<text>What's up, man? Look, there's something I wanna chat about... You've skulked down into the tunnels recently, haven't you?</text>
+	</string>
+	<string id="agr_dolg_sniper_tell_1">
+		<text>Why, are you planning to go down there?</text>
+	</string>
+	<string id="agr_dolg_sniper_tell_2">
+		<text>Yes, I am.</text>
+	</string>
+	<string id="agr_dolg_sniper_tell_3">
+		<text>I wouldn’t advise it unless you’ve got solid protection against explosives. All the remaining soldiers descended there after combat. And... they seem to have mined the entrance. Our guys cleared a couple of explosives, but still more could remain.</text>
+	</string>
+	<string id="agr_dolg_sniper_tell_4">
+		<text>Damn it! Looks like I'll have to find an armoured suit or some artifacts with explosion resistance.</text>
+	</string>
+	<string id="agr_dolg_sniper_tell_5">
+		<text>That's the only way.</text>
+	</string>
+
+<!-- dialog s uchenym v taynike Strelka -->
+
+	<string id="ecolog_01_hello_0">
+		<text>Don't shoot! Don't shoot at me, please!</text>
+	</string>
+	<string id="ecolog_01_tell_0">
+		<text>Calm down! I wasn't planning on it.</text>
+	</string>
+	<string id="ecolog_01_tell_1">
+		<text>Thank God, I have been shot at too much already... W-What about all the soldiers down there? Have... Have you killed them? I heard a lot of shooting, and... Oh, man, you saved my life! Thank you, thank you so much! You're my hero, come closer, let me hold you!</text>
+	</string>
+	<string id="ecolog_01_tell_2">
+		<text>Whoa there! Restrain your lust, darling! "Modesty is the policy for a lady", heh.</text>
+	</string>
+	<string id="ecolog_01_tell_3">
+		<text>No, I wasn't.. I mean, I just wanted to express my gratitude.</text>
+	</string>
+	<string id="ecolog_01_tell_4">
+		<text>A "thank you" is quite enough. You better tell me why the soldiers wanted to kill you.</text>
+	</string>
+	<string id="ecolog_01_tell_5">
+		<text>I wondered that myself, to be honest...</text>
+	</string>
+	<string id="ecolog_01_tell_6">
+		<text>What do you mean?</text>
+	</string>
+	<string id="ecolog_01_tell_7">
+		<text>Well, here's the thing. I am... Or rather, I was... the head of a research team that was sent into the Zone to retrieve some type of classified scientific material. We were attached to a military escort and sent to a discreet underground facility called X-18. This was an official assignment recognized by the government and the military, objectives known only to myself and the commander of the task force. When we arrived on site, one squad of soldiers went down into the lab itself and the rest remained upstairs with us. \n \nThen, something happened that really creeped me out. I accidentally eavesdropped on a conversation between a few of the soldiers and from what I could gather, they repeatedly uttered the code name "ZNOY-13", you see, that was the name of the objective that only myself and the commander were supposed to be aware of! I moved closer and heard them discussing the price, mentioning fantastically huge sums. I became alerted and went off to speak to a senior colleague from the science team but he had gone off somewhere to take readings. I got rather far away looking for him when I heard gunfire back in the direction of the hangar. I rushed back and cautiously peeped inside... \n \nJesus, I will never forget that sight... The soldiers were executing my helpless colleagues, finishing off the wounded with head-shots... I panicked and tried to flee, but I must've made a noise or something because they spotted me. I ran like I've never ran before in my life! Despite the environmental suit I managed to make it far before I got out of breath. I dashed across a swamp and I think I miraculously made it through some type of anomaly, because the soldiers could not follow in their army uniforms. After a while, I just couldn't go any further in this environmental suit, it was hard to breathe and I was drowning in my own sweat. So, I jumped under a manhole cover near some industrial ruins and here I am. \n \nIt was here that I realized I took a shot to the arm, and what I thought to be my sweat was actually my blood, I felt no pain from all the adrenaline in my system. I have been sitting snug here since, licking my wounds with one of those fancy med kits they give to all science teams operating in the Zone while the military searched for me. Didn't take them long to come down into the tunnels after me, following a trail of blood, no doubt! There was a lot of shooting earlier, even before you came, and I heard a couple of soldiers through an air-vent mention that two scientists had escaped, so I knew that one of my colleagues at least had made it out alive besides me, and they hadn't got him either. It's got to be my friend who went off to take readings! I've got to find him, I won't leave him behind in this hell!</text>
+	</string>
+	<string id="ecolog_01_tell_14">
+		<text>Alright, alright, relax. Well, that explains what happened to the guys from Duty, they happened to come down here at the same time as the military goons who were searching for you, shit luck...</text>
+	</string>
+	<string id="ecolog_01_tell_15">
+		<text>What do you mean? What guys are you talking about? "Duty", you said?</text>
+	</string>
+	<string id="ecolog_01_tell_8">
+		<text>I was sent here after some dudes, it doesn't matter. By the way, you mentioned something about money?</text>
+	</string>
+	<string id="ecolog_01_tell_9">
+		<text>Huh, that's it!? That's the only thing in my story that peaked your interest!?</text>
+	</string>
+	<string id="ecolog_01_tell_10">
+		<text>Well... Money is always an interesting topic to follow.</text>
+	</string>
+	<string id="ecolog_01_tell_11">
+		<text>Money and loot is the only thing that matters to you stalkers, isn't it? And here I was beginning to believe you were different... You're no different from those military bastards!</text>
+	</string>
+	<string id="ecolog_01_tell_12">
+		<text>Hey, relax, I was kidding, I'm not here because of the money. I was sent after those Duty guys, remember? Although, admittedly, I am getting sick and tired of running through the muck up and down the Zone. I dream of a house by the river and... Okay okay, just joking, damn! Look, I'm going to look into this affair for you, and this "ZNOY-13" of yours, alright?</text>
+	</string>
+	<string id="ecolog_01_tell_13">
+		<text>Ugh, if you say so... \n \nOk, well, thanks again for having helped me. Look, take my advice, don't get mixed up in all this, I lost most of my colleagues over this blasted project. Let the bastards take it and let them rot! I bet many parties are interested, it's clearly not a secret anymore and it's becoming dangerous to have anything to do with this case.</text>
+	</string>
+	<string id="ecolog_01_tell_16">
+		<text>Don't worry, danger and I are old friends. Keep safe out there!</text>
+	</string>
+
+	<string id="ecolog_v_tainike_tell_second_9">
+		<text>Well, let me start from the very beginning. Initially the "ZNOY-13" was not intended as a weaponized virus. It was being developed as part of a research project against HIV. Generally speaking, "ZNOY-13" is a hybrid between a genetically engineered, artificial virus and the HIV virus. The artificial virus is not dangerous by itself. The human immune system deals with it easily due to the primary structure of the virus being based on the common cold, very widespread in the natural environment. \n \nBut this engineered virus has got an outstanding feature added into its DNA - it can modify the structure of other viruses by means of genetic manipulation. The idea was simple, the engineered virus was exposed to the target virus in the lab in order to prime it, after which the hybrid was to be administered to the patient at which point it would migrate around the body and seek out the remainder of the target virus, changing it into a structure more reminiscent of the common cold. This would allow the patient's own immune system to terminate the hybrid virus with absolute effectiveness. \n \nIn theory, this hybrid would act as a form of advanced vaccine which would help the body to overcome any illness, but instead of affecting a person's macrophages, we would be affecting the target virus itself, eliminating any defensive capabilities it had! The primary virus was stumbled upon by accident in an obscure genetic engineering project with little to no funding, and it has since grown to enormous proportions, enough to gain the interest of the government. The project was seized and the direction of study directed towards military applications. As you can imagine, helping people is not on the military's agenda. They quickly forgot the original application and focused instead on a convenient side-effect. \n \nAfter penetrating into the human body, "ZNOY-13" had a tendency to accumulate around certain brain segments and parts of the central nervous system, binding with them chemically and inducing an insensitivity to pain, but without affecting sensation and motor control - the military applications of such an effect were obvious, and they cared little for long-term side effects, deciding at once that they should inoculate the forces with it. What they didn't realize was that in the vast majority of cases the virus heavily suppressed the mental performance and acuity of the carrier. \n \nHalf of the test subjects would lose even basic survival reflexes like the need to breathe, certain death without a ventilator. The remainder of survivors would gradually degrade into a state of severe mental handicap. A very small handful could escape with minor alterations to their nervous system and dulled pain, it is this group that had the military so interested. Unfortunately, whatever the outcome, there is no cure. The effect is neurodegenerative by nature and the alterations to the nervous system appear to be permanent and progressive...</text>
+	</string>
+	<string id="ecolog_v_tainike_tell_second_11">
+		<text>Well... Theoretically, the human immune system was supposed to be the cure. Initial tests on humanoids revealed the following: death rate reached up to 50%, another 48% lost their mind faculties, sometimes suffering secondary infections with HIV and only 2% of those tested survived relatively unscathed, but... still, their central nervous system had been affected and would continue to degrade over time.</text>
+	</string>
+	<string id="ecolog_v_tainike_tell_second_12">
+		<text>Are you saying that I've been lucky to be one of those 2%?</text>
+	</string>
+	<string id="ecolog_v_tainike_tell_second_13">
+		<text>As far as it seems to me - yes. But don't think the "ZNOY-13" shortened your life. Don't despair, the reports on the research state that you may stay alive for decades. Besides, the Zone itself is an unconventional area, even common diseases don't take their normal course here. One more thing I wanted to tell you: academician Shelestov was the one to lead the research on the "ZNOY-13" project before it was appropriated by the government, and he may be entering the Zone soon for a planned expedition. If I manage to stay alive until then, I'll acquaint you, maybe he will be able to help with your issue. But how will I find you?</text>
+	</string>	
+	<string id="ecolog_v_tainike_tell_second_14">
+		<text>There's a bar named "100 Rads" over at the Rostok industrial complex. I'll give the documents to the Barkeep. Talk to him when you're ready to speak with me. Just mention the term "Znoy" when talking to him. This will be the signal so he knows who you are. So long!</text>
+	</string>	
+
+<!-- dialog s uchenym v temnoy doline -->
+
+	<string id="ecolog_02_hello_0">
+		<text>Ppppleeasee... Helppp...</text>
+	</string>
+
+	<string id="ecolog_02_tell_0">
+		<text>How are you?</text>
+	</string>
+
+<!-- dialog so stalkerom, kotoryy rasskajet o Serege Man'yake -->
+
+	<string id="neytral_01_hello_0">
+		<text>Hail, stalker!</text>
+	</string>
+	<string id="neytral_01_tell_0">
+		<text>Hello! Look, do you happen to know the stalker who went to the X18 lab recently?</text>
+	</string>
+	<string id="neytral_01_tell_1">
+		<text>I do, I do! I think you mean Serega the Maniac. He has become something of a local legend after his trip down to the X18 lab, you heard about that?</text>
+	</string>
+	<string id="neytral_01_tell_2">
+		<text>Maybe... So, where is he now?</text>
+	</string>
+	<string id="neytral_01_tell_3">
+		<text>He went to Sidorovich. You've missed each other.</text>
+	</string>
+	<string id="neytral_01_tell_4">
+		<text>I see. Thanks for the info, stalker.</text>
+	</string>
+
+<!-- dialog s Sidorovichem -->
+
+	<string id="sidorovich_tell_0">
+		<text>Sidorovich! Has a stalker by the nickname "Maniac" stopped by here recently?</text>
+	</string>
+	<string id="sidorovich_tell_1">
+		<text>Yes, he has. Not too long ago... How did you know about that?</text>
+	</string>
+	<string id="sidorovich_tell_2">
+		<text>Doesn't matter. Did he say where he was heading?</text>
+	</string>
+	<string id="sidorovich_tell_3">
+		<text>Of course not! Since when did stalkers begin to report to me about their intentions? He came here to trade and that's that, but... Wait. He mentioned he was going to halt... Here... At Cordon, somewhere north of the path to the Dark Valley, he's got a camp there.</text>
+	</string>
+	<string id="sidorovich_tell_4">
+		<text>Wonderful! And you keep complaining nobody's telling you anything!</text>
+	</string>
+	<string id="sidorovich_tell_5">
+		<text>Well, it's true, nobody tells me anything, I just happen to be very attentive, comes with the trade. Now, how about you, are you gonna tell me what you need him for?</text>
+	</string>
+	<string id="sidorovich_tell_6">
+		<text>I have a deal I'd like to discuss with him, that is all. See you around!</text>
+	</string>
+
+<!-- dialog s Seregoy Man'yakom -->
+
+	<string id="neytral_02_hello_0">
+		<text>Good day!</text>
+	</string>
+	<string id="neytral_02_tell_0">
+		<text>Hello. Are you "the Maniac"?</text>
+	</string>
+	<string id="neytral_02_tell_1">
+		<text>That's exactly who I am. Have you been looking for me?</text>
+	</string>
+	<string id="neytral_02_tell_2">
+		<text>I have...</text>
+	</string>
+	<string id="neytral_02_tell_3">
+		<text>And what's the point?</text>
+	</string>
+	<string id="neytral_02_tell_4">
+		<text>I've got a couple of questions for you about your trip to the X18. For example: who killed the soldiers by the entrance?</text>
+	</string>
+	<string id="neytral_02_tell_5">
+		<text>I did... Why, are we gonna have a problem? You some type of military investigator sent to find out who wasted their precious squad?</text>
+	</string>
+	<string id="neytral_02_tell_6">
+		<text>No, not really. Interesting that you were so forthcoming about it, though.</text>
+	</string>
+	<string id="neytral_02_tell_7">
+		<text>Of-course, I don't keep that a secret.</text>
+	</string>
+	<string id="neytral_02_tell_8">
+		<text>And why did you waste them? If you don't keep THAT a secret?</text>
+	</string>
+	<string id="neytral_02_tell_9">
+		<text>That ain't a secret either, but you're not a priest, and I don't intend to confess all of my sins to you just now.</text>
+	</string>
+	<string id="neytral_02_tell_10">
+		<text>Evidently not... Can you at least tell me anything about the door with the combination lock?</text>
+	</string>
+	<string id="neytral_02_tell_11">
+		<text>The soldiers locked it. They set up a watch perimeter... But it didn't stop me, though.</text>
+	</string>
+	<string id="neytral_02_tell_12">
+		<text>So why waste them?</text>
+	</string>
+	<string id="neytral_02_tell_13">
+		<text>What do you mean: "Why"?! You would do the same if not more, had they killed YOUR brother!</text>
+	</string>
+	<string id="neytral_02_tell_14">
+		<text>Ahh, so that's the reason! Now I see. Well, many have lost their nearest and dearest, but none of them become maniacs, charging into military strong-points.</text>
+	</string>
+	<string id="neytral_02_tell_15">
+		<text>You don't know anything about the matter, so how about you shut up. Or else I can make you shut up!</text>
+	</string>
+	<string id="neytral_02_tell_16">
+		<text>Look, stalker, I need to get into that laboratory, but the door is locked. I need the combination.</text>
+	</string>
+	<string id="neytral_02_tell_17">
+		<text>The combination... I've heard about that. When I got down into the lab, one of the officers was posting security watchmen. He told them to shut the door in extreme situations only and instructed that someone must be at the door at all times. As for the combination, he mentioned "Nevskaya Bitva". He meant the date of the battle, I guess... Something like day, month and year, most probably. 15th of July, 1240, if I'm not mistaken? That's all, I suppose.</text>
+	</string>
+	<string id="neytral_02_tell_18">
+		<text>"Battle of the Neva", you say... I'll check it out...</text>
+	</string>
+	<string id="neytral_02_tell_19">
+		<text>What's in it for you down there anyway?</text>
+	</string>
+	<string id="neytral_02_tell_20">
+		<text>I don't know that myself... Yet...</text>
+	</string>
+
+<!-- dialog s Saharovym -->
+
+	<string id="saharov_tell_0">
+		<text>Professor, there's something that's been bugging me.</text>
+	</string>
+	<string id="saharov_tell_1">
+		<text>I'm all ears, young man...</text>
+	</string>
+	<string id="saharov_tell_2">
+		<text>Why are there so many zombies around here?</text>
+	</string>
+	<string id="saharov_tell_3">
+		<text>When the emissions at Yantar were switched off and the area became accessible, many stalkers were attracted here from all over the Zone, with tales of abundant loot and untapped seas of "rich swag" circulating around like a disease. They all came hunting after the artifacts which were now perfectly accessible and ripe for the taking, but... They were not alone, something began to crawl out of the underground complex out there, and it had an effect on the prospectors. Many of those initial artifact hunters complained of hallucinations and headaches, we thought it may have been some type of an electromagnetic "echo" of the emissions, didn't worry about it too much, the stalkers usually had a smoke and felt much better. It wasn't long before we received word of unwanted guests at the complex, and the situation became apparent very quickly after that. By the time we realized there were controllers crawling all over the ruins, it was too late, many stalkers succumbed to their psi-influence and lost their minds. Mind you, that hasn't stopped other Stalkers from trying their luck, many have since come to take their shot at pinching an artifact or two before their brains fry. Well, the consequences can be easily predicted... And observed...</text>
+	</string>
+	<string id="saharov_tell_17">
+		<text>Professor, I'm back.</text>
+	</string>
+	<string id="saharov_tell_18">
+		<text>It's a pleasure for me to see you in good health. Have you found the answers for those questions of yours?</text>
+	</string>
+	<string id="saharov_tell_19">
+		<text>On the contrary, the number of questions has increased.</text>
+	</string>
+	<string id="saharov_tell_20">
+		<text>Haven't you found anything?</text>
+	</string>
+	<string id="saharov_tell_21">
+		<text>Indeed I have...</text>
+	</string>
+	<string id="saharov_tell_22">
+		<text>Would you allow me to take a look?</text>
+	</string>
+	<string id="saharov_tell_23">
+		<text>Sure, help yourself.</text>
+	</string>
+	<string id="saharov_tell_24">
+		<text>I don't think so.</text>
+	</string>
+	<string id="saharov_tell_25">
+		<text>Oh, my God!</text>
+	</string>
+	<string id="saharov_tell_26">
+		<text>What?</text>
+	</string>
+	<string id="saharov_tell_27">
+		<text>"ZNOY-13" appears to be a dreadful biological weapon. Just take a look at those photos!</text>
+	</string>
+	<string id="saharov_tell_28">
+		<text>Whoa, this shit has been tested on human beings?!</text>
+	</string>
+	<string id="saharov_tell_29">
+		<text>Yes... On prisoners, according to the sample data in the notebook.</text>
+	</string>
+	<string id="saharov_tell_30">
+		<text>What a rotten affair.</text>
+	</string>
+	<string id="saharov_tell_31">
+		<text>Listen to me, Marked One. These documents must be protected at ALL cost, they can never fall into the wrong hands! I implore you, give them to me and I will hand them to the government.</text>
+	</string>
+	<string id="saharov_tell_32">
+		<text>No, not to the government! No way! It was the government which became interested in the "ZNOY-13" in the first place. Here, take a look at these notes, right here.</text>
+	</string>
+	<string id="saharov_tell_33">
+		<text>This.. This cannot be true!.. The Military intended to carry out field testing of the virus in the Zone! Are they insane?! There are people here, good people!</text>
+	</string>
+	<string id="saharov_tell_34">
+		<text>People, you say. To them we're just expendable guinea pigs.</text>
+	</string>
+	<string id="saharov_tell_35">
+		<text>It's too terrible to even think about! They think they'll be able to contain it within the Zone, but if this gets out to the outside world... Not only that, the Zone can have strange, unforeseen effects on this virus, mutation is likely, and who knows where it would progress from there!</text>
+	</string>
+	<string id="saharov_tell_36">
+		<text>Don't despair, Professor. It is us who have the documents.</text>
+	</string>
+	<string id="saharov_tell_37">
+		<text>Yes, the documents... But the samples! The samples that were obtained during research - they are still hidden around field labs set up in the depths of the Zone! They must be acquired before the Military get them!</text>
+	</string>
+	<string id="saharov_tell_38">
+		<text>I guess I know of a person who might be of help. Did a stalker from Freedom come to you not long before my visit?</text>
+	</string>
+	<string id="saharov_tell_39">
+		<text>Yes, he did. He also asked about the increased activity of the zombies.</text>
+	</string>
+	<string id="saharov_tell_40">
+		<text>Do you have any idea where he went afterwards?</text>
+	</string>
+	<string id="saharov_tell_41">
+		<text>Unfortunately, none... But it seemed to me he was going to the laboratory.</text>
+	</string>
+	<string id="saharov_tell_42">
+		<text>I met no stalkers down there.</text>
+	</string>
+	<string id="saharov_tell_43">
+		<text>Well, perhaps he never made it in? What if he's still looking for a way in then.</text>
+	</string>
+	<string id="saharov_tell_44">
+		<text>It's possible, I'll have a look.</text>
+	</string>
+
+<!-- dialogi s dolgovskim razvedchikom -->
+
+	<string id="mil_dolg_recon_tell_9">
+		<text>No. First of all, one should check their base for some unattended electronic stuff. Shit happens - somebody may have left his computer unlocked or left a USB laying around. If you are on good terms with the Freedom guys, then I'm sure you can get into their base effortlessly. Not only that, they're so doped up over there, I bet they won't even notice you nosing around! Heh, they'll probably think you're searching for a stash of drugs and maybe they'll even help you search... Yeah, it's got to be you. If I went anywhere within sight of their base, they'd light me up first and not even bother to ask questions later.</text>
+	</string>
+	<string id="mil_dolg_recon_tell_0">
+		<text>Let the pro handle the matter. Well now... There we go... Hah, nothing to it, like opening a can of cold beer. Let's check for any info about "Outrage". Wait... Hmmm... No info about him, but there's some news about a guy from his squad. This intel report states that this guy was found to be kissing Duty's ass. No exact location is given, but he is suspected to be hiding somewhere in the vicinity of the military base. Last known whereabouts and direction of travel suggest an abandoned village in the area... Yeah, I know that village, had a tangle with a bloodsucker over there one time, still gives me goosebumps thinking about it! Well, seems like as place to search for tracks, don't you think?</text>
+	</string>
+
+<!-- dialog so stalkerom iz Svobody, sbejavshim iz otryada Bespredela -->
+
+	<string id="mil_svoboda_wounded_tell_10">
+		<text>I don't know. I wish I could get a hold of that bastard myself. Hey, here's a suggestion. You can kill two birds with one stone. Look, I'm not too eager to help those morons from Duty, but... "Outrage" intends to provoke an Army attack on the bar. For that purpose he is going to disguise himself and his men in Duty uniforms and he will brutally execute several soldiers that he took as hostages. The execution will be recorded on video and the tape will be sent to the Military HQs to trigger a rapid, violent retaliation. Quite a good plan, we'd never do something like that but I bet if the roles were reversed, Duty would love to wipe us out and something like this wouldn't be beneath them.</text>
+	</string>
+
+<!-- dialogi s Kostey Bespredelom -->
+
+	<string id="yan_svoboda_bespredel_tell_13">
+		<text>Ya've seen too many low-grade Hollywood bullshit, or what? Listen to what I'm telling ya. See those fellas? Ya make a move they don't like n' they're gonna stuff you full of lead. That's how. As for the case... You may try askin' those jar-heads about it, they're looking for it too. If ya want - ya hurry up to the Wild Territory, the building with the crane next to it, they went ova' there not long ago. I'd whack 'em myself, but we lack the manpower. Let me give ya a heads up - they're most likely gonna waste you and not even give a rat's ass who you are!
+		</text>
+	</string>
+
+<!-- dialog so stalkerom iz Svobody, sbejavshim iz otryada Bespredela -->
+
+<!--	<string id="svoboda_04_hello_0">
+		<text>Hi, stalker.</text>
+	</string>
+
+	<string id="svoboda_04_tell_0">
+		<text>Hey, man. I've come on business.</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>What kind of business?</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>What do you know about Vasya "Angel"?</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>Heh, so that's "the business"...</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>I wonder, how did it come to be that Freedom is now eager to work with Army?</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>Duty has to be destroyed.</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>What makes you think the Military would help you with that?</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>There will be no other choice for them once they discover that Duty grabbed the "ZNOY-13" sample.</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>But... Duty isn't even aware of the project's existence!</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>You are wrong. Not only do they know about its existence, they've even began to lay ambushes against the soldiers on their way out from the X16 lab.</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>It's all just ravings of a madman!</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>Kostya "Outrage" contrived all this. When the Army came in need of outside help, it was him to respond. He managed to sniff out details about the "ZNOY-13" and its supposed value. He just wanted to cut a sweet profit at first, but later he realized there was a way to kill two birds with one stone. He decided to ambush the soldiers on their way back from the X16 and blame it on Duty. After a "beau geste" like that, man, those Duty wretches are gonna get wiped off the map for good!</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>What a twisted plan!</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>Sure.</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>Why?</text>
+	</string>
+	<string id="svoboda_04_tell_0">
+		<text>Why?</text>
+	</string> -->
+	
+<!-- Pereneseno iz MEGADEATH_MOD_DIALOGS.XML; Filon, 13.02.2012 -->
+
+	<string id="megadeath_quest_deny_01">
+		<text>No, Barkeep. I'm sick and tired of poking my nose into every hornet's next around the Zone for you and Sidorovich. The Military must have set an impressive reward for my head already.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_0">
+		<text>What's happening here? Why did the Military attack the Bar?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_1">
+		<text>I have no idea. I hope it doesn't mean a war is starting.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_2">
+		<text>That's quite possible. We have probably wasted a whole battalion by now.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_3">
+		<text>We should wait for some stalkers to get back from deep raids in the Zone - maybe they have heard some news about all this.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_4">
+		<text>Maybe they have. Still, I've got some useful info. I have it on good authority that "Freedom" had some common business with the Military lately.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_5">
+		<text>Bullshit! Freedom and the Military, cooperating!? No way!</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_6">
+		<text>You'd better believe it. A stalker known as "Outrage" has helped them get into the X-16 lab, and maybe with other things as well.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_7">
+		<text>Damn, that's just what we needed... Together, the Freedom guys and the Military will smear us off the map like swatting a fly. We'd be caught off guard, about as helpless as a litter of blind kittens... Fuck!</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_8">
+		<text>"Us"? You are just a barkeep! I doubt anyone will go after you.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_9">
+		<text>Are you telling me to escape, to flee like a cowardly bandit?! Over my dead body! I'm not giving up my bar! I helped take this place from the bastard mutants, cleared it, built it up from nothing, this bar means everything to me!</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_10">
+		<text>Wow, are the profits that good, huh? He-he... Ok, let's cut the chatter, time's running out. I'm going to see Lukash to dig for some info about all this.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_11">
+		<text>Haa, as if he'd actually tell you anything, like hell he would! You're better off speaking to our scout over there, he's always been our go to guy for intel about Freedom's activities. In the past he's managed to dig up some pretty good stuff, maybe he has a way into their base or something, who knows. Either way, he's your man, he can point you in the right direction, give you tips on how to get the info we need. If these bastards are really joining forces with the grunts, he will certainly be able to help.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_12">
+		<text>Frankly speaking, I don't care one bit about your showdown with the Army. I'm after "Outrage"... But, when I get him, I'll be sure to make him spill the beans on everything he's been up to.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_13">
+		<text>What are you chasing him for?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_14">
+		<text>On private business.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_15">
+		<text>Fair enough... Well, it's your affair, I'm not gonna pry. Just try to dig up this link between the the jarheads and Freedom, alright? Sock him one for me if you catch up to him!</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_16">
+		<text>It's a deal. How do I find that scout of yours?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_17">
+		<text>He must be in the vicinity of the village to the south-west of the warehouses. Duty has got a campsite and observation post set up there... Didn't you know?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_second_ph_18">
+		<text>I do now. Thanks for the info!</text>
+	</string>
+
+	<string id="mgd_dia_barmen_tell_third_ph_0">
+		<text>Look, Barkeep. May I deposit some of my belongings at your bar?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_third_ph_1">
+		<text>What, ran out of stashes in the Zone? You really think I'm the safer option?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_third_ph_2">
+		<text>Sure you are.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_third_ph_3">
+		<text>Well, you are welcome to deposit whatever you want, it won't get messed with over here. But it's gonna cost you, I'm gonna need a bit of a kickback as a fee for my services, you see. We're talking somewhere in the range of a couple grand, perhaps?</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_third_ph_4">
+		<text>Here's 3 grand, and I hope nothing is missing when I return for it! One other thing: some scientist may come in here looking for me at some point. If he says the password "znoy", he's a friend of mine - message my PDA as soon as possible. That's very important to me.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_third_ph_6">
+		<text>Sure, I'll keep my eyes open and my ears sharp. Why not help a good guy like you, right? I'll let you know by all means if anything turns up.</text>
+	</string>
+	<string id="mgd_dia_barmen_tell_third_ph_5">
+		<text>Oh, you want to charge me? I thought we were friends... If that's how it's gonna be, I'm not depositing anything. Screw being ripped off!</text>
+	</string>
+
+
+	<string id="mgd_dia_eco_v_tain_second_ph_0">
+		<text>It's good you're still here! Take a look at these documents.</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_1">
+		<text>I have something to tell you!</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_2">
+		<text>First - the documents!</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_3">
+		<text>Alright, alright, as you wish. So... Well... That's what colonel Musorenko was intending to sell... Hm, the "million dollar question"...</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_4">
+		<text>This is a virus, some type of biological weapon, and I am infected with it. I need a vaccine, or a cure, treatment, anything.</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_5">
+		<text>There may be a problem here. The virus was tested on humans in the eighties, but the project seems to have been closed soon after that. It is said...</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_6">
+		<text>Let's get down to brass tacks. Did you get anything out of these papers?</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_7">
+		<text>Yes, yes, certainly. "ZNOY-13" is a mutated HIV virus intended for combat use.</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_8">
+		<text>Pardon me?</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_10">
+		<text>You mean I'm doomed, don't you?</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_15">
+		<text>Wait! Please! The thing is... Ahh, some armored brutes came in here after you had gone, armed to the teeth, and... Well, they knew about the project and the money. All this feels like a damn nightmare... They threatened to kill me, to break my legs if...</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_16">
+		<text>What did they look like?? Focus, man, spit it out!</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_17">
+		<text>They were dressed in camouflaged uniform, I'm not familiar with the design patterns. They spoke about setting an ambush... here, in the catacombs. I think they're planning to kill you!</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_18">
+		<text>Huh, we'll see, perhaps it'll be them feeding worms before the day's over.</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_19">
+		<text>And what about me?</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_20">
+		<text>Get out of here and head to your comrades. Tell them that some zombies attacked you in X-18 and overran your positions, killing everyone, but you managed to slip away. Play the fool, make something up, I don't care.</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_21">
+		<text>Alright, I got it. I get it...</text>
+	</string>
+	<string id="mgd_dia_eco_v_tain_second_ph_22">
+		<text>Be good!</text>
+	</string>
+
+	<string id="mgd_dia_uchen_v_td_ph_0">
+		<text>Hel-l-lp.... Pl-lease...</text>
+	</string>
+
+
+	<string id="mgd_dia_eco2_tell_ph_0">
+		<text>How you feeling, buddy?</text>
+	</string>
+	<string id="mgd_dia_eco2_tell_ph_1">
+		<text>Bad... very bad... Medkit... now... You got one?..</text>
+	</string>
+	<string id="mgd_dia_eco2_tell_ph_2">
+		<text>Sure. Here you are.</text>
+	</string>
+	<string id="mgd_dia_eco2_tell_ph_3">
+		<text>None. I've run out of them.</text>
+	</string>
+	<string id="mgd_dia_eco2_tell_ph_4">
+		<text>Nope. I lack it myself.</text>
+	</string>
+	<string id="mgd_dia_eco2_tell_ph_5">
+		<text>God bless you! Thank you very much.</text>
+	</string>
+	<string id="mgd_dia_eco2_tell_ph_6">
+		<text>Too bad. I'm dying... I don't have long...</text>
+	</string>
+
+
+	<string id="mgd_dia_eco2_6th_ph_0">
+		<text>Who are you?</text>
+	</string>
+	<string id="mgd_dia_eco2_6th_ph_1">
+		<text>I... I am a scientist. I arrived here with a squad of soldiers...</text>
+	</string>
+	<string id="mgd_dia_eco2_6th_ph_2">
+		<text>Strange... Looks like your soldier friends shot you up real good. Why did they want to kill you?</text>
+	</string>
+	<string id="mgd_dia_eco2_6th_ph_3">
+		<text>Not only me in fact. There were several of us scientists in the expedition... I don't know why the soldiers decided to eliminate us, they were supposed to be our security detail.</text>
+	</string>
+	<string id="mgd_dia_eco2_6th_ph_4">
+		<text>I've heard that the Military found something valuable down in the lab, is it true?</text>
+	</string>
+	<string id="mgd_dia_eco2_6th_ph_5">
+		<text>It's possible. I don't know anything for certain, though..</text>
+	</string>
+	<string id="mgd_dia_eco2_6th_ph_6">
+		<text>Too bad. I wish I knew what to look for. You keep safe now!</text>
+	</string>
+
+
+	<string id="mgd_dia_eco2_2nd_ph_0">
+		<text>Since you had something to do with that expedition team, do you know anything about the combination lock down in the lab? Maybe you overheard something?</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_1">
+		<text>Is the door locked? I know teams of soldiers went down there.</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_2">
+		<text>Yes, they went down and closed the door on purpose, I suppose.</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_3">
+		<text>Sorry, but I don't know the combination. No one mentioned anything to us about the code.</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_4">
+		<text>Damn! That's what I was afraid of. I bet some of the army boys over there knew the code, but they got shot up real bad, none left alive...</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_5">
+		<text>Somebody killed them?! You mean, it wasn't mutants?! How can you be sure, I doubt anyone would be foolish enough to go up against the soldiers, our expedition was well equipped!</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_6">
+		<text>Well, let me put it this way. I found spent rifle cartridges scattered all over the place, and the bodies were torn up and deformed as if shot with high caliber rifle fire... No mutant claws or teeth can do damage like that, I can assure you of that.</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_7">
+		<text>I see. Have you seen anybody else around here? Anyone lurking about? Maybe whoever shot up the military could still be around or they left traces...</text>
+	</string>
+	<string id="mgd_dia_eco2_2nd_ph_8">
+		<text>No, place is dead silent, no one around. Hmm.. I suppose I'll take a look around for anything left behind. Be back later!</text>
+	</string>
+
+
+	<string id="mgd_dia_eco2_3rd_ph_0">
+		<text>Check this thing out. I've found it by the entrance to the lab.</text>
+	</string>
+	<string id="mgd_dia_eco2_3rd_ph_1">
+		<text>So what? It's just a knife.</text>
+	</string>
+	<string id="mgd_dia_eco2_3rd_ph_2">
+		<text>Take a look at the engraving on the handle.</text>
+	</string>
+	<string id="mgd_dia_eco2_3rd_ph_3">
+		<text>"Serega the Maniac". Are you going to look for him?</text>
+	</string>
+	<string id="mgd_dia_eco2_3rd_ph_4">
+		<text>Heh, looking for a single Stalker in the Zone can be like searching for a needle in a haystack, except the stack is on fire and riddled with anomalies, and there's people shooting at you while you're doing it. Here's hoping he hasn't gotten too far, or worse, gotten himself clipped. I think the local southern farm is a good place to start looking.</text>
+	</string>
+
+
+	<string id="mgd_dia_eco2_4th_ph_0">
+		<text>Hey! Listen, I've been down in the lab and look what I've found there.</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_1">
+		<text>What's that? Looks like some research data inside... bio-hazard warnings... sample specimens... mentions of infectivity... There's a "Do Not Open" sign, but the container seal is...</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_2">
+		<text>It's just the way I've found it.</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_3">
+		<text>What I mean is that you could have gotten infected with something, these documents suggest the contents of the container may have posed a significant bio-hazard. Would you permit me to carry out a blood test? Roll up your sleeve for me to take a blood sample for analysis.</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_4">
+		<text>Yeah, sure, here you are.</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_5">
+		<text>Alright, let me just run a quick test... \n \n... \n \nOkay, data's coming in... Oh dear... No matches, interesting... Damn... Look, I've got some bad news. There's some type of unidentified virus present in your blood. The system can't isolate an exact structure and origin for some reason but it is breeding at an exponential rate.</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_6">
+		<text>Fuck, do you know what it does or if it can harm me?</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_7">
+		<text>I don't know, hard to say without having the virus identified. These documents don't explain much either, it's just raw statistical data. It's strange though, this system can accurately identify all known viruses, pathogens, bacteria, you name it, yet it came back as a no hit. Never seen that before, it must mean the virus has been designed from scratch and is not yet on any known database. Considering that you found this case in a clandestine subterranean lab in the Zone, let's be realistic, it's safe to assume this probably isn't some miracle cure that boosts fertility! Who knows, could be a bio-weapon of some sort for all we know. I'd advise you to do something about it, and FAST!</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_8">
+		<text>Do what? What is "something"!?</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_9">
+		<text>Well, at the very least, try to study those documents or find someone who can interpret them! I'm a smart guy but bio-chemistry isn't my field, so I don't understand anything in there. You need to find a scientist familiar with virology or biochemistry. We had a whole lot of science experts from a variety of fields in our expedition, but most of them ended up getting killed by the army, so I can't help you there. I'm sorry, man!</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_10">
+		<text>There's a mobile science lab at Yantar, you think I should try with the brainiacs over there?</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_11">
+		<text>Yeah, go for it! I think the Zone is a little short on scientists nowadays, so no harm in going to ask those who remain.</text>
+	</string>
+	<string id="mgd_dia_eco2_4th_ph_12">
+		<text>I see.</text>
+	</string>
+
+	<string id="mgd_dia_eco2_5th_ph_0">
+		<text>I'm infected.</text>
+	</string>
+
+
+	<string id="mgd_dia_sakh_1st_ph_4">
+		<text>I see. Right, down to business at hand - check out these documents, please.</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_5">
+		<text>Well now... This is interesting... Where did you get these from?!</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_6">
+		<text>It doesn't matter now... Did you find anything useful?</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_7">
+		<text>Well, it would take time for me to process such quantities of statistical data in detail... It appears this data is all about something known as "ZNOY-13", a biological agent of some sort.. Ah, there, it mentions a field lab at X-18, that's beneath the Dark Valley..</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_8">
+		<text>I know that already!</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_11">
+		<text>Well, there's apparently another field lab at X-16, right under our noses!</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_12">
+		<text>Go on...</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_13">
+		<text>At the moment I'm unable to identify what code-name "ZNOY-13" really is, not enough info to go on from this paper without further context. Perhaps the test site at X-16 will have more information?</text>
+	</string>
+	<string id="mgd_dia_sakh_1st_ph_14">
+		<text>Thank you, Professor. I'll be back soon.</text>
+	</string>
+
+
+	<string id="mgd_dia_sakh_2nd_ph_0">
+		<text>Done at last, Professor. I'm back!</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_1">
+		<text>I'm very pleased to see you. Have you discovered anything?</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_2">
+		<text>I have. Here you are...</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_3">
+		<text>Oh my God! Take a look at these photos! "ZNOY-13" seems to be an experimental virus of some sort, a bio-weapon, perhaps!</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_4">
+		<text>Damn it! I take it human testing has already been carried out?</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_5">
+		<text>Hmm, let me check that... My god... Yes, it appears so... It is mentioned in the methodology section that a number of convicts underwent forced infection.. How unethical, if they'd heard about this at the institute, BAH! However, I need to ask, why did you mention human testing in the first place? Is there anything I should know?</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_6">
+		<text>Because I have been exposed to this damn thing myself.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_7">
+		<text>Good Lord... How?? When?!</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_8">
+		<text>Well... I found this container with a broken seal. I peeked inside and found some documents, I had no idea I was exposed to anything until a scientist took a blood sample and confirmed presence of an unidentified virus. Any word in these papers about a cure or vaccine or anything??</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_9">
+		<text>There are some mentions of something along those lines, but I would prefer to check the contents of the container first.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_10">
+		<text>It's empty, I checked.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_11">
+		<text>Not that one, the second one. From the X-16 field lab?</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_12">
+		<text>I didn't find any container down there.. Only this document folder.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_13">
+		<text>There must be one more container!</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_14">
+		<text>Listen.. Have any stalkers been around recently, asking weird questions?</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_15">
+		<text>Yes, there was one stalker. He was also asking unusual questions, much like yourself.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_16">
+		<text>Do you have any idea where he went?</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_17">
+		<text>Unfortunately, none... But it seemed to me like he was planning on going to the laboratory.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_18">
+		<text>Well, I've been to the lab, but I met no stalkers down there.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_19">
+		<text>Perhaps he is still planning his entry.</text>
+	</string>
+	<string id="mgd_dia_sakh_2nd_ph_20">
+		<text>Huh, very well, I'll keep an eye out.</text>
+	</string>
+
+
+	<string id="mgd_dia_sakh_3rd_ph_0">
+		<text>Professor! I have finally found the second case!</text>
+	</string>
+	<string id="mgd_dia_sakh_3rd_ph_1">
+		<text>That is wonderful news indeed! Let me take a look, please... Right, clamps detached... Curious... Well, I'm sorry young man, it seems that I won't be able to help you... You require people more competent in this matter than I could ever hope to be. Perhaps I could...</text>
+	</string>
+	<string id="mgd_dia_sakh_3rd_ph_2">
+		<text>Wait, that's just it! Just had a name flash in my head: Zamyslov!</text>
+	</string>
+	<string id="mgd_dia_sakh_3rd_ph_3">
+		<text>What Zamyslov? Who's that??</text>
+	</string>
+	<string id="mgd_dia_sakh_3rd_ph_4">
+		<text>The scientist I met in Agroprom Underground. I have to get moving, sorry!</text>
+	</string>
+
+
+	<string id="mgd_dia_yan_svoboda_inform_hello_0">
+		<text>Hi, my friend!</text>
+	</string>
+
+
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_0">
+		<text>Hi yourself! The military send their regards.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_1">
+		<text>I don't get what you mean?!</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_2">
+		<text>Sure you don't... Don't worry though, I'm not here on the Army's behalf. Are you "Outrage"?</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_3">
+		<text>No... He's away. I see you know a lot... Too much, in fact. Aren't you worried about your health? People have accidents in the Zone all the time, maybe you'll fall into an anomaly some time, if you're not careful!</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_4">
+		<text>You bet! I'm constantly thinking about finding myself a quiet place to kick the bucket. So, where do I find that asshole friend of yours?</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_5">
+		<text>Asshole?! You've got some balls, you know that?? But I suppose it'll be better to let "Outrage" deal with you, I ain't gonna waste my ammo on some fool. He's at the Army Warehouses right now. I'll let him know you're coming, he'll be eager for a meet and greet, heh!</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_inform_tell_ph_6">
+		<text>I'll be looking forward to it!</text>
+	</string>
+
+
+	<string id="mgd_dia_dolg_recon_hello_0">
+		<text>Greetings!</text>
+	</string>
+
+
+	<string id="mgd_dia_dolg_recon_1st_ph_0">
+		<text>Hello. Barkeep has sent me.</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_1">
+		<text>So what?</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_2">
+		<text>I want to find out everything you know about Freedom and the military working together.</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_3">
+		<text>What the hell are you talking about?! The Freedomers are anarchists and they love the Zone, they'd never work with the army! </text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_4">
+		<text>When did you last go out scouting?</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_5">
+		<text>If I tell you, I'll have to kill you.</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_6">
+		<text>Look, wiseguy, I'm not even a scout and I seem to know more than you! I'm not aware of the details yet, but Kostya "Outrage" could shed some light on the matter. Problem is, I don't know his current location. And now I have two reasons to go for him.</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_7">
+		<text>I've heard about "Outrage", but I can't help you find him. You should obtain a Freedomer's PDA and dig around in the files, maybe you could find him in the contacts or check correspondence, anything that suggests current whereabouts. Hey, maybe you could even message him yourself and ask, couldn't hurt.</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_8">
+		<text>Good idea! How do I get one, should I just waste one of them on patrol?</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_1st_ph_10">
+		<text>That's right, do what you gotta do. You'll get no complains from me if you take out one of those Freedom chumps, they deserve it. Well, so long, I'm out to hunt.</text>
+	</string>
+
+
+	<string id="mgd_dia_dolg_recon_2nd_ph_0">
+		<text>I've found a Freedom PDA, but I'm unable to get any information out of it. Requires a login and a password...</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_2nd_ph_2">
+		<text>So, the only way for me to proceed is to find that ass-kisser?</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_2nd_ph_3">
+		<text>Yep, I guess. But I haven't heard about him. That's a lousy story... Tell me honestly, why are you so concerned about all this shit? Loner like you, are you trying to help Duty to score brownie points or what?</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_2nd_ph_4">
+		<text>I'm just killing two birds with one stone. "Outrage" has got something I just can't get on without.</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_2nd_ph_5">
+		<text>Aww, did he steal your heart?</text>
+	</string>
+	<string id="mgd_dia_dolg_recon_2nd_ph_6">
+		<text>Hmm... Guess that isn't far from the truth...</text>
+	</string>
+
+
+	<string id="mgd_dia_mil_svoboda_wnd_hello_ph_0">
+		<text>Be good, man!</text>
+	</string>
+
+
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_0">
+		<text>You too, dude.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_1">
+		<text>Please, help me, bro...</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_2">
+		<text>Yeah, sure. But first of all, you'll have to tell me something. You're part of a squad operating with "Outrage", aren't you?</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_3">
+		<text>Yes, I am. What of it??</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_4">
+		<text>...And you spy for Duty, don't you?</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_5">
+		<text>Hell, no! Fuck... What are you talking about?!</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_6">
+		<text>"Outrage" has tried to put you down. What for, I wonder?</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_7">
+		<text>That's none of your business...</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_8">
+		<text>Stay calm and don't go reaching for your gun. I don't have a problem with taking you out like a dog. Where's "Outrage"?</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_11">
+		<text>You're too late... The Bar has already been attacked.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_12">
+		<text>How come?! That's impossible! He received the order about the shooting execution merely a moment ago!</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_13">
+		<text>Wow! Uf-f-f-f... I'm almost off my rocker because of all this. Where will the execution take place?</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_14">
+		<text>Here, at the Army Warehouses.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_15">
+		<text>Give me details!</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_16">
+		<text>I don't know any precise details! Go look for yourself, you should be able to hear the shots. Anyway, what is the point if the Bar has already been attacked? Come on man, I have helped you, now it's your turn to pay back.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_17">
+		<text>Like hell you'll get the medkit! I ain't helping any of you Freedom morons!</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_18">
+		<text>Sorry, bro, but I'm all out of meds. Not enough for myself even.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_19">
+		<text>Here, take it. I'm not about to leave you to the mutants...</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_20">
+		<text>By the way, how did you survive this long out here? The village is swarming with bloodsuckers.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_21">
+		<text>Maybe we just missed each other.</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_22">
+		<text>You lucky bastard!</text>
+	</string>
+	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_23">
+		<text>I sure am.</text>
+	</string>
+
+
+	<string id="mgd_dia_dolg_killer_hello_ph_0">
+		<text>What d'ya want, stalker?</text>
+	</string>
+
+
+	<string id="mgd_dia_dolg_killer_1st_ph_0">
+		<text>What are you doing, guys?</text>
+	</string>
+	<string id="mgd_dia_dolg_killer_1st_ph_1">
+		<text>What's it to you?</text>
+	</string>
+	<string id="mgd_dia_dolg_killer_1st_ph_2">
+		<text>Damn, you're a mean mutt, aren't you!?</text>
+	</string>
+	<string id="mgd_dia_dolg_killer_1st_ph_3">
+		<text>Piss off and make it fast, before I introduce you to my little hollow-point friends over here!</text>
+	</string>
+	<string id="mgd_dia_dolg_killer_1st_ph_4">
+		<text>Sure, those still ought to be bigger than your shriveled excuse of a dick, right?</text>
+	</string>
+	<string id="mgd_dia_dolg_killer_1st_ph_5">
+		<text>Shut the fuck up! Come on, guys, lets waste the motherfucker - he's getting on my nerves...</text>
+	</string>
+	<string id="mgd_dia_dolg_killer_1st_ph_6">
+		<text>Ah shit..</text>
+	</string>
+
+
+	<string id="mgd_dia_yan_svoboda_bespr_hello_ph_0">
+		<text>Hi!</text>
+	</string>
+
+
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_0">
+		<text>Greetings. Are you "Outrage"?</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_1">
+		<text>Me? No, I'm pretty calm actually, He-he... That was a joke, pal. How can I help?</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_2">
+		<text>I need the container from the X-16 lab.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_3">
+		<text>Oh yeah? Well, when you find it, let me know because I need it too, dude.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_4">
+		<text>Don't bullshit me! I know you have it.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_5">
+		<text>Wow, it's been a long time since someone spoke to me like that... Do you even understand just who you're talking to right now, bitchie?</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_6">
+		<text>I do, and I'm choosing my words carefully. I'd advise you to do the same. Look, I wouldn't be over here wasting time with you if this wasn't important!</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_7">
+		<text>Too bad, man, I don't give a shit about you or your "important" matters. Go to hell, ask uncle Lucifer to help you out! Just quit wasting my time.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_8">
+		<text>Hey, "Outrage"...</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_9">
+		<text>I thought I told ya to go to hell... What, you want me to arrange an express one way ticket downstairs for you? Afraid to go hang yourself? Get lost before I incinerate you...</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_10">
+		<text>I'm not going anywhere without that container.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_11">
+		<text>Oh yeah!? How about I give you the barrel of my gun instead, will you go away when I shove that in your mouth and blow your stupid birdbrain into pink mist?? Fuck it, you were asking for it, draw your weapon! Let's go!</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_12">
+		<text>As you wish, hotshot.</text>
+	</string>
+	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_14">
+		<text>Don't have much of a choice. I'm a dead man walking either way.</text>
+	</string>
+</string_table>

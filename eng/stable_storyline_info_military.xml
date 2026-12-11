@@ -1,0 +1,83 @@
+	<string id="mil_actor_main_quest_descr">
+		<text>According to General Voronin, only Freedom has one of these guns. How I get it is my own business. I was told that one way would be to hang out with the Freedom stalker called Chef. The General says he likes his drink more than he should. I should stock up on vodka just in case I can use it.</text>
+	</string>
+	<string id="mil_blockpost_job_descr">
+		<text>It's imperative to protect the barrier from attack from the direction of the Brain Scorcher.</text>
+	</string>
+	<string id="mil_blockpost_job2_descr">
+		<text>Lukash: "If you have it in you, you can go to the security checkpoint by the exit to the Scorcher - based on some indications they're expecting another attempt at a break-in from the mutants or Monolith."</text>
+	</string>
+	<string id="mil_courier_doc_descr">
+		<text>Freedom has acquired grenade launchers. Two of them. One is in the arsenal, the other somewhere in the village.\n\n</text>
+	</string>
+	<string id="mil_courier_job_descr">
+		<text>Lukash: "Sad but true - we have a snitch among us... His name is Pavlik. He's sending information to the other side, and we need to stop it. Your job is to follow him to the farmstead and find out who he's reporting the information to. He left a while ago, so you'll have to catch up. Remember this: You can and need to finish him off, but not before he reveals the one he's giving the information to. You'll have to eliminate the second dude too."</text>
+	</string>
+	<string id="mil_crazy_flash_info">
+		<text>... today we went to the village again on a hunt. Everything same as always. \n... Where did that beast come from? Must have sneaked through near the Scorcher. All the guys are down, I'm the only one standing... I'll try to sneak out at night...  \n \n... I don't remember how I got out. It was pure hell... My head is splitting open - pictures, sounds, I don't know where they are coming from. Goddamn radiation. On top of that, the bloody detector is kaput. I must rest and I'll feel better.</text>
+	</string>
+             <string id="Crazy stalker flash">
+		<text>Crazy stalker's PDA</text>
+	</string>
+	<string id="mil_dolg_kill_lukash_descr">
+		<text>Enter the base with Duty members.\nEliminate three snipers. \nKill Lukash.</text>
+	</string>
+	<string id="mil_dolg_kill_sniper_descr">
+		<text>Kill the sniper at the tower. Be careful, don't catch a bullet between the eyes.</text>
+	</string>
+	<string id="mil_flash_bandit_descr">
+		<text>Crap, those Duty assholes kicked us out from a fat place. They dug in near our farmstead. We didn't even have time to get our things from the attic. No big deal though - Freedom base is near, so they won't hang on too long.</text>
+	</string>
+             <string id="Bandit flash">
+		<text>Bandit from the farmstead PDA</text>
+	</string>
+	<string id="mil_flash_max_descr">
+		<text>Today we shook down a few soldiers on their way to Red Forest - scored some grenade launchers. They are awesome. Lukash took one, and Murk hid the other in the village, in one of the basements.</text>
+	</string>
+             <string id="Max flash">
+		<text>Max's PDA</text>
+	</string> 
+	<string id="mil_flash_ugrumy_descr">
+		<text>1. The Devil made me go to the Brain Scorcher forest. I barely made it - a little slower and I would have made for yet another exhibit with liquefied brains.\n2: Four thugs surrounded me like I was a three-year old. I did my part - didn't see their trap. I was only saved by their chattiness and greed. Instead of stuffing me full of lead, they jumped out and began disarming me - got hooked on the suit. That was their last mistake; still, one of them caught me with a bullet... heh, I'm getting old...\n3: By the time I arrived, Strelok's messenger was no longer breathing. Three bloodsuckers are a match for anyone, but this guy took out four of them, and a few more bloody trails lead out in different directions. The only information on him is a door code (19840519), but identifying the door it unlocks doesn't seem possible.\n4: We intercepted a few army men on their way to the Scorcher. They carried no documents or orders, but were very adequately equipped. I think I'll leave that grenade launcher in the basement until I need it.</text>
+	</string>
+             <string id="Ugrumy flash">
+		<text>Murk's PDA</text>
+	</string>
+	<string id="mil_freedom_rg6_task_descr">
+		<text>Voronin: "Freedom has a few great grenade launchers. If you could manage to sneak into their territory and steal at least one such weapon, then I would reward you handsomely. Since you're not in our faction, you can easily build some rapport with Freedom and, with any luck, steal one of these launchers. I'll forward you the info about the location of the Freedom main base. Once inside, you have to find a certain guy going by the alias Chef, he's an old member of the Freedom faction and should know exactly where the grenade launchers are being kept. We have chosen him for his well known weakness for drink, something I'm sure you'd be able to exploit. For that purpose, bring a lot of vodka along with you."</text>
+	</string>
+	<string id="mil_go_to_miser_descr">
+		<text>Hrm. I will get my reward at Freedom's base from Skinflint... Nice name. I should hope for a can of meat with last year's use by date.</text>
+	</string>
+	<string id="mil_hunters_task_descr">
+		<text>Clean out the bloodsuckers in the village. Got to be careful or they'll suck me dry and leave me for dead.</text>
+	</string>
+	<string id="mil_hunters_task_descr2">
+		<text>Clean out the bloodsuckers in the village. Got to watch my back or they'll drain my blood and leave me for dead.</text>
+	</string>
+	<string id="mil_lukash_job_descr">
+		<text>Lukash decided to carry out a counterattack on the Duty detachment at the cottage. Max, one of the veterans from Freedom, will head the operation. My job is to help them.</text>
+	</string>
+	<string id="mil_mad_flash_job_descr">
+		<text>I wonder what this crazy guy at the swamp can possibly know. I'll figure it out. The important thing is to avoid all those old mines. Perhaps they are sensitive enough to explode from a thrown bolt.</text>
+	</string>
+	<string id="Courier document">
+		<text>Pavlik's PDA</text>
+	</string>
+	
+<string id="znahar_infa">     <text>My function, as the designated medic of the expedition, was to monitor the behavior of all its members. The Captain gave me this responsibility, and I understand why he did it: being in such close proximity to the Burner, one should always be very attentive not only to one's own behavior, but also to the behavior of his companions! This is because any change in behavior is an indication that the group is straying too close to the dangerous effects of the Scorcher, where mere meters may indicate the difference between staying alive and getting fried. The day before, I spoke with the stalker-hunter nicknamed Raven, who volunteered to be our guide for a while. He said that he had been to these territories once before and had not experienced any influence from the radiation. However, everyone's psyche is different, so we shouldn't relax and assume the area is safe for all of us. \Last time I warned everyone not to consume any strong drinks or drugs while on the expedition, except for medication. \n\n %c[255,255,128,0]I hid some stuff on the outskirts of the abandoned village, in a bin next to the tower. When I came back to pick it up, I was shocked to see mutants swarming all over the place. I'll have to put it off indefinitely...%c[default]</text>
+	</string>
+
+<string id="indian_infa">     <text>In the evening, after the Medicine Man relieved me from sentry duty, I laid down and wanted to get a good night's rest before tomorrow but for some reason I could not fall asleep. In the end I gave up the effort, grabbed my rifle, and, having warned the healer, set off for the nearest hill near the abandoned village. I wanted to look at the starry sky, to listen to the sounds of the night. Why I suddenly felt a craving for romance - I do not know ... I sat and admired the stars for a long time, did not even care to check the time - I did not want to. Before me, in a small valley between the hills lay the dead village. Suddenly, a flutter in the darkness caught my attention. I looked more closely and there it was, on the northern edge of the village, a faint white light flickered from the window of a half-decayed hut. A moment later, a faint pale light flickered next to it in another house. Soon, mysterious lights appeared in several other places in the abandoned village. I began fumbling through my backpack, hoping to find my binoculars in the pitch black darkness when suddenly a hand gently rested on my shoulder and a soft voice above my ear whispered: "It's poltergeists. They light candles left in houses at night - for the repose of those who passed away here." I turned around. Raven, our hunter guide, was standing behind me. He was staring thoughtfully into the darkness of the night. \n\n %c[255,255,128,0]I stumbled upon a neutral loner camp not far from Freedom's base. They were smart guys, experienced. They invited me to their table and even offered me some vodka. I stacked some of my loot under some debris on a hill to the east of that camp, just in case.%c[default]</text>
+	</string>
+
+<string id="kapitan_infa">     <text>Everything that has a beginning must also have an end. It's only a matter of time before our life's journey comes to an end, too. In any case, we must solve this mystery of the Zone and find out what is behind the Scorcher. Even if it means we may never return, I don't care. \nRaven warned me about the danger in time, and I took his advice. I ordered all of us to split into groups of two and spread out in different locations. If we are being hunted, we should not take unnecessary risks by grouping together, and besides there's no need to hurry. We have the flexibility to move at the most opportune moment, all thanks to the thorough preparations we have made. We must wait and sit tight, caution beats recklessness. Raven said that the agents of the Monolith will soon receive misinformation from the hunters and cease their hunt. \n\n %c[255,255,128,0]Hid some of the more valuable supplies donated to us by the Freedom faction on top of a train in the west part of the their base. They're good guys, and they're okay with our group.%c[default]</text>
+	</string>
+
+
+
+<string id="mikluha_infa">     <text>It's a strange place. Everywhere you go, you keep coming back to the point where you came from... It's madness! I think I'm in this for the long haul. Yet I do not intend to give up, my intuition has pulled me out of worse situations, and I have a feeling the exit is somewhere near...</text>
+	</string>
+
+<string id="voron_infa">     <text>Yesterday I had an appointment with this Raven. When I met him, he gave me a package. My task was to give it to the right person, who would be at the agreed upon place at the old hut in the middle of the swamp, in a day's time. He also asked me to keep this deal between us a secret and gave me two rare artifacts for the trouble: a "Mica" and some "Eye" - he said that it is good for back pain, it will have to try...</text>
+	</string>

@@ -1,0 +1,3234 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="news_main_new_0">
+  <text>in about two minutes.</text>
+  </string>
+ <string id="news_main_new_1">
+  <text>very soon.</text>
+  </string>
+ <string id="news_main_new_2">
+  <text>within several minutes.</text>
+  </string>
+ <string id="news_main_new_3">
+  <text>in a couple of minutes.</text>
+  </string>
+ <string id="news_main_new_4">
+  <text>any minute.</text>
+  </string>
+ <string id="news_main_new_5">
+  <text>Head for a strong shelter - a Blowout is about to happen &#8199;</text>
+  </string>
+ <string id="news_main_new_6">
+  <text>Sakharov says his equipment has determined a surge is likely to take place &#8199;</text>
+  </string>
+ <string id="news_main_new_7">
+  <text>When at Sakharov's, talked to him about the next Surge. It will burst out &#8199;</text>
+  </string>
+ <string id="news_main_new_8">
+  <text>Seek cover! The Blowout's approaching &#8199;</text>
+  </string>
+ <string id="news_main_new_9">
+  <text>Attention! The eggheads say that a Surge may be coming &#8199;</text>
+  </string>
+ <string id="news_main_new_10">
+  <text>I am telling you all urgently - a Blowout will begin &#8199;</text>
+  </string>
+ <string id="news_main_new_11">
+  <text>. Is the info trustworthy?</text>
+  </string>
+ <string id="news_main_new_12">
+  <text>. Sure? Ain't this a mistake?</text>
+  </string>
+ <string id="news_main_new_13">
+  <text>. Is that so? No bullshit?</text>
+  </string>
+ <string id="news_main_new_14">
+  <text>. How come? It happened not long ago!</text>
+  </string>
+ <string id="news_main_new_15">
+  <text>! You son of a bitch! You must be bullshitting!</text>
+  </string>
+ <string id="news_main_new_16">
+  <text>! Damn it... Are you sure?</text>
+  </string>
+ <string id="news_main_new_17">
+  <text>! Shit! Can't you have told us that earlier?! If this is a prank, I'll kill you!</text>
+  </string>
+ <string id="news_main_new_18">
+  <text>. Is the data confirmed?</text>
+  </string>
+ <string id="news_main_new_19">
+  <text>It's certain. Everybody, batten down!</text>
+  </string>
+ <string id="news_main_new_20">
+  <text>The info has been confirmed!</text>
+  </string>
+ <string id="news_main_new_21">
+  <text>The source is absolutely trustworthy! Let's burrow!</text>
+  </string>
+ <string id="news_main_new_22">
+  <text>The data is correct! Bunker down, fellas!</text>
+  </string>
+ <string id="news_main_new_23">
+  <text>My source of info never misses! This is for real!</text>
+  </string>
+ <string id="news_main_new_24">
+  <text>Yes, everything's verified, without a doubt!</text>
+  </string>
+ <string id="news_main_new_25">
+  <text>Ya don't believe? Take a walk! How'd ya like your grave to be decorated?</text>
+  </string>
+ <string id="news_main_new_26">
+  <text>Rest in peace, faithless! May your souls be forgiven...</text>
+  </string>
+ <string id="news_main_new_27">
+  <text>Additional measurements made it clear that the previous warning had been a mistake...</text>
+  </string>
+ <string id="news_main_new_28">
+  <text>The data turned out to be wrong.</text>
+  </string>
+ <string id="news_main_new_29">
+  <text>The info has not been confirmed.</text>
+  </string>
+ <string id="news_main_new_30">
+  <text>The sensors have generated a wrong signal. Sorry.</text>
+  </string>
+ <string id="news_main_new_31">
+  <text>The equipment hasn't verified the previous alarms. Sorry for the mistake, stalkers.</text>
+  </string>
+ <string id="news_main_new_32">
+  <text>Damn you! Scum!</text>
+  </string>
+ <string id="news_main_new_33">
+  <text>You're a prick, man! I've almost made my pants dirty!</text>
+  </string>
+ <string id="news_main_new_34">
+  <text>Fuck! I've almost coughed my lungs up while running for cover!</text>
+  </string>
+ <string id="news_main_new_35">
+  <text>Why the hell would you fuck with everybody's heads like that, man?</text>
+  </string>
+ <string id="news_main_new_36">
+  <text>You stupid idiot! Watch what you say next time!</text>
+  </string>
+ <string id="news_main_new_37">
+  <text>Fuck you, man! I'll murder you some day!</text>
+  </string>
+ <string id="news_main_new_38">
+  <text>Damn you, shithead! Wait until I get my hands on you - you'll get buried!</text>
+  </string>
+ <string id="news_main_new_39">
+  <text>I hope a pack of zombies tears you to pieces! Think it's cute to prank people like that?!</text>
+  </string>
+ <string id="news_main_new_40">
+  <text>Moron!</text>
+  </string>
+ <string id="news_main_new_41">
+  <text>Message</text>
+  </string>
+ <string id="news_main_new_42">
+  <text>An emission has recently occurred in the Zone.</text>
+  </string>
+ <string id="news_main_new_43">
+  <text>Whew... I seem to be alive. What about you, folks?</text>
+  </string>
+ <string id="news_main_new_44">
+  <text>That was close...</text>
+  </string>
+ <string id="news_main_new_45">
+  <text>I've almost kicked the bucket... But was lucky this time...</text>
+  </string>
+ <string id="news_main_new_46">
+  <text>Ha-ha! I'm alive! ALIVE!!!</text>
+  </string>
+ <string id="news_main_new_47">
+  <text>It can drive you mad... Finally, it's over...</text>
+  </string>
+ <string id="news_main_new_48">
+  <text>It seems to have passed...</text>
+  </string>
+ <string id="news_main_new_49">
+  <text>I was sure I ain't gonna make it... Screw it! I'm alive! Alive and running!</text>
+  </string>
+ <string id="news_main_new_50">
+  <text>, say thanks to the Zone for having had mercy on you. &#8199;</text>
+  </string>
+ <string id="news_main_new_51">
+  <text>. Yeah... That was close...</text>
+  </string>
+ <string id="news_main_new_52">
+  <text>! You're alive, man! Attaboy!</text>
+  </string>
+ <string id="news_main_new_53">
+  <text>, shit... I got caught in it slightly... Need a medkit, please...</text>
+  </string>
+ <string id="news_main_new_54">
+  <text>, and what about the next one? Any news?</text>
+  </string>
+ <string id="news_main_new_55">
+  <text>, say thanks to the Zone for having let you live.</text>
+  </string>
+ <string id="news_main_new_56">
+  <text>, now you know how it looks like, don't you? That's it!</text>
+  </string>
+ <string id="news_main_new_57">
+  <text>We've got problems with our radio equipment. Difficulties with communication between field squads and HQ may be experienced for a couple of days.</text>
+  </string>
+ <string id="news_main_new_58">
+  <text>Stop choking up the air! Your "heroic" deeds are not interesting for anybody!</text>
+  </string>
+ <string id="news_main_new_59">
+  <text>Proceed to secure channel for security software update. If any confidential info leaks due to somebody having been too lazy to download the patch - I'll strangle him myself!</text>
+  </string>
+ <string id="news_main_new_60">
+  <text>All info concerning active operations and intel, including current raids against mutants, MUST be transmitted via the secure channel. No info must leak to public channels!</text>
+  </string>
+ <string id="news_main_new_61">
+  <text>Stalkers! Join "Duty" today. Lets protect the planet from the Zone's contagion!</text>
+  </string>
+ <string id="news_main_new_62">
+  <text>Skilled stalkers wanted for raids against snorks. Respective payment guaranteed.</text>
+  </string>
+ <string id="news_main_new_63">
+  <text>Skilled stalkers wanted for raids against mutants. Respective payment guaranteed.</text>
+  </string>
+ <string id="news_main_new_64">
+  <text>Experienced stalkers wanted for raids against monsters. Respective payment guaranteed.</text>
+  </string>
+ <string id="news_main_new_65">
+  <text>Petrenko, respond immediately, damn you! What's happened to the secure channel?! Down again?!</text>
+  </string>
+ <string id="news_main_new_66">
+  <text>Petrenko speaking. We've got temporary problems with the secure channel. Any urgent info to be sent to my private message box.</text>
+  </string>
+ <string id="news_main_new_67">
+  <text>General Voronin speaking. All squads, report status immediately via radio channel! We are conducting a radio muster!</text>
+  </string>
+ <string id="news_main_new_68">
+  <text>Petrenko speaking. I repeat: any access to the HQ must be carried out according to valid permits or upon my personal approval only!</text>
+  </string>
+ <string id="news_main_new_69">
+  <text>Petrenko speaking. Scouting Squad 3, we are still awaiting your status update. Report status or casualties if you have any via any means! What the hell is going on with your radio equipment?!</text>
+  </string>
+ <string id="news_main_new_70">
+  <text>Jeka 'Captain' speaking. All squad officers to report to General Voronin!!</text>
+  </string>
+ <string id="news_main_new_71">
+  <text>Prapor speaking. Attention, all! Ammunition and cartridges will be distributed during hours of service only! I'm not going to spend the night here!!!</text>
+  </string>
+ <string id="news_main_new_72">
+  <text>Petrenko speaking. Squad 5! The mutant acquisition raid for the Arena has NOT been called off! Get out of the bar right NOW and get to work! No anarchist tricks will be tolerated!!!</text>
+  </string>
+ <string id="news_main_new_73">
+  <text>Petrenko speaking. Squads 1 to 4! I repeat, squads 1 to 4 only! Square thirteen, helix nine, chart six. Entrance to the area is denied until 1700 tomorrow. High activity of mutants expected.</text>
+  </string>
+ <string id="news_main_new_74">
+  <text>God bless "Freedom"! Help the gifts of the Zone to make the World better!</text>
+  </string>
+ <string id="news_main_new_75">
+  <text>Join "Freedom"! Stop the usurpation of the Zone!</text>
+  </string>
+ <string id="news_main_new_76">
+  <text>Experienced stalkers wanted to raid for artifacts. Generous payment guaranteed.</text>
+  </string>
+ <string id="news_main_new_77">
+  <text>Free stalkers! Listen to the voice of "Freedom"! If you're seeking a better life in the Zone without having to take orders from stupid jarheads and play soldier like they do in "Duty" - come and join us! You are always welcome!</text>
+  </string>
+ <string id="news_main_new_78">
+  <text>All of our lot - connect to the secure channel urgently to get the security software updated. Otherwise, never complain about "Duty" somehow being aware of our movements.</text>
+  </string>
+ <string id="news_main_new_79">
+  <text>When on a mission, transmit every byte of info via the secure channel. Don't be idiots to think that only our lot keeps reading that.</text>
+  </string>
+ <string id="news_main_new_80">
+  <text>All data concerning mercs' presence and activities to be sent to my private message box. This is really important!</text>
+  </string>
+ <string id="news_main_new_81">
+  <text>Check it out, dudes! A "Springboard" may toss you high, but the grass from it gonna MAKE YOU HIGH!!! Ha-ha-ha!</text>
+  </string>
+ <string id="news_main_new_82">
+  <text>Lukash! We've been waiting for relief at the Barrier for 3 days already! We're exhausted and fucking irritated!</text>
+  </string>
+ <string id="news_main_new_83">
+  <text>Skinflint speaking. I've dug up a limited amount of toilet paper. Whoever's tired of wiping with grass - be quick, there ain't much!</text>
+  </string>
+ <string id="news_main_new_84">
+  <text>The relief at the Barrier is late again! WTF?!?! I'm not willing to scorch my brain here any longer!!!</text>
+  </string>
+ <string id="news_main_new_85">
+  <text>Expeditionary squad reporting: currently in combat against superior enemy forces! Equipment's been partially destroyed. Requesting urgent reinforcements!</text>
+  </string>
+ <string id="news_main_new_86">
+  <text>Max! We've failed! Getting outta here!</text>
+  </string>
+ <string id="news_main_new_87">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Another flier, I mean chopper, flew over my head. I could use a bazooka...</text>
+  </string>
+ <string id="news_main_new_88">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Any people looking to make a buck, listen up! In the Garbage, in that forest down in the valley, a pack of dogs is roaming around a bunch of dead bodies. They haven't been looted, but no way am I approaching that pack alone. Anyone interested? We'll split anything we find in half.</text>
+  </string>
+ <string id="news_main_new_89">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Guys, help me... Something bit me in the neck after dark, I'm all swollen up and feeling dizzy... Can't find my flask. It's bloody bad, and what's worse, half of my body is going numb. Is this forest going to be my grave?</text>
+  </string>
+ <string id="news_main_new_90">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm standing over a dead loner. I have no idea how to describe this, but his head... Damn, it looks like a dry raisin. Just a dark-gray, wrinkled fruit with holes, those were the eyes most probably. Wait... There are some punctures on his forehead, just as if someone punched a tube through his skull and literally drank him... I'm getting out of here! This is too much, I'm done... Think I'm gonna hurl..</text>
+  </string>
+ <string id="news_main_new_91">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]It's time for another Wanderer. How does it go? It's better to have a beer belly than a hump from overwork.</text>
+  </string>
+ <string id="news_main_new_92">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm sitting here, watching some fleshes sharing a dead bandit. One of them crushed his skull with its paw and it's sucking out his brain with a disgusting slurp. God!</text>
+  </string>
+ <string id="news_main_new_93">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Listen, in the Dark Valley, there is this one bastard that tries to fool you into buying Gauss rifles for a few hundred rubles and as soon as he receives the money, he tells you to scram. Be careful.</text>
+  </string>
+ <string id="news_main_new_94">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]We need a stalker well-versed in hacking and familiar with the northern parts of the Zone.</text>
+  </string>
+ <string id="news_main_new_95">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I hope someone read this. I'm in the Agropom undergound, in the tunnel with electros. I'm hiding from two blodsuckers. Both my legs ar badly burnt and I cant walk. I can se sparks and lmost lost feeling in my fngers. Duont know if</text>
+  </string>
+ <string id="news_main_new_96">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Sasha, get back to the Bar ASAP. Are you gonna pay your debts this time or do you choose the hammer again?</text>
+  </string>
+ <string id="news_main_new_97">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Guys, be careful in the Dark Valley. In the abandoned factory you can find some comfy mattresses for a good night's sleep. So, I laid down and suddenly I was woken up by a sinister murmur from behind the window. And this scary scratching on the wall, Jesus...</text>
+  </string>
+ <string id="news_main_new_98">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If your head is spinning after a blowout, light a cig. It helps a lot.</text>
+  </string>
+ <string id="news_main_new_99">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Stalkers, Sakharov is paying nicely for artifacts! And he seems to be looking for a sucker to test his new psy-helmet...</text>
+  </string>
+ <string id="news_main_new_100">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm on the roof of an abandoned factory in the Dark Valley. I've noticed that creatures are staying clear of the gas station and the booth nearby. I get the impression that SOMETHING has holed up in there.</text>
+  </string>
+ <string id="news_main_new_101">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm out of bolts and there are no fucking rocks around. Detector fell out of my pocket when I was running from a boar. Looks like I will have to throw shoes... Wait a sec... In the Zone without shoes?...</text>
+  </string>
+ <string id="news_main_new_102">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Attention! We're looking for a fugitive named Dragon. Any information you share will net you a nice reward!</text>
+  </string>
+ <string id="news_main_new_103">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Heh... Someone chewed through the bandits at the Garbage. Almost every one of them got a bullet to the head.</text>
+  </string>
+ <string id="news_main_new_104">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Anyone want to earn some extra dough? PM.</text>
+  </string>
+ <string id="news_main_new_105">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Disturbing anomalous activity in the Yantar region. Don't go there.</text>
+  </string>
+ <string id="news_main_new_106">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]We're organizing an expedition to Pripyat. Interested? PM.</text>
+  </string>
+ <string id="news_main_new_107">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Fucking gangsters got Milosz, they're demanding a ransom. Anyone willing to help, pay money to the following bank account 23958492.</text>
+  </string>
+ <string id="news_main_new_108">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I found a nice piece, but it's broken and won't fire. I have to find a decent repair kit, but the last one I found had half the tools missing. Anybody around the Garbage area with a spare kit they want to sell??</text>
+  </string>
+ <string id="news_main_new_109">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm selling sawed-offs. Meet me over at the Garbage, money up front. Weapons in a really good condition. Don't worry about where I got them.</text>
+  </string>
+ <string id="news_main_new_110">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If you come across mercs on the road from the Bar to the Army Warehouses, don't attack them! We don't want them bringing in reinforcements and fucking us up, so either go around them in the bushes or sprint past their position.</text>
+  </string>
+ <string id="news_main_new_111">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]People, Duty's trader has one SV-98 in stock! Expensive, but certainly worth it.</text>
+  </string>
+ <string id="news_main_new_112">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I've heard rumors that in the Wild Territory in the tunnel with Electros there's a body of a stalker holding one hell of a sniper rifle. Supposedly American shit. How to get in there without getting electrocuted?</text>
+  </string>
+ <string id="news_main_new_113">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Fancy selling your stuff real quick? Join the commercial channel.</text>
+  </string>
+ <string id="news_main_new_114">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The scientists at Yantar told me that the frequency of emissions is roughly once every two days, so no matter if it's day or night - strain your ears and watch the sky.</text>
+  </string>
+ <string id="news_main_new_115">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]People, help! It's a bit stupid, but... In the evening I got slightly drunk, and I woke up in an anomaly field! I'm in Agroprom, in the woodlet near a felled tree.</text>
+  </string>
+ <string id="news_main_new_116">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Peace and quiet... But you'll only learn to appreciate it after you get chased up to the top of a tower by a pack of bloodsuckers...</text>
+  </string>
+ <string id="news_main_new_117">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A buddy of mine has recently shown me his new Veles detector. Dunno where he got if from, but I gotta admit - this is the shit. It detects all artifacts and indicates their position on the map. Unlike my poor Echo...</text>
+  </string>
+ <string id="news_main_new_118">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Those abandoned cabins in the Bloodsucker Village, when illuminated by the golden light of the sunset, are wondrously beautiful and terrifying at the same time.</text>
+  </string>
+ <string id="news_main_new_119">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Have you ever heard about the mythical stash of the Zone? Reportedly you can find one thousand NATO bullets in it. Interesting, very interesting indeed.</text>
+  </string>
+ <string id="news_main_new_120">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Fellas, if you wanna take a nap in safety, you can do so in the Cordon in the cottage behind the bridge, in the loft. Or in the Garbage there's a bed in the Hangar, or in the tunnel in Agroprom. There's even one in the Barkeep's cubby in 100 Rads.</text>
+  </string>
+ <string id="news_main_new_121">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The sheer amount of radioactive meat running on the roads... But so little ammo.</text>
+  </string>
+ <string id="news_main_new_122">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Jesus, just look at this stadium! So overgrown!</text>
+  </string>
+ <string id="news_main_new_123">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Do you want to visit various interesting venues in the Zone, meet curious muties and slaughter them to the last? Join Duty!</text>
+  </string>
+ <string id="news_main_new_124">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]There's an emission brewing, and the road to the shelter is blocked by Whirligigs. Don't know what to do... Go around them or try to run back to the Bar in time?</text>
+  </string>
+ <string id="news_main_new_125">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A bloodsucker pulled one loner into the bushes. Too scared to move. Oh God...</text>
+  </string>
+ <string id="news_main_new_126">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Does anyone have any idea how many hours are left till the next emission? I slept half a day and completely lost my sense of time...</text>
+  </string>
+ <string id="news_main_new_127">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm willing to sell a Veles artifact detector. Brand-new.</text>
+  </string>
+ <string id="news_main_new_128">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A group of zombies at Yantar, standing still and just staring at this one location. Weird.</text>
+  </string>
+ <string id="news_main_new_129">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Grigori, do what you want, but I'm not going artifact hunting in the night. You can call me a pussy, whatever. End of story.</text>
+  </string>
+ <string id="news_main_new_130">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Fuck, I can't sleep because of all the noise around. I think I'm gonna make earplugs out of that Jellyfish I found in the bushes.</text>
+  </string>
+ <string id="news_main_new_131">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]There's a decaying body in the container in the Electro tunnel at the Cordon. I'm watching it through binoculars and can see some sort of a box next to it. Damn, can't rest for a second.</text>
+  </string>
+ <string id="news_main_new_132">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm lurking on the rocks in near Yantar and watching snorks through my scope. I think I'll try to shoot one in the head.</text>
+  </string>
+ <string id="news_main_new_133">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Holy cow, what the hell was that roar in the Dark Valley near the derelict factory?</text>
+  </string>
+ <string id="news_main_new_134">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I've heard rumors that you can hear footsteps and a strange murmur resembling human speech behind those locked metal doors in the basement of the factory. The old factory in the Dark Valley. God only knows what could be down there, best to avoid!</text>
+  </string>
+ <string id="news_main_new_135">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The bandits are spreading like locust at the Garbage, so keep a low profile while you're there. Keep your eyes peeled and don't get mugged.</text>
+  </string>
+ <string id="news_main_new_136">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]In the Cordon by the rail embankment you'll find an abandoned railcar. There must be an artifact on the roof, 'cause my Echo started beeping when I was close, but I didn't find anything on the ground. I'll try to get up there.</text>
+  </string>
+ <string id="news_main_new_137">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Animals are running like crazy on the hills, there's an emission inbound.</text>
+  </string>
+ <string id="news_main_new_138">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Do you fellas also agree that the Zone is a terrifying place?.. Well, try going out at night. Trust me, it gets so much worse after sunset.</text>
+  </string>
+ <string id="news_main_new_139">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Yesterday night I woke up around three, felt a chill on my back... Noticed something in the room with me, it was lurking in a pitch dark corner of the room, just watching... Now, I'm not a religious man, but that night.. I prayed for the first time in 20 years! I couldn't move a muscle, meat on a platter for whatever that was. Then all of a sudden, it just vanished.. I don't understand anything, was it a dream?? I need a cig.. Anyone selling?</text>
+  </string>
+ <string id="news_main_new_140">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]There's a wave of boars coming from the direction of the Dark Valley.</text>
+  </string>
+ <string id="news_main_new_141">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Someone dealt with all the zombies in Yantar. Dude must have been good.</text>
+  </string>
+ <string id="news_main_new_142">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Careful if you intend to take shortcuts through the shrubbery. I was walking back from a raid through some fields, bag full of loot, energy drink in hand, then I felt hairs stand up on the back of my neck... A pair of fucking mutant cats were silently stalking me for god knows how long, without making a single sound, about to pounce. I think the Zone was feeling kind to me that day..</text>
+  </string>
+ <string id="news_main_new_143">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]An artifact fell out from my bag, no idea how. I worked so hard on fishing it out from that burner, my hands are all blistered up.. God, what a fucking blow! Zip up your bags, people!</text>
+  </string>
+ <string id="news_main_new_144">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Got credible intel that there's a bloodsucker on the loose on the fringes of the Army Warehouses.</text>
+  </string>
+ <string id="news_main_new_145">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]People tend to avoid ruined buildings assuming they've been picked over long ago. That's a mistake. Lots of garbage lying around, sure, but you can find some gems if you look carefully. You may stumble into a well hidden stash if lucky, just watch your back in case something is sheltering inside. Make some noise before going in.</text>
+  </string>
+ <string id="news_main_new_146">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]They say the southern entrance to Pripyat is guarded by a so-called 'rat king' – a bunch of mutated rats fused together. Sounds like bullshit to me.</text>
+  </string>
+ <string id="news_main_new_147">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Remember, whatever the Zone gifts you, can be taken away on a whim. My friend got his hands on a rare artifact and decided to celebrate it with vodka. Well, he drank himself to death that night. Watch your drinking, folks.</text>
+  </string>
+ <string id="news_main_new_148">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A stalker tried to sneak into the production complex at Yantar without psy-protection. They found his remains near the entrance.</text>
+  </string>
+ <string id="news_main_new_149">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in Agroprom, near the bridge. I can see some lights moving in the distance, like fireflies. Weird...</text>
+  </string>
+ <string id="news_main_new_150">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Attention! There are fleshes near the Garbage road. They're quiet for now, but better be cautious.</text>
+  </string>
+ <string id="news_main_new_151">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I heard a bloodsucker screaming like a man near the train station. Scary as hell.</text>
+  </string>
+ <string id="news_main_new_152">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I got into a skirmish with some bandits. Managed to kill two of them, but I'm wounded. Send help!</text>
+  </string>
+ <string id="news_main_new_153">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Watch out for anomalies at the Garbage, especially near the fence. I almost got caught in one, but my detector saved my ass.</text>
+  </string>
+ <string id="news_main_new_154">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Be careful if you plan to start shit at the Army Warehouses, there are snipers on the towers.</text>
+  </string>
+ <string id="news_main_new_155">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in the Red Forest, and it feels like someone is watching me. I can't shake this eerie feeling...</text>
+  </string>
+ <string id="news_main_new_156">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I saw a group of stalkers heading towards the CNPP, into the scorcher. Brave or crazy, I can't decide.</text>
+  </string>
+ <string id="news_main_new_157">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Stay away from the swamps on outskirts of Yantar, they're infested with snorks. If you decide to go, bring a shotgun and keep head on a swivel.</text>
+  </string>
+ <string id="news_main_new_158">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The Duty guys at Rostok are always in need of supplies. If you've got any, they pay well.</text>
+  </string>
+ <string id="news_main_new_159">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm hearing strange whispers in Yantar, near that abandoned complex. I think I'm losing my mind...</text>
+  </string>
+ <string id="news_main_new_160">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in the tunnels of Agroprom, and I think there's a controller down here somewhere following me. Need backup!</text>
+  </string>
+ <string id="news_main_new_161">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If you see a psy-dog, don't hesitate to put it down. Those things are trouble.</text>
+  </string>
+ <string id="news_main_new_162">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Duty needs help at the checkpoint. They're under attack by a large wave of mutants.</text>
+  </string>
+ <string id="news_main_new_163">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in the Agroprom underground, and I've lost my way. Send coordinates if you can.</text>
+  </string>
+ <string id="news_main_new_164">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Stay away from the fields out around Yantar, too many zombies.</text>
+  </string>
+ <string id="news_main_new_165">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in the Wild Territory, and there's a bloodsucker stalking me. Send help!</text>
+  </string>
+ <string id="news_main_new_166">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If you find any artifacts in the Zone, bring them to Sakharov at Yantar. He pays well.</text>
+  </string>
+ <string id="news_main_new_167">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I found a stash of supplies near the Dark Valley factory. Coordinates: [coordinates]. Help yourself, but be quick.</text>
+  </string>
+ <string id="news_main_new_168">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The Zone is a dangerous place. If you're not prepared, you won't survive. Stay vigilant, stalkers.</text>
+  </string>
+ <string id="news_main_new_169">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I heard a strange laughter coming from one of those ruined cottages near the Army Warehouses. I'm getting out of here.</text>
+  </string>
+ <string id="news_main_new_170">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Watch your step in any underground areas. The anomalies there can be deadly.</text>
+  </string>
+ <string id="news_main_new_171">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If you're doing barrier duty, make sure you're well-equipped. Those Monolith freaks just don't surrender, they always fight to the last man. If they run out of ammo, they'll just charge you with a knife or try to club you with their rifles. Tough bastards..</text>
+  </string>
+ <string id="news_main_new_172">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm on the outskirts of the Red Forest near the scorcher, and I swear the trees are moving on their own. This place gives me the creeps...</text>
+  </string>
+ <string id="news_main_new_173">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Be cautious around the brain scorcher. It can fry your mind if you get too close.</text>
+  </string>
+ <string id="news_main_new_174">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm staring into the red forest, and there's a strange light in the sky. It's not an emission. What the hell is that? I can hear whispering in the trees!</text>
+  </string>
+ <string id="news_main_new_175">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The Zone is changing, and not for the better. Keep your wits about you, stalkers.</text>
+  </string>
+ <string id="news_main_new_176">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I found an underground stash of supplies in the Wild Territory. Coordinates: [coordinates]. Help yourself, but be quick.</text>
+  </string>
+ <string id="news_main_new_177">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in the Agroprom underground, and there's a poltergeist throwing objects at me. Don't come down here!</text>
+  </string>
+ <string id="news_main_new_178">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If you hear whispers in the Dark Valley, don't follow them. It's a trap.</text>
+  </string>
+ <string id="news_main_new_179">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The Zone is full of mysteries and dangers. Explore at your own risk, and may your artifacts protect you.</text>
+  </string>
+ <string id="news_main_new_180">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm at the swamps in the middle of nowhere, and there's a massive emission approaching. I don't think I'll make it out in time...</text>
+  </string>
+ <string id="news_main_new_181">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Beware of the anomalies in the Wild Territory. They can be deadly if you're not careful.</text>
+  </string>
+ <string id="news_main_new_182">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in the Dark Valley, and there's a bloodsucker hunting me. Any stalkers in the area, help draw the fucker away!</text>
+  </string>
+ <string id="news_main_new_183">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]If you find any unusual artifacts in the Zone, bring them to Sakharov at Yantar. He'll pay a good price.</text>
+  </string>
+ <string id="news_main_new_184">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I'm in an underground passage of some old factory in the Dark Valley, and I can hear strange voices coming from deeper inside. I'm getting out of here.</text>
+  </string>
+ <string id="news_main_new_185">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Stay away from the Agroprom institute, last I heard a whole platoon of jarheads were guarding the place like Fort Knox with orders to shoot on sight.</text>
+  </string>
+ <string id="news_main_new_186">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]The Zone is unforgiving. If you're not careful, it will swallow you whole. Stay alive, stalkers.</text>
+  </string>
+ <string id="news_main_new_187">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A group of helicopters was noticed heading north. Coordinates attached. Stay out of sight - we don't know their instructions.</text>
+  </string>
+ <string id="news_main_new_188">
+  <text>%c[255,160,160,160]Squad 3:\n%c[default]Reporting. Following in the direction of the battered heli. No encounters up until now.</text>
+  </string>
+ <string id="news_main_new_189">
+  <text>%c[255,160,160,160]Squad 2:\n%c[default]Reporting. A wave of mutants has been observed coming from the north-west (refer to the attached coordinates).</text>
+  </string>
+ <string id="news_main_new_190">
+  <text>%c[255,160,160,160]Squad 1:\n%c[default]A horde of mutants has been spotted approaching from the northern canyon.</text>
+  </string>
+ <string id="news_main_new_191">
+  <text>%c[255,160,160,160]Squad 4:\n%c[default]Lots of monsters have been observed coming from the east, presumably from the Dark Valley.</text>
+  </string>
+ <string id="news_main_new_192">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Mayday! A pack of dogs is rushing straight at us! The coordinates attached.</text>
+  </string>
+ <string id="news_main_new_193">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Damn those military scumbags, they keep taking the best spots for shelter. They won't even negotiate, just shoot as soon as they spot you.</text>
+  </string>
+ <string id="news_main_new_194">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A pseudodog has pounced on me out of the bushes! I barely managed to shoot it down!</text>
+  </string>
+ <string id="news_main_new_195">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I've noticed a group of some strange stalkers heading towards the Bar.</text>
+  </string>
+ <string id="news_main_new_196">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A group of five men is coming from the Red Forest, towards the Barrier. Apparently they are Monolithians, so take measures accordingly.</text>
+  </string>
+ <string id="news_main_new_197">
+  <text>%c[255,160,160,160]Origin unknown:\n%c[default]Mayday! The military are keeping us down in the Agroprom's main building!</text>
+  </string>
+ <string id="news_main_new_198">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Lukash! We've wasted the mercs. Going back home now.</text>
+  </string>
+ <string id="news_main_new_199">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Two-three-seven, heading to the base. Get ready to meet us.</text>
+  </string>
+ <string id="news_main_new_200">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Marauders have squeezed me! Help!</text>
+  </string>
+ <string id="news_main_new_201">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I have intercepted a message thread between the military. They are planning some operation at Yantar.</text>
+  </string>
+ <string id="news_main_new_202">
+  <text>%c[255,160,160,160]Drunk Programmer:\n%c[default]I need to gain access to the Internet. Is there any in the Bar or do I have to trail to Sidorovich?</text>
+  </string>
+ <string id="news_main_new_203">
+  <text>%c[255,160,160,160]Sidorovich:\n%c[default]It has become too dangerous to be an honest trader... Security wanted. For me and my stuff.</text>
+  </string>
+ <string id="news_main_new_204">
+  <text>%c[255,160,160,160]Barkeep:\n%c[default]Let me remind everybody: whoever finds any kind of old musical records, feel free to bring them to me! I don't promise any money, but we'll try and play it in the bar if it works. New tunes will help brighten up everyone's mood.</text>
+  </string>
+ <string id="news_main_new_205">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]A safecracker wanted, experienced in deep raids to the northern parts of the Zone.</text>
+  </string>
+ <string id="news_main_new_206">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Vasiliy! Give my guitar back, asshole!!!</text>
+  </string>
+ <string id="news_main_new_207">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Guys! Don't play cards with Bilbo - he's a swindler!</text>
+  </string>
+ <string id="news_main_new_208">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Has anybody got a "Gameboy"? I'd borrow for a couple of days to play a bit...</text>
+  </string>
+ <string id="news_main_new_209">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I've been to the Warehouses recently, found a whole box with medals of honour. Who was supposed to get them, I wonder?</text>
+  </string>
+ <string id="news_main_new_210">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]I've heard rumours about some hotshot commando sent to the Zone by the Americans. I'm eager to take a look at him, heh.</text>
+  </string>
+ <string id="news_main_new_211">
+  <text>%c[255,160,160,160]Origin unknown:\n%c[default]Don't poke your nose into the tunnels - there are hordes of mutants and anomalies down there! Better to plan your route along the surface.</text>
+  </string>
+ <string id="news_main_new_212">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Champ, head up to the bar, there's a job for you!!</text>
+  </string>
+ <string id="news_main_new_213">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Be careful in that village by the warehouses, folks! There's plenty of burning fuzz sweeped to the pillars by wind!</text>
+  </string>
+ <string id="news_main_new_214">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Hello you damned heroes! Enough trying to drive us out of the car factory! Isn't it clear to you morons, that it's OUR territory?! So keep the hell outta there!</text>
+  </string>
+ <string id="news_main_new_215">
+  <text>%c[255,160,160,160]Origin unknown:\n%c[default]Damn! Hordes of zombies at Yantar again! Be careful there, dudes!</text>
+  </string>
+ <string id="news_main_new_216">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Fellow stalkers! Sakharov has been offering a pretty penny for the stuff! He's also looking for someone to go to the local plant... I'm not willing to take the risk... Plenty of zombies and all...</text>
+  </string>
+ <string id="news_main_new_217">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Attention everybody! If you are offered to buy some hi-tech rifle for 800 in the village in the Dark Valley, DON'T go for it! It's a scam!</text>
+  </string>
+ <string id="news_main_new_218">
+  <text>%c[255,160,160,160]Baldie:\n%c[default]Some bandits have turned up in the Dark Valley again. Too bad. Must be extirpated.</text>
+  </string>
+ <string id="news_main_new_219">
+  <text>%c[255,160,160,160]Baldie:\n%c[default]Sponge Bob, square pants. Whoever spots him - kill him!</text>
+  </string>
+ <string id="news_main_new_220">
+  <text>%c[255,160,160,160]Mole:\n%c[default]Looking for men to raid some catacombs.</text>
+  </string>
+ <string id="news_main_new_221">
+  <text>%c[255,160,160,160]Mole:\n%c[default]Two stalkers are wanted to join in a raid into the catacombs.</text>
+  </string>
+ <string id="news_main_new_222">
+  <text>%c[255,160,160,160]Mole:\n%c[default]Recruiting people for a sally into the tunnels.</text>
+  </string>
+ <string id="news_main_new_223">
+  <text>%c[255,160,160,160]Fanatic:\n%c[default]Wolf, echo, there's a deal to talk over! How many times must I call you? Where are you?</text>
+  </string>
+ <string id="news_main_new_224">
+  <text>%c[255,160,160,160]Barkeep:\n%c[default]Hey, remember it once and for good! I will not ever disclose where the communication center is located!</text>
+  </string>
+ <string id="news_main_new_225">
+  <text>%c[255,160,160,160]Fanatic:\n%c[default]Wolf, respond to me! We need to talk.</text>
+  </string>
+ <string id="news_main_new_226">
+  <text>%c[255,160,160,160]Petrenko:\n%c[default]I repeat, admittance to the HQ is over valid passes or my personal approval only!</text>
+  </string>
+ <string id="news_main_new_227">
+  <text>%c[255,160,160,160]Sakharov:\n%c[default]Whoever is in proximity of my laboratory and is not at all short of ammunition... Please, do me a personal favor. Exterminate those snorks at the swamps! They give me no rest!</text>
+  </string>
+ <string id="news_main_new_228">
+  <text>%c[255,160,160,160]Rafik:\n%c[default]Will solve ya problems with competitors. Expensive. Look for Ara, ok? Gonna find me near the Bar.</text>
+  </string>
+ <string id="news_main_new_229">
+  <text>%c[255,160,160,160]Rafik:\n%c[default]Ey, who talk'a much 'bout me in the bar? I'm gonna know - slay you, ok?</text>
+  </string>
+ <string id="news_main_new_230">
+  <text>%c[255,160,160,160]Ivan Chickenheart:\n%c[default]Rumors are about somebody going to the Scorcher... That's scary!</text>
+  </string>
+ <string id="news_main_new_231">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]They say Sakharov has got new detectors in stock!</text>
+  </string>
+ <string id="news_main_new_232">
+  <text>%c[255,160,160,160]Andriy Patriot:\n%c[default]Wow, the Muscovites have come!</text>
+  </string>
+ <string id="news_main_new_233">
+  <text>%c[255,160,160,160]Yarik Rooster:\n%c[default]There's some dope bumming around in the Dark Valley with a cool gun by him. If something happens to him - I'll buy the piece, good price!</text>
+  </string>
+ <string id="news_main_new_234">
+  <text>%c[255,160,160,160]bacha:\n%c[default]Around 2 a.m. today a "Zaporozhets" was hi-jacked. Colour: rust with milk. Has got no trunk cover and no doors. Location: approaches to the Bar from the Garbage side. About 1 a.m. a controller was noticed hanging around there, muttering about the old jalopy being useless and all. If anybody sees the bastard - tell me. Reward guaranteed.</text>
+  </string>
+ <string id="news_main_new_235">
+  <text>%c[255,160,160,160]bacha:\n%c[default]A dead body is missing at the mercs' roadblock at the Warehouses. I'm certain I wasted four of them, but there are only three bodies. The detectors locate only three bodies as well. What the hell happened to the fourth?</text>
+  </string>
+ <string id="news_main_new_236">
+  <text>%c[255,160,160,160]bacha:\n%c[default]This damn Barkeep stripped me of 60 "grand" for repairing my outfit! And he didn't even complete the job fully, so I had to pay 40 extra... This is a fucking ripoff!</text>
+  </string>
+ <string id="news_main_new_237">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Help me, anyone! I'm in the Dark Valley! Taking heavy fire! Whoever is close - please, assist!</text>
+  </string>
+ <string id="news_main_new_238">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Doctor, are you reading this! Has anybody seen Doctor? I'm at the swamps, injured heavily...</text>
+  </string>
+ <string id="news_main_new_239">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]What the heck is going on with me?! My skin is peeling off... Hair's coming out...</text>
+  </string>
+ <string id="news_main_new_240">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Khhh... Khill!!!...</text>
+  </string>
+ <string id="news_main_new_241">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]K... Khh... Crushhhhh!!!...</text>
+  </string>
+ <string id="news_main_new_242">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Farewell, lads!.. Will miss you!</text>
+  </string>
+ <string id="news_main_new_243">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Hrr... d-d-d-d... SOM....DY ...ELP!.....</text>
+  </string>
+ <string id="news_main_new_244">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Mayday! Mayday! Hordes of mutants heading right for our position! Whoever is in proximity, please, help! We aren't able to handle on our own! Just follow sounds of gunfire, we will reward you!</text>
+  </string>
+ <string id="news_main_new_245">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Does anybody know when the next Blowout is going to happen?</text>
+  </string>
+ <string id="news_main_new_246">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]Has anybody got any reliable info on when the next Surge is gonna hit?</text>
+  </string>
+ <string id="news_main_new_247">
+  <text>%c[255,160,160,160]Jora Joint:\n%c[default]Weed has arrived! All those interested are welcome...</text>
+  </string>
+ <string id="news_main_new_248">
+  <text>%c[255,160,160,160]Hidden:\n%c[default]What's with all that crappy propaganda in the air, folks?! Where is it broadcast from?!!</text>
+  </string>
+ <string id="news_main_new_249">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Do you still consider yourselves to be right? Take a look around! You like it, don't you? You have found yourself comfortable here, haven't you? If so, why do you keep saying that the Zone is a penalty for mankind? Do you feel uneasy about those unrighteous? Have you got passion for justice? Are you willing to change the world and make it a better place? But maybe you have changed yourselves, haven't you? You have got so used to pain that you have become it's ambassadors in the world...</text>
+  </string>
+ <string id="news_main_new_250">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Everything is transient. Stare at the past - nothing but emptiness there. Take a look at the future - only horror and death await there. Why do you have to feel and foresee it? It is only about changing yourselves so that you may start feeling the Good coming from the Zone! And this will put an end to your torments...</text>
+  </string>
+ <string id="news_main_new_251">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Are you scared? The Zone can help you, can give advice...</text>
+  </string>
+ <string id="news_main_new_252">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Only the worthy ones will gain happiness! Do YOU think emissions are disastrous to all living beings? WE know how to make them an advantage! Become the worthy one! Gain your happiness!</text>
+  </string>
+ <string id="news_main_new_253">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Doesn't the Zone set you free? Isn't it wonderful here? You don't want to die here, do you? We can help you make friends with the Zone, start understanding Her benefits!</text>
+  </string>
+ <string id="news_main_new_254">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]The Zone keeps growing... You don't believe it? Take a look around you! Don't you see? It's INSIDE YOU already! What makes you keep opposing YOURSELVES? Make friends with the Zone! Stop being Her enemy!</text>
+  </string>
+ <string id="news_main_new_255">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Everything is decomposing... Aren't you happy with that? You keep living here, keep speeding up this decomposition. Flee away from the Zone, or become Her conductors to the stray outworld! The Zone is the only one to know the truth! You will never get truth from her miserable resemblance...</text>
+  </string>
+ <string id="news_main_new_256">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]You are drawn to HIM... But you are rude, deceitful and selfish! You are unworthy of HIM! Only humility and obedience will help you gain what you are longing for!</text>
+  </string>
+ <string id="news_main_new_257">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]HE knows everything! Those infidels will perish! HIS voice will lead us to victory!</text>
+  </string>
+ <string id="news_main_new_258">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]HE is the one to know your wishes. Do you consider yourselves worthy? Only those faithful will acquire happiness...</text>
+  </string>
+ <string id="news_main_new_259">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Life is the least I can sacrifice to HIM! Flutter, you, infidels! As we have emerged to cleanse the world!</text>
+  </string>
+ <string id="news_main_new_260">
+  <text>%c[255,160,160,160]ID not registered in the system:\n%c[default]Brethren! We are one! We are HIS sons! Let everybody gain happiness so that no one remains hurt!</text>
+  </string>
+ <string id="news_main_new_261">
+  <text>%c[255,40,40,255]Deathdoor:\n%c[default]We are looking for a skilled marksman with experience in long distance combat operations. If you are interested, please contact us in PM, we will discuss the details when we meet.</text>
+  </string>
+ <string id="news_main_new_262">
+  <text>%c[255,40,40,255]Dusty79:\n%c[default]The use of audio links and plugins on the public channel is prohibited! No one cares what kind of music you are listening to now and what mood you are in.</text>
+  </string>
+ <string id="news_main_new_263">
+  <text>%c[255,40,40,255]kamikaZze:\n%c[default]Who's the pest who was trying to hack the communication server again?! If I find you, I will personally separate your head from your body!</text>
+  </string>
+ <string id="news_main_new_264">
+  <text>%c[255,40,40,255]Metroid:\n%c[default]Don’t be like the idiots who talk shit and troll in the general channel for any reason. I'll take care of them.</text>
+  </string>
+ <string id="news_main_new_265">
+  <text>%c[255,40,40,255]FEAR93:\n%c[default]Attention to all exoskeleton owners! Found a bug in the drivers of the coprocessor of the right manipulator! PM me for the patch! Basil Svistun, Vovka Kutsi and Lekha Angela Davis can safely smoke on the sidelines - I recently changed your firmware, everything is fine there!</text>
+  </string>
+ <string id="news_main_new_266">
+  <text>%c[255,40,40,255]kamikaZze:\n%c[default]EVERYONE!In the Wild Territory, I retrieved the PDA of a murdered stalker from some bandit scum. Full of unsent maydays due to network congestion. Sorry we failed you brother. People, don’t fill the air with mud, you might end up in his place. I will block the PDAs of those who talk shit on the channel. Sid, Barkeep and Ochkarik are also aware - they will not help you.</text>
+  </string>
+ <string id="news_main_new_267">
+  <text>Ruslan</text>
+  </string>
+ <string id="news_main_new_268">
+  <text>Sasha</text>
+  </string>
+ <string id="news_main_new_269">
+  <text>Serghey</text>
+  </string>
+ <string id="news_main_new_270">
+  <text>Slava</text>
+  </string>
+ <string id="news_main_new_271">
+  <text>Tolik</text>
+  </string>
+ <string id="news_main_new_272">
+  <text>Yura</text>
+  </string>
+ <string id="news_main_new_273">
+  <text>Bogdan</text>
+  </string>
+ <string id="news_main_new_274">
+  <text>Venyamin</text>
+  </string>
+ <string id="news_main_new_275">
+  <text>Vitaliy</text>
+  </string>
+ <string id="news_main_new_276">
+  <text>Vova</text>
+  </string>
+ <string id="news_main_new_277">
+  <text>Dima</text>
+  </string>
+ <string id="news_main_new_278">
+  <text>Ivan</text>
+  </string>
+ <string id="news_main_new_279">
+  <text>Kostya</text>
+  </string>
+ <string id="news_main_new_280">
+  <text>Lyosha</text>
+  </string>
+ <string id="news_main_new_281">
+  <text>Andrey</text>
+  </string>
+ <string id="news_main_new_282">
+  <text>Sanek</text>
+  </string>
+ <string id="news_main_new_283">
+  <text>Shurik</text>
+  </string>
+ <string id="news_main_new_284">
+  <text>Vadya</text>
+  </string>
+ <string id="news_main_new_285">
+  <text>Vasyan</text>
+  </string>
+ <string id="news_main_new_286">
+  <text>Vasek</text>
+  </string>
+ <string id="news_main_new_287">
+  <text>Vityuha</text>
+  </string>
+ <string id="news_main_new_288">
+  <text>Vetal</text>
+  </string>
+ <string id="news_main_new_289">
+  <text>Vovan</text>
+  </string>
+ <string id="news_main_new_290">
+  <text>Jorka</text>
+  </string>
+ <string id="news_main_new_291">
+  <text>Grishka</text>
+  </string>
+ <string id="news_main_new_292">
+  <text>Grishko</text>
+  </string>
+ <string id="news_main_new_293">
+  <text>Dimon</text>
+  </string>
+ <string id="news_main_new_294">
+  <text>Lekha</text>
+  </string>
+ <string id="news_main_new_295">
+  <text>Dimuha</text>
+  </string>
+ <string id="news_main_new_296">
+  <text>Jeka</text>
+  </string>
+ <string id="news_main_new_297">
+  <text>Fimka</text>
+  </string>
+ <string id="news_main_new_298">
+  <text>Ilyuha</text>
+  </string>
+ <string id="news_main_new_299">
+  <text>Kostyan</text>
+  </string>
+ <string id="news_main_new_300">
+  <text>Mitka</text>
+  </string>
+ <string id="news_main_new_301">
+  <text>Mikhail</text>
+  </string>
+ <string id="news_main_new_302">
+  <text>Mikha</text>
+  </string>
+ <string id="news_main_new_303">
+  <text>Mikhas</text>
+  </string>
+ <string id="news_main_new_304">
+  <text>Kolyan</text>
+  </string>
+ <string id="news_main_new_305">
+  <text>Tolyan</text>
+  </string>
+ <string id="news_main_new_306">
+  <text>Pavlukha</text>
+  </string>
+ <string id="news_main_new_307">
+  <text>Petrukha</text>
+  </string>
+ <string id="news_main_new_308">
+  <text>Stepka</text>
+  </string>
+ <string id="news_main_new_309">
+  <text>Stepukha</text>
+  </string>
+ <string id="news_main_new_310">
+  <text>Timokha</text>
+  </string>
+ <string id="news_main_new_311">
+  <text>Yuras</text>
+  </string>
+ <string id="news_main_new_312">
+  <text>Yashka</text>
+  </string>
+ <string id="news_main_new_313">
+  <text>Andrew</text>
+  </string>
+ <string id="news_main_new_314">
+  <text>Toha</text>
+  </string>
+ <string id="news_main_new_315">
+  <text>Arkasha</text>
+  </string>
+ <string id="news_main_new_316">
+  <text>Tyomka</text>
+  </string>
+ <string id="news_main_new_317">
+  <text>Boryan</text>
+  </string>
+ <string id="news_main_new_318">
+  <text>Bodya</text>
+  </string>
+ <string id="news_main_new_319">
+  <text>Andrey</text>
+  </string>
+ <string id="news_main_new_320">
+  <text>Anton</text>
+  </string>
+ <string id="news_main_new_321">
+  <text>Oleg</text>
+  </string>
+ <string id="news_main_new_322">
+  <text>Roman</text>
+  </string>
+ <string id="news_main_new_323">
+  <text>Aleksandr</text>
+  </string>
+ <string id="news_main_new_324">
+  <text>Serghey</text>
+  </string>
+ <string id="news_main_new_325">
+  <text>Anatoliy</text>
+  </string>
+ <string id="news_main_new_326">
+  <text>Yuriy</text>
+  </string>
+ <string id="news_main_new_327">
+  <text>Bogdan</text>
+  </string>
+ <string id="news_main_new_328">
+  <text>Veniamin</text>
+  </string>
+ <string id="news_main_new_329">
+  <text>Vitaliy</text>
+  </string>
+ <string id="news_main_new_330">
+  <text>Vladimir</text>
+  </string>
+ <string id="news_main_new_331">
+  <text>Dmitriy</text>
+  </string>
+ <string id="news_main_new_332">
+  <text>Ivan</text>
+  </string>
+ <string id="news_main_new_333">
+  <text>Konstantin</text>
+  </string>
+ <string id="news_main_new_334">
+  <text>Alksey</text>
+  </string>
+ <string id="news_main_new_335">
+  <text>Sanya</text>
+  </string>
+ <string id="news_main_new_336">
+  <text>Sanyok</text>
+  </string>
+ <string id="news_main_new_337">
+  <text>Artur</text>
+  </string>
+ <string id="news_main_new_338">
+  <text>Yashka</text>
+  </string>
+ <string id="news_main_new_339">
+  <text>Yarik</text>
+  </string>
+ <string id="news_main_new_340">
+  <text>Yara</text>
+  </string>
+ <string id="news_main_new_341">
+  <text>Slava</text>
+  </string>
+ <string id="news_main_new_342">
+  <text>Borya</text>
+  </string>
+ <string id="news_main_new_343">
+  <text>Borka</text>
+  </string>
+ <string id="news_main_new_344">
+  <text>Bogdan</text>
+  </string>
+ <string id="news_main_new_345">
+  <text>Slavik</text>
+  </string>
+ <string id="news_main_new_346">
+  <text>Vadim</text>
+  </string>
+ <string id="news_main_new_347">
+  <text>Vadya</text>
+  </string>
+ <string id="news_main_new_348">
+  <text>Vadik</text>
+  </string>
+ <string id="news_main_new_349">
+  <text>Valik</text>
+  </string>
+ <string id="news_main_new_350">
+  <text>Valera</text>
+  </string>
+ <string id="news_main_new_351">
+  <text>Shurik</text>
+  </string>
+ <string id="news_main_new_352">
+  <text>Vasya</text>
+  </string>
+ <string id="news_main_new_353">
+  <text>Vaska</text>
+  </string>
+ <string id="news_main_new_354">
+  <text>Vasko</text>
+  </string>
+ <string id="news_main_new_355">
+  <text>Venya</text>
+  </string>
+ <string id="news_main_new_356">
+  <text>Vitya</text>
+  </string>
+ <string id="news_main_new_357">
+  <text>Vitka</text>
+  </string>
+ <string id="news_main_new_358">
+  <text>Vitalik</text>
+  </string>
+ <string id="news_main_new_359">
+  <text>Vlad</text>
+  </string>
+ <string id="news_main_new_360">
+  <text>Vova</text>
+  </string>
+ <string id="news_main_new_361">
+  <text>Vovka</text>
+  </string>
+ <string id="news_main_new_362">
+  <text>Lyonya</text>
+  </string>
+ <string id="news_main_new_363">
+  <text>Seva</text>
+  </string>
+ <string id="news_main_new_364">
+  <text>Sevka</text>
+  </string>
+ <string id="news_main_new_365">
+  <text>Ghena</text>
+  </string>
+ <string id="news_main_new_366">
+  <text>Ghenka</text>
+  </string>
+ <string id="news_main_new_367">
+  <text>Gheorg</text>
+  </string>
+ <string id="news_main_new_368">
+  <text>Gosha</text>
+  </string>
+ <string id="news_main_new_369">
+  <text>Jora</text>
+  </string>
+ <string id="news_main_new_370">
+  <text>Gherman</text>
+  </string>
+ <string id="news_main_new_371">
+  <text>Gleb</text>
+  </string>
+ <string id="news_main_new_372">
+  <text>Grisha</text>
+  </string>
+ <string id="news_main_new_373">
+  <text>Aleks</text>
+  </string>
+ <string id="news_main_new_374">
+  <text>Grishka</text>
+  </string>
+ <string id="news_main_new_375">
+  <text>Grishko</text>
+  </string>
+ <string id="news_main_new_376">
+  <text>Danya</text>
+  </string>
+ <string id="news_main_new_377">
+  <text>Danila</text>
+  </string>
+ <string id="news_main_new_378">
+  <text>Danko</text>
+  </string>
+ <string id="news_main_new_379">
+  <text>Denis</text>
+  </string>
+ <string id="news_main_new_380">
+  <text>Dima</text>
+  </string>
+ <string id="news_main_new_381">
+  <text>Dimka</text>
+  </string>
+ <string id="news_main_new_382">
+  <text>Dmitro</text>
+  </string>
+ <string id="news_main_new_383">
+  <text>Jenya</text>
+  </string>
+ <string id="news_main_new_384">
+  <text>Leshka</text>
+  </string>
+ <string id="news_main_new_385">
+  <text>Jenka</text>
+  </string>
+ <string id="news_main_new_386">
+  <text>Egor</text>
+  </string>
+ <string id="news_main_new_387">
+  <text>Egorka</text>
+  </string>
+ <string id="news_main_new_388">
+  <text>Fima</text>
+  </string>
+ <string id="news_main_new_389">
+  <text>Vanya</text>
+  </string>
+ <string id="news_main_new_390">
+  <text>Vanka</text>
+  </string>
+ <string id="news_main_new_391">
+  <text>Igoryok</text>
+  </string>
+ <string id="news_main_new_392">
+  <text>Ilya</text>
+  </string>
+ <string id="news_main_new_393">
+  <text>Kostya</text>
+  </string>
+ <string id="news_main_new_394">
+  <text>Kostik</text>
+  </string>
+ <string id="news_main_new_395">
+  <text>Tolik</text>
+  </string>
+ <string id="news_main_new_396">
+  <text>Leva</text>
+  </string>
+ <string id="news_main_new_397">
+  <text>Lenya</text>
+  </string>
+ <string id="news_main_new_398">
+  <text>Lyonya</text>
+  </string>
+ <string id="news_main_new_399">
+  <text>Maks</text>
+  </string>
+ <string id="news_main_new_400">
+  <text>Matvey</text>
+  </string>
+ <string id="news_main_new_401">
+  <text>Mitya</text>
+  </string>
+ <string id="news_main_new_402">
+  <text>Misha</text>
+  </string>
+ <string id="news_main_new_403">
+  <text>Mishka</text>
+  </string>
+ <string id="news_main_new_404">
+  <text>Nikita</text>
+  </string>
+ <string id="news_main_new_405">
+  <text>Nik</text>
+  </string>
+ <string id="news_main_new_406">
+  <text>Anton</text>
+  </string>
+ <string id="news_main_new_407">
+  <text>Kolya</text>
+  </string>
+ <string id="news_main_new_408">
+  <text>Oleg</text>
+  </string>
+ <string id="news_main_new_409">
+  <text>Pasha</text>
+  </string>
+ <string id="news_main_new_410">
+  <text>Pashka</text>
+  </string>
+ <string id="news_main_new_411">
+  <text>Petro</text>
+  </string>
+ <string id="news_main_new_412">
+  <text>Petya</text>
+  </string>
+ <string id="news_main_new_413">
+  <text>Petka</text>
+  </string>
+ <string id="news_main_new_414">
+  <text>Roma</text>
+  </string>
+ <string id="news_main_new_415">
+  <text>Romka</text>
+  </string>
+ <string id="news_main_new_416">
+  <text>Rostik</text>
+  </string>
+ <string id="news_main_new_417">
+  <text>Toshka</text>
+  </string>
+ <string id="news_main_new_418">
+  <text>Rus</text>
+  </string>
+ <string id="news_main_new_419">
+  <text>Sava</text>
+  </string>
+ <string id="news_main_new_420">
+  <text>Semen</text>
+  </string>
+ <string id="news_main_new_421">
+  <text>Sema</text>
+  </string>
+ <string id="news_main_new_422">
+  <text>Seryoga</text>
+  </string>
+ <string id="news_main_new_423">
+  <text>Senya</text>
+  </string>
+ <string id="news_main_new_424">
+  <text>Stepan</text>
+  </string>
+ <string id="news_main_new_425">
+  <text>Styopa</text>
+  </string>
+ <string id="news_main_new_426">
+  <text>Tima</text>
+  </string>
+ <string id="news_main_new_427">
+  <text>Timka</text>
+  </string>
+ <string id="news_main_new_428">
+  <text>Artyom</text>
+  </string>
+ <string id="news_main_new_429">
+  <text>Fedor</text>
+  </string>
+ <string id="news_main_new_430">
+  <text>Fedya</text>
+  </string>
+ <string id="news_main_new_431">
+  <text>Fedka</text>
+  </string>
+ <string id="news_main_new_432">
+  <text>Filya</text>
+  </string>
+ <string id="news_main_new_433">
+  <text>Filka</text>
+  </string>
+ <string id="news_main_new_434">
+  <text>Edik</text>
+  </string>
+ <string id="news_main_new_435">
+  <text>Yurka</text>
+  </string>
+ <string id="news_main_new_436">
+  <text>Yurik</text>
+  </string>
+ <string id="news_main_new_437">
+  <text>Yurko</text>
+  </string>
+ <string id="news_main_new_438">
+  <text>Yasha</text>
+  </string>
+ <string id="news_main_new_439">
+  <text>Surgeon</text>
+  </string>
+ <string id="news_main_new_440">
+  <text>Spy</text>
+  </string>
+ <string id="news_main_new_441">
+  <text>Bison</text>
+  </string>
+ <string id="news_main_new_442">
+  <text>Beaver</text>
+  </string>
+ <string id="news_main_new_443">
+  <text>Bulldog</text>
+  </string>
+ <string id="news_main_new_444">
+  <text>Bull</text>
+  </string>
+ <string id="news_main_new_445">
+  <text>Sparrow</text>
+  </string>
+ <string id="news_main_new_446">
+  <text>Woodpecker</text>
+  </string>
+ <string id="news_main_new_447">
+  <text>Beast</text>
+  </string>
+ <string id="news_main_new_448">
+  <text>Snake</text>
+  </string>
+ <string id="news_main_new_449">
+  <text>Humpbacked</text>
+  </string>
+ <string id="news_main_new_450">
+  <text>Boar</text>
+  </string>
+ <string id="news_main_new_451">
+  <text>Carp</text>
+  </string>
+ <string id="news_main_new_452">
+  <text>Turbo</text>
+  </string>
+ <string id="news_main_new_453">
+  <text>Bedbug</text>
+  </string>
+ <string id="news_main_new_454">
+  <text>Cop</text>
+  </string>
+ <string id="news_main_new_455">
+  <text>Elk</text>
+  </string>
+ <string id="news_main_new_456">
+  <text>Patsiuk</text>
+  </string>
+ <string id="news_main_new_457">
+  <text>Boa</text>
+  </string>
+ <string id="news_main_new_458">
+  <text>Loaf</text>
+  </string>
+ <string id="news_main_new_459">
+  <text>Beaten</text>
+  </string>
+ <string id="news_main_new_460">
+  <text>Longleg</text>
+  </string>
+ <string id="news_main_new_461">
+  <text>Outrage</text>
+  </string>
+ <string id="news_main_new_462">
+  <text>Bolt</text>
+  </string>
+ <string id="news_main_new_463">
+  <text>Razor</text>
+  </string>
+ <string id="news_main_new_464">
+  <text>Diamond</text>
+  </string>
+ <string id="news_main_new_465">
+  <text>Jack</text>
+  </string>
+ <string id="news_main_new_466">
+  <text>Screw</text>
+  </string>
+ <string id="news_main_new_467">
+  <text>Dynamite</text>
+  </string>
+ <string id="news_main_new_468">
+  <text>Trump</text>
+  </string>
+ <string id="news_main_new_469">
+  <text>Knuckles</text>
+  </string>
+ <string id="news_main_new_470">
+  <text>Jamb</text>
+  </string>
+ <string id="news_main_new_471">
+  <text>Skinny</text>
+  </string>
+ <string id="news_main_new_472">
+  <text>Cross</text>
+  </string>
+ <string id="news_main_new_473">
+  <text>Hook</text>
+  </string>
+ <string id="news_main_new_474">
+  <text>Oaf</text>
+  </string>
+ <string id="news_main_new_475">
+  <text>Crowbar</text>
+  </string>
+ <string id="news_main_new_476">
+  <text>Panadol</text>
+  </string>
+ <string id="news_main_new_477">
+  <text>Feather</text>
+  </string>
+ <string id="news_main_new_478">
+  <text>Piston</text>
+  </string>
+ <string id="news_main_new_479">
+  <text>Fiver</text>
+  </string>
+ <string id="news_main_new_480">
+  <text>Tails</text>
+  </string>
+ <string id="news_main_new_481">
+  <text>Death</text>
+  </string>
+ <string id="news_main_new_482">
+  <text>Goner</text>
+  </string>
+ <string id="news_main_new_483">
+  <text>Sharper</text>
+  </string>
+ <string id="news_main_new_484">
+  <text>Ace</text>
+  </string>
+ <string id="news_main_new_485">
+  <text>Chisel</text>
+  </string>
+ <string id="news_main_new_486">
+  <text>Dummy</text>
+  </string>
+ <string id="news_main_new_487">
+  <text>Bodkin</text>
+  </string>
+ <string id="news_main_new_488">
+  <text>Tie</text>
+  </string>
+ <string id="news_main_new_489">
+  <text>Stub</text>
+  </string>
+ <string id="news_main_new_490">
+  <text>Row</text>
+  </string>
+ <string id="news_main_new_491">
+  <text>Fist</text>
+  </string>
+ <string id="news_main_new_492">
+  <text>Skull</text>
+  </string>
+ <string id="news_main_new_493">
+  <text>Pushover</text>
+  </string>
+ <string id="news_main_new_494">
+  <text>Goon</text>
+  </string>
+ <string id="news_main_new_495">
+  <text>Batiy</text>
+  </string>
+ <string id="news_main_new_496">
+  <text>Skeleton</text>
+  </string>
+ <string id="news_main_new_497">
+  <text>Rambo</text>
+  </string>
+ <string id="news_main_new_498">
+  <text>Bald</text>
+  </string>
+ <string id="news_main_new_499">
+  <text>Terminator</text>
+  </string>
+ <string id="news_main_new_500">
+  <text>Chapay</text>
+  </string>
+ <string id="news_main_new_501">
+  <text>Chinghiz</text>
+  </string>
+ <string id="news_main_new_502">
+  <text>Banana</text>
+  </string>
+ <string id="news_main_new_503">
+  <text>Stick</text>
+  </string>
+ <string id="news_main_new_504">
+  <text>Hole</text>
+  </string>
+ <string id="news_main_new_505">
+  <text>Dad</text>
+  </string>
+ <string id="news_main_new_506">
+  <text>Bai</text>
+  </string>
+ <string id="news_main_new_507">
+  <text>Bro</text>
+  </string>
+ <string id="news_main_new_508">
+  <text>Sicker</text>
+  </string>
+ <string id="news_main_new_509">
+  <text>Pinker</text>
+  </string>
+ <string id="news_main_new_510">
+  <text>Degree</text>
+  </string>
+ <string id="news_main_new_511">
+  <text>Spirit</text>
+  </string>
+ <string id="news_main_new_512">
+  <text>Stretcher</text>
+  </string>
+ <string id="news_main_new_513">
+  <text>Pariah</text>
+  </string>
+ <string id="news_main_new_514">
+  <text>Knuckles</text>
+  </string>
+ <string id="news_main_new_515">
+  <text>Burnt</text>
+  </string>
+ <string id="news_main_new_516">
+  <text>Trump</text>
+  </string>
+ <string id="news_main_new_517">
+  <text>Jamb</text>
+  </string>
+ <string id="news_main_new_518">
+  <text>Lout</text>
+  </string>
+ <string id="news_main_new_519">
+  <text>Goblin</text>
+  </string>
+ <string id="news_main_new_520">
+  <text>Moor</text>
+  </string>
+ <string id="news_main_new_521">
+  <text>Wailing</text>
+  </string>
+ <string id="news_main_new_522">
+  <text>Flop</text>
+  </string>
+ <string id="news_main_new_523">
+  <text>Dumpling</text>
+  </string>
+ <string id="news_main_new_524">
+  <text>Pepper</text>
+  </string>
+ <string id="news_main_new_525">
+  <text>File</text>
+  </string>
+ <string id="news_main_new_526">
+  <text>Fatass</text>
+  </string>
+ <string id="news_main_new_527">
+  <text>Block</text>
+  </string>
+ <string id="news_main_new_528">
+  <text>Vampire</text>
+  </string>
+ <string id="news_main_new_529">
+  <text>Jerk</text>
+  </string>
+ <string id="news_main_new_530">
+  <text>Blade</text>
+  </string>
+ <string id="news_main_new_531">
+  <text>Miser</text>
+  </string>
+ <string id="news_main_new_532">
+  <text>Doe</text>
+  </string>
+ <string id="news_main_new_533">
+  <text>Savage</text>
+  </string>
+ <string id="news_main_new_534">
+  <text>Cripple</text>
+  </string>
+ <string id="news_main_new_535">
+  <text>Mallet</text>
+  </string>
+ <string id="news_main_new_536">
+  <text>Braid</text>
+  </string>
+ <string id="news_main_new_537">
+  <text>Curved</text>
+  </string>
+ <string id="news_main_new_538">
+  <text>Dodger</text>
+  </string>
+ <string id="news_main_new_539">
+  <text>Baldy</text>
+  </string>
+ <string id="news_main_new_540">
+  <text>Bestial</text>
+  </string>
+ <string id="news_main_new_541">
+  <text>Protegee</text>
+  </string>
+ <string id="news_main_new_542">
+  <text>Local</text>
+  </string>
+ <string id="news_main_new_543">
+  <text>Roily</text>
+  </string>
+ <string id="news_main_new_544">
+  <text>Brake</text>
+  </string>
+ <string id="news_main_new_545">
+  <text>Monocular</text>
+  </string>
+ <string id="news_main_new_546">
+  <text>Bastard</text>
+  </string>
+ <string id="news_main_new_547">
+  <text>Stray</text>
+  </string>
+ <string id="news_main_new_548">
+  <text>Fop</text>
+  </string>
+ <string id="news_main_new_549">
+  <text>Rascal</text>
+  </string>
+ <string id="news_main_new_550">
+  <text>Dead</text>
+  </string>
+ <string id="news_main_new_551">
+  <text>Nutcase</text>
+  </string>
+ <string id="news_main_new_552">
+  <text>Blabber</text>
+  </string>
+ <string id="news_main_new_553">
+  <text>Jagged</text>
+  </string>
+ <string id="news_main_new_554">
+  <text>Selfer</text>
+  </string>
+ <string id="news_main_new_555">
+  <text>Blind</text>
+  </string>
+ <string id="news_main_new_556">
+  <text>Snot</text>
+  </string>
+ <string id="news_main_new_557">
+  <text>Dandy</text>
+  </string>
+ <string id="news_main_new_558">
+  <text>Capital</text>
+  </string>
+ <string id="news_main_new_559">
+  <text>Loony</text>
+  </string>
+ <string id="news_main_new_560">
+  <text>Dasher</text>
+  </string>
+ <string id="news_main_new_561">
+  <text>Lop-eared</text>
+  </string>
+ <string id="news_main_new_562">
+  <text>Joker</text>
+  </string>
+ <string id="news_main_new_563">
+  <text>Courser</text>
+  </string>
+ <string id="news_main_new_564">
+  <text>Rotten</text>
+  </string>
+ <string id="news_main_new_565">
+  <text>Rusty</text>
+  </string>
+ <string id="news_main_new_566">
+  <text>Wild</text>
+  </string>
+ <string id="news_main_new_567">
+  <text>I want to sell &#8199;</text>
+  </string>
+ <string id="news_main_new_568">
+  <text>I'm looking to buy &#8199;</text>
+  </string>
+ <string id="news_main_new_569">
+  <text>a PPSh-41 submachine gun with ammo. I will be &#8199;</text>
+  </string>
+ <string id="news_main_new_570">
+  <text>a "Kalash" and cartridges for it. Look for me &#8199;</text>
+  </string>
+ <string id="news_main_new_571">
+  <text>GPS beacons, same price as those from Sakharov, &#8199;</text>
+  </string>
+ <string id="news_main_new_572">
+  <text>a stalker outfit, used. I'll be &#8199;</text>
+  </string>
+ <string id="news_main_new_573">
+  <text>a PDA. Most likely to find me &#8199;</text>
+  </string>
+ <string id="news_main_new_574">
+  <text>a used PM pistol. Going to be &#8199;</text>
+  </string>
+ <string id="news_main_new_575">
+  <text>a battery for the walkie-talkie. See you &#8199;</text>
+  </string>
+ <string id="news_main_new_576">
+  <text>a sleeping bag for hiking. Meet me &#8199;</text>
+  </string>
+ <string id="news_main_new_577">
+  <text>bulbs for the flashlights, 5V. Ask for me &#8199;</text>
+  </string>
+ <string id="news_main_new_578">
+  <text>a transmission assembly for a "Zaporojets". Find me &#8199;</text>
+  </string>
+ <string id="news_main_new_579">
+  <text>a vodka distillating machine. Look for me &#8199;</text>
+  </string>
+ <string id="news_main_new_580">
+  <text>at the Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_581">
+  <text>in the Bar &#8199;</text>
+  </string>
+ <string id="news_main_new_582">
+  <text>at the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_583">
+  <text>at the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_584">
+  <text>at Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_585">
+  <text>at Cordon, by the tunnel with "Electros" &#8199;</text>
+  </string>
+ <string id="news_main_new_586">
+  <text>at the Cordon, by the collapsed bridge &#8199;</text>
+  </string>
+ <string id="news_main_new_587">
+  <text>at Cordon, near the rusted diesel locomotive &#8199;</text>
+  </string>
+ <string id="news_main_new_588">
+  <text>near Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_589">
+  <text>close to Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_590">
+  <text>at entrance to Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_591">
+  <text>in proximity of the Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_592">
+  <text>close to the Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_593">
+  <text>in proximity of Cordon &#8199;</text>
+  </string>
+ <string id="news_main_new_594">
+  <text>at the Garbage &#8199;</text>
+  </string>
+ <string id="news_main_new_595">
+  <text>at the Garbage, by the hangar &#8199;</text>
+  </string>
+ <string id="news_main_new_596">
+  <text>near the Garbage &#8199;</text>
+  </string>
+ <string id="news_main_new_597">
+  <text>in close proximity to the Garbage &#8199;</text>
+  </string>
+ <string id="news_main_new_598">
+  <text>at the Garbage entrance &#8199;</text>
+  </string>
+ <string id="news_main_new_599">
+  <text>not far from the Garbage &#8199;</text>
+  </string>
+ <string id="news_main_new_600">
+  <text>close to the Garbage &#8199;</text>
+  </string>
+ <string id="news_main_new_601">
+  <text>by the Garbage &#8199;</text>
+  </string>
+ <string id="news_main_new_602">
+  <text>at the Agroprom &#8199;</text>
+  </string>
+ <string id="news_main_new_603">
+  <text>at the Agroprom, by the Research Institute building &#8199;</text>
+  </string>
+ <string id="news_main_new_604">
+  <text>near the Agroprom &#8199;</text>
+  </string>
+ <string id="news_main_new_605">
+  <text>not far from the Agro Institute &#8199;</text>
+  </string>
+ <string id="news_main_new_606">
+  <text>in front of the Agroprom Research Institute &#8199;</text>
+  </string>
+ <string id="news_main_new_607">
+  <text>not far from the Agroprom &#8199;</text>
+  </string>
+ <string id="news_main_new_608">
+  <text>close to the Agroprom &#8199;</text>
+  </string>
+ <string id="news_main_new_609">
+  <text>in the vicinity of Agroprom &#8199;</text>
+  </string>
+ <string id="news_main_new_610">
+  <text>at Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_611">
+  <text>at Yantar, by the swamp &#8199;</text>
+  </string>
+ <string id="news_main_new_612">
+  <text>at the factory at Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_613">
+  <text>in the vicinity of Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_614">
+  <text>close to Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_615">
+  <text>on the way to Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_616">
+  <text>in proximity of Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_617">
+  <text>not far from Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_618">
+  <text>near Yantar &#8199;</text>
+  </string>
+ <string id="news_main_new_619">
+  <text>in the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_620">
+  <text>near the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_621">
+  <text>in the vicinity of the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_622">
+  <text>in front of the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_623">
+  <text>not far from the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_624">
+  <text>in proximity of the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_625">
+  <text>close to the Dark Valley &#8199;</text>
+  </string>
+ <string id="news_main_new_626">
+  <text>at the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_627">
+  <text>by the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_628">
+  <text>in the vicinity of the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_629">
+  <text>in front of the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_630">
+  <text>not far from the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_631">
+  <text>in proximity of the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_632">
+  <text>close to the Army Warehouses &#8199;</text>
+  </string>
+ <string id="news_main_new_633">
+  <text>near the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_634">
+  <text>in the vicinity of the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_635">
+  <text>in front of the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_636">
+  <text>not far from the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_637">
+  <text>close to the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_638">
+  <text>in proximity of the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_639">
+  <text>by the water tower in the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_640">
+  <text>in front of the water tower in the village &#8199;</text>
+  </string>
+ <string id="news_main_new_641">
+  <text>not far from the water tower in the abandoned village &#8199;</text>
+  </string>
+ <string id="news_main_new_642">
+  <text>close to the old water tower &#8199;</text>
+  </string>
+ <string id="news_main_new_643">
+  <text>by the water tower in the village &#8199;</text>
+  </string>
+ <string id="news_main_new_644">
+  <text>in the vicinity of the Bar &#8199;</text>
+  </string>
+ <string id="news_main_new_645">
+  <text>in front of the Bar &#8199;</text>
+  </string>
+ <string id="news_main_new_646">
+  <text>not far from the Bar &#8199;</text>
+  </string>
+ <string id="news_main_new_647">
+  <text>at the Barrier &#8199;</text>
+  </string>
+ <string id="news_main_new_648">
+  <text>in the vicinity of the Barrier &#8199;</text>
+  </string>
+ <string id="news_main_new_649">
+  <text>in front of the Barrier &#8199;</text>
+  </string>
+ <string id="news_main_new_650">
+  <text>close to the Barrier &#8199;</text>
+  </string>
+ <string id="news_main_new_651">
+  <text>by the Barrier &#8199;</text>
+  </string>
+ <string id="news_main_new_652">
+  <text>near the Barrier &#8199;</text>
+  </string>
+ <string id="news_main_new_653">
+  <text>at the "Rostok" factory &#8199;</text>
+  </string>
+ <string id="news_main_new_654">
+  <text>by the "Rostok" plant &#8199;</text>
+  </string>
+ <string id="news_main_new_655">
+  <text>in the vicinity of the "Rostok" factory &#8199;</text>
+  </string>
+ <string id="news_main_new_656">
+  <text>in front of the "Rostok" &#8199;</text>
+  </string>
+ <string id="news_main_new_657">
+  <text>near the "Rostok" factory &#8199;</text>
+  </string>
+ <string id="news_main_new_658">
+  <text>close to the "Rostok" plant &#8199;</text>
+  </string>
+ <string id="news_main_new_659">
+  <text>in proximity of the "Rostok" factory &#8199;</text>
+  </string>
+ <string id="news_main_new_660">
+  <text>near the "Duty" HQ &#8199;</text>
+  </string>
+ <string id="news_main_new_661">
+  <text>in the vicinity of the "Duty" checkpoint &#8199;</text>
+  </string>
+ <string id="news_main_new_662">
+  <text>in front of the "Duty" checkpoint &#8199;</text>
+  </string>
+ <string id="news_main_new_663">
+  <text>not far from the "Duty" checkpoint &#8199;</text>
+  </string>
+ <string id="news_main_new_664">
+  <text>by the "Duty" checkpoint &#8199;</text>
+  </string>
+ <string id="news_main_new_665">
+  <text>near the "Duty" checkpoint &#8199;</text>
+  </string>
+ <string id="news_main_new_666">
+  <text>by the entrance to the "Freedom" base &#8199;</text>
+  </string>
+ <string id="news_main_new_667">
+  <text>in the vicinity of the "Freedom" base &#8199;</text>
+  </string>
+ <string id="news_main_new_668">
+  <text>in front of the "Freedom" base &#8199;</text>
+  </string>
+ <string id="news_main_new_669">
+  <text>not far from the "Freedom" base &#8199;</text>
+  </string>
+ <string id="news_main_new_670">
+  <text>near the entrance to the "Freedom" base &#8199;</text>
+  </string>
+ <string id="news_main_new_671">
+  <text>close to the "Freedom" base &#8199;</text>
+  </string>
+ <string id="news_main_new_672">
+  <text>at the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_673">
+  <text>near the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_674">
+  <text>close to the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_675">
+  <text>in front of the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_676">
+  <text>by the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_677">
+  <text>in the vicinity of the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_678">
+  <text>on the road to the car factory &#8199;</text>
+  </string>
+ <string id="news_main_new_679">
+  <text>at the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_680">
+  <text>by the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_681">
+  <text>in proximity of the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_682">
+  <text>in front of the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_683">
+  <text>not far from the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_684">
+  <text>close to the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_685">
+  <text>near the farm &#8199;</text>
+  </string>
+ <string id="news_main_new_686">
+  <text>by the scientists' camp &#8199;</text>
+  </string>
+ <string id="news_main_new_687">
+  <text>close to the scientists' lab &#8199;</text>
+  </string>
+ <string id="news_main_new_688">
+  <text>not far from the scientists' bunker &#8199;</text>
+  </string>
+ <string id="news_main_new_689">
+  <text>near the ecologists' camp' &#8199;</text>
+  </string>
+ <string id="news_main_new_690">
+  <text>by the entrance to the "Yantar" factory building &#8199;</text>
+  </string>
+ <string id="news_main_new_691">
+  <text>close to the gates of the "Yantar" factory &#8199;</text>
+  </string>
+ <string id="news_main_new_692">
+  <text>Fuck! &#8199;</text>
+  </string>
+ <string id="news_main_new_693">
+  <text>What a mess. &#8199;</text>
+  </string>
+ <string id="news_main_new_694">
+  <text>Fuck this shit! &#8199;</text>
+  </string>
+ <string id="news_main_new_695">
+  <text>Fuckin' shit! &#8199;</text>
+  </string>
+ <string id="news_main_new_696">
+  <text>Damn it... &#8199;</text>
+  </string>
+ <string id="news_main_new_697">
+  <text>Fucking ass! &#8199;</text>
+  </string>
+ <string id="news_main_new_698">
+  <text>Wow... &#8199;</text>
+  </string>
+ <string id="news_main_new_699">
+  <text>To hell with it! &#8199;</text>
+  </string>
+ <string id="news_main_new_700">
+  <text>Oh, fuck! &#8199;</text>
+  </string>
+ <string id="news_main_new_701">
+  <text>Shit! &#8199;</text>
+  </string>
+ <string id="news_main_new_702">
+  <text>Holy shit! &#8199;</text>
+  </string>
+ <string id="news_main_new_703">
+  <text>Today &#8199;</text>
+  </string>
+ <string id="news_main_new_704">
+  <text>An hour ago &#8199;</text>
+  </string>
+ <string id="news_main_new_705">
+  <text>Recently &#8199;</text>
+  </string>
+ <string id="news_main_new_706">
+  <text>A couple of minutes ago &#8199;</text>
+  </string>
+ <string id="news_main_new_707">
+  <text>Just now &#8199;</text>
+  </string>
+ <string id="news_main_new_708">
+  <text>Half an hour ago &#8199;</text>
+  </string>
+ <string id="news_main_new_709">
+  <text>a pack of blind dogs appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_710">
+  <text>a pack of pseudodogs appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_711">
+  <text>a pack of vicious pseudodogs appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_712">
+  <text>a big pack of blind dogs appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_713">
+  <text>a controller appeared, damn it. Whoever is nearby - beware! &#8199;</text>
+  </string>
+ <string id="news_main_new_714">
+  <text>a controller appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_715">
+  <text>many fleshes were seen. &#8199;</text>
+  </string>
+ <string id="news_main_new_716">
+  <text>a flesh was seen. &#8199;</text>
+  </string>
+ <string id="news_main_new_717">
+  <text>a number of boars appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_718">
+  <text>a number of wild boars appeared. &#8199;</text>
+  </string>
+ <string id="news_main_new_719">
+  <text>a couple of bloodsuckers were noticed. &#8199;</text>
+  </string>
+ <string id="news_main_new_720">
+  <text>a bloodsucker was noticed. &#8199;</text>
+  </string>
+ <string id="news_main_new_721">
+  <text>an army heli was seen loitering. Another raid is to be expected, most probably... &#8199;</text>
+  </string>
+ <string id="news_main_new_722">
+  <text>a military helicopter was seen shooting at somebody and then flying away. Stay alert. &#8199;</text>
+  </string>
+ <string id="news_main_new_723">
+  <text>a military heli was noticed flying north. &#8199;</text>
+  </string>
+ <string id="news_main_new_724">
+  <text>military radio transmission was intercepted. They plan some raids in a number of regions. Stay alert. &#8199;</text>
+  </string>
+ <string id="news_main_new_725">
+  <text>soldiers' radio talks were intercepted. Another raid at Agroprom is to follow soon. It is sure to be a failure, but don't poke in there for some time. &#8199;</text>
+  </string>
+ <string id="news_main_new_726">
+  <text>the jarheads started a clean-up operation. &#8199;</text>
+  </string>
+ <string id="news_main_new_727">
+  <text>the fuckin' military started a clean-up operation. Stay outta there. &#8199;</text>
+  </string>
+ <string id="news_main_new_728">
+  <text>some rodents were noticed. &#8199;</text>
+  </string>
+ <string id="news_main_new_729">
+  <text>rodents were seen, keep out. &#8199;</text>
+  </string>
+ <string id="news_main_new_730">
+  <text>a huge rodent was seen. &#8199;</text>
+  </string>
+ <string id="news_main_new_731">
+  <text>a snork almost choked me! I hardly got away! &#8199;</text>
+  </string>
+ <string id="news_main_new_732">
+  <text>some snorks were noticed. Luckily they didn't notice me. &#8199;</text>
+  </string>
+ <string id="news_main_new_733">
+  <text>a couple of snorks were seen. &#8199;</text>
+  </string>
+ <string id="news_main_new_734">
+  <text>some zombies were sighted. A controller may be present in the vicinity. &#8199;</text>
+  </string>
+ <string id="news_main_new_735">
+  <text>some strange shadow was noticed. Not a bloodsucker, but who knows. So many monsters around, damn them... &#8199;</text>
+  </string>
+ <string id="news_main_new_736">
+  <text>a fight with bandits took place. &#8199;</text>
+  </string>
+ <string id="news_main_new_737">
+  <text>some sniper shot at me. Keep your heads down. &#8199;</text>
+  </string>
+ <string id="news_main_new_738">
+  <text>a wave of mutants attacked. We hardly managed to shoot them all down. Two of our guys didn't make it... &#8199;</text>
+  </string>
+ <string id="news_main_new_739">
+  <text>mutants nearly tore us to pieces. &#8199;</text>
+  </string>
+ <string id="news_main_new_740">
+  <text>a decomposed corpse was spotted, turned inside out! I didn't approach to investigate, there may be an anomaly there. &#8199;</text>
+  </string>
+ <string id="news_main_new_741">
+  <text>a withered, bloodless body was found. Bloodsuckers likely have a lair nearby, exercise caution and watch your backs. &#8199;</text>
+  </string>
+ <string id="news_main_new_742">
+  <text>a horrible scream was heard. Don't know if it was human, better keep out of there... &#8199;</text>
+  </string>
+ <string id="news_main_new_743">
+  <text>a stalker, all covered in blood, was seen being dragged around on the ground. Couldn't see what was dragging him, a bloodsucker maybe... &#8199;</text>
+  </string>
+ <string id="news_main_new_744">
+  <text>a pack of dogs was noticed dragging a stalker's corpse into some bushes. Be careful there. &#8199;</text>
+  </string>
+ <string id="news_main_new_745">
+  <text>a skirmish with bandits took place. They're all down. &#8199;</text>
+  </string>
+ <string id="news_main_new_746">
+  <text>we stumbled upon a military patrol and had to shoot in defense. Don't poke around there for a while - reinforcements are sure to follow. &#8199;</text>
+  </string>
+ <string id="news_main_new_747">
+  <text>ran into some military recon patrol and had a fight. All the jarheads were killed. Keep out of there - the military are sure to retaliate. &#8199;</text>
+  </string>
+ <string id="news_main_new_748">
+  <text>a snork was seen tearing a stalker into pieces. Plenty of monsters here, damn... &#8199;</text>
+  </string>
+ <string id="news_main_new_749">
+  <text>many new anomalies appeared. Beware! &#8199;</text>
+  </string>
+ <string id="news_main_new_750">
+  <text>Folks... Has anybody got some vodka? Any alcohol at all?</text>
+  </string>
+ <string id="news_main_new_751">
+  <text>It really got to me today... It's tearing my soul apart.</text>
+  </string>
+ <string id="news_main_new_752">
+  <text>It makes me sick... Think I'm gonna puke...</text>
+  </string>
+ <string id="news_main_new_753">
+  <text>More zombies will appear, for sure...</text>
+  </string>
+ <string id="news_main_new_754">
+  <text>I'm sure somebody ain't gonna make it out today. It really hits the brain hard...</text>
+  </string>
+ <string id="news_main_new_755">
+  <text>C'mon guys, we have to keep strong. As soon as it's over - time to hunt for artifacts. Who's coming with me?</text>
+  </string>
+ <string id="news_main_new_756">
+  <text>My friend got zombified a moment ago... Damn it! I told him to keep out!.. Had to shoot him down. Sorry, bro...</text>
+  </string>
+ <string id="news_main_new_757">
+  <text>To hell with it! When this is over, I'm going back to the big land. I'd rather spend the rest of my life in jail than put up with shit like this..</text>
+  </string>
+ <string id="news_main_new_758">
+  <text>Fuck this Zone and those artifacts! I cannot stand it any longer!</text>
+  </string>
+ <string id="news_main_new_759">
+  <text>Damn connection! Malfunctioning all the time!</text>
+  </string>
+ <string id="news_main_new_760">
+  <text>What the hell is wrong with the network?!</text>
+  </string>
+ <string id="news_main_new_761">
+  <text>The connection is out of service again...</text>
+  </string>
+ <string id="news_main_new_762">
+  <text>Problems with connection... Again...</text>
+  </string>
+ <string id="news_main_new_763">
+  <text>It's dawning, folks... so beautiful!</text>
+  </string>
+ <string id="news_main_new_764">
+  <text>Day is breaking...</text>
+  </string>
+ <string id="news_main_new_765">
+  <text>Look, guys, it's dawning already. Now's the best time for artifact hunting, all the freaks that roam about at night are sound asleep in their holes.</text>
+  </string>
+ <string id="news_main_new_766">
+  <text>It's daylight. Let's move, it's more or less safe now.</text>
+  </string>
+ <string id="news_main_new_767">
+  <text>Wake up, lads! Morning has come!</text>
+  </string>
+ <string id="news_main_new_768">
+  <text>Hey, lads! It's daylight at last! In case anyone pissed their pants during the night, change them and let's get a move on.</text>
+  </string>
+ <string id="news_main_new_769">
+  <text>Does anybody hear me? A group of our lads appear to be missing. They were supposed to get back from Agroprom by morning, but haven't turned up yet. We're organizing a search in one hour.</text>
+  </string>
+ <string id="news_main_new_770">
+  <text>Who invented morning, damn it... Been boozing all night long... Chef, that bastard, gave us a bad batch of vodka again... "Freedom", let's just keep sleeping. That raid against those "Duty" snobs can wait...</text>
+  </string>
+ <string id="news_main_new_771">
+  <text>I wish you saw the sunrise at Yantar, lads! This is wonderful! Both beautiful and scary... Nothing better than seeing snork corpses drifting calmly in the waters of the lake, gently lit with the beams of the newborn sun...</text>
+  </string>
+ <string id="news_main_new_772">
+  <text>The night has passed and I'm still alive! Allelujah!</text>
+  </string>
+ <string id="news_main_new_773">
+  <text>The night is over. Time to welcome another day in the Zone!</text>
+  </string>
+ <string id="news_main_new_774">
+  <text>God bless! The sun is rising! Here's to a new day, and new struggles.</text>
+  </string>
+ <string id="news_main_new_775">
+  <text>Hey everyone! Good morning, citizens of the Zone! Ha-ha!</text>
+  </string>
+ <string id="news_main_new_776">
+  <text>Oh, man... Has anybody got any remedies for hangovers? I'd kill for a jar of some cucumbers in brine.. Too much booze yesterday...</text>
+  </string>
+ <string id="news_main_new_777">
+  <text>Filya, you scumbag! What did you lace the weed with?! My head feels like it's splitting in half!</text>
+  </string>
+ <string id="news_main_new_778">
+  <text>Hey! Is it morning already? Where is everybody?</text>
+  </string>
+ <string id="news_main_new_779">
+  <text>Okay lads, you do whatever you like, but I ain't going out for habar at this time. It's almost night already...</text>
+  </string>
+ <string id="news_main_new_780">
+  <text>No, I'm not going anywhere. It's too late, monsters are about to come out for hunting...</text>
+  </string>
+ <string id="news_main_new_781">
+  <text>It's sunset already... Head for shelter, folks, it's about to get dangerous out there.</text>
+  </string>
+ <string id="news_main_new_782">
+  <text>Look, guys... You wanna go seek excitement, then go... play with some bloodsuckers... out in the pitch black darkness.. All alone. Stupid cowboys..</text>
+  </string>
+ <string id="news_main_new_783">
+  <text>So? Anybody got the balls to come out hunting for those pseudodogs? Better that than going to sleep in some dark tent, what if... this dark one... comes asking for water again?.. I'd rather take my chances outside. Who's with me?</text>
+  </string>
+ <string id="news_main_new_784">
+  <text>The moon is about to rise... I'm not gonna make it back to camp before sunset... Anybody around, lads? I feel like I'm being watched.</text>
+  </string>
+ <string id="news_main_new_785">
+  <text>Attention! The scientists send warnings about suspicious activity involving mutants at Yantar. Everybody, stay in camps!</text>
+  </string>
+ <string id="news_main_new_786">
+  <text>Another day is over. And I'm still alive! Nice!</text>
+  </string>
+ <string id="news_main_new_787">
+  <text>The day is almost over, yet I found squat today, nada! Won't be enough for so much as a loaf of bread.. Still, it's too late to go around scavenging alone, too dark out there... Anybody wanna join? We can watch each other's backs.</text>
+  </string>
+ <string id="news_main_new_788">
+  <text>Folks! Is anybody in proximity? C'mon, join me! Better wait the night over in good company.</text>
+  </string>
+ <string id="news_main_new_789">
+  <text>Loners! Come, join us and wait over the night!</text>
+  </string>
+ <string id="news_main_new_790">
+  <text>Does anybody know a safe place for an overnight stay at Yantar? C'mon, advise me! I'm here for the first time!</text>
+  </string>
+ <string id="news_main_new_791">
+  <text>Another night at Yantar... Damn...</text>
+  </string>
+ <string id="news_main_new_792">
+  <text>Whoever you are and whatever plans you've got - I don't give a shit! I'm gonna booze all night long.</text>
+  </string>
+ <string id="news_main_new_793">
+  <text>Bros! Help! Some monster is stalking me in the grass! I ain't gonna make it on my own!</text>
+  </string>
+ <string id="news_main_new_794">
+  <text>Signal unstable.</text>
+  </string>
+ <string id="news_main_new_795">
+  <text>Critical error. Establishing connection...</text>
+  </string>
+ <string id="news_main_new_796">
+  <text>Error! Transmitter calibration required.</text>
+  </string>
+ <string id="news_main_new_797">
+  <text>Connection lost. Try again later.</text>
+  </string>
+ <string id="news_main_new_798">
+  <text>Error when receiving the message! Try again.</text>
+  </string>
+ <string id="news_main_new_799">
+  <text>Connection timed out. Trying to reconnect...</text>
+  </string>
+ <string id="news_main_new_800">
+  <text>Unidentified error. Connection suspended...</text>
+  </string>
+ <string id="news_main_new_801">
+  <text>Critical error. Out of memory. System will now reboot...</text>
+  </string>
+ <string id="news_main_new_802">
+  <text>Critical error. Reconnecting to the server...</text>
+  </string>
+ <string id="news_main_new_803">
+  <text>\\ltrch\\fcs0¶¬qВЪЧgлЪkЬ?DрЦјєй™ЕїьUb\\insrsid14306805\\charrsid6240970</text>
+  </string>
+ <string id="news_main_new_804">
+  <text>hЉ§Љ§€Љз€Ћ(‰</text>
+  </string>
+ <string id="news_main_new_805">
+  <text>Ц2K%ЖФZ=RЉ9G±eHХ”1ҐSRkиUUХ4MУ4ЃРђ</text>
+  </string>
+ <string id="news_main_new_806">
+  <text>NЦЫGoV~e©ИКВ8?W”±Ќх©Rе</text>
+  </string>
+ <string id="news_main_new_807">
+  <text>zt„К9ґe</text>
+  </string>
+ <string id="news_main_new_808">
+  <text>F1Ћ•ыьЪъњеЪчwЖ–Пњй</text>
+  </string>
+ <string id="news_main_new_809">
+  <text>mFђQА+иь1Ї‹A;gрйжяоqЧёКDёЫzЃя:СXЩфЯѓcеZL3Ят2'xН3•ЇзЦsFЇ†</text>
+  </string>
+ <string id="news_main_new_810">
+  <text>ІЉЙ'ЦО/›с#‚ЕfаЙd&lt;ЪЧgлЪkЬ?ПC‡ZЭЛr$mёТЁ</text>
+  </string>
+ <string id="news_main_new_811">
+  <text>&lt;unknown codepage/&gt;</text>
+  </string>
+ <string id="news_main_new_812">
+  <text>;D^mRДзЧ]ЩЦ]йЇLNп©°Гw2Јj]:»IГ­‹ис5ў0ј•ЯiЁъ</text>
+  </string>
+ <string id="news_main_new_813">
+  <text>Cordon</text>
+  </string>
+ <string id="news_main_new_814">
+  <text>Garbage</text>
+  </string>
+ <string id="news_main_new_815">
+  <text>Agroprom RI</text>
+  </string>
+ <string id="news_main_new_816">
+  <text>Dark Valley</text>
+  </string>
+ <string id="news_main_new_817">
+  <text>'Rostok' plant</text>
+  </string>
+ <string id="news_main_new_818">
+  <text>Wild Territory</text>
+  </string>
+ <string id="news_main_new_819">
+  <text>Army Warehouses</text>
+  </string>
+ <string id="news_main_new_820">
+  <text>Yantar</text>
+  </string>
+ <string id="news_main_new_821">
+  <text>Radar</text>
+  </string>
+ <string id="news_main_new_822">
+  <text>Pripyat</text>
+  </string>
+ <string id="news_main_new_823">
+  <text>Yury has kicked the bucket again! Good omen!</text>
+  </string>
+ <string id="news_main_new_824">
+  <text>Semetskiy got choked! The raid is sure to be generous!</text>
+  </string>
+ <string id="news_main_new_825">
+  <text>Too often lately... Semetskiy, I mean... Is that a warning, I wonder?</text>
+  </string>
+ <string id="news_main_new_826">
+  <text>Well... I'm organizing a raid into the Zone. Semetskiy died, so luck will be with us.</text>
+  </string>
+ <string id="news_main_new_827">
+  <text>Is it true that the death of Semetskiy notification on the PDA is a good omen?</text>
+  </string>
+ <string id="news_main_new_828">
+  <text>Hey! Quit drinking and let's go for artifacts! Who's with me?</text>
+  </string>
+ <string id="news_main_new_830">
+  <text>%c[255,255,0,0]"Duty":\n%c[default]</text>
+  </string>
+ <string id="news_main_new_831">
+  <text>%c[255,0,255,0]"Freedom":\n%c[default]</text>
+  </string>
+ <string id="news_main_new_832">
+  <text>%c[255,255,255,0]PDA\n%c[default]</text>
+  </string>
+ <string id="news_main_new_833">
+  <text>Yury Semetskiy</text>
+  </string>
+ <string id="news_main_new_834">
+  <text>&#8199; (Loner)</text>
+  </string>
+ <string id="news_main_new_835">
+  <text>. &#8199;</text>
+  </string>
+ <string id="news_main_new_836">
+  <text>Stalker dead:</text>
+  </string>
+ <string id="news_main_new_837">
+  <text>&#8199; here.</text>
+  </string>
+ <string id="news_main_new_838">
+  <text>&#8199; reporting.</text>
+  </string>
+ <string id="news_main_new_839">
+  <text>, need help!</text>
+  </string>
+ <string id="news_main_new_840">
+  <text>Squad 1</text>
+  </string>
+ <string id="news_main_new_841">
+  <text>Squad 2</text>
+  </string>
+ <string id="news_main_new_842">
+  <text>Squad 3</text>
+  </string>
+ <string id="news_main_new_843">
+  <text>Squad 4</text>
+  </string>
+ <string id="news_main_new_844">
+  <text>Squad 5</text>
+  </string>
+ <string id="news_main_new_845">
+  <text>Squad 6</text>
+  </string>
+ <string id="news_main_new_846">
+  <text>Squad 7</text>
+  </string>
+ <string id="news_main_new_847">
+  <text>Squad 8</text>
+  </string>
+ <string id="news_main_new_848">
+  <text>Raid-team</text>
+  </string>
+ <string id="news_main_new_849">
+  <text>Expedition team</text>
+  </string>
+ <string id="news_main_new_850">
+  <text>Patrol team</text>
+  </string>
+ <string id="news_main_new_851">
+  <text>Escort team</text>
+  </string>
+ <string id="news_main_new_852">
+  <text>Where can we take cover here? Help!</text>
+  </string>
+ <string id="news_main_new_853">
+  <text>Folks, please! Where's the closest shelter? I'm a newbie here.</text>
+  </string>
+ <string id="news_main_new_854">
+  <text>Damn it... I'm screwed...</text>
+  </string>
+ <string id="news_main_new_855">
+  <text>Fucking shit! im out of time! Where can I take cover nearby?</text>
+  </string>
+ <string id="news_main_new_856">
+  <text>Damn! DAMN! DAMN!!! What will we do now?!</text>
+  </string>
+ <string id="news_main_new_857">
+  <text>Detached communication line lost. Unable to continue operation in the area. Requesting evac.</text>
+  </string>
+ <string id="news_main_new_858">
+  <text>Get us outta here! Urgently! The communication line is almost down!</text>
+  </string>
+ <string id="news_main_new_859">
+  <text>Requesting immediate evacuation. Electronic equipment rendered unusable due to major fault.</text>
+  </string>
+ <string id="news_main_new_860">
+  <text>Evacuate us! Quickly!</text>
+  </string>
+ <string id="news_main_new_861">
+  <text>Unable to find cover. The equipment is getting damaged. Urgent evacuation required!</text>
+  </string>
+ <string id="news_main_new_862">
+  <text>No shelter in the specified area! Get us out of here quickly!</text>
+  </string>
+ <string id="news_main_new_863">
+  <text>HQ! Damn! Evacuate us urgently! The detached communication line is down already!</text>
+  </string>
+ <string id="news_main_new_864">
+  <text>Mayday! Mayday! Requesting immediate evacuation! Mission failed! Repeat: mission failed!</text>
+  </string>
+ <string id="news_main_new_865">
+  <text>Get us out of here! Make it quick! The equipment is going down! Awaiting for transport!</text>
+  </string>
+ <string id="news_main_new_866">
+  <text>The area has to be abandoned - no shelter present. Requesting transport for evacuation!</text>
+  </string>
+ <string id="news_main_new_867">
+  <text>Shit! HQ! What moron planned an operation just before the Blowout?! Get us out! Quick!</text>
+  </string>
+ <string id="news_main_new_868">
+  <text>No shelter nearby. The outfit is insufficient to remain in field. Get us out urgently!</text>
+  </string>
+ <string id="news_main_new_869">
+  <text>, don't panic. There's a place to take cover for you. Here are the coordinates...</text>
+  </string>
+ <string id="news_main_new_870">
+  <text>! Calm down! There's a shelter nearby. Follow the coordinates...</text>
+  </string>
+ <string id="news_main_new_871">
+  <text>, stay calm. If you are a good runner - you'll make it to shelter. Here are the coordinates...</text>
+  </string>
+ <string id="news_main_new_872">
+  <text>, look, send me your coordinates. So that I know where I can loot your body. Ha-ha-ha!</text>
+  </string>
+ <string id="news_main_new_873">
+  <text>, sorry, I cannot help you. Godspeed.</text>
+  </string>
+ <string id="news_main_new_874">
+  <text>don't panic! The transport is under way. Keep waiting.</text>
+  </string>
+ <string id="news_main_new_875">
+  <text>stay calm! The car is out for you. Proceed towards it.</text>
+  </string>
+ <string id="news_main_new_876">
+  <text>Evac is enroute. Proceed to the evacuation point.</text>
+  </string>
+ <string id="news_main_new_877">
+  <text>the transport will be at the rv point in two minutes. Double time.</text>
+  </string>
+ <string id="news_main_new_878">
+  <text>proceed to the evacuation point quickly! You'll be picked up there in a couple of minutes.</text>
+  </string>
+ <string id="news_main_new_879">
+  <text>sorry, but there's nobody to help you. Use your own discretion. May the Zone take mercy on you...</text>
+  </string>
+ <string id="news_main_new_880">
+  <text>sorry, there will be no evacuation. The transport has been destroyed. God help you...</text>
+  </string>
+ <string id="news_main_new_881">
+  <text>no evacuation will take place. The crew has been killed. Act as you see fit. Good luck.</text>
+  </string>
+ <string id="news_main_new_882">
+  <text>the evacuation has been called off. The transport can not get through to you. Act on your own.</text>
+  </string>
+ <string id="news_main_new_883">
+  <text>the aircraft failed to reach you due to abnormal anomalous activity. We're unable to help you.</text>
+  </string>
+ <string id="news_main_new_884">
+  <text>Hurry up! We're waiting!</text>
+  </string>
+ <string id="news_main_new_885">
+  <text>Quickly! We are heading towards you.</text>
+  </string>
+ <string id="news_main_new_886">
+  <text>Make it quick! We're at the rv point.</text>
+  </string>
+ <string id="news_main_new_887">
+  <text>Damn you! Hurry! We are in position!</text>
+  </string>
+ <string id="news_main_new_888">
+  <text>C'mon, c'mon! Quick! It's about to break out!</text>
+  </string>
+ <string id="news_main_new_889">
+  <text>Fuck! What the hell?! There's no place to take cover here!!!</text>
+  </string>
+ <string id="news_main_new_890">
+  <text>Let the Zone take you! Figure something out! WE'RE DYING HERE!!!</text>
+  </string>
+ <string id="news_main_new_891">
+  <text>Well... If we ever meet again... I'll remember this incident!</text>
+  </string>
+ <string id="news_main_new_892">
+  <text>Damn it! We'll try on our own. But there's little chance...</text>
+  </string>
+ <string id="news_main_new_893">
+  <text>You fucking bastard! What are we to do?! We ain't gonna make it!</text>
+  </string>
+ <string id="news_main_new_894">
+  <text>%c[255,255,0,0]"Duty":\n%c[default]</text>
+  </string>
+ <string id="news_main_new_895">
+  <text>%c[255,0,255,0]"Freedom":\n%c[default]</text>
+  </string>
+ <string id="news_main_new_896">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_897">
+  <text>. &#8199;</text>
+  </string>
+ <string id="news_main_new_898">
+  <text>, &#8199;</text>
+  </string>
+ <string id="news_main_new_899">
+  <text>, &#8199;</text>
+  </string>
+ <string id="news_main_new_900">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_901">
+  <text>Looking for a girl... any girl will do...</text>
+  </string>
+ <string id="news_main_new_902">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_903">
+  <text>They say Chef has got some magazines with naked chicks...</text>
+  </string>
+ <string id="news_main_new_904">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_905">
+  <text>And Skinflint is rumored to have some videos on usb...</text>
+  </string>
+ <string id="news_main_new_906">
+  <text>Look, guys, why don't you discuss that in private? Stop cluttering up the communication line. BTW... if anyone has any videos, pm me?</text>
+  </string>
+ <string id="news_main_new_907">
+  <text>ID not registered in the system</text>
+  </string>
+ <string id="news_main_new_908">
+  <text>Mmmmm... MURDER-R-R-R!!!...</text>
+  </string>
+ <string id="news_main_new_909">
+  <text>Shit! Another one got his brain scorched...</text>
+  </string>
+ <string id="news_main_new_910">
+  <text>ID not registered in the system</text>
+  </string>
+ <string id="news_main_new_911">
+  <text>Kh... Kh... KILL-L-L!!!...</text>
+  </string>
+ <string id="news_main_new_912">
+  <text>Somebody, please, shoot the poor bastard!</text>
+  </string>
+ <string id="news_main_new_913">
+  <text>Folks! I've seen a chick!</text>
+  </string>
+ <string id="news_main_new_914">
+  <text>WHERE?!</text>
+  </string>
+ <string id="news_main_new_915">
+  <text>At the Freedom's HQ.</text>
+  </string>
+ <string id="news_main_new_916">
+  <text>I see. They started putting shrooms in the weed again.</text>
+  </string>
+ <string id="news_main_new_917">
+  <text>Hidden</text>
+  </string>
+ <string id="news_main_new_918">
+  <text>Marych</text>
+  </string>
+ <string id="news_main_new_919">
+  <text>, don't forget! We're going to the lab tomorrow! You know where to find me.</text>
+  </string>
+ <string id="news_main_new_920">
+  <text>Hidden</text>
+  </string>
+ <string id="news_main_new_921">
+  <text>Damn... Well, alright, so be it. But I've got a bad feeling about it.</text>
+  </string>
+ <string id="news_main_new_922">
+  <text>Look, guys! They are offering me some cool weapon here! Very cheap! Should I buy it?</text>
+  </string>
+ <string id="news_main_new_923">
+  <text>, don't be an idiot! It's an old swindle. You are sure to waste your money!</text>
+  </string>
+ <string id="news_main_new_924">
+  <text>Is it? Ok, thanks for warning me.</text>
+  </string>
+ <string id="news_main_new_925">
+  <text>Who knows where I may find the Swamp Doctor?</text>
+  </string>
+ <string id="news_main_new_926">
+  <text>, what do you need him for?</text>
+  </string>
+ <string id="news_main_new_927">
+  <text>What do you mean "what for"? To get treated...</text>
+  </string>
+ <string id="news_main_new_928">
+  <text>Yeah, just imagine that I believe you. Anyway, if you really need him - ask for him in the Bar. But he's not a regular there.</text>
+  </string>
+ <string id="news_main_new_929">
+  <text>Barkeep</text>
+  </string>
+ <string id="news_main_new_930">
+  <text>How many times must I tell you! I don't know where he lives! And if I knew, I wouldn't tell you anyway!</text>
+  </string>
+ <string id="news_main_new_931">
+  <text>God... Lads, help me! I think I've broken my leg. Won't make it to the camp...</text>
+  </string>
+ <string id="news_main_new_932">
+  <text>How unlucky... Where are you now?</text>
+  </string>
+ <string id="news_main_new_933">
+  <text>At the swamps, by the flooded village.</text>
+  </string>
+ <string id="news_main_new_934">
+  <text>, got you, I'm rather close. Wait, I'm coming!</text>
+  </string>
+ <string id="news_main_new_935">
+  <text>, hurry up, please, I feel sick and almost blacked out... And there's something rustling in the bushes... Scary...</text>
+  </string>
+ <string id="news_main_new_936">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_937">
+  <text>Dudes! Why are there no women in the Zone?</text>
+  </string>
+ <string id="news_main_new_938">
+  <text>Damn you! Shut up! Don't remind me about that!</text>
+  </string>
+ <string id="news_main_new_939">
+  <text>Need your advice, lads... I've found something like a rock, but rather strange. And it's radioactive. Has anybody got an idea what it is?</text>
+  </string>
+ <string id="news_main_new_940">
+  <text>, congratulations to you! You have found a radioactive rock!</text>
+  </string>
+ <string id="news_main_new_941">
+  <text>, stop bullshitting me! D'you think I cannot tell gold from crap?!</text>
+  </string>
+ <string id="news_main_new_942">
+  <text>Who knows...</text>
+  </string>
+ <string id="news_main_new_943">
+  <text>, stop chewing the rag! Take the stone to the eggheads at Yantar, they'll determine what it is for you.</text>
+  </string>
+ <string id="news_main_new_944">
+  <text>, I'll keep an eye for you.</text>
+  </string>
+ <string id="news_main_new_945">
+  <text>Piss off, moron! Don't get lost on your way.</text>
+  </string>
+ <string id="news_main_new_946">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_947">
+  <text>Look, guys, are there no ladies in the Zone at all?!?</text>
+  </string>
+ <string id="news_main_new_948">
+  <text>But there are! I'm telling you!</text>
+  </string>
+ <string id="news_main_new_949">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_950">
+  <text>, really? Where?!</text>
+  </string>
+ <string id="news_main_new_951">
+  <text>Pay a visit to Skinflint at the Warehouses, he may lend you one from his store... A blow-up one, if you know what I mean :)</text>
+  </string>
+ <string id="news_main_new_952">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_953">
+  <text>To hell with you! I almost got excited...</text>
+  </string>
+ <string id="news_main_new_954">
+  <text>Listen, guys, I've acquired some strange stuff... It seems to be an ordinary stone, but has got a strange glow coming from the inside and it's got almost no weight! Has anybody seen anything like this? Is it harmful?</text>
+  </string>
+ <string id="news_main_new_955">
+  <text>, nope, I haven't ever heard of anything like that.</text>
+  </string>
+ <string id="news_main_new_956">
+  <text>Ok. Thanks anyway. I'll have to take it to Yantar to have it examined by Sakharov. I hope it doesn't kill me...</text>
+  </string>
+ <string id="news_main_new_957">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_958">
+  <text>Life in the Zone is so miserable without women... Has anybody seen a woman here? Anywhere?</text>
+  </string>
+ <string id="news_main_new_959">
+  <text>Anybody, please, make this horny bastard shut up!!!</text>
+  </string>
+ <string id="news_main_new_960">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_961">
+  <text>! Why are you so annoyed? It's really hard out here without women! You feel it too, don't you?</text>
+  </string>
+ <string id="news_main_new_962">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_963">
+  <text>, go break your PDA against the nearest wall!!! Or feel free to smash it against your head! I'm sick and tired of you!</text>
+  </string>
+ <string id="news_main_new_964">
+  <text>Lionya Ask</text>
+  </string>
+ <string id="news_main_new_965">
+  <text>Whatever dude! Not like you'd ever have a chance with a woman anyway!</text>
+  </string>
+ <string id="news_main_new_966">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_967">
+  <text>To all! According to our information, a well armed group of militants is heading towards the "Agroprom". It may be either mercs or military stalkers. Additional info will be appreciated. Whoever knows anything - contact us. We'll pay for any intel once verified.</text>
+  </string>
+ <string id="news_main_new_968">
+  <text>They ain't mercs, that's for sure. They got deployed by a military helicopter.</text>
+  </string>
+ <string id="news_main_new_969">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_970">
+  <text>Did you see this chopper yourself? How can you be sure they were not foreign mercenaries?</text>
+  </string>
+ <string id="news_main_new_971">
+  <text>The info's verified and we can prove it, they are not foreign mercs at all. They got into combat with "goblins" near the swamps. Those idiots considered themselves tough enough to handle some wildlife, but got their asses kicked. I've discovered one WIA in the bushes there.</text>
+  </string>
+ <string id="news_main_new_972">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_973">
+  <text>, has the wounded been interrogated? As soon as possible, escort him to the nearest "Duty" position! Otherwise, if unable, share your location and we will retrieve him.</text>
+  </string>
+ <string id="news_main_new_974">
+  <text>Oh is that so? Who are you? My daddy? I don't give a shit about your orders! I ain't with Duty and I'm not one of your subordinates. Pay up or fuck off! I ain't responding any further unless you're talking payment!</text>
+  </string>
+ <string id="news_main_new_975">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_976">
+  <text>, terribly sorry. I thought you were one of ours. On behalf of "Duty" command I am happy to authorize a wired payment, if you are still willing to cooperate.</text>
+  </string>
+ <string id="news_main_new_977">
+  <text>Too little too late. This wounded fella... He just kicked the bucket.</text>
+  </string>
+ <string id="news_main_new_978">
+  <text>Barkeep</text>
+  </string>
+ <string id="news_main_new_979">
+  <text>, regarding that goon you've talked about - he's wasted. But certain difficulties were experienced. Will you increase the reward?</text>
+  </string>
+ <string id="news_main_new_980">
+  <text>Barkeep</text>
+  </string>
+ <string id="news_main_new_981">
+  <text>Drop at my place, we'll handle that.</text>
+  </string>
+ <string id="news_main_new_982">
+  <text>Deal, then.</text>
+  </string>
+ <string id="news_main_new_983">
+  <text>Don't play cards with Bilbo, folks! He swindles!</text>
+  </string>
+ <string id="news_main_new_984">
+  <text>Bilbo</text>
+  </string>
+ <string id="news_main_new_985">
+  <text>What the hell are you bullshitting about?! What makes you think I swindle?</text>
+  </string>
+ <string id="news_main_new_986">
+  <text>Bastard! You let me win only one time to get me started! I'm telling everyone, you're a cheat!</text>
+  </string>
+ <string id="news_main_new_987">
+  <text>Bilbo</text>
+  </string>
+ <string id="news_main_new_988">
+  <text>, sounds like it was your fault! Learn how to play well before you start gambling with normal lads!</text>
+  </string>
+ <string id="news_main_new_989">
+  <text>Bilbo</text>
+  </string>
+ <string id="news_main_new_990">
+  <text>, you're saying I can't play?! I bet I could make you eat those cards next time I run into you! Watch me!</text>
+  </string>
+ <string id="news_main_new_991">
+  <text>Bilbo</text>
+  </string>
+ <string id="news_main_new_992">
+  <text>What did you say, bitch?!!\nI'll bury you for running your mouth like that! Better keep your eyes open and watch your back!</text>
+  </string>
+ <string id="news_main_new_993">
+  <text>Big mouth, big words! Fuck you!!! Fancy an open fight in the Arena? Lets "talk it over" there!</text>
+  </string>
+ <string id="news_main_new_994">
+  <text>Shut up, both of you! Damn gladiators over here!\nBilbo, everyone knows you're a swindler. Why keep denying it? There's a long line of guys who'd strangle you if they saw you! It's only the newbies who play with you nowadays as they don't know who you are. Stop rattling the sabres, guys, and stop contaminating the air before your PDAs get blocked.</text>
+  </string>
+ <string id="news_main_new_995">
+  <text>Bilbo</text>
+  </string>
+ <string id="news_main_new_996">
+  <text>Yeah yeah, whatever you say.</text>
+  </string>
+ <string id="news_main_new_997">
+  <text>Wow, folks... It's so beautiful around here... Peace and quiet... I love these blessed moments of calmness...</text>
+  </string>
+ <string id="news_main_new_998">
+  <text>Are you sure about that? What if some mutant were to lunge for you out of those bushes... Would you keep singing the same song? Ha-ha...</text>
+  </string>
+ <string id="news_main_new_999">
+  <text>Right you are. I must've gone soft. Too tired, I guess...</text>
+  </string>
+ <string id="news_main_new_1000">
+  <text>Guys! Can anybody lend me some coffee?</text>
+  </string>
+ <string id="news_main_new_1001">
+  <text>, are you nuts?! What coffee?! How about some caviar with that?</text>
+  </string>
+ <string id="news_main_new_1002">
+  <text>Well... I thought... just maybe, you know...</text>
+  </string>
+ <string id="news_main_new_1003">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1004">
+  <text>Boar, This is Condor. Following you.</text>
+  </string>
+ <string id="news_main_new_1005">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1006">
+  <text>Condor, this is Boar. Why are you following me?</text>
+  </string>
+ <string id="news_main_new_1007">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1008">
+  <text>As ordered by Coon.</text>
+  </string>
+ <string id="news_main_new_1009">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1010">
+  <text>Condor, I don't get it. Who is Coon?</text>
+  </string>
+ <string id="news_main_new_1011">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1012">
+  <text>Boar, you're a jackass, understand?!</text>
+  </string>
+ <string id="news_main_new_1013">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1014">
+  <text>Affirmative. I'm Jackass. You're Condor. But who is Coon?</text>
+  </string>
+ <string id="news_main_new_1015">
+  <text>&#8199; </text>
+  </string>
+ <string id="news_main_new_1016">
+  <text>Boar, for fucks sake man! You're a fucking idiot! Shut up and keep silent! Out.</text>
+  </string>
+ <string id="news_main_new_1017">
+  <text>...What was all that about??</text>
+  </string>
+ <string id="news_main_new_1018">
+  <text>Some Freedom stoners having a lovers' spat. Stupid morons!</text>
+  </string>
+ <string id="news_main_new_1019">
+  <text>Alright, everyone, does anybody have any news from the big land? How's life going out there?</text>
+  </string>
+ <string id="news_main_new_1020">
+  <text>Curious fella, aren't you? Why don't you go to the army checkpoint at the Cordon and ask there? I'm sure they'd just love to discuss current events!</text>
+  </string>
+ <string id="news_main_new_1021">
+  <text>Have you heard the news? They say Sidorovich is going to start publishing his tabloid - "Zone Times". And he's paying good money for info!</text>
+  </string>
+ <string id="news_main_new_1022">
+  <text>Bullshit! Sidorovich? Paying GOOD money?! For INFO!?! No way!</text>
+  </string>
+ <string id="news_main_new_1023">
+  <text>Listen guys, I'm kinda green around here, who's this Semetskiy fella everyone's always talking about?</text>
+  </string>
+ <string id="news_main_new_1024">
+  <text>Haha, fucking rookies! Stay in the Zone for two weeks and you'll find out...</text>
+  </string>
+ <string id="news_main_new_1025">
+  <text>Let me correct that! Stay ALIVE in the Zone for two weeks!..</text>
+  </string>
+ <string id="news_main_new_1026">
+  <text>Look, guys! I've got some beacons from Sidorovich... But what should I do with them? Will you help me?</text>
+  </string>
+ <string id="news_main_new_1027">
+  <text>You're a dolt! Why buy them if you don't know what they're for?! Sid must've had a good laugh swindling you, better get smart quick, kid.. So many of you dumb fucks in the Zone all of a sudden..</text>
+  </string>
+ <string id="news_main_new_1028">
+  <text>Hey, people! Whoever has been at the Cordon recently... How's Sidorovich? Haven't heard about him for ages.</text>
+  </string>
+ <string id="news_main_new_1029">
+  <text>How could that old profiteer possibly be doing?! No other way but wonderful! Living his usual life - scamming newbies and selling them rusted junk for big money...</text>
+  </string>
+ <string id="news_main_new_1030">
+  <text>People! I must see that Swamp Doctor! Urgently! Who knows where I may find him?</text>
+  </string>
+ <string id="news_main_new_1031">
+  <text>Why the rush?</text>
+  </string>
+ <string id="news_main_new_1032">
+  <text>Don't laugh, please! I'm scared! The Zone is playing tricks on me! I was walking, admiring the full moon... Yawned, blinked, opened my eyes... No moon!!! What the fuck!</text>
+  </string>
+ <string id="news_main_new_1033">
+  <text>Guys, you're not gonna believe this one! All sorts of idiots in the Zone nowadays, right? Well, just now I've seen some spaz dragging a bulldozer track near the wrecked bridge!</text>
+  </string>
+ <string id="news_main_new_1034">
+  <text>, are you serious?! I must take a look at this clown myself...</text>
+  </string>
+ <string id="news_main_new_1035">
+  <text>Semen Hang</text>
+  </string>
+ <string id="news_main_new_1036">
+  <text>Friends! Has anybody found a PDA recently? I got wasted at the bar and lost mine...</text>
+  </string>
+ <string id="news_main_new_1037">
+  <text>The one with a cracked screen?</text>
+  </string>
+ <string id="news_main_new_1038">
+  <text>Semen Hang</text>
+  </string>
+ <string id="news_main_new_1039">
+  <text>Yeah!</text>
+  </string>
+ <string id="news_main_new_1040">
+  <text>And one corner has got scratches?</text>
+  </string>
+ <string id="news_main_new_1041">
+  <text>Semen Hang</text>
+  </string>
+ <string id="news_main_new_1042">
+  <text>Yeah! Yeah! That's it!!!</text>
+  </string>
+ <string id="news_main_new_1043">
+  <text>Nope, haven't seen it. Keep trying, though.</text>
+  </string>
+ <string id="news_main_new_1044">
+  <text>I cannot get to Sidorovich, folks! I've been knocking at his door for an hour already, but no response. Maybe something is wrong...</text>
+  </string>
+ <string id="news_main_new_1045">
+  <text>No way! Nothing can ever be wrong with our good old Sid! It's because some guy who used to be an electrical engineer came by and installed a new lock for him, and Sidorovich hasn't gotten used to it yet. Keep waiting.</text>
+  </string>
+ <string id="news_main_new_1046">
+  <text>I see. And how long must I wait?</text>
+  </string>
+ <string id="news_main_new_1047">
+  <text>Ha! Until either he figures out how to open or you get tired of waiting! It's up to you to choose, ha-ha!</text>
+  </string>
+ <string id="news_main_new_1048">
+  <text>Senya Smalls</text>
+  </string>
+ <string id="news_main_new_1049">
+  <text>Guys! I've got a piece of salted pork fat... Has anybody got some onions?</text>
+  </string>
+ <string id="news_main_new_1050">
+  <text>Petro Nail</text>
+  </string>
+ <string id="news_main_new_1051">
+  <text>I've got some, but... What's in it for me?</text>
+  </string>
+ <string id="news_main_new_1052">
+  <text>Senya Smalls</text>
+  </string>
+ <string id="news_main_new_1053">
+  <text>Lets share!</text>
+  </string>
+ <string id="news_main_new_1054">
+  <text>Mykola Pan</text>
+  </string>
+ <string id="news_main_new_1055">
+  <text>And I've got some vodka and bread. Wanna do a threesome?</text>
+  </string>
+ <string id="news_main_new_1056">
+  <text>Senya Smalls</text>
+  </string>
+ <string id="news_main_new_1057">
+  <text>Deal! Lets meet by the bar at 23:00.</text>
+  </string>
+ <string id="news_main_new_1058">
+  <text>Petro Nail</text>
+  </string>
+ <string id="news_main_new_1059">
+  <text>I'm coming. Wait for me.</text>
+  </string>
+ <string id="news_main_new_1060">
+  <text>Hey, guys! There's some suspicious lad bumming around near the "Zaporozhets". Should I try to scare him away?</text>
+  </string>
+ <string id="news_main_new_1061">
+  <text>What's suspicious about him?</text>
+  </string>
+ <string id="news_main_new_1062">
+  <text>Where do I start... The lad just looks strange - an odd face, barefoot, wearing only some blue jeans...</text>
+  </string>
+ <string id="news_main_new_1063">
+  <text>, either you're a complete rookie idiot or one lucky bastard!!! Listen to me, man! Run away right now and pray he hasn't spotted you! And God forbid you ever run into this "lad" ever again!</text>
+  </string>
+ <string id="news_main_new_1064">
+  <text>Folks! Does anybody happen to have a fishing line and hooks?</text>
+  </string>
+ <string id="news_main_new_1065">
+  <text>Are you crazy? Or just too much weed?! Where the hell would you find any fish here?</text>
+  </string>
+ <string id="news_main_new_1066">
+  <text>I don't care about any fish... I was passing by some swamp and got overwhelmed by this desire to just sit a bit with a fishing rod in hand... Like I used to as a child, with my dad... I'd sell my "Soul" for some fishing tackle...</text>
+  </string>
+ <string id="news_main_new_1067">
+  <text>Right, I see... If you happen to be cooking an imaginary fish soup afterwards, make sure you don't forget to spice it with antirads!.. Fucking Jeremy Wade over here...</text>
+  </string>
+ <string id="news_main_new_1068">
+  <text>Damn, my bag's heavy! I wish I had a bicycle now... Handy way to beat the distance, plus a nice ride would remind me of childhood... By the way, does anybody know a place to get one?</text>
+  </string>
+ <string id="news_main_new_1069">
+  <text>Have you asked Sidorovich about that?</text>
+  </string>
+ <string id="news_main_new_1070">
+  <text>Can he arrange one?!</text>
+  </string>
+ <string id="news_main_new_1071">
+  <text>Sidorovich can arrange whatever you want if you got money! You want a T-72, the old profiteer will deliver, so long as you have several hundred million rubles to spare!</text>
+  </string>
+ <string id="news_main_new_1072">
+  <text>Guys! GUYS! I've seen a girl today!!! She was butt naked, too!</text>
+  </string>
+ <string id="news_main_new_1073">
+  <text>WHERE?!?!?!</text>
+  </string>
+ <string id="news_main_new_1074">
+  <text>In the bar! On a picture.</text>
+  </string>
+ <string id="news_main_new_1075">
+  <text>Fuck you, bastard!!!</text>
+  </string>
+ <string id="news_main_new_1076">
+  <text>%c[255,255,0,0]"Duty"</text>
+  </string>
+ <string id="news_main_new_1077">
+  <text>%c[255,0,255,0]"Freedom"</text>
+  </string>
+ </string_table>

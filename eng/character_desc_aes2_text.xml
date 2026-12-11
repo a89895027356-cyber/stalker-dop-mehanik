@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="aes2_Monolit_rpg_bio">
+    <text>Stalker from the Monolith group. No details available.</text>
+  </string>
+  <string id="aes2_Monolit_specnaz_bio">
+    <text>Militant from the Monolith group. Well equipped. No details available.</text>
+  </string>
+  <string id="aes2_Monolit_specnaz_rg6_bio">
+    <text>Militant from the Monolith group. Well equipped. No details available.</text>
+  </string>
+  <string id="aes2_Monolit_sniper_bio">
+    <text>Stalker from the Monolith group. No details available.</text>
+  </string>
+  <string id="aes2_Monolit_sniper_gauss_bio">
+    <text>Stalker from the Monolith group. No details available.</text>
+  </string>
+  <string id="aes2_Monolit_master_bio">
+    <text>Sentinel of the Monolith group. Better stay away from him. No details available.</text>
+  </string>
+  <string id="aes2_Soldier_commander_bio">
+    <text>No details available.</text>
+  </string>
+  <string id="aes2_Soldier_military_bio">
+    <text>Military stalker. Well armed and highly dangerous. No details available.</text>
+  </string>
+  <string id="aes2_Soldier_specnaz_bio">
+    <text>Army SpetsNaz</text>
+  </string>
+  <string id="aes2_Soldier_specnaz_aes_bio">
+    <text>Army Spetsnaz. Well equipped. No details available.</text>
+  </string>
+  <string id="aes2_Soldier_sniper_bio">
+    <text>Regular private in the Ukrainian Army. No details available.</text>
+  </string>
+</string_table>

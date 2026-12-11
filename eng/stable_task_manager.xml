@@ -1,0 +1,1281 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="artefact">
+		<text>Get the artifact.</text>
+	</string>
+	<string id="barmen_defend_camp_1">
+		<text>Protect the stalkers' camp at the Garbage from bandits' assault.</text>
+	</string>
+	<string id="barmen_defend_camp_1_descr">
+		<text>Protect the stalkers' camp at the Garbage from bandits' assault.</text>
+	</string>
+	<string id="barmen_defend_camp_1_text">
+		<text>A group of stalkers is coming to visit me, and I am personally interested in their safe arrival. They'll stay not far from the Bar. One penitent criminal captive almost voluntarily informed us that they are going to be attacked soon. So, head in that direction and protect their camp from the assault.</text>
+	</string>
+	<string id="barmen_defend_camp_2">
+		<text>Help stalkers fight off the bandits at Agroprom.</text>
+	</string>
+	<string id="barmen_defend_camp_2_descr">
+		<text>Help stalkers fight off the bandits at Agroprom.</text>
+	</string>
+	<string id="barmen_defend_camp_2_text">
+		<text>So here's the deal. Recently a group of stalkers went to Agroprom. The last time they contacted, they said that there was something valuable in the underground, but they were pressed hard by the bandits. They're holding on, but they can't make a breakthrough. Will you help them out?</text>
+	</string>
+	<string id="barmen_eliminate_camp_1">
+		<text>Eliminate the bandits at the Garbage.</text>
+	</string>
+	<string id="barmen_eliminate_camp_1_descr">
+		<text>Wipe out the bandit gang that settled at the Garbage. It has to be a quick and efficient operation.</text>
+	</string>
+	<string id="barmen_eliminate_camp_1_text">
+		<text>A job, eh? Let’s see what we’ve got... Aha! Here you go: can you knock out that pack of bandits at the Garbage? I asked Duty, but despite all their speeches about law and order, they just can’t get down to it right now. Those bandits are disorganized scumbags, so they won't last long anyway. But the guy who gets them first will score big... and the booze is on me, of course.</text>
+	</string>
+	<string id="barmen_eliminate_camp_2">
+		<text>Eliminate the Mercs and bandits in Rostok.</text>
+	</string>
+	<string id="barmen_eliminate_camp_2_descr">
+		<text>Destroy the group of Mercs and bandits that block the passage through Rostok.</text>
+	</string>
+	<string id="barmen_eliminate_camp_2_text">
+		<text>There’s a gang of Mercs not far away, in Rostok. They hit it off with the bandits, so now they’re scheming to block the passage through the plant. I don’t need to tell you what a nuisance it is, it’s got to be resolved straight away. A Duty squad and some of the old-timers have already gone to teach them a lesson, but we haven’t heard from them in a while... So why don’t you... eh... go and check on them. The money's good, too!</text>
+	</string>
+	<string id="barmen_eliminate_camp_3">
+		<text>Eliminate the bandits at the farmstead.</text>
+	</string>
+	<string id="barmen_eliminate_camp_3_descr">
+		<text>It's all simple: clear the farmstead of bandits.</text>
+	</string>
+	<string id="barmen_eliminate_camp_3_text">
+		<text>There’s the farmstead by the old warehouses. Used to be a perfect place for a rendezvous, to exchange goods, you know... that sort of thing. But now the bandits have occupied it and, by the looks of it, they are not about to make off. Now, that doesn’t suit me at all. I need this farmstead asap. I don’t care what happens to the lodgers.</text>
+	</string>
+	<string id="barmen_eliminate_camp_4">
+		<text>Purge the bandits' camp at Wild Territory.</text>
+	</string>
+	<string id="barmen_eliminate_camp_4_descr">
+		<text>Purge the bandits' camp at Wild Territory.</text>
+	</string>
+	<string id="barmen_eliminate_camp_4_text">
+		<text>There are bandits at the Wild Territory. We can't let these dregs of society breed like maggots right next to the bar. It's essential to wipe out their camp.</text>
+	</string>
+	<string id="barmen_eliminate_camp_5">
+		<text>Destroy the lair of wild mutant dogs at the Wild Territory.</text>
+	</string>
+	<string id="barmen_eliminate_camp_5_descr">
+		<text>Destroy the lair of wild mutant dogs at the Wild Territory.</text>
+	</string>
+	<string id="barmen_eliminate_camp_5_text">
+		<text>A few of our guys went on an expedition, only one of them was found. All torn up, bloody, glassy eyed. Ran into dogs, most likely. There's a whole pack of them there. So, find their lair and kill every last one of them.</text>
+	</string>
+	<string id="barmen_eliminate_camp_6">
+		<text>Destroy the group of bandits at the Agroprom.</text>
+	</string>
+	<string id="barmen_eliminate_camp_6_descr">
+		<text>Destroy the group of bandits at the Agroprom.</text>
+	</string>
+	<string id="barmen_eliminate_camp_6_text">
+		<text>I remember how in '94 the racketeers latched onto me - cough it up, they said. Man, I went through hell then, I had a restaurant and all. Back then there was no case against them! So, I recently found out that the same gang's now based at the Agroprom, making a profit off of the artifacts they find there. This time, I can do something about it. I even know exactly where they're hiding. Do me a favor, punish them.</text>
+	</string>
+	<string id="barmen_eliminate_camp_7">
+		<text>Destroy the lair of snorks in the Dark Valley.</text>
+	</string>
+	<string id="barmen_eliminate_camp_7_descr">
+		<text>Destroy the lair of snorks in the Dark Valley.</text>
+	</string>
+	<string id="barmen_eliminate_camp_7_text">
+		<text>Yeah... It seems like the ones who claim the zone is expanding are correct. They spotted a few snorks in the Dark Valley, unusual because as of recently they have never been seen there before. Now, some people have started to panic. Duty has promised to destroy the snorks, but they can't seem to get around to doing it. Will you take it on?</text>
+	</string>
+	<string id="barmen_find_artefact_1">
+		<text>Find the "Meat chunk" artifact.</text>
+	</string>
+	<string id="barmen_find_artefact_1_descr">
+		<text>Find the "Meat chunk" artifact that heals ailments and injuries.</text>
+	</string>
+	<string id="barmen_find_artefact_1_text">
+		<text>Some padres have stopped by, left an order for a "Meat chunk". You know, they have a certain interest in this healing artifact... those rotten miracle-workers! Anyway... You gonna do it? It’s up to you.</text>
+	</string>
+	<string id="barmen_find_artefact_2">
+		<text>Find the "Crystal Thorn" artifact.</text>
+	</string>
+	<string id="barmen_find_artefact_2_descr">
+		<text>Find the "Crystal Thorn" artifact that protects against psi-attacks.</text>
+	</string>
+	<string id="barmen_find_artefact_2_text">
+		<text>A "crone"?.. No, that’s not it. "Crystal corn"?.. No, wrong again... Bugger! "Crystal Thorn", that’s it! So here’s the deal: I have an order for this artifact, "Crystal Thorn". Have you heard of it? They say that if you’ve got one, no creature will be able to mess with your brain. So what do you say?</text>
+	</string>
+	<string id="barmen_find_artefact_3">
+		<text>Find the "Night Star" artifact.</text>
+	</string>
+	<string id="barmen_find_artefact_3_descr">
+		<text>Find the "Night Star" artifact to help the national military research effort.</text>
+	</string>
+	<string id="barmen_find_artefact_3_text">
+		<text>I need the "Night Star" artifact. I'm sorry to say it doesn't grant any wishes, been there, done that, but it can make you wealthy. Scientists pay a lot for it. They say they make some military things out of it... So, are you up for it?</text>
+	</string>
+	<string id="barmen_find_artefact_4">
+		<text>Find the artifact "Flash".</text>
+	</string>
+	<string id="barmen_find_artefact_4_descr">
+		<text>Find the artifact "Flash".</text>
+	</string>
+	<string id="barmen_find_artefact_4_text">
+		<text>The assignment is simple and the pay is good. You have to find the artifact "Flash". Don't even ask who ordered it and why. Well, will you do it?</text>
+	</string>
+	<string id="barmen_find_artefact_5">
+		<text>Find the artifact "Goldfish".</text>
+	</string>
+	<string id="barmen_find_artefact_5_descr">
+		<text>Find the artifact "Goldfish".</text>
+	</string>
+	<string id="barmen_find_artefact_5_text">
+		<text>Marked One, you know that fairy-tale story about the Goldfish? Yeah, yeah, that's the one. There are a bunch of jokes about it too. So anyway, there's this old man who keeps on wanting to catch it. Bottom line, I need the one-of-a-kind artifact called "Goldfish", the client is from the outside, respectable. Will you help out?</text>
+	</string>
+	<string id="barmen_find_item_1">
+		<text>Find psi-suit.</text>
+	</string>
+	<string id="barmen_find_item_1_descr">
+		<text>Find the suit that provides efficient protection against psi-emissions. The place to look for it is the deserted labs in the Dark Valley.</text>
+	</string>
+	<string id="barmen_find_item_1_text">
+		<text>In those secret labs beneath the Dark Valley, where they developed components for the psi-emitters, I've worked out that the scientists working down there would have been equipped with a special type of protective suit which shielded them from the effects of their research. Would you mind going down there again to see if you can find one? If this suit does in fact exist, I bet it's strong enough to let you kiss a controller and get away with it! Yep, it should be THAT good. So if you get me this doodah, I’ll never forget it.</text>
+	</string>
+	<string id="barmen_find_item_2">
+		<text>Find the foreigner's gun.</text>
+	</string>
+	<string id="barmen_find_item_2_descr">
+		<text>An interesting assignment. The name rings a bell... but where do I know him from?</text>
+	</string>
+	<string id="barmen_find_item_2_text">
+		<text>We had this one peculiar foreigner strolling about our neck of the woods some time ago... I think he went by the name Gordon, or something like that, you heard of him? His whole demeanor suggested that he was by all means an experienced stalker, and yet he went around claiming he had only just arrived in the Zone. Anyway, that’s not really important. He reportedly vanished, hasn't been seen in a while, probably got himself wasted. Thing is, he had this rather curious looking thing as his weapon, not sure what it was... But I know I want to take a look at it. If you can find this weapon, I'll make it worth your while. What do you think?</text>
+	</string>
+	<string id="barmen_find_item_3">
+		<text>Find the modified VSS "Vintorez".</text>
+	</string>
+	<string id="barmen_find_item_3_descr">
+		<text>Find the modified VSS "Vintorez". Apparently, the place to look is nearby the Barrier by the Brain Scorcher.</text>
+	</string>
+	<string id="barmen_find_item_3_text">
+		<text>Here's the situation. One time this one fellow pops up here, pockets full of dough, and sets about hiring himself a gang. He wasn't going for any of the old-timers though, but instead preferred younger, less experienced but up and coming loners. Bought tons of gear... I had this one brand new Vintorez, a marvelous gun! - He didn't even look at the price, just grabbed it and forked over the dough. I won’t lie to you, I made quite a bit of money on that trade... Long story short, some time later his whole crew got knocked out close to the Scorcher. What can I say, they died for nothing... There's a good lesson to this, he should've hired the old timers, and should've known that no amount of money will protect you from the Zone. But anyway... I can't stop thinking about that Vintorez, to allow such a sweet weapon to rust away in the dirt is just blasphemy! Would you be willing to go and retrieve it for me? I’m paying good money!</text>
+	</string>
+	<string id="barmen_kill_stalker_1">
+		<text>Kill the soldier.</text>
+	</string>
+	<string id="barmen_kill_stalker_1_descr">
+		<text>A soldier has to bite the dust. The job is a piece of cake, except... it’s weird that the target’s a man in uniform, and the customer really has his dander up.</text>
+	</string>
+	<string id="barmen_kill_stalker_1_text">
+		<text>I need you to take down this grunt... Don't ask me who he is or what he did, what do I care! Just do it. So? Can I entrust you with it?</text>
+	</string>
+	<string id="barmen_kill_stalker_2">
+		<text>Kill the stalker.</text>
+	</string>
+	<string id="barmen_kill_stalker_2_descr">
+		<text>Do in one of the stalkers. Death to the cheater, that's my rule around here and my preferred type of revenge.</text>
+	</string>
+	<string id="barmen_kill_stalker_2_text">
+		<text>You know, there’s this type of man that you could never say a bad word about... You trust him as you'd trust yourself, right? You bank on him... But suddenly you find out that he is actually the meanest, vilest, most treacherous son of a bitch you've ever come across... So here’s the deal: there’s this one such case that needs to get sorted. Do it, and I’ll take care of the rest.</text>
+	</string>
+	<string id="barmen_kill_stalker_3">
+		<text>Kill a stalker from the Monolith faction.</text>
+	</string>
+	<string id="barmen_kill_stalker_3_descr">
+		<text>Find the trader's old friend and put him down.</text>
+	</string>
+	<string id="barmen_kill_stalker_3_text">
+		<text>I used to have a good friend out here... hard to believe, eh? Ah! We came to the Zone together back when none of this stuff was here... The things we used to do, the places we used to go to... Oh well, we were young, didn’t give a damn about anything... But he could never get enough. He wanted to go to the center of the Zone and was talking me into it, but I refused, and did the right thing... We had a really bad row, and he left on his own... And now I hear someone saw him there... He’s with Monolith now. So the deal is, Marked One... As a friend, do this for me, find him and... well, end his suffering, I know him well and I know that he would hate living like that... He was like a brother to me, you know?</text>
+	</string>
+	<string id="barmen_kill_stalker_4">
+		<text>Kill the stalker called Vampire.</text>
+	</string>
+	<string id="barmen_kill_stalker_4_descr">
+		<text>Find and kill the stalker called Vampire.</text>
+	</string>
+	<string id="barmen_kill_stalker_4_text">
+		<text>That's it, I’ve had enough of this scumbag! I mean Vampire; do you know him? That bastard! Sucking luck out of people instead of blood. Whoever goes with him, they all die, all to a man, but he always comes back safe and sound! Done it five times now! That’s evil, don’t you think? I’d love to put some flowers on this Vampire’s grave... So, do you take the job?</text>
+	</string>
+	<string id="barmen_kill_stalker_5">
+		<text>Kill the stalker called Sparrow.</text>
+	</string>
+	<string id="barmen_kill_stalker_5_descr">
+		<text>Find Sparrow and avenge the death of another stalker.</text>
+	</string>
+	<string id="barmen_kill_stalker_5_text">
+		<text>Damn musketeers! Playing at being D'Artagnan, the assholes! As if surfing around anomalies and bowing to bullets is not enough, the oafs have now taken to fighting duels! Get this: there was this big argument... no one can even remember any more what started it. So these two dumb-heads decided to shed some blood the old fashioned way. Now there you have it, one dropped dead... a fine stalker he was, too! And the other one, Sparrow, beetled off, because I’d be the first one to put a bullet in his head. Well, I still intend to do so, and I want you to find him and put one in his head for me. I’m sure he’s still in the Zone somewhere. Will you do it?</text>
+	</string>
+	<string id="barmen_monster_part_1">
+		<text>Food delicatessen: jellied meat.</text>
+	</string>
+	<string id="barmen_monster_part_1_descr">
+		<text>Bring a boar's hoof.</text>
+	</string>
+	<string id="barmen_monster_part_1_text">
+		<text>So, Marked One, do you like jellied minced meat? A real delicacy, you won't ever find any of its like out here, it's a rich recipe that only I can replicate. So, to put it simply, if you want some - bring me a boar's hoof... Don't go looking at me like that, meat is meat! Does it matter what it's made of if it tastes amazing?</text>
+	</string>
+	<string id="barmen_monster_part_2">
+		<text>Food delicatessen: sushi-yaki.</text>
+	</string>
+	<string id="barmen_monster_part_2_descr">
+		<text>Bring a pseudogiant's paw.</text>
+	</string>
+	<string id="barmen_monster_part_2_text">
+		<text>Hey, I've got an idea. In this one old book on the art of oriental cuisine I came across the recipe for sushi-yaki. So, I figured I'd have a go at cooking it and surprise everybody. I want it to be really special with an unpredictable flavor, so I don't want to use fish. I need you to acquire for me a real rarity, a decent cut of meat from a pseudogiant! Will ya fetch me some?</text>
+	</string>
+    <string id="barmen_monster_part_3">
+		<text>Food delicatessen: monkey's brain.</text>
+    </string>
+    <string id="barmen_monster_part_3_descr">
+        <text>Bring a rodent's head.</text>
+    </string>
+    <string id="barmen_monster_part_3_text">
+        <text>There has been a new show broadcast on Ukrainian TV recently, it's about the strangest and rarest dishes throughout history. Anyway, one of the dishes involved eating monkey brains fried with egg and bread, and it sparked my interest! Some of the crazy veterans around here would just love to try something like that, and they've persuaded me to replicate it. There are no damn monkeys here of course, so a rodent will do as a replacement. Get me the head of a rodent, on the larger side, will you?</text>
+    </string>
+    <string id="barmen_monster_part_4">
+		<text>Food delicatessen: Special soup.</text>
+    </string>
+    <string id="barmen_monster_part_4_descr">
+        <text>Bring a flesh's eye.</text>
+    </string>
+    <string id="barmen_monster_part_4_text">
+		<text>Soon I'm planning to have a little party with some of my business partners,  and I'm fixing to prepare a fancy dinner. Everyone who fancies himself a real gourmet will definitely want to try my new special recipe - "flesh-eye" soup. Basically, I need the eye of a flesh, and quickly.</text>
+	</string>
+	<string id="dolg_defend_lager_1">
+		<text>Help protect Duty's security post.</text>
+	</string>
+	<string id="dolg_defend_lager_1_descr">
+		<text>Aid in the defense of the Duty security post at the Garbage.</text>
+	</string>
+	<string id="dolg_defend_lager_1_text">
+		<text>So, you probably ran into our guys at the Garbage already. They're posted there to maintain the security of our exterior perimeter. They help keep the riff-raff away from the bar and, perhaps more importantly, they stop the influx of mutants coming in from the Dark Valley. The hordes of mutants are becoming more frequent and frantic for some reason, and our forward scouts have observed that another horde is likely to attack soon. Help them fight off the mutants, and I'll owe you one.</text>
+	</string>
+	<string id="dolg_eliminate_lager_1">
+		<text>Destroy the zombie.</text>
+	</string>
+	<string id="dolg_eliminate_lager_1_descr">
+		<text>Destroy the zombified Dutyers at Yantar.</text>
+	</string>
+	<string id="dolg_eliminate_lager_1_text">
+		<text>Recently we sent a clearance group to Yantar, to help thin out the herd of zombies around there. Unfortunately, by some stroke of absolutely shit luck, none of them have returned and all communications have gone cold. I dispatched a scout to investigate, he confirmed the entire squad has been zombified. We can't allow our lads to remain in that horrible state. I also can't expect a single skilled scout to risk his life to slaughter his own colleagues, he knew some of those boys personally. So I want to give this assignment to you, since I know you have the grit to handle this job. Locate our zombified troops and allow them to rest with dignity.</text>
+	</string>
+	<string id="dolg_eliminate_lager_10">
+		<text>Get rid of the pack of dogs.</text>
+	</string>
+	<string id="dolg_eliminate_lager_10_descr">
+		<text>Get rid of the pack of dogs at the Garbage.</text>
+	</string>
+	<string id="dolg_eliminate_lager_10_text">
+		<text>Usually, we are pretty reluctant to pass over our duties to neutral stalkers, we have a reputation to uphold, after all. However, seeing as how this task is so mundane and simple, it would be a waste to send our guys. So listen. We need you to purge a small lair of beasts at the Garbage. One of our groups is already posted there on guard, so in case of trouble you'll have a place to retreat to and maybe resupply if they can spare something. On the other hand, there shouldn't be any problems because you'll be dealing with a pack of dogs, try to cull around ten of them and they should scatter. This pack has been observed by our scouts to be migrating around the area and steadily growing in number, so we want to nip this problem in the bud before it becomes ugly. That is all, you can get to carrying out the assignment.</text>
+	</string>
+	<string id="dolg_eliminate_lager_11">
+		<text>Destroy the stalkers' camp.</text>
+	</string>
+	<string id="dolg_eliminate_lager_11_descr">
+		<text>Destroy the stalkers' camp at Agroprom.</text>
+	</string>
+	<string id="dolg_eliminate_lager_11_text">
+		<text>There's one delicate matter, but our guys definitely shouldn't be involved in it. The presence of neutrals at the factory in Agroprom isn't advantageous for our allies. Here's the assignment: you are to clear out the presence of stalkers from the Agroprom area, no matter who they are and what group they belong to. Understood?</text>
+	</string>
+	<string id="dolg_eliminate_lager_12">
+		<text>Destroy the detachment of Mercs.</text>
+	</string>
+	<string id="dolg_eliminate_lager_12_descr">
+		<text>Destroy the detachment of Mercs at Rostok.</text>
+	</string>
+	<string id="dolg_eliminate_lager_12_text">
+		<text>So here's the assignment: you need to destroy a detachment of mercenary snipers posted nearby. Having a team of hostile sharp-shooters so close to our base is causing a lot of trouble and unnecessary risk for our operations here, we've decided to mount a preemptive strike. These snipers are believed to have secured the top floor of a large building site complex, from where they have a wide field of view over the area. One recon team we've sent have estimated their number between two to five. They're armed with advanced marksmanship rifles and high magnification scopes. It is likely they will drop you on sight, and the mercs are not known for missing their shots. My advice for you is to begin the assault under cover of darkness.</text>
+	</string>
+	<string id="dolg_eliminate_lager_13">
+		<text>Assault the bandits' base.</text>
+	</string>
+	<string id="dolg_eliminate_lager_13_descr">
+		<text>Assault the bandits' main base in the Dark Valley.</text>
+	</string>
+	<string id="dolg_eliminate_lager_13_text">
+		<text>It is imperative for us to conduct regular raids against large bandit gangs and greatly reduce their numbers to prevent them from growing too organized. The place we want you to hit for us is in the Dark Valley, the bandit gang there is consolidating around an unfinished building. The most up to date count from our scouts places their numbers at around thirty men; armed with a variety of light automatic weapons, pistols, shotguns, nothing too fancy. You go there and you wipe out as many as you can, everything clear?</text>
+	</string>
+	<string id="dolg_eliminate_lager_14">
+		<text>Eliminate the snorks.</text>
+	</string>
+	<string id="dolg_eliminate_lager_14_descr">
+		<text>Eliminate the snorks in the tunnels in the Yantar sector.</text>
+	</string>
+	<string id="dolg_eliminate_lager_14_text">
+		<text>This time you'll need to conduct a purge operation. The tunnels at Yantar are reportedly absolutely swarming with snorks: there's around ten of them around there already, could be more... It's inconvenient because that place is a pretty good hideout if you're caught in a blowout. Do you agree to go and wipe the freaks out?</text>
+	</string>
+	<string id="dolg_eliminate_lager_2">
+		<text>Destroy the herd of fleshes.</text>
+	</string>
+	<string id="dolg_eliminate_lager_2_descr">
+		<text>Destroy the herd of fleshes at the Garbage.</text>
+	</string>
+	<string id="dolg_eliminate_lager_2_text">
+		<text>We tracked a large group of those disgusting Fleshes migrating around the Garbage... Usually we wouldn't even bother but we can't let the herd get too large or they will become far more aggressive. I don't have any spare squads available right now, so I'm willing to forward this one to you. A job is a job - and we'll pay for a good day's work.</text>
+	</string>
+	<string id="dolg_eliminate_lager_3">
+		<text>Destroy the pseudodogs.</text>
+	</string>
+	<string id="dolg_eliminate_lager_3_descr">
+		<text>Purge the lair of pseudodogs by the military warehouses.</text>
+	</string>
+	<string id="dolg_eliminate_lager_3_text">
+		<text>Our allies have notified us about the discovery of a lair of monsters breeding on the territory of the military warehouses. From the descriptions, we believe it's a pack of pseudodogs. We don't really have free reign to operate in that area right about now, so I need to hire a neutral. Are you in?</text>
+	</string>
+	<string id="dolg_eliminate_lager_4">
+		<text>Destroy a Merc encampment.</text>
+	</string>
+	<string id="dolg_eliminate_lager_4_descr">
+		<text>Destroy a mercenary campsite in the vicinity of the military warehouses.</text>
+	</string>
+	<string id="dolg_eliminate_lager_4_text">
+		<text>Lately there's been an increase in merc activity around the military warehouses, they've been attacking scientists and researchers operating in that area and have become bad for business. We can't leave that unpunished, so it's been decided to carry out a small punitive operation. We can't operate freely in that area so I need a capable neutral to assault this merc camp, located behind the abandoned village.</text>
+	</string>
+	<string id="dolg_eliminate_lager_5">
+		<text>Destroy the Mercs in the Wild Territory.</text>
+	</string>
+	<string id="dolg_eliminate_lager_5_descr">
+		<text>Destroy the Mercs in the Wild Territory.</text>
+	</string>
+	<string id="dolg_eliminate_lager_5_text">
+		<text>A group of scientists is planning an expedition into the Wild Territory. For this reason, we need to ensure that the area is secured and made safe to guarantee their safety. We are aware of a mercenary squad operating in that area, and we need them cleared out. Make sure you track down this group and neutralize them all.</text>
+	</string>
+	<string id="dolg_eliminate_lager_6">
+		<text>Kill the bandits.</text>
+	</string>
+	<string id="dolg_eliminate_lager_6_descr">
+		<text>Kill the bandits who got into the Wild Territory.</text>
+	</string>
+	<string id="dolg_eliminate_lager_6_text">
+		<text>I'll make this short. A group of bandits managed to get around our security posts at the Bar and are now shaking down stalkers in the Wild Territory. They need to be eliminated.</text>
+	</string>
+	<string id="dolg_eliminate_lager_7">
+		<text>Destroy the controller.</text>
+	</string>
+	<string id="dolg_eliminate_lager_7_descr">
+		<text>Destroy the controller at Yantar.</text>
+	</string>
+	<string id="dolg_eliminate_lager_7_text">
+		<text>We have one hell of an assignment available that requires someone with nerves of steel and extraordinary skill. The scientists have reported to us a confirmed controller sighting at the Yantar area, by the entrance to the underground lab at the central building. Right now I can't spare a large detachment of men but this has to be taken care of as soon as possible, so I am hiring externally for this. Controllers are very dangerous and intelligent, we've previously lost whole teams to them, so I understand if you refuse to do this one.</text>
+	</string>
+	<string id="dolg_eliminate_lager_8">
+		<text>Purge the Freedomers.</text>
+	</string>
+	<string id="dolg_eliminate_lager_8_descr">
+		<text>Purge the abandoned village not far from the military warehouses from the Freedomers.</text>
+	</string>
+	<string id="dolg_eliminate_lager_8_text">
+		<text>There's been an increase in the frequency of Freedom patrols at the abandoned village by the military warehouses. I need you, a neutral, to help thin out those patrols a little bit, as we do not wish to start outright hostilities with them just yet. After carrying out this assignment a special reward awaits you.</text>
+	</string>
+	<string id="dolg_eliminate_lager_9">
+		<text>Destroy the bandits.</text>
+	</string>
+	<string id="dolg_eliminate_lager_9_descr">
+		<text>Destroy the bandits at the Garbage.</text>
+	</string>
+	<string id="dolg_eliminate_lager_9_text">
+		<text>The current bandit situation at the Garbage is becoming unfavorable, the bandits are gathering strength in the areas of the Garbage and the Dark Valley. The best solution is to carry out two preemptive strikes at the same time! Our fighters will take on the valley, and you'll get the Garbage.</text>
+	</string>
+	<string id="dolg_find_item_1">
+		<text>Find the enhanced rifle.</text>
+	</string>
+	<string id="dolg_find_item_1_descr">
+		<text>Retrieve an enhanced rifle used by mercenaries near the military warehouses.</text>
+	</string>
+	<string id="dolg_find_item_1_text">
+		<text>Looks like the mercs have a new supplier. Quite recently they got equipped with pretty fancy rifles, expertly customized for mid to long range engagements. You can probably understand why these are very dangerous toys, right? Well, I want to get my hands on one of these toys. If you manage to retrieve a working prototype of one such rifle, my gratitude will be most pertinent, you can be sure of that.</text>
+	</string>
+	<string id="dolg_kill_stalker_1">
+		<text>Neutralize the bandit.</text>
+	</string>
+	<string id="dolg_kill_stalker_1_descr">
+		<text>Neutralize the bandit Poker.</text>
+	</string>
+	<string id="dolg_kill_stalker_1_text">
+		<text>We have a kill on sight order for a notorious bandit leader going by the alias Poker. He's one of the cruelest gang bosses we've had to deal with around here, a sadistic swine and a rapist... Reportedly he is becoming even worse and is getting increasingly cocky with his attacks on our men, this all started happening after he caught some type of mental disease in the Zone. Now he suffers quite frequent lapses of memory, during which he goes berserk and out of control, none of which he remembers once he regains his mental faculties. For this reason, he is very unpredictable and irrationally aggressive, not to mention heavily armed and accompanied by his men. He was last seen around the Dark Valley, so if you want to do us all a favor and put down this rabid mutt, you'll find him there. Ready for the task?</text>
+	</string>
+   <string id="dolg_monster_part_1">
+        <text>Prove your reputation.</text>
+    </string>
+    <string id="dolg_monster_part_1_descr">
+        <text>Prove that the rumors about your skills are true, obtain the claw of a Chimera.</text>
+    </string>
+    <string id="dolg_monster_part_1_text">
+         <text>The rumor around town is you can hold your own against any monster in the Zone. I personally think it's bullshit, so I made a bet with some of the guys. Show me how brave you are - bring me a chimera's claw.</text>
+    </string>
+	<string id="drunk_dolg_find_item">
+		<text>Find the weapon of the Dutyer.</text>
+	</string>
+	<string id="drunk_dolg_find_item_descr">
+		<text>The Dutyer is asking you to find his weapon, he lost it somewhere in the Dark Valley during another scouting expedition.</text>
+	</string>
+	<string id="drunk_dolg_find_item_text">
+		<text>Shouldn't have freaked out like that. How the zone messes with your head. Thought I had good nerves, never afraid of anything, and then something happens. This howling in the ears. Everything was going as usual. There was a scouting expedition to the Dark Valley, we got down into the trench with Krivoi to cover the rest of the group, and then once I heard the howling, I was gripped by fear. Damn, I don't even remember how I got to the coordinates. When I returned to the base, Voronin almost shot me on the spot: you see, he had just given me an enhanced cannon, for good service, so to speak. It was then that I had realized... When I panicked, I took off so fast that I left the weapon there. Could you try to find this weapon for me? If it isn't there, maybe it was picked up by someone, bandits are crawling all over the place so perhaps one of them picked it up by now. If you see a Bandit with an unusually advanced weapon, check it out, maybe it's my piece. So, think you can help a brother out? </text>
+	</string>
+	<string id="ecolog_eliminate_lager_1">
+		<text>Purge the lair of the snorks.</text>
+	</string>
+	<string id="ecolog_eliminate_lager_1_descr">
+		<text>Destroy the lair of the snorks at Yantar.</text>
+	</string>
+	<string id="ecolog_eliminate_lager_1_text">
+		<text>We have a bit of a situation with this one particularly vicious pack of snorks rampaging around the swamps. Those mutants are interfering with important research projects and we need them wiped out quickly, but we are a bit short on manpower at the moment. Mobilizing a whole military squad for something so seemingly trivial would take a while, so I think it will simply be quicker to send a lone skilled stalker such as yourself. Care to deal with this problem?</text>
+	</string>
+	<string id="ecolog_eliminate_lager_2">
+		<text>Destroy the lair of wild dogs.</text>
+	</string>
+	<string id="ecolog_eliminate_lager_2_descr">
+		<text>Purge the lair or wild dogs in the Wild Territory.</text>
+	</string>
+	<string id="ecolog_eliminate_lager_2_text">
+		<text>There's a pack of mutant dogs lurking about at the Wild Territory, I want you to travel there and clear it up. These mutants are particularly bothersome to any patrols or expeditions passing through the area on the way to and from the science camp at Yantar. We can't let the place become a regular zoo so from time to time we need to go and purge it. These beasts spread rabies, plague and god knows what else, we don't want them to grow into a swarm that will then seek an easy meal every time someone passes through.</text>
+	</string>
+	<string id="ecolog_find_artefact_1">
+		<text>Bring the "Fireball" artifact.</text>
+	</string>
+	<string id="ecolog_find_artefact_1_descr">
+		<text>Bring the "Fireball" artifact to the scientists for research purposes.</text>
+	</string>
+	<string id="ecolog_find_artefact_1_text">
+		<text>We've managed to reverse-engineer our first artifact in laboratory conditions! This is a breakthrough! Now all the world will hear about our success. The Nobel Prize is close at hand! We named it "Pellicle", it has the ability to very swiftly neutralize caustic chemicals and gases, essentially protecting the wearer from chemical burns. Would you like a copy of one such specimen? I'd be more than happy to hand it over to you, but in return we require an artifact called "Fireball", you've heard of it, yes? The unique thermal qualities of its surface require thorough research. If you find one, bring it over and you'll get our own prototype in return.</text>
+	</string>
+	<string id="ecolog_find_artefact_2">
+		<text>Find the "Gravi" artifact.</text>
+	</string>
+	<string id="ecolog_find_artefact_2_descr">
+		<text>Bring the "Gravi" artifact to the scientists for study.</text>
+	</string>
+	<string id="ecolog_find_artefact_2_text">
+		<text>The study of gravitational anomalies and their respective artifacts aid us tremendously in our comprehension of the nature of gravity. With any luck, soon enough we'll be able to create a new generation of propulsion technology working on an anti-gravitational basis, essentially opening the doors for human colonization of the solar system and... Oh goodness, I apologize for rambling on like this when all you want is an assignment, I didn't mean to waste your time. Okay, just bring us the artifact called "Gravi", and you'll be rewarded well for your effort!</text>
+	</string>
+	<string id="ecolog_find_artefact_3">
+		<text>Find the "Stone Flower" artifact.</text>
+	</string>
+	<string id="ecolog_find_artefact_3_descr">
+		<text>The scientists need the "Stone Flower" artifact to carry out research.</text>
+	</string>
+	<string id="ecolog_find_artefact_3_text">
+		<text>Our research team is on the brink of a major scientific breakthrough in the area of space-time research. The possibility of teleportation is no longer mere fantasy! The Vortex is an anomaly capable of warping space-time, which I believe will give insight into how we could generate our own version of such a phenomenon, potentially allowing for faster than light space travel! This theory is of-course opposed by my ossified counterparts in the academia, who sit in their warm research facilities earnestly chewing chalk. Their glasses will fog up when they receive the results of my studies in this field! To advance my methodology, I will need you to get me the artifact called "Stone Flower".</text>
+	</string>
+	<string id="ecolog_find_artefact_4">
+		<text>Find the "Moonlight" artifact.</text>
+	</string>
+	<string id="ecolog_find_artefact_4_descr">
+		<text>Provide a "Moonlight" artifact to the scientists at Yantar.</text>
+	</string>
+	<string id="ecolog_find_artefact_4_text">
+		<text>We desperately need new study materials for our ongoing research into the field of energy development. You see, we learned how to generate substantial amounts of energy with the help of specific artifacts. Such developments may allow us to create revolutionary portable power sources, imagine a battery with an incredibly long life and capable of recharging itself without access to electricity! The applications would be virtually limitless, just wait until they start sticking our batteries into electric cars, heh.. Regardless, were able to get the best results with the artifact called "Moonlight". Please bring us a sample for experimentation.</text>
+	</string>
+	<string id="ecolog_find_artefact_5">
+		<text>Find the artifact called "Urchin".</text>
+	</string>
+	<string id="ecolog_find_artefact_5_descr">
+		<text>The scientists need the "Urchin" artifact to improve their suits.</text>
+	</string>
+	<string id="ecolog_find_artefact_5_text">
+		<text>You are probably aware of the fact that our hazardous environment suits provide the best defense against radiation you could ever hope to obtain. We have found a way to make them even more effective at combating highly ionizing gamma rays by saturating their lining with a substance derived from a specific artifact. This substance has a special quality, it is able to completely reflect harmful gamma rays instead of just absorbing them as is done with lead plating. For this reason, we wish to make even more of this substance, and we require an artifact called "Urchin" to facilitate this.</text>
+	</string>
+	<string id="ecolog_find_item_1">
+		<text>Bring the unique bodysuit.</text>
+	</string>
+	<string id="ecolog_find_item_1_descr">
+		<text>Bring the unusual bodysuit from the underground laboratory X-16.</text>
+	</string>
+	<string id="ecolog_find_item_1_text">
+		<text>We have a business opportunity for you. We recently hired a neutral stalker to go down into the laboratory for us to collect a series of components. As I briefed him about the subject matter, I couldn't help but notice his unusual bodysuit - it radiated a substantial amount of heat. When questioned about this, the stalker said that the bodysuit was found inside of a thermal anomaly and it has very unique wound healing properties. You see, it caused immediate coagulation of any and all wounds, no matter how severe, negating need for expensive treatment and bandages. Sadly, he hasn't been seen since he went down into that lab, which was a long while ago now. I fear the worst has befallen the stalker, it is obvious that not even the most advanced suit could protect someone from the dangers of this hostile environment. Ohh no - don't even think about it! We had nothing to do with it! However, I do admit that you are guessing correctly, we are very much interested in this suit. If you can find the stalker alive, that's great, but even if he did pass away down there, I would regardless be very interested in this anomalous suit for experimentation.</text>
+	</string>
+	<string id="ecolog_monster_part_1">
+		<text>Obtain tissue sample of a snork.</text>
+	</string>
+	<string id="ecolog_monster_part_1_descr">
+		<text>Obtain a tissue sample from a snork for scientific research.</text>
+	</string>
+	<string id="ecolog_monster_part_1_text">
+		<text>You see, young man, not much research can be carried out on UN funding alone. This is why we are often forced to acquire "independent sponsors" to gain the financing we need to continue our projects. The only caveat is that these investors often make their own research demands, which tend to stray away from our personal projects. One such investor is from a multinational biomedical research corporation which has recently branched out into the development of advanced prototype prosthetic limbs. They have expressed interest in studying mutant parts to discover new hyper durable bio-organic materials, and they have specifically instructed us to begin research with the muscular structures of snorks. I can see what they are getting at, it is obvious that snorks were once people, and they have undergone several remarkable physical changes which could have significant medical applications. So, I am going to require you bring me a snork tissue sample.</text>
+	</string>
+	<string id="ecolog_monster_part_2">
+		<text>Obtain zombie tissue sample.</text>
+	</string>
+	<string id="ecolog_monster_part_2_descr">
+		<text>Obtain a tissue sample of a zombified stalker.</text>
+	</string>
+	<string id="ecolog_monster_part_2_text">
+		<text>Good news, young man: we have a very easy assignment for you! We have been researching the physical qualities of zombified stalkers in order to ascertain why their tissue degrades so slowly and why it can remain animated despite sustaining obviously traumatic injuries which would cause cellular death in a normal individual. For this purpose, we will need you to acquire tissue samples for us. You don't have to go far, I'm sure you can find plenty of zombies stumbling around the local area, the money is pretty much in your pocket already. </text>
+	</string>
+	<string id="ecolog_monster_part_3">
+		<text>Obtain a fracture mutant's arm.</text>
+	</string>
+	<string id="ecolog_monster_part_3_descr">
+		<text>Obtain a sample of a fracture's arm for scientific research.</text>
+	</string>
+	<string id="ecolog_monster_part_3_text">
+		<text>I believe I may have an interesting job for you! We are in need of a capable agent to undertake an important assignment. I suppose you have heard enough about the mutant known as a Fracture? They are also called "Izlom" by some locals, and their mutated arms possess interesting properties which we need to study. I would like to ask you to fetch a specimen for our research.</text>
+	</string>
+	<string id="ecolog_monster_part_4">
+		<text>Obtain a burer's hand.</text>
+	</string>
+	<string id="ecolog_monster_part_4_descr">
+		<text>Provide the scientists with a burer's hand for research.</text>
+	</string>
+	<string id="ecolog_monster_part_4_text">
+		<text>Let's get down to business, stalker! We have recently opened a new avenue of research related to the phenomenon of telekinesis. We know that there are mutants in the Zone which display clear examples of such abilities, and are able to hurl heavy items at targets with surprising accuracy and strength. One such mutant is known as a burer, able to project kinetic fields through the use of their hands. Will you assist us in acquiring one of their hands for our research?</text>
+	</string>
+	<string id="ecolog_monster_part_5">
+		<text>Obtain the hand of a controller.</text>
+	</string>
+	<string id="ecolog_monster_part_5_descr">
+		<text>The ecologists require a controller's hand for research.</text>
+	</string>
+	<string id="ecolog_monster_part_5_text">
+		<text>Oh, stalker, I'm glad you came by! We are in an urgent need for a very rare mutant part which can only be obtained by a highly experienced stalker. Listen… It is safe for me to assume that you have encountered a controller before, right? I ask this because we need you to find one and kill it. Once you've killed one, bring us its hand as a sample for research. Unfortunately, I can't disclose the details of the experiment we are planning for it, but it is imperative for scientific progress. We'll be waiting.</text>
+	</string>
+    <string id="ecolog_monster_part_6">
+        <text>Obtain the eye of a poltergeist.</text>
+    </string>
+    <string id="ecolog_monster_part_6_descr">
+        <text>Bring the eye of a poltergeist to the scientists for research.</text>
+    </string>
+    <string id="ecolog_monster_part_6_text">
+        <text>I have a very important assignment for you! Studying the creatures of the Zone is the most interesting avenue of research in my entire career, there is so much to learn! Did you know that the eyes of a mutant known as a poltergeist have got - you ready for this? - olfactory sensory neurons!! This means that aside from being able to observe the visible wavelengths of light, it can also observe the smells within an environment! This explains why it is able to see perfectly in the dark, it can see all of its surroundings by literally converting picked up scents into visual information which it uses to navigate and locate prey. We are planning to apply this research towards the mitigation of blindness, and even have a volunteer who will gladly undergo such a transplant once everything is ready. It will create quite a commotion! All that is missing is the donor organ. Will you be so kind as to help us fetch the eye of a poltergeist?</text>
+    </string>
+	<string id="eliminate_lager">
+		<text>Camp elimination.</text>
+	</string>
+	<string id="find_item">
+		<text>Find the item.</text>
+	</string>
+	<string id="freedom_defend_lager_1">
+		<text>Protect the group of stalkers from attack.</text>
+	</string>
+	<string id="freedom_defend_lager_1_descr">
+		<text>Fight off an attack on the stalkers' camp at Agroprom.</text>
+	</string>
+	<string id="freedom_defend_lager_1_text">
+		<text>There's a group of stalkers around here, they're camped nearby. Average guys, they understand that the Zone is a place of freedom, that laws don't apply here and you just have to live right, based on your own morals. And now they're thinking about maybe joining us. As a gesture of good faith, we want to help them fight off a gang of fiends attempting to extort them. Would you be willing to assist with this?</text>
+	</string>
+	<string id="freedom_defend_lager_2">
+		<text>Protect border.</text>
+	</string>
+	<string id="freedom_defend_lager_2_descr">
+		<text>Protect the border near the army warehouses from monsters.</text>
+	</string>
+	<string id="freedom_defend_lager_2_text">
+		<text>Here come the monsters again from the side of the Scorcher. Help the guys at the barrier hold them off. I guarantee a reward.</text>
+	</string>
+	<string id="freedom_eliminate_camp_1">
+		<text>Destroy the military camp.</text>
+	</string>
+	<string id="freedom_eliminate_camp_1_descr">
+		<text>Destroy the military camp by the Agroprom Research Institute.</text>
+	</string>
+	<string id="freedom_eliminate_camp_1_text">
+		<text>The military are staging a gradual Zone takeover, steadily extending their areas of influence. We need to slow them down by disrupting their operations, otherwise the Zone will turn into a quagmire of immoral research and pointless destruction. There is a military camp right by the Agroprom factory, set up recently by a squad of soldiers who are part of this expeditionary force. If you manage to assault them and clear out their hold on the area, it will disrupt their activities significantly enough to allow us some breathing room.</text>
+	</string>
+	<string id="freedom_eliminate_camp_2">
+		<text>Destroy the Merc camp.</text>
+	</string>
+	<string id="freedom_eliminate_camp_2_descr">
+		<text>Destroy the Merc camp by the warehouses.</text>
+	</string>
+	<string id="freedom_eliminate_camp_2_text">
+		<text>Listen, here's the deal. There is a mercenary group camped nearby which needs to be cleared out. Usually we just leave them be, live and let live and all that... Except, this particular group has been really asking for it lately; trying to infiltrate into our territory, attempting to bribe my people, they clearly want something that we have and I can't allow it to continue. It's time to teach them a lesson. Can you do it?</text>
+	</string>
+	<string id="freedom_eliminate_camp_3">
+		<text>Destroy the Duty detachment.</text>
+	</string>
+	<string id="freedom_eliminate_camp_3_descr">
+		<text>Destroy the clean-up Duty squad in Rostok.</text>
+	</string>
+	<string id="freedom_eliminate_camp_3_text">
+		<text>How 'bout going on a hunt? Duty's clean-up detachment showed up at Rostok. This is a great chance to take them by surprise. Duty keeps sending guys hunting for mutants out in their Wild Territory, but in the process of doing so they don't hesitate to shoot on sight anyone they don't like the look of, especially our guys! This detachment needs to be finished off before they return to base, this will make them think twice before they get too trigger happy. There shouldn't be too many people in this squad, they're just dog hunters: three or four veterans and a couple of rookies is the usual squad composition.</text>
+	</string>
+	<string id="freedom_eliminate_camp_4">
+		<text>Destroy the Duty outpost.</text>
+	</string>
+	<string id="freedom_eliminate_camp_4_descr">
+		<text>Destroy the Duty outpost at the Garbage.</text>
+	</string>
+	<string id="freedom_eliminate_camp_4_text">
+		<text>There's a very urgent job. The passage from the Garbage to the Bar needs to be cleared of the Duty unit... They've taken to controlling the gate there and are robbing anyone who wants to go through by forcing them to pay huge bribes. We're expecting a very important package, and we absolutely cannot risk the possibility of Duty finding it and seizing it for themselves. So, we need this roadblock cleared out, which will allow our courier to quickly slip through before reinforcements arrive. Ok?</text>
+	</string>
+	<string id="freedom_eliminate_camp_5">
+		<text>Clear the village.</text>
+	</string>
+	<string id="freedom_eliminate_camp_5_descr">
+		<text>Clear the abandoned "bloodsucker" village of mutant presence.</text>
+	</string>
+	<string id="freedom_eliminate_camp_5_text">
+		<text>Man, can you believe all these blood sucking beasts making themselves a nest in that abandoned village?! Used to be a nice spot to hang out, now no one comes within a hundred meters of it. Everyone is scared to go there, except for suicidal dumb-shits. I've even heard rumors of a far more sinister threat lurking there... possibly a controller, that's just all we need right now! Anyway, it's high time we put an end to it. I'm not expecting you to take this on, and to tell you the truth I wouldn't go there myself for all the money in the world. However, if you're not afraid, my gratitude will know no bounds!</text>
+	</string>
+	<string id="freedom_eliminate_camp_6">
+		<text>Destroy the herd of boars and fleshes.</text>
+	</string>
+	<string id="freedom_eliminate_camp_6_descr">
+		<text>Destroy the herd of boars and fleshes by the military warehouses.</text>
+	</string>
+	<string id="freedom_eliminate_camp_6_text">
+		<text>As you know, we have snipers guarding the entrance to the base. They sit in the observation tower night and day... Recently, at night time when it's quiet... we've had cases of sudden explosions, wild screeching, flashes out in the fields! It turns out that local boars and fleshes got into the habit of wandering around by the minefield. The devil knows what makes them go there, but sure enough at least once every week one of those beasts gets torn up by a mine. The assignment is simple - kill all of those suckers off. Those landmines are very valuable and I don't want to lose them to some stupid mutants. Will you do it?</text>
+	</string>
+	<string id="freedom_eliminate_camp_7">
+		<text>Destroy the herd of rodents.</text>
+	</string>
+	<string id="freedom_eliminate_camp_7_descr">
+		<text>Destroy the herd of rodents in the Wild Territory.</text>
+	</string>
+	<string id="freedom_eliminate_camp_7_text">
+		<text>Nowadays our base camp is very clean and free of filth, but it wasn't always like this. Quite recently, in fact, we had quite the rodent problem with huge numbers of them swarming around - you wouldn't have believed it. Two months it took us to deal with them.. So, we figured out where these rodents are breeding. It's in a specific location in the nearby territories, you dig? We don't want to take the risk letting them multiply and infest the place again, so we need to act now to cull their numbers. We need you to take care of them for us. Will you go?</text>
+	</string>
+	<string id="freedom_find_item_1">
+		<text>Steal the sniper rifle.</text>
+	</string>
+	<string id="freedom_find_item_1_descr">
+		<text>Steal the modified sniper rifle from the Duty warehouse.</text>
+	</string>
+	<string id="freedom_find_item_1_text">
+		<text>I have a rather special assignment. This one's pretty tough, too... So, you'll need to retrieve an improved and heavily modified sniper rifle from the Duty warehouse. This piece is so special it even has its own unique name. The main thing is that it has an awesome scope and an advanced recoil buffer, you can shoot a squirrel in the eye from half a kilometer away and you won't even feel a kick. So, can I trust you to do this?</text>
+	</string>
+	<string id="freedom_find_item_2">
+		<text>Obtain the modified shotgun.</text>
+	</string>
+	<string id="freedom_find_item_2_descr">
+		<text>Obtain the modified shotgun from the scientists.</text>
+	</string>
+	<string id="freedom_find_item_2_text">
+		<text>I hear the eggheads managed to improve a pretty cool shotgun by using an artifact. The stopping power of this thing is comparable to that of a howitzer. So, why don't you pay them a visit and see if you can make a deal for this shotgun. I'll make up for all expenses!</text>
+	</string>
+	<string id="freedom_find_item_3">
+		<text>Bring the bulletproof vest.</text>
+	</string>
+	<string id="freedom_find_item_3_descr">
+		<text>Bring the new model of the bulletproof vest.</text>
+	</string>
+	<string id="freedom_find_item_3_text">
+		<text>Some of the army grunts are sporting a new type of bulletproof vest. The inside lining is soaked in some type of healing ointment or something like that... Anyway, it's really good at stopping heavy bleeding, can save your life in a pinch. Now imagine the luck: just the other day ten of those guys ran into Yantar, and only six returned, with three on their shoulders. You follow the math? One of them got left behind. If you get us his bulletproof vest, we'll examine it and maybe we can replicate it for our guys too.</text>
+	</string>
+	<string id="freedom_kill_stalker_1">
+		<text>Kill Duty's security chief.</text>
+	</string>
+	<string id="freedom_kill_stalker_1_descr">
+		<text>Kill Duty's security chief and try do it as quietly as possible.</text>
+	</string>
+	<string id="freedom_kill_stalker_1_text">
+		<text>We would like someone capable and discreet to arrange for Duty's chief of security to make a quiet exit. With him gone, I can create a commotion and maybe I'll be able to plant a few of my capable men into their ranks. Once I have guys on the inside, our devils can pull off any stunt... Anyway, I better shut up. My suggestion for you is to take him out with a long distance precision shot from a silenced weapon, without kicking up any fuss or risking identification. Remember, if you get captured and they start ripping your fingernails off, we don't know you and we never had this conversation, so blabbing to them won't do you any favors. It's a high risk task so I understand if you don't want to accept it.</text>
+	</string>
+	<string id="freedom_kill_stalker_2">
+		<text>Kill Captain Ivantsov.</text>
+	</string>
+	<string id="freedom_kill_stalker_2_descr">
+		<text>Kill Captain Ivantsov, the closest aide of the Duty leader.</text>
+	</string>
+	<string id="freedom_kill_stalker_2_text">
+		<text>This will be a tough one, I'm warning you right away, but I'll make sure it is worth the effort. Ivantsov, a close aide of the Duty leader, has been asking for it and finally forced my hand. He does the dirtiest jobs: punitive operations, raids, brutal interrogations and assassinations... If you only knew how many of our guys he's tortured and bumped off just for fun! It's high time we did away with this slime-ball, maybe he'll get replaced by someone more reasonable. I have a feeling this scumbag is always snugged up closely to his guards, so if you agree to do this hit for us, better get yourself prepped for heavy combat.</text>
+	</string>
+	<string id="freedom_kill_stalker_3">
+		<text>Kill Colonel Petrenko.</text>
+	</string>
+	<string id="freedom_kill_stalker_3_descr">
+		<text>Kill Colonel Petrenko, one of the founders of the Duty faction.</text>
+	</string>
+	<string id="freedom_kill_stalker_3_text">
+		<text>Colonel Petrenko... I don't know if you've heard the name or met him before, but I would just love to arrange a personal meeting between the two of you. This man is one of Duty's founders and one of our worst adversaries from the very beginning of our inception. If you do agree to have a chat with him for us, make sure he has no choice but to agree to our point of view permanently, ensure it is the last thing he ever does. Pro like you, I bet you could pull it off, just make sure you're ready to handle whatever happens after that. What do you think, you want to become a part of the Zone's history?</text>
+	</string>
+	<string id="freedom_kill_stalker_4">
+		<text>Destroy the neutral stalker.</text>
+	</string>
+	<string id="freedom_kill_stalker_4_descr">
+		<text>Find and destroy the neutral stalker who stepped on Freedom's toes.</text>
+	</string>
+	<string id="freedom_kill_stalker_4_text">
+		<text>There's a fellow who's walking around not far from here, an independent loner. He shot one of ours in cold blood once. There was no reason for it, he just abused our guy's trust and then put one in the back of his head, and something like that we cannot forgive. Will you take the job? We'll pay, don't worry.</text>
+	</string>
+	<string id="freedom_kill_stalker_5">
+		<text>Kill one of the Duty commanders.</text>
+	</string>
+	<string id="freedom_kill_stalker_5_descr">
+		<text>Kill one of the Duty commanders.</text>
+	</string>
+	<string id="freedom_kill_stalker_5_text">
+		<text>I'll pay handsomely for the head of a Duty squad commander, any of them, so long as they get the message that those who fuck with Freedom get fucked with. I want them looking over their shoulder every time they go to the bushes to take a leak. I want them to think Freedom has ties and connections everywhere amongst the stalker community. You wanna waste one of them for us? Don't worry, you don't really need to lop off their head, figure of speech and all that, hehe...</text>
+	</string>
+	<string id="freedom_kill_stalker_6">
+		<text>Kill the stalker called Scarecrow.</text>
+	</string>
+	<string id="freedom_kill_stalker_6_descr">
+		<text>Eliminate the stalker called Scarecrow.</text>
+	</string>
+	<string id="freedom_kill_stalker_6_text">
+		<text>We're not big fans of exterminating mutants, we only do so out of necessity for survival, not for leisure or for profit. Mutant populations are not as numerous and bothersome as some like to believe; besides, they're living beings too, so we can't permit their annihilation when they're not even posing a threat to anyone. We live by assimilating with the environment, not by ripping it up root and stem just to make it serve our needs. Some individuals refuse to understand that. An apt demonstration of that is the stalker called Scarecrow. He got his nickname for a reason, he has a side gig involving the selling of stuffed mutants. I'd have nothing against him practicing his stupid hobby on mutants who were wasted while attacking human settlements. What we cannot tolerate his someone like him going off into the wild, where the mutants are not bothering anybody, and shooting them down for sport. We've warned him before, but all for nothing, he thinks Duty will back him as he often does business with them. So, can you do a good deed for mother Earth? Get rid of this idiot, make sure you put him out of business for good, that'll send a message to anyone else who thinks of trying the same.</text>
+	</string>
+	<string id="freedom_kill_stalker_7">
+		<text>Kill the stalker called Barin.</text>
+	</string>
+	<string id="freedom_kill_stalker_7_descr">
+		<text>Kill the stalker called Barin, chief quartermaster of the Duty faction.</text>
+	</string>
+	<string id="freedom_kill_stalker_7_text">
+		<text>A rat, bootlicker, hypocrite and coward... that's the stalker Barin for you. As you can see, a man with such a marvelous character fits in well in Duty, so well in fact that he made it to a top tier position quite rapidly. Now his main task is the management and distribution of supplies and equipment for Duty, though he still takes part in the occasional raid from time to time. We want him out of the picture, we would benefit greatly from the lapse in Duty's logistics while they scrambled to find a replacement. What do you say, want to take care of it?</text>
+	</string>
+	<string id="freedom_monster_part_1">
+		<text>Kill a bloodsucker and obtain tentacles as proof.</text>
+	</string>
+	<string id="freedom_monster_part_1_descr">
+		<text>Help reduce the bloodsucker population in the area and bring tentacles as proof.</text>
+	</string>
+	<string id="freedom_monster_part_1_text">
+		<text>We have a bit of a problem with an unusually high number of bloodsuckers in the area. Normally we try to coexist with mutants, but bloodsuckers happen to consider us a viable food source and so, if we cannot avoid them, we are forced to fight back. I recently lost a few teams of good men to bloodsucker attacks, always in the same location, all attacks within the span of a week! I believe there is a large pack of them nesting in the abandoned village nearby. We cannot avoid them because, as their population grows, they're forced to hunt further from their lair, eventually running into our patrols. Now, it's not necessary to wipe them out completely, just take out a few here and there to reduce their numbers. I leave the methods up to you, kill a stray bloodsucker out on the hunt, or go right into their hideout. Whatever you do, bring me tentacles as proof, we will appreciate the help.</text>
+	</string>
+	<string id="hunter_eliminate_lager">
+		<text>Destroy the bloodsucker lair.</text>
+	</string>
+	<string id="hunter_eliminate_lager_descr">
+		<text>Purge the lair of the bloodsuckers in the village near the military warehouses.</text>
+	</string>
+	<string id="hunter_eliminate_lager_text">
+		<text>Have you ever run into a bloodsucker? Horrible thing, isn't it? Well the other day I went to the village by the military warehouses, thought I'd look for some artifacts. And imagine this: suddenly I see a bloodsucker, black, and with scars all over. He's sitting over a corpse, doesn't see me. I freaked out and made a run for it. I shouldn't have started running though, because he heard me and went after me, and there was all this howling all around me and then I understood that he wasn't alone. I think they have a lair around there. If you could chase them away or wipe them out, I'd be happy to give you a sweet artifact I found a couple of days ago.</text>
+	</string>
+	<string id="kill_stalker">
+		<text>Kill the stalker.</text>
+	</string>
+	<string id="lisiy_kill_stalker">
+		<text>Kill the traitor.</text>
+	</string>
+	<string id="lisiy_kill_stalker_descr">
+		<text>The Bald One wants you to kill a stalker who took off with a very rare artifact.</text>
+	</string>
+	<string id="lisiy_kill_stalker_text">
+		<text>A while ago another stalker and I went looking for an artifact right next to the Scorcher. We found so much stuff, even found a couple of artifacts that I'd never seen before, not even pictures of them. Then that son of a bitch tricked me. The following night he snuck off and hid all the most valuable artifacts. Once I realized they were gone, he then tried to persuade me that they must have disappeared on their own. Well, a couple days ago I saw one of those very rare artifacts at the barkeep's. I was so pissed... Anyway, stalker, if you can find this cheat, send him a lead greeting from me. Take a look at his PDA while you're at it, maybe you can find out where his secret stash is and see if he has more artifacts stashed away. It's worth it, believe me.</text>
+	</string>
+	<string id="mercenary_kill_stalker">
+		<text>Kill the master stalker.</text>
+	</string>
+	<string id="mercenary_kill_stalker_descr">
+		<text>Find and eliminate the master stalker. No idea why and on who's request, but the money offered makes this irrelevant.</text>
+	</string>
+	<string id="mercenary_kill_stalker_text">
+		<text>We're not too keen on the idea that these walking dreadnoughts are wandering across the Zone: stalkers in exo-skeletons armed to the teeth. Our work becomes even more dangerous and difficult because of them. The fewer of them there are - the better it is for us. Waste one of them - and we'll hand over a reward.</text>
+	</string>
+	<string id="monster_part">
+		<text>Get a part of a monster body.</text>
+	</string>
+	<string id="petrenko_kill_stalker">
+		<text>Destroy the Duty defector.</text>
+	</string>
+	<string id="petrenko_kill_stalker_descr">
+		<text>Colonel Petrenko: "We have a bit of a sensitive situation to deal with which can harm our reputation and interests quite significantly. We recently had one of our squad leaders go MIA, initially we thought he got killed or abducted and I organized a search mission. Later on, he was seen alive and well at the Freedom base in the army warehouses by our recon elements. This means the treasonous snake went AWOL, deserted the ranks and defected to the enemy. To make matters worse, he was also privy to some very important information regarding our operational planning for Pripyat. He needs to be terminated as soon as possible to stop him from talking. If you can, make him suffer a bit as punishment for his betrayal. Either way, if you agree, you'll get rewarded well. Duty pays!"</text>
+	</string>
+	<string id="petrenko_kill_stalker_text">
+		<text>Listen here. We have maps of Pripyat - not up-to-date ones, but old ones, made in the early 90's. The most important thing on them is the marking of all military objects: underground warehouses, bomb shelters, objects of strategic importance. Now there's little use from it, of course, but if we find a road to Pripyat, this information will become priceless and has already allowed us to formulate plans of assault in advance. Here's the problem though. One of our officers went over to the Freedom side, and he knew about this information. Bottom line, he needs to be silenced before he says too much.</text>
+	</string>
+	<string id="return_for_reward">
+		<text>Come back for the reward.</text>
+	</string>
+	<string id="return_for_reward_bring">
+		<text>Bring the customer what's been promised.</text>
+	</string>
+	<string id="shustriy_find_item">
+		<text>Find the perfected suit.</text>
+	</string>
+	<string id="shustriy_find_item_descr">
+		<text>Nimble overheard the bandits talking about a stash where they hid something of value. He's asking to bring back a stolen suit, for a reward, of course.</text>
+	</string>
+	<string id="shustriy_find_item_text">
+		<text>While I was in captivity, I heard the bandits talking about their secret stash, where they keep the habar. Heard that they hid a cool coat there, and the next day some monster got his eye on the stash. The beast has settled down there and got real cozy, now they're afraid to go there. Do me a favor, bring me the suit, and I'll pay you well.</text>
+	</string>
+	<string id="tm_barman_has_no_job">
+		<text>I can't offer anything at the moment.</text>
+	</string>
+	<string id="tm_barman_job_ask">
+		<text>And what do you want to talk about?</text>
+	</string>
+	<string id="tm_barman_job_complete">
+		<text>Great job, award well deserved!</text>
+	</string>
+	<string id="tm_barman_job_what">
+		<text>What's up?</text>
+	</string>
+	<string id="tm_barman_list_job">
+		<text>Look what we've got now:</text>
+	</string>
+	<string id="tm_defend_camp_1">
+		<text>Cover the Duty detachment from the attack of the bandits in the Dark Valley.</text>
+	</string>
+	<string id="tm_defend_camp_1_descr">
+		<text>Cover the Duty detachment from the attack of the bandits in the Dark Valley.</text>
+	</string>
+	<string id="tm_defend_camp_1_text">
+		<text>I finally managed to get it into the thick heads of the Duty guys that it's high time to purge the Garbage from bandits. Duty will get a better control of the region and I won't have to worry about my clients getting harassed. Well, here's the deal - the leadership of Duty has decided, for starters, to cut off the flow of bandits from the Dark Valley. So they sent out a detachment to form a blockade and discovered that the bandits didn't like that. Who would have thought! It's in everyone's best interest that Duty succeeds and repels any counter attacks from bandits. With that in mind, could you meet with this Duty squad and try to lend a hand with the bandit assaults? I'll thank you handsomely.</text>
+	</string>
+	<string id="tm_dolg_has_no_job">
+		<text>There are no jobs available right now.</text>
+	</string>
+	<string id="tm_dolg_job_ask">
+		<text>What do you want to discuss?</text>
+	</string>
+	<string id="tm_dolg_job_complete">
+		<text>Good boy! Job well done.</text>
+	</string>
+	<string id="tm_dolg_job_what">
+		<text>I'm listening.</text>
+	</string>
+	<string id="tm_dolg_list_job">
+		<text>Here's the job update:</text>
+	</string>
+	<string id="tm_drunk_dolg_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_drunk_dolg_job_ask">
+		<text>What assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_drunk_dolg_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_drunk_dolg_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_drunk_dolg_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_ecolog_has_no_job">
+		<text>Sorry, but we don't have any jobs at the moment.</text>
+	</string>
+	<string id="tm_ecolog_job_ask">
+		<text>What is the job you would like to talk about?</text>
+	</string>
+	<string id="tm_ecolog_job_complete">
+		<text>You did a great job! Allow me to present you with your reward.</text>
+	</string>
+	<string id="tm_ecolog_job_what">
+		<text>I'm listening.</text>
+	</string>
+	<string id="tm_ecolog_list_job">
+		<text>Here's what I can offer:</text>
+	</string>
+	<string id="tm_eliminate_camp_1">
+		<text>Destroy the bandit camp at the Garbage.</text>
+	</string>
+	<string id="tm_eliminate_camp_1_descr">
+		<text>Eliminate the bandits at the Garbage who rob stalkers on the way back from the Zone. The trader will be happy.</text>
+	</string>
+	<string id="tm_eliminate_camp_1_text">
+		<text>The bandits have rallied lately, getting in the way of honest people trading... So make a beeline for the Garbage, I've been told these scumbags have settled down near the scrapyard. You look into this matter and everyone will be grateful to you, not to mention my generosity with your reward. Agreed?</text>
+	</string>
+	<string id="tm_eliminate_camp_2">
+		<text>Destroy the bandit camp at the Auto park.</text>
+	</string>
+	<string id="tm_eliminate_camp_2_descr">
+		<text>Eliminate the bandits at the Auto park. Apparently, they're new to the Zone, so the job is gonna be easy.</text>
+	</string>
+	<string id="tm_eliminate_camp_2_text">
+		<text>We have a new gang of bandits hanging about the auto park again. I'm told they're new to the Zone, completely green, so it should be a piece of cake. You can already guess what I'm gonna ask for, huh? Well then... jump to it! Give them our warmest welcome and come back, I'll thank you then. Deal?</text>
+	</string>
+	<string id="tm_eliminate_camp_3">
+		<text>Eliminate the bandits by the Agroprom Research Institute.</text>
+	</string>
+	<string id="tm_eliminate_camp_3_descr">
+		<text>Eliminate the bandits by the Agroprom Research Institute. Better stay on friendly terms with the trader.</text>
+	</string>
+	<string id="tm_eliminate_camp_3_text">
+		<text>Some bandits turned up by the Agroprom Research Institute. They're disturbing my diggers when they sort through the rubbish down in the tunnels. You solve the problem, I'll owe you.</text>
+	</string>
+	<string id="tm_eliminate_camp_4">
+		<text>Purge the area from mutants.</text>
+	</string>
+	<string id="tm_eliminate_camp_4_descr">
+		<text>Purge the area from mutants.</text>
+	</string>
+	<string id="tm_eliminate_camp_4_text">
+		<text>There is one thing, pretty easy. They want to bring some foreign tourist over. He paid some dough to my homies to get to look at the zone. So, to make sure things go smoothly, the area where they're gonna show him around needs to be cleared of mutants. Will you do it?</text>
+	</string>
+	<string id="tm_eliminate_camp_5">
+		<text>Eliminate two bandits at the Garbage.</text>
+	</string>
+	<string id="tm_eliminate_camp_5_descr">
+		<text>Make the road to one of the best places in the Zone accessible to all.</text>
+	</string>
+	<string id="tm_eliminate_camp_5_text">
+		<text>Recently one of the best places in the Zone became inaccessible for lovers of the wonderful. At the Garbage...yeah, the Garbage, there's a quaint little place like nothing else, where all your sadness leaves you, where you forget about the dirt, about money, about blood. Forgot, that is, because now there are two dirty freaks sitting there, who threaten to kill anyone who doesn't pay them for being able to enter the place. Get rid of them - I have no other place to take the tourists.</text>
+	</string>
+	<string id="tm_eliminate_camp_6">
+		<text>Kill the bloodsucker in the Dark Valley.</text>
+	</string>
+	<string id="tm_eliminate_camp_6_descr">
+		<text>Kill the bloodsucker in the Dark Valley.</text>
+	</string>
+	<string id="tm_eliminate_camp_6_text">
+		<text>They say that the troops have finally left the Dark Valley. Now the monsters started pouring out of every crevice to eat up the corpses laying around. The stalkers already spotted a bloodsucker there, and an extraordinary one at that - he's not afraid of open spaces. Anyway, once word gets around to the scientists, they'll definitely want to study this bloodsucker, and I want to be the person who hands the body over to them. Your job is only to kill the bloodsucker, I'll take care of the rest.</text>
+	</string>
+	<string id="tm_find_artefact_1">
+		<text>Find the "Jellyfish" artifact.</text>
+	</string>
+	<string id="tm_find_artefact_1_descr">
+		<text>Find the "Jellyfish" artifact formed in the "Springboard" anomaly.</text>
+	</string>
+	<string id="tm_find_artefact_1_text">
+		<text>Some guy from the Big Land asked for a "Jellyfish". It's not a lot of money, but it's a milk run. Take it!</text>
+	</string>
+	<string id="tm_find_artefact_2">
+		<text>Find the "Stone Flower" artifact.</text>
+	</string>
+	<string id="tm_find_artefact_2_descr">
+		<text>Find the "Stone Flower" artifact formed in the "Springboard" anomaly, the pay is supposed to be pretty good.</text>
+	</string>
+	<string id="tm_find_artefact_2_text">
+		<text>I have a request for the "Stone Flower". The order is from the jewelers, by the way, so let's try to make the pretty ladies happy, eh? If you get it, you'll get the money and a bottle to drink to their health...</text>
+	</string>
+	<string id="tm_find_artefact_3">
+		<text>Find the "Night Star" artifact.</text>
+	</string>
+	<string id="tm_find_artefact_3_descr">
+		<text>Find the "Night Star", a rare and expensive artifact.</text>
+	</string>
+	<string id="tm_find_artefact_3_text">
+		<text>There is this one little job... rather unpleasant. Apparently, it's coming from the military, they're working on some new protection. Anyway, there's an order for the "Night Star". It's quite a rare artifact, but it provides pretty good protection from bullets... So will you do it? I'll pay you well!</text>
+	</string>
+	<string id="tm_find_artefact_4">
+		<text>Find the artifact called "Meat Chunk".</text>
+	</string>
+	<string id="tm_find_artefact_4_descr">
+		<text>Find the wound-healing artifact called "Meat Chunk".</text>
+	</string>
+	<string id="tm_find_artefact_4_text">
+		<text>There's an order for an artifact, the kind that heals wounds, called "Meat Chunk"! They have a clinic of some sort. If you get it you'll get paid and help people at the same time.</text>
+	</string>
+	<string id="tm_find_item_1">
+		<text>Revenge on Kuznetsov.</text>
+	</string>
+	<string id="tm_find_item_1_descr">
+		<text>Kill Kuznetsov at the military checkpoint under the broken bridge and retrieve his pistol.</text>
+	</string>
+	<string id="tm_find_item_1_text">
+		<text>I have an order from someone who wants Major Kuznetsov dead. Apparently he keeps a pistol on him that was taken from his friend...after he killed him for trying to bypass the collapsed bridge without paying. He wants that pistol back. Kill him and bring me that pistol. He's paying well for the service. I will of course give you a cut. You up for the task?</text>
+	</string>
+	<string id="tm_find_item_2">
+		<text>Find a heavy grenade launcher.</text>
+	</string>
+	<string id="tm_find_item_2_descr">
+		<text>Find and bring to Sidorovich a heavy grenade launcher.</text>
+	</string>
+	<string id="tm_find_item_2_text">
+		<text>Here's the thing, Marked One, I live in peace and harmony with the Military, paying them a percentage of my profits in exchange for their help with bringing goods into and out of the Zone. However, I am a prudent man, and I believe it is never too late to get some insurance. They've got an APC at the outpost, so if shit ever hits the fan around here and, god forbid, the military attacks, I fear they will wipe the floor with us. We don't have any anti-armor weapons here, and if I begin to import armor-piercing hardware, the military will catch on and their cooperation will end right there and then. So, if we are to stand a chance against that APC, I'm gonna need some serious hardware without the military knowing about it. To put it short: if you find a heavy grenade launcher like an RPG7 or something - bring it to me, I'll pay handsomely. Will you do it?</text>
+	</string>
+	<string id="tm_freedom_has_no_job">
+		<text>There's no job right now, really...</text>
+	</string>
+	<string id="tm_freedom_job_ask">
+		<text>So what is it that you want to discuss?</text>
+	</string>
+	<string id="tm_freedom_job_complete">
+		<text>Here's a fine young man! Excellent job, here's your money.</text>
+	</string>
+	<string id="tm_freedom_job_what">
+		<text>What's up?</text>
+	</string>
+	<string id="tm_freedom_list_job">
+		<text>Here's what I've got:</text>
+	</string>
+	<string id="tm_hunter_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_hunter_job_ask">
+		<text>What assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_hunter_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_hunter_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_hunter_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_job_nothing">
+		<text>It's alright. Some other time.</text>
+	</string>
+    <string id="tm_job_completed">
+        <text>I've accomplished the mission.</text>
+    </string>
+	<string id="tm_job_refuse">
+		<text>I refuse to do this job.</text>
+	</string>
+	<string id="tm_kill_stalker_1">
+		<text>Kill the bandit leader.</text>
+	</string>
+	<string id="tm_kill_stalker_1_descr">
+		<text>Kill the bandit leader who crossed the trader. Most likely he won't be alone... Tough job, but the pay covers it all. The Garbage is the place to look for him.</text>
+	</string>
+	<string id="tm_kill_stalker_1_text">
+		<text>You'll have to finish off this one dandy, one of the bandit leaders. The other day the bandits, by his order, intercepted my courier and shook him up and I don't waste words with those who touch my people... Therefore, if you get it done, I'll return the favor. So are you up for it?</text>
+	</string>
+	<string id="tm_kill_stalker_2">
+		<text>Kill the trader stalker.</text>
+	</string>
+	<string id="tm_kill_stalker_2_descr">
+		<text>Kill a stalker... Well, that's not the best job, lifting a hand against a fellow worker. But the pay is pretty good, and this may be what matters the most.</text>
+	</string>
+	<string id="tm_kill_stalker_2_text">
+		<text>I'm having a confrontation with this one trader. Well, if he doesn't want to cooperate, to hell with him! What I won't tolerate, however, is anyone starting filthy rumors. In short, he needs to be wasted so the others don't get out of hand. Let them all know who's the boss around here...</text>
+	</string>
+	<string id="tm_kill_stalker_3">
+		<text>Kill the "rookie" stalker.</text>
+	</string>
+	<string id="tm_kill_stalker_3_descr">
+		<text>Finish off a "rookie" stalker, who may not be a rookie after all... But then who is he really? Ah, who cares! As long as the job's not messy.</text>
+	</string>
+	<string id="tm_kill_stalker_3_text">
+		<text>There's this one guy here loafing about, pretending to be a rookie, but he's rather weird... So anyway, if he suddenly disappears, you'll be doing me a great favor. You know what I mean?</text>
+	</string>
+	<string id="tm_kill_stalker_4">
+		<text>Kill the stalker called Fiend.</text>
+	</string>
+	<string id="tm_kill_stalker_4_descr">
+		<text>Eliminate one of Sidorovich's rivals, a stalker called Fiend.</text>
+	</string>
+	<string id="tm_kill_stalker_4_text">
+		<text>The Fiend, aka Oleg Gusarov... used to serve in Spetsnaz. As long as he minded his own business, I had nothing against him, a loner is a loner. But I hear he's mustering a gang to muscle me out of the Cordon and take control over my smuggling operations from the Zone. Now this is a major problem and it has to be solved quick. So will you do it?</text>
+	</string>
+	<string id="tm_kill_stalker_5">
+		<text>Kill Father Diodor.</text>
+	</string>
+	<string id="tm_kill_stalker_5_descr">
+		<text>To kill a man preaching in the Zone against the gathering and selling of artifacts? Don't mind if I do.</text>
+	</string>
+	<string id="tm_kill_stalker_5_text">
+		<text>I always said business and religion can't go together, they can never cross, and should never ever meddle in the other's affairs! It's just this padre, Lord forgive me, Diodor... well... he just can't see this simple truth. He keeps raving about artifact hunting, says that trading in them drives people to sin not just in the Zone, but in the whole world, on and on along those lines. Get this, he preaches the destruction of artifacts altogether! See what he is up to? The worst bit is that he's actually got some converts! I've tried to approach this Diodor this way and another, but he just keeps at it. Here's the deal: you're going to send him upstairs where he can preach all he likes before his little sect grows to be a major problem... you get the point, right? In return I'll give you a cool artifact. So, we've got a deal?</text>
+	</string>
+	<string id="tm_kill_stalker_6">
+		<text>Kill the "sales representative".</text>
+	</string>
+	<string id="tm_kill_stalker_6_descr">
+		<text>Kill the "sales representative". The trader is looking after his reputation.</text>
+	</string>
+	<string id="tm_kill_stalker_6_text">
+		<text>Imagine this: there's some weirdo running around here who introduces himself as my sales representative, uses my reputation, and then tries to hand off second-rate stuff! Weapons with warped barrels, faulty ammo, knock-off armor that can barely stop an air gun, expired canned goods, you name it. I've already had to deal with a few unhappy clients because of him. Bottom line, I need a man to have a little chat with that "sales representative" and persuade him to stop trading, permanently.</text>
+	</string>
+	<string id="tm_kill_stalker_7">
+		<text>Eliminate Nimble.</text>
+	</string>
+	<string id="tm_kill_stalker_7_descr">
+		<text>Eliminate Nimble. Rather a strange task, wasting a trusted associate of the Trader.</text>
+	</string>
+	<string id="tm_kill_stalker_7_text">
+		<text>Just imagine, some guys turned up here and offered big money to have Nimble wasted. Eh, he must have poked his nose into something he should've stayed far away from. I feel pity for the lad. I didn't want to take the job, but the guys were really persistent... and offered a very generous bounty. I know what you're thinking, you think I'm the biggest scumbag in the Zone for conspiring to whack one of my own associates for money. Normally I'd agree, but you have to understand that all of my guys are forewarned that if they ever step on the wrong toes, I cawwnnot offer my protection to them. They also know that I'd be willing to put them down myself if they step out of line with another faction, so that they don't suffer. If Nimble screwed up and picked up powerful enemies, it is best that we deal with it painlessly instead of letting him get captured and tortured for days just before they whack him. So, are you in? You'll do him quickly, he won't feel a thing, judging from the look of those guys who want him dead, it'll be a mercy! I'm just glad they turned to me out of respect beforehand, they know this is my territory and they don't want bad blood, I can respect that, they expect me to handle my own people so this is my reputation at stake here. If you agree to this, be careful not to get noticed and caught. In case you do, keep it in mind - I don't know nothing!</text>
+	</string>
+	<string id="tm_lisiy_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_lisiy_job_ask">
+		<text>What assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_lisiy_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_lisiy_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_lisiy_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_mercenary_has_no_job">
+		<text>Nothing for the current moment.</text>
+	</string>
+	<string id="tm_mercenary_job_ask">
+		<text>What task do you want to talk about?</text>
+	</string>
+	<string id="tm_mercenary_job_complete">
+		<text>Task complete... and here's the reward!</text>
+	</string>
+	<string id="tm_mercenary_job_what">
+		<text>So what's with the task?</text>
+	</string>
+	<string id="tm_mercenary_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_monster_part_1">
+		<text>Bring a blind dog's tail.</text>
+	</string>
+	<string id="tm_monster_part_1_descr">
+		<text>Bring a blind dog's tail for the man's unusual hobby.</text>
+	</string>
+	<string id="tm_monster_part_1_text">
+		<text>Eh, Marked One... Sometimes it gets so damn boring here! So I went in for a hobby: I'm making a tapestry from the tails of local animals. If you come across a blind dog's tail - be sure to throw it my way.</text>
+	</string>
+	<string id="tm_monster_part_2">
+		<text>Bring over a cat's tail.</text>
+	</string>
+	<string id="tm_monster_part_2_descr">
+		<text>Bring over a cat's tail for export.</text>
+	</string>
+	<string id="tm_monster_part_2_text">
+		<text>Winter's coming soon, and what do chicks like to wear out there in the Big Land during winter? That's right - furs. So now there's a new fashion going around, involving clothing lined with mutant fur. Currently there is high demand for the fur of a Zone cat! Bottom line, there's an order for a cat's tail. Will you take it?</text>
+	</string>
+    <string id="tm_monster_part_3">
+        <text>Bring over the tail of a pseudodog.</text>
+    </string>
+    <string id="tm_monster_part_3_descr">
+		<text>Bring over the tail of a pseudodog for a personal project.</text>
+    </string>
+    <string id="tm_monster_part_3_text">
+        <text>Take a look at this! Isn't it beautiful? Only a few things left to be done. You bring me a pseudodog's tail and it's almost finished.</text>
+    </string>
+    <string id="tm_monster_part_4">
+        <text>Bring over a pack leader's tail.</text>
+    </string>
+    <string id="tm_monster_part_4_descr">
+        <text>Bring over a pack leader's tail.</text>
+    </string>
+    <string id="tm_monster_part_4_text">
+        <text>Got an urgent task for you, I don't have time to explain, expecting a call soon. I'll send details to your PDA if you want it.</text>
+	</string>
+	<string id="tm_petrenko_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_petrenko_job_ask">
+		<text>Which assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_petrenko_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_petrenko_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_petrenko_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_reward_job">
+		<text>I'm here for the job.</text>
+	</string>
+	<string id="tm_seek_job_abandon">
+		<text>I'm not interested in that kind of jobs.</text>
+	</string>
+	<string id="tm_seek_job_no">
+		<text>Some other time.</text>
+	</string>
+	<string id="tm_seek_job_yes">
+		<text>I'm up for it.</text>
+	</string>
+    <string id="tm_seek_job_reward">
+    <text>What's in it for me?</text>
+    </string>  
+	<string id="tm_seek_new_job">
+		<text>I need a job. Do you have something for me?</text>
+	</string>
+	<string id="tm_shustriy_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_shustriy_job_ask">
+		<text>Which assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_shustriy_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_shustriy_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_shustriy_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_trader_has_no_job">
+		<text>There's no job right now.</text>
+	</string>
+	<string id="tm_trader_job_ask">
+		<text>What job do you want to talk about?</text>
+	</string>
+	<string id="tm_trader_job_complete">
+		<text>Job's done... and here's the reward!</text>
+	</string>
+	<string id="tm_trader_job_what">
+		<text>What about the job?</text>
+	</string>
+	<string id="tm_trader_list_job">
+		<text>Here's something:</text>
+	</string>
+	<string id="tm_wolf_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_wolf_job_ask">
+		<text>Which assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_wolf_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_wolf_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_wolf_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="tm_zastava_commander_has_no_job">
+		<text>For the moment there's nothing.</text>
+	</string>
+	<string id="tm_zastava_commander_job_ask">
+		<text>Which assignment do you want to talk about?</text>
+	</string>
+	<string id="tm_zastava_commander_job_complete">
+		<text>Assignment is complete - and here is the reward!</text>
+	</string>
+	<string id="tm_zastava_commander_job_what">
+		<text>And what about the assignment?</text>
+	</string>
+	<string id="tm_zastava_commander_list_job">
+		<text>There is something:</text>
+	</string>
+	<string id="wolf_eliminate_lager_1">
+		<text>Destroy the boar lair.</text>
+	</string>
+	<string id="wolf_eliminate_lager_1_descr">
+		<text>The boars made a lair next to the place where Wolf and his friend made a storage. Wolf asks to purge the lair, and promised to handsomely reward you.</text>
+	</string>
+	<string id="wolf_eliminate_lager_1_text">
+		<text>My friend and I had a storage here not far from the car park, where the forest is more dense. Basically, just what you need. But recently some boars made a lair there, and now we can't get to the storage without being chased off. Help us - go and kill the boars, me and my buddy will be most grateful.</text>
+	</string>
+	<string id="wolf_eliminate_lager_2">
+		<text>Destroy the mutants at the farm.</text>
+	</string>
+	<string id="wolf_eliminate_lager_2_descr">
+		<text>Wolf asks to purge the farm from mutants, wants to set up an outpost camp there.</text>
+	</string>
+	<string id="wolf_eliminate_lager_2_text">
+		<text>Though this is the border of the Zone, newbies have it tough even here. The bandits are only half the problem - at least they understand Russian. But the mutants - it's really tough with them. They made themselves a lair at the abandoned farm, took over the only good place for an outpost camp. If you manage to purge the farm from the mutants, I'll owe you.</text>
+	</string>
+	<string id="zastava_commander_eliminate_lager">
+		<text>Purge the dog lair.</text>
+	</string>
+	<string id="zastava_commander_eliminate_lager_descr">
+		<text>There's a pack of dogs by the Southern checkpoint at the Bar. The head of the checkpoint asks to purge their lair. Promises a reward.</text>
+	</string>
+	<string id="zastava_commander_eliminate_lager_text">
+		<text>Despite our efforts, some monsters still manage to break through from the Garbage. On the way here you probably saw for yourself that there's a large pack of dogs to the south of us. If you kill them you'll get a reward.</text>
+	</string>
+	<string id="defend_lager">
+		<text>Camp defense.</text>
+	</string>
+	<string id="pri_kill_arny">
+		<text>Kill Arnie.</text>
+	</string>
+	<string id="pri_kill_arny_0">
+		<text>Kill Arnie.</text>
+	</string>
+	<string id="pri_kill_freedom">
+		<text>Eliminate Freedom leaders.</text>
+	</string>
+	<string id="pri_kill_freedom_0">
+		<text>Eliminate Freedom leaders.</text>
+	</string>
+	<string id="pri_kill_freedom_1">
+		<text>Kill Lukash.</text>
+	</string>
+	<string id="pri_kill_freedom_2">
+		<text>Kill Skinflint.</text>
+	</string>
+	<string id="pri_kill_dolg">
+		<text>Eliminate Duty leaders.</text>
+	</string>
+	<string id="pri_kill_dolg_0">
+		<text>Eliminate Duty leaders.</text>
+	</string>
+	<string id="pri_kill_dolg_1">
+		<text>Kill general Voronin.</text>
+	</string>
+	<string id="pri_kill_dolg_2">
+		<text>Kill colonel Petrenko.</text>
+	</string>
+	<string id="sar_warlab">
+		<text>Mystery of the Zone.</text>
+	</string>
+</string_table>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+	<string id="bar_spawn_0">
+	  <text>bandits</text>
+	</string>
+	<string id="bar_spawn_1">
+	  <text>freedom</text>
+	</string>
+	<string id="bar_spawn_2">
+	  <text>zombified</text>
+	</string>
+	<string id="bar_spawn_3">
+	  <text>mercenaries</text>
+	</string>
+	<string id="bar_spawn_4">
+	  <text>military</text>
+	</string>
+	<string id="bar_spawn_5">
+	  <text>dogs</text>
+	</string>
+	<string id="bar_spawn_6">
+	  <text>cats</text>
+	</string>
+	<string id="bar_spawn_7">
+	  <text>boars</text>
+	</string>
+	<string id="bar_spawn_8">
+	  <text>flesh</text>
+	</string>
+	<string id="bar_spawn_9">
+	  <text>zombies</text>
+	</string>
+	<string id="bar_spawn_10">
+	  <text>pseudodogs</text>
+	</string>
+	<string id="bar_spawn_11">
+	  <text>burers</text>
+	</string>
+	<string id="bar_spawn_12">
+	  <text>snorks</text>
+	</string>
+	<string id="bar_spawn_13">
+	  <text>bloodsuckers</text>
+	</string>
+	<string id="bar_spawn_14">
+	  <text>the Garbage</text>
+	</string>
+	<string id="bar_spawn_15">
+	  <text>Rostok</text>
+	</string>
+	<string id="bar_spawn_16">
+	  <text>Army Warehouses</text>
+	</string>
+	<string id="bar_spawn_17">
+	  <text>Attention! Attention! A group of &#8199;</text>
+	</string>
+	<string id="bar_spawn_18">
+	  <text>&#8199; is moving from &#8199;</text>
+	</string>
+	<string id="bar_spawn_19">
+	  <text>! To arms! Everyone take your positions!</text>
+	</string>
+	<string id="bar_spawn_20">
+	  <text>Duty</text>
+	</string>
+	<string id="bar_spawn_21">
+	  <text>Attention! Attention! A group of &#8199;</text>
+	</string>
+	<string id="bar_spawn_22">
+	  <text>&#8199; was spotted approaching near &#8199;</text>
+	</string>
+	<string id="bar_spawn_23">
+	  <text>! Everyone nearby, please help Duty eliminate the mutants.</text>
+	</string>
+	<string id="bar_spawn_24">
+	  <text>Duty</text>
+	</string>
+</string_table>

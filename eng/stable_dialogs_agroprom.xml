@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="agr_factory_krot_start_0">
+		<text>Thanks for your help, stalker! If you hadn't shown up, I'd be a dead man by now.</text>
+	</string>
+	<string id="agr_factory_krot_start_10001">
+		<text>I am looking for information about Strelok, maybe you know something?</text>
+	</string>
+	<string id="agr_factory_krot_start_10002">
+		<text>How do I get into the basement?</text>
+	</string>
+	<string id="agr_factory_krot_start_15001">
+		<text>Strelok's secret stash?</text>
+	</string>
+	<string id="agr_factory_krot_start_15002">
+		<text>Thanks for the information.</text>
+	</string>
+	<string id="agr_factory_krot_start_1501">
+		<text>Yes, I heard about that. They even say he used to "work" in these parts and Strelok's stash is in the local basements. Rumor has it that his group's base was here too.</text>
+	</string>
+	<string id="agr_factory_krot_start_1502">
+		<text>This is one of the many exits which will lead you into the interconnected basements. Once you're in there, you're on your own - I don't have a map and the basement network is huge and confusing.</text>
+	</string>
+	<string id="agr_factory_krot_start_2">
+		<text>I'm looking for info on Strelok. Seriy told me you know something about him.</text>
+	</string>
+	<string id="agr_factory_krot_start_30001">
+		<text>Thank you.</text>
+	</string>
+	<string id="agr_factory_krot_start_3001">
+		<text>Yeah, we looked for it too but couldn't find it. I'll send you some info about it. That's everything we have on the stash.</text>
+	</string>
+	<string id="agr_factory_stalker_about_0">
+		<text>What's going on here?</text>
+	</string>
+	<string id="agr_factory_stalker_about_1">
+		<text>We're fighting, or more specifically, camping out like sitting ducks. Talk to Mole if you want to know more - he's the leader.</text>
+	</string>
+	<string id="agr_factory_stalker_start_0">
+		<text>Man, that was a fight and a half - you wouldn't wish something like that on your worst enemy. Those army boys are getting pretty cocky!</text>
+	</string>
+	<string id="agr_krot_about_agroprom_0">
+		<text>Where is the Agroprom Research Institute?</text>
+	</string>
+	<string id="agr_krot_about_agroprom_10">
+		<text>Not far from here. Follow the road to the West and you'll come to the Institute's gates.</text>
+	</string>
+	<string id="agr_krot_about_agroprom_100">
+		<text>I hear the military have set up a base there, right?</text>
+	</string>
+	<string id="agr_krot_about_agroprom_120">
+		<text>Thanks for the information.</text>
+	</string>
+	<string id="agr_krot_about_agroprom_20">
+		<text>Yeah, there's a military base. I'm not sure how many of them there are exactly but it's at least a platoon. They're well-armed and you've got no chance of breaking through - they'll take you down before you can say "hello, comrades". The best way of getting in is during the night 'cause the base is too well-guarded during the day - they got checkpoints everywhere and even snipers on watch towers, yeah... I heard one of them deserted recently, maybe he's still hiding out around here somewhere? If you can find him I'm sure you can shake some useful info out of him.</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_0">
+		<text>What's going on?</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_100">
+		<text>Me and my boys found a nice little area full of artifacts but those army bastards attacked us for some reason. I don't know what the hell they wanted from us...</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_200">
+		<text>Yeah, I've heard about him. I think he used to "make his living" in this area - it's quite a good place, actually. He left a long time ago; I don't know when it was exactly and I've got no clue where he was headed. That's everything I can tell you.</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_2000">
+		<text>You weren't waiting here for no reason, were you? Otherwise why would the Spetsnaz show up here?</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_250">
+		<text>OK, I know something about Strelok.</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_2500">
+		<text>Yeah? I really need to know that!</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_3500">
+		<text>If you lied to me, I'll find you and finish what the soldiers couldn't!</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_400">
+		<text>I'm not lying. I know that nobody trusts anyone here so you have little choice.</text>
+	</string>
+	<string id="agr_krot_actor_met_seriy_100">
+		<text>Seriy? Well, OK, listen. They say Strelok used to sneak around here. On top of that, his stash is somewhere around here below ground. I heard his group even had its base here. We also looked for the stash but we found jack shit. I'll give you all the info about the stash that we have, maybe you'll get lucky. Here, this should be everything!</text>
+	</string>
+	<string id="agr_krot_actor_met_seriy_2000">
+		<text>What else do you know?</text>
+	</string>
+	<string id="agr_krot_actor_met_seriy_250">
+		<text>I don't know anything else. I told you everything I knew and now you have to work it out on your own. Good luck to you.</text>
+	</string>
+	<string id="agr_krot_help_0">
+		<text>Help me, stalker!!!</text>
+	</string>
+	<string id="agr_krot_help_10">
+		<text>OK.</text>
+	</string>
+	<string id="agr_ratcatcher_start_0">
+		<text>Don't shoot, man!</text>
+	</string>
+	<string id="agr_stalker_esc_0">
+		<text>What are you doing?</text>
+	</string>
+	<string id="agr_stalker_esc_20">
+		<text>I'm coming back from the factory which is a bit further down the road. I don't know how but the army found out about our group. I didn't wait for them to show up and took off as quickly as I could. I hope our boys got out of there 'cause otherwise they won't be alive for much longer - you saw the choppers yourself.</text>
+	</string>
+	<string id="agr_stalker_esc_300">
+		<text>I see, thanks.</text>
+	</string>
+	<string id="agr_stalker_esc_400">
+		<text>I see, thanks.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_0">
+		<text>I've got a couple of questions.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_10">
+		<text>What do you want to know?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_1000">
+		<text>Anything interesting in the area?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_120">
+		<text>How much do you need?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_130">
+		<text>Here, take the money. Now tell me where it is.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_131">
+		<text>Piss off!</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_140">
+		<text>Thank you.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_20">
+		<text>Yeah, there are a couple of places but you'll have to share some of your wealth, buddy.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_21">
+		<text>It used to be pretty quiet but now the army has got all excited and started wasting everyone. They smoked the bandits out recently and I hear some managed to escape into the catacombs.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_30">
+		<text>Thirty, deal?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_40">
+		<text>The exit from the railway tunnel is nearby. It's fairly safe in the dead end. At least nobody has been eaten while sleeping there... Yet.  Also, to the Northwest of the factory you'll find a marsh with a wagon in it.  But be careful, there's a shitload of radiation around there, so it's best to approach it from the western side, the water's just too contaminated. Oh, and one more thing: a soldier has been spotted around there. He's likely to be a deserter from the military base at the Institute. The poor bastard is probably crazy - he's been there for a couple of days and I doubt he'll survive much longer on his own.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_9999">
+		<text>Bye!</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_0">
+		<text>Anything interesting happening here?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_1">
+		<text>Do you know about Ratcatcher? The info will cost you 30.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_11">
+		<text>Deal.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_111">
+		<text>We have a local hero around here called Ratcatcher. He lives in the marshes. The man bred so many rats in the collectors that no doubt they'll soon straight up eat those army bastards.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_1111">
+		<text>Great. Thanks.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_1112">
+		<text>Tell me more about the collectors.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_11121">
+		<text>Collectors are your standard shit-stinking sewers that take waste from the Institute and dump it in the nearest water reservoir. </text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_111211">
+		<text>Great. See you and take care of yourself.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_12">
+		<text>I know that already. Thanks.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_121">
+		<text>I don't have anything else to tell you.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_13">
+		<text>I don't have enough cash.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_14">
+		<text>I'm not interested.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_3">
+		<text>Anything interesting happening here?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_31">
+		<text>Nothing. Absolutely nothing.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_311">
+		<text>I see. Bye!</text>
+	</string>
+	<string id="agr_stalker_talk_level_0">
+		<text>Tell me about this place.</text>
+	</string>
+	<string id="agr_stalker_talk_level_1">
+		<text>This is the area around the Agroprom Research Institute. The Institute itself is to the Southwest. The factory, which served as the Institute's technical production facility, is to the North. The buildings have been abandoned for a long time and there's nothing to be found there, but the army has been searching there very actively recently.</text>
+	</string>
+	<string id="agr_stalker_talk_level_2">
+		<text>Tell me more about the Institute.</text>
+	</string>
+	<string id="agr_stalker_talk_level_21">
+		<text>There are loads of legends about the Institute. Before the accident in 1986 the only thing here was the Institute of Crop Selection and Genetics. The area where the factory is now was used for experimental crop fields. After the accident, they closed the Institute and buried the fields as part of the liquidation efforts. Later on they apparently found a new use for this place, they whitewashed the building, put up a fence around it and built some barracks. I don't know what they did at the Institute during that time but they didn't have any shortage of funding, that's for sure.</text>
+	</string>
+	<string id="agr_stalker_talk_level_3">
+		<text>Tell me more about the factory.</text>
+	</string>
+	<string id="agr_stalker_talk_level_31">
+		<text>The factory was built at the end of the 80s. They said it was going to be used to build and test machines that could treat soil affected by radiation. As far as I know, nobody ever saw a single machine come out of that plant. It's totally empty now, which makes it a favorite spot for stalkers. I hear the place is pretty safe as long as you avoid the dark corners.</text>
+	</string>
+	<string id="agr_stalker_talk_level_4">
+		<text>Thank you.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_0">
+		<text>What are you doing?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_10">
+		<text>I'm hiding here, I don't want no trouble.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_100">
+		<text>Who are you hiding from?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_120">
+		<text>Catacombs?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_130">
+		<text>Do you know where they keep documents at the Institute?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_140">
+		<text>What are you going to do now?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_141">
+		<text>What are you going to do now?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_20">
+		<text>I am from the local recon unit. They sent us into the catacombs to see what was going on below the base. It's hell down there, I'm telling you. I was the only one to get out of there alive... everyone else is probably dead by now. I don't want to go back to the base - those bastards are always using us to plug up all the holes in this cursed Zone.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_30">
+		<text>Underground tunnels. They go from the Institute to the area around it - I'll show you the entrances. I don't have maps of the catacombs themselves.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_40">
+		<text>At the HQ, to the Southwest. It's on the third floor of the Institute. That's where they keep those damn papers, guarded by senior officers. But it would be a suicide mission getting in there, especially in broad daylight. The area is teeming with patrols, they have orders to fire at will. You'd stand a better chance at night when most of the guys are asleep in the barracks. I'll tell you this though: if you wanna get inside discreetly, you can try the catacombs, there's a manhole emerging right into the base perimeter - the catacombs are a fucked up place, but you stand no chance at the gates, trust me. They got guards at every entrance all the time, plus snipers in the towers scanning the perimeter, on two hour rotations. Oh, and also, keep in mind they have an alarm system, a speaker on the roof will start blaring if there's trouble. If you want to go in quietly, try to hit that speaker, maybe you'll have a better shot at keeping a low profile. </text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_50">
+		<text>Hmm. I don't know. According to military code, I'm a deserter, if I try to return they'll probably just waste me. I need to get out of the Zone somehow, then get out of the country. When we first got deployed here there was a Zaporozhets in the garage that was almost working. I brought it back to life in half an hour, but that damn captain took it for himself claiming he should have it according to the rules. He drove it along this road and dumped it in the rain by the gate. If only I could get my hands on that car - making a run for it is much safer on wheels!</text>
+	</string>
+
+
+
+<string id="agr_swamp_ratcatcher_lc_info_0">
+		<text>Look, do you know any short way to Cordon from here?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_lc_info_1">
+		<text>I'm sending the coordinates to your PDA. The exit from here is rather unsafe, but afterwards the route is ok. It'll get you to the outpost by the railroad over there.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_lc_info_2">
+		<text>I owe you, man! What about you? Why do you remain in this dump?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_lc_info_3">
+		<text>Because those former comrades of mine won't miss the opportunity of shooting me in the back... Morons...</text>
+	</string>
+
+
+
+	<string id="agr_swamp_ratcatcher_talks1_0">
+		<text>Hello.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_01">
+		<text>What's up?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_011">
+		<text>Tell me about the collector. How do I get inside? Where are the exits and entrances?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0111">
+		<text>It's dangerous inside the collector. There are six entrances and two of them are in the area around the Institute where the military have set up a base. That area is patrolled and the captain keeps the patrol schedule in his armory.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_01111">
+		<text>How do you know all that?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_011111">
+		<text>The rats told me.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0111111">
+		<text>I see. Bye! Good luck to you.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_012">
+		<text>Nothing. See you.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_013">
+		<text>Who are you?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0134">
+		<text>I live here, if you can call this a life. I breed rats in the collector to annoy the military at the Institute.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0135">
+		<text>I am Ratcatcher.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_01351">
+		<text>What are you doing in this marsh?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_123">
+		<text>Oh... I get it.... Well, I'm from another story. Ha-ha-ha...</text>
+	</string>
+	
+		<string id="mahno_hello_phrase_1">
+		<text>Oy-vey, who's the handsome one here?</text>
+	</string>
+	<string id="mahno_hello_phrase_2">
+		<text>Hey, I'm the Marked One.</text>
+	</string>
+	<string id="mahno_hello_phrase_3">
+		<text>If there's a bazaar, push, if not, get the fuck out.</text>
+	</string>
+	<string id="mahno_hello_phrase_4">
+		<text>What a place you've found. What will you do if mutants sniff you out down here?</text>
+	</string>
+	<string id="mahno_hello_phrase_5">
+		<text>Very simple: I'll take 200 grams of vodka and go ahead with the music!</text>
+	</string>
+	<string id="mahno_hello_phrase_6">
+		<text>Yeah, that's an interesting tactic. I'll have to try it myself sometime. And what's brought you to the Zone, if it's no secret?</text>
+	</string>
+	<string id="mahno_hello_phrase_7">
+		<text>It's very simple: sea, sun, yachts, cognac for ten bucks, chicks - the most expensive!</text>
+	</string>
+	<string id="mahno_hello_phrase_8">
+		<text>I think you're not the only one with dreams like that. So, why are you hiding down here all alone?</text>
+	</string>
+	<string id="mahno_hello_phrase_9">
+		<text>Keeps me out of view of some mean bastards out there. Anyway, it's none of your business. If you have any problems, come over and we'll talk, I won't be so bored sitting here.</text>
+	</string>
+	<string id="mahno_hello_phrase_10">
+		<text>Got it.</text>
+	</string>
+
+	<string id="krisolov_about_gruppa_phrase_1">
+		<text>Whew, man, thank you so much for coming down here! I'm not sure I would have made it if you didn't distract that fucker..</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_2">
+		<text>You're welcome. Greetings to you from Makhnovec.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_3">
+		<text>Ah, Makhno sent you? Guess I owe him. So, what did you want?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_4">
+		<text>My name is Marked One, and I'm looking for information about a man, or rather a group of men. Apparently they came to you a few days ago and asked you to guide them around the underground here. They were looking for a stalker named Strelok.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_5">
+		<text>Oh yeah, I remember those guys... Although I sincerely wish I had never met them!</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_6">
+		<text>What's wrong with them?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_7">
+		<text>They are the reason I'm squatting down here in this dead end. Man, how I regret taking on that job.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_8">
+		<text>What happened?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_9">
+		<text>Well, it's like this. Got approached at camp to act as a guide for this group of loners, looked like newbies to me but they were paying really well. The other stalkers overheard and wanted in on the job, but those "rookies" scared them off with warning shots, real ice cold... In the end I went down solo with two of these guys. I hadn't seen them around before, nobody has. They called each other by code, something like First, Third or Fifth - I don't remember. It turned out that those guys wanted Strelok's stash. They were also looking for Strelok himself, they even asked me if I'd seen him. They showed me a description of him. Kinda reminds me of you a little bit... Anyway, we searched the basements for a while and ran into all sorts of nasty things. All that gunfire drew some attention from above, we heard some voices and heavy boots in the tunnels ahead. Soon turned out it was a squad of soldiers, they often send patrols down to make sure no one creeps up under their base, and our gunfire drew them in. We decided then to call it a day and retreat the way we came, only to get jumped by bandits! They must have followed us in thinking we'd be easy prey. To put simply, we were pinned down from both sides.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_10">
+		<text>Interesting situation!</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_11">
+		<text>Of course, it's interesting to you as a listener, but can you imagine what it was really like? Anyway, we traded fire and ran into one of the side corridors, when those two guys decided to break away on their own. They mentioned to each other retreating and going to see some sort of "agent", seeing as how the underground would be swarming with the army soon. I knew what was coming so I found this little alcove here and decided to bunker down until things quiet down. So, here I sat, for a long time, until you came and caused more chaos.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_12">
+		<text>I see, so they said they were going to see an agent. Did they say where the agent was?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_13">
+		<text>No, they didn't.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_14">
+		<text>Doesn't matter, I think I know where to look.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_15">
+		<text>Thank you again, Marked One! I owe you. I'm short on ammo so I'll sit tight for a while and let you clear a path for me, if you don't mind?</text>
+	</string>
+
+
+	<string id="mahno_about_gruppa_phrase_1">
+		<text>I have a question for you: have two stalkers come to you lately for some information?</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_2">
+		<text>Well, let's imagine they did.</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_3">
+		<text>They were looking for Strelok's hideout, I know about it. What did you tell them and where did they go? And where is this hideout?</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_4">
+		<text>I don't know where the hideout is, but I may know someone who does. These guys were sent to me because I know a digger who knows the underground quite well, could put them in touch. So, I simply told them that if there is anything to know about the catacombs under Agroprom, he's their man. </text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_5">
+		<text>Who is this man of yours, what's his name?</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_6">
+		<text>They call him the Pied Piper. As for his current whereabouts, alas, the Black Stalker himself probably couldn't tell you that. These guys wanted to go underground, so it's logical to just follow their footsteps and search down below. If the Pied Piper agreed to act as guide for these guys and none of them have been seen since, then I'd wager they're still probably down there - dead or alive. One thing's for sure, Pied Piper loves money, and those two guys sure liked throwing it around.</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_7">
+		<text>I see, thank you.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_1">
+		<text>Okay, so what's the plan for you, anyway? Just gonna sit around?</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_2">
+		<text>Don't worry, I'm not imprisoned here or anything, just avoiding attention at the moment. My ex-associates are after me, they want to kill me.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_3">
+		<text>Why would they want to do that?</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_4">
+		<text>For nothing! They say I took their share and ran with it, but it's not like that. I got mugged, is all... And now my guys are looking to break my kneecaps.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_5">
+		<text>So go and get your shit back! You look like you can handle a few bandits..</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_6">
+		<text>Nah, you don't get me, little fella, it wasn't bandits. I was on my way to the garbage when I got jumped. I hit one of them in the face with the butt of my rifle and he went down. I wanted to hit the other one too - That's when I noticed the military fatigues. Then this dick yanked my piece out of my hands. I turned to run, he grabbed me by the scruff of the neck. He had a grip like iron pincers, he did! I managed to shake off my waterproof jacket and legged it into the bushes. Luckily he didn't bother shooting, probably went to help out his mate who I knocked out. Now, the bastard army boys had my piece and my coat! Help me, will you? See if you can get my stuff back, I'll get those back and will never see the light of day around here again.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_7">
+		<text>All right, I'll try to get them back.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_8">
+		<text>Not now.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_9">
+		<text>That's a good boy, that's a good boy! They likely sold it to their arms dealer. He often does business at the factory, you should start there.</text>
+	</string>
+
+	<string id="mahno_reward_dialog_phrase_1">
+		<text>Here's your "goodies". I don't understand why you need that itchy rag. Better buy a vest.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_2">
+		<text>Heh-heh, you don't know shit about life in the Zone, you little shit. This jacket's got a three-finger layer of cotton inside the lining, and if a pseudo-dog bites onto it, he'll rip out a mouthful of cotton, and I'll be gone. If that same pseudo-dog latches onto your fancy outfit, you'll never get away in one piece. Understand? Besides, you can get a knife in between the ribs for a nice outfit like yours around here.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_3">
+		<text>Got it, I got it, what about the reward?</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_4">
+		<text>Don't worry, little man, I'll take care of you. I don't have anything on me, so unfortunately you'll need to do a bit more legwork. I've managed to stash quite a few valuables here and there, here's a location of one of my hidey holes, feel free to grab whatever's in there.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_5">
+		<text>What's in your hiding place, anyway? Probably a couple of dead rats, nothing more.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_6">
+		<text>Do you think I'm a cheat, little fella? You don't trust me?</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_7">
+		<text>I do, I do. But I'll check.</text>
+	</string>
+
+	<string id="rujjo_vatnik_dialog_phrase_1">
+		<text>Hey, Zadov. I have a question for you.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_2">
+		<text>What do you want?</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_3">
+		<text>Some of your guys may have brought you a rifle and coat recently. If you have them, I want to take them from you.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_4">
+		<text>Sharp as a fucking cue ball, aren't you?! What do you mean by "take it"? Think you'll get lucky with me? Try it!</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_5">
+		<text>Relax, soldier. It was a test to see if the things I needed were truly in your possession.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_6">
+		<text>What!?</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_7">
+		<text>If you didn't have them, the first thing you'd say is that you don't have them. And if you started arguing right away, that means you do have them. Name your price.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_8">
+		<text>Huh, you're a sly one... All right, forget it. Pay the money for the stuff, it's worth it. Ten grand!</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_9">
+		<text>Come on, Zadov. They're worth a grand and a half, at best! An old, threadbare jacket and a rusty sawed-off shotgun? Who could possibly need them here? This is the best offer you're gonna get, take the grand and a half, hotshot.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_10">
+		<text>On second thought, I'm going to save the money.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_11">
+		<text>Fuck it, take it:</text>
+	</string>
+
+
+	<string id="trofei_dialog_phrase_0">
+		<text>What's up?</text>
+	</string>
+	<string id="trofei_dialog_phrase_1">
+		<text>Hey, man! You want to make some money? I need mutant parts.</text>
+	</string>
+	<string id="trofei_dialog_phrase_2">
+		<text>What will you give me for them?</text>
+	</string>
+	<string id="trofei_dialog_phrase_3">
+		<text>I'll pay for them in loot. I have a contract with the scientists to supply samples. If you shoot anything, give it to me. I'll pay you properly. I can usually give you artifacts, but if I'm out of those, then it will be ammunition and health supplies? So, do you have anything to trade? 
+		\n \n
+		%c[0,0,255,255] • %c[0,255,255,255]Dog Tail (x4): %c[0,170,170,170]Jellyfish\n
+		%c[0,0,255,255] • %c[0,255,255,255]Cat Tail (x3): %c[0,170,170,170]Wrenched\n
+		%c[0,0,255,255] • %c[0,255,255,255]Pseudodog Tail: %c[0,170,170,170]Stone Blood\n
+		%c[0,0,255,255] • %c[0,255,255,255]Flesh Eye: %c[0,170,170,170]Droplet\n
+		%c[0,0,255,255] • %c[0,255,255,255]Boar Hoof (x2): %c[0,170,170,170]Thorn\n
+		%c[0,0,255,255] • %c[0,255,255,255]Tushkano Head (x2): %c[0,170,170,170]Antirad (x3)\n
+		%c[0,0,255,255] • %c[0,255,255,255]Snork Foot: %c[0,170,170,170]Slime\n
+		%c[0,0,255,255] • %c[0,255,255,255]Zombie Hand (x4): %c[0,170,170,170]Vodka, Vinca, Bandage\n
+		%c[0,0,255,255] • %c[0,255,255,255]Fracture Arm (x2):  %c[0,170,170,170]Rifled Slug (x2), Shotgun Slugs\n
+		%c[0,0,255,255] • %c[0,255,255,255]Burer Paw: %c[0,170,170,170]Fireball\n
+		%c[0,0,255,255] • %c[0,255,255,255]Controller Hand: %c[0,170,170,170]Meat Chunk\n
+		%c[0,0,255,255] • %c[0,255,255,255]Poltergeist Eye: %c[0,170,170,170]Slug\n
+		%c[0,0,255,255] • %c[0,255,255,255]Bloodsucker Tentacles: %c[0,170,170,170]Crystal Thorn\n
+		%c[0,0,255,255] • %c[0,255,255,255]Chimer Claw (x2): %c[0,170,170,170]Stone Flower\n
+		%c[0,0,255,255] • %c[0,255,255,255]Pseudogiant Paw: %c[0,170,170,170]Flash
+		</text>
+	</string>
+	<string id="trofei_dialog_phrase_4">
+		<text>I have blind dog tails.</text>
+	</string>
+	<string id="trofei_dialog_phrase_5">
+		<text>I have wild cat tails.</text>
+	</string>
+	<string id="trofei_dialog_phrase_6">
+		<text>I have pseudodog tails.</text>
+	</string>
+	<string id="trofei_dialog_phrase_7">
+		<text>I have Flesh eyes.</text>
+	</string>
+	<string id="trofei_dialog_phrase_8">
+		<text>I have boar hooves.</text>
+	</string>
+	<string id="trofei_dialog_phrase_9">
+		<text>I got a snork foot.</text>
+	</string>
+	<string id="trofei_dialog_phrase_10">
+		<text>Tushkano heads, take them away.</text>
+	</string>
+	<string id="trofei_dialog_phrase_11">
+		<text>Couple of Burer paws here, take them.</text>
+	</string>
+	<string id="trofei_dialog_phrase_12">
+		<text>A Chimera's claws. Perfect for a talisman.</text>
+	</string>
+	<string id="trofei_dialog_phrase_13">
+		<text>A controller's hand. Take this opportunity to cherish this rarity.</text>
+	</string>
+	<string id="trofei_dialog_phrase_14">
+		<text>The paw of a pseudo-giant. You've probably never seen such a thing.</text>
+	</string>
+	<string id="trofei_dialog_phrase_15">
+		<text>A bloodsucker's feelers, here you go.</text>
+	</string>
+	<string id="trofei_dialog_phrase_16">
+		<text>Got a hold of an eye of a poltergeist.</text>
+	</string>
+	<string id="trofei_dialog_phrase_17">
+		<text>Got a few zombie hands here, will that do?</text>
+	</string>
+	<string id="trofei_dialog_phrase_18">
+		<text>Hands of a Fracture. Take 'em.</text>
+	</string>
+	<string id="trofei_dialog_phrase_19">
+		<text>A rat carcass. Need it?</text>
+	</string>
+
+
+	<string id="trofei_dialog_phrase_20">
+		<text>Great, you get a Jellyfish for that:</text>
+	</string>
+	<string id="trofei_dialog_phrase_21">
+		<text>Here's a Twist for you:</text>
+	</string>
+	<string id="trofei_dialog_phrase_22">
+		<text>I'll give you a Blood for a pseudo-dog's tail</text>
+	</string>
+	<string id="trofei_dialog_phrase_23">
+		<text>Here's a Drops for that:</text>
+	</string>
+	<string id="trofei_dialog_phrase_24">
+		<text>For a boar's hoof you get a "Thorn"</text>
+	</string>
+	<string id="trofei_dialog_phrase_25">
+		<text>Here's a "Slime" for it:</text>
+	</string>
+	<string id="trofei_dialog_phrase_26">
+		<text>I'll give you one Anti-Rad for a tushkan's head:</text>
+	</string>
+	<string id="trofei_dialog_phrase_27">
+		<text>A Burer's paw is a valuable trophy, take a "Fireball" for it:</text>
+	</string>
+	<string id="trofei_dialog_phrase_28">
+		<text>For him I will give the Stone Flower:</text>
+	</string>
+	<string id="trofei_dialog_phrase_29">
+		<text>Yes, a very valuable specimen. Take this piece.</text>
+	</string>
+	<string id="trofei_dialog_phrase_30">
+		<text>Wow, what luck! Thank you, here's the artifact Flash as a reward:</text>
+	</string>
+	<string id="trofei_dialog_phrase_31">
+		<text>Was he a big guy? Did you do it yourself or did you have help? Take the crystal one.</text>
+	</string>
+	<string id="trofei_dialog_phrase_32">
+		<text>Yes, it's a rare find. Here's a Slug for you:</text>
+	</string>
+	<string id="trofei_dialog_phrase_33">
+		<text>Give it to me, here's the medicine as a reward:</text>
+	</string>
+	<string id="trofei_dialog_phrase_34">
+		<text>If it comes in handy, have some ammunition, a real hunter can always use it: </text>
+	</string>
+	<string id="trofei_dialog_phrase_35">
+		<text>Nah, you keep that stuff.</text>
+	</string>
+	<string id="trofei_dialog_phrase_36">
+		<text>I don't have that.</text>
+	</string>
+</string_table>

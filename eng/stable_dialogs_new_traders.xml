@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+<string id="military_trader_who">
+		<text>Oh, look at this, army boy! What are you doing around here, who are you?? Well, answer me when I'm talking to you!</text>
+	</string>
+	<string id="military_trader_about">
+		<text>Curb your enthusiasm, stalker, you are addressing yourself to the quartermaster of... Ah, to hell with it! Look, I don't give a shit about your relationship with the Army or any other groups around here. A man's got to make a living and my salary ain't worth crap, so I'm more than willing to sell you surplus stock and ammo, military grade issue... You're also free to hand me any goods you find and I'll throw some rubles your way, but don't expect a miracle, I'm not made of money. What are you so surprised about, never seen a man in uniform take a side job from time to time? Everyone's in on it, even my higher-ups tolerate me because I kick up a percentage of the profits their way, and the local troops look after me because for them it's good business to offload excess frags and spare mags for some booze money! Well, what are you staring at, are we gonna to do business or what?</text>
+	</string>
+	<string id="military_trader_buy">
+		<text>Alright, let's get down to business.</text>
+	</string>
+	
+	<string id="bandit_trader_0">
+		<text>And who are you?</text>
+	</string>
+	<string id="bandit_trader_1">
+		<text>They call me Profiteer. I've got a deal with the bandits: they bring me loot and I provide them with food and equipment. Besides, I keep selling the shit they bring back to them, ha-ha. Got it? Don't be confused with my neutrality - I'm just a trader, I don't pick sides. As for my buddies around here... They're just here to protect me, and in return I throw a little something their way, everyone's happy. Got it? So, are you in? Trade what you want, and get out of here. I don't wanna see your funny face just for chit-chat, you're stinking up the place.</text>
+	</string>
+	<string id="bandit_trader_2">
+		<text>Yeah, let's deal, sure.</text>
+	</string>
+
+      <string id="merc_trader_lc_info_0">
+		<text>Listen, can you tell me how to get to the Wild Territory from here?</text>
+	</string>
+	<string id="merc_trader_lc_info_1">
+		<text>The best way to the Wild Territory is through the Dead City, I'll send the coordinates to your PDA. A lot of mercs are holed up there, so beware of snipers in the city, they don't fire warning shots!</text>
+	</string>
+	<string id="merc_trader_0">
+		<text>Hi, merc!</text>
+	</string>
+	<string id="merc_trader_1">
+		<text>Hi yourself, goner. I am not a mercenary and you know it, and if you don't - then go over to my ... Uhh ... colleagues, and they will explain it to you. I offer some of their gear though, surplus stuff mostly, are you interested in something, stalker?</text>
+	</string>
+	<string id="merc_trader_2">
+		<text>Wow, let's see!</text>
+	</string>
+
+	<string id="monlit_trader_lc_info_0">
+		<text>Hey, so you've been around these parts for a while, right? I bet you know the area real well! Can you suggest any shortcuts from the Radar to the southern parts of the Zone? I'm tired of pushing through the Army Warehouses all the time, as you know it's not the pleasant walk in the park it used to be...</text>
+	</string>
+	<string id="monlit_trader_lc_info_1">
+		<text>Sure, I can give you a pointer, it's in my best interest to keep prospective customers alive and happy, heh, heh! The Western path leads to Yantar - dangerous place there, so stay sharp!</text>
+		<action>ogsm_freeplay.set_lc6_rad_xy</action>
+	</string>
+
+	<string id="monlit_trader_0">
+		<text>I didn't realize Monolith had its own traders?</text>
+	</string>
+	<string id="monlit_trader_1">
+		<text>You are only partially correct, stalker. I trade all sorts of gear and supplies with the Monolithians, but I'm not one of them. Now, you're probably curious how it came to be that I was permitted to stay here and didn't get killed on sight, right? Don't ask, trust me.. Just a hint: these Monolith followers are not quite the "fanatics" that they seem. They just have their own ... patrons, is all.</text>
+	</string>
+	<string id="monlit_trader_2">
+		<text>And what about the Brain Scorcher? The radar antennae are just down the road from here!</text>
+	</string>
+	<string id="monlit_trader_3">
+		<text>I have this special helmet from my "friends" among the "big wigs" here. Don't go trying anything funny though - it will self-destruct as soon as you try to remove it, most likely tearing off your hands in the process. Oh, believe me, these "friends" of mine know how to defend their technology. By the way, my ... employer... has asked me to tell you that you should be careful near the reactor. He may contact you himself in the future, but for now he asked me to convey his message to you: "Not everything that seems obvious to us is obvious indeed"...</text>
+	</string>
+	<string id="monlit_trader_4">
+		<text>Man, you traders really make me laugh, you'll infiltrate your way into any place, no matter how fucked up it is! I'm at a loss for words at this point!</text>
+	</string>
+
+</string_table>

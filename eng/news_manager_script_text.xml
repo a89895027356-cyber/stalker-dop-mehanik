@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="news_manager_1">
+  <text>&#8199; at Cordon</text>
+  </string>
+ <string id="news_manager_2">
+  <text>&#8199; at the Garbage</text>
+  </string>
+ <string id="news_manager_3">
+  <text>&#8199; in the Agroprom Tunnels</text>
+  </string>
+ <string id="news_manager_4">
+  <text>&#8199; at the Agroprom Research Institute</text>
+  </string>
+ <string id="news_manager_5">
+  <text>&#8199; in the Dark Valley</text>
+  </string>
+ <string id="news_manager_6">
+  <text>&#8199; at the Army Warehouses</text>
+  </string>
+ <string id="news_manager_7">
+  <text>&#8199; at Yantar</text>
+  </string>
+ <string id="news_manager_8">
+  <text>&#8199; in the X-16 lab</text>
+  </string>
+ <string id="news_manager_9">
+  <text>&#8199; at Radar</text>
+  </string>
+ <string id="news_manager_10">
+  <text>&#8199; in Pripyat</text>
+  </string>
+ <string id="news_manager_11">
+  <text>&#8199; in the X-18 lab</text>
+  </string>
+ <string id="news_manager_12">
+  <text>&#8199; at the Bar</text>
+  </string>
+ <string id="news_manager_13">
+  <text>&#8199; on the Wild Territory</text>
+  </string>
+ </string_table>

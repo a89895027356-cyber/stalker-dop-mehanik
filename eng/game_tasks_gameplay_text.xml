@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="bar_dolg_propusk_task">
+  <text>Bring an M79 grenade launcher to Plichko</text>
+  </string>
+ <string id="bar_dolg_propusk_task_descr">
+  <text>Find the M79 at the anarchists' base</text>
+  </string>
+ <string id="bar_dolg_propusk_task_descr1">
+  <text>Find the M79 at the Freedomers' armory</text>
+  </string>
+ <string id="bar_dolg_propusk_task_descr2">
+  <text>Bring the M79 to Plichko</text>
+  </string>
+ <string id="plichko_task">
+  <text>Plichko</text>
+  </string>
+ <string id="game_tasks_0">
+  <text>My map task</text>
+  </string>
+ </string_table>

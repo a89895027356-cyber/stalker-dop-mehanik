@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="dialogs_military_0">
+  <text>Just a moment, let me think a while. Show me what you've got.</text>
+  </string>
+ <string id="dialogs_military_1">
+  <text>Thanks. The "Cactus" will come in handy to me.</text>
+  </string>
+ </string_table>

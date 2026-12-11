@@ -1,0 +1,2177 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="mil_trader_pda_reward_0">
+		<text>Here's some more PDAs.</text>
+	</string>
+	<string id="mil_trader_pda_reward_1">
+		<text>You're a real killer, Marked One.</text>
+	</string>
+	<string id="mil_trader_pda_reward_11">
+		<text>I suppose.</text>
+	</string>
+
+	<string id="kakie_dela_s_ecologami">
+		<text>Look, do you have any business with ecologists?</text>
+	</string>
+	<string id="ty_o_chem">
+		<text>Wha... What?! What damn ecologists?! What' ya talking about?! Scientists and Duty are our most bitter enemies! Only business we do with them is slicing them up! We... eh... You... How do you know about it anyway? Just zip it!! Or I... I'm fucked.</text>
+	</string>
+	<string id="sahar_rasskazal">
+		<text>How do I know? Sakharov dropped a word or two 'bout some drunkard... Who exchanged a really cool gun for a case of vodka.</text>
+	</string>
+	<string id="moi_gromoboi">
+		<text>My "MOD X Gen. 3"!.. Whe... Where is it? Did you see it?!</text>
+	</string>
+	<string id="takoi_zaebatelskiy">
+		<text>You mean that rifle perfected for long range combat?</text>
+	</string>
+	<string id="da_takoi">
+		<text>Yeah! That's it! Have you seen it?!</text>
+	</string>
+	<string id="nea_ne_videl">
+		<text>Ah... Nope, I haven't...</text>
+	</string>
+	<string id="fuck">
+		<text>D... Damn... How the hell did I happen to lose it?.. It's all 'cause of those voices... In my head, making me exhausted... Now, again... Hey, be so kind, friend, bring me some vodka!</text>
+	</string>
+	<string id="chto_dash">
+		<text>What's in it for me?</text>
+	</string>
+	<string id="patronov_dam">
+		<text>Really, Marked One!? Even I grew more sober by that! Can't you do a favor for free once in your life?! Screw you!.. Ok, I understand... The only thing I've got left is some ammo for that "Commando ISG" of mine... I don't need them, anyway... Bring me 10 bottles - and they are yours, all of them!</text>
+	</string>
+	<string id="horosho_prinesu">
+		<text>Deal. I'm gone searching already.</text>
+	</string>
+	<string id="idi_nafig">
+		<text>No way, I'm not in the mood to rumble all over the Zone to get vodka for you.</text>
+	</string>
+	<string id="poluchi_vodku">
+		<text>Here you are - firewater, 10 bottles, just as you've requested.</text>
+	</string>
+	<string id="oi_spasibo">
+		<text>Thanks, Marked One, you've been my savior... My ticket into oblivion... Take your cartridges...</text>
+	</string>
+	<string id="ne_peite_bolshe">
+		<text>Make sure you don't go too far.</text>
+	</string>
+
+	<string id="stvol_u_menya">
+		<text>I have seen it and actually, as a matter of fact, I have it with me.</text>
+	</string>
+	<string id="verni_stvol">
+		<text>Listen to me, Marked One. Give it back to me, please... Whatever I have, I'll give it to you!</text>
+	</string>
+	<string id="chto_est">
+		<text>Would you care to be more specific about this "whatever"?</text>
+	</string>
+	<string id="vibiraj">
+		<text>C'mon, choose...</text>
+	</string>
+	<string id="artefakty">
+		<text>Artifacts.</text>
+	</string>
+	<string id="oruzhie">
+		<text>Guns.</text>
+	</string>
+	<string id="bablo">
+		<text>Money.</text>
+	</string>
+	<string id="ostavlu_sebe">
+		<text>No, I'd better keep it for myself.</text>
+	</string>
+	<string id="vot_beri">
+		<text>There you are. I've been keeping it for a rainy day...  \nMany thanks for showing sympathy for an old drunk!</text>
+	</string>
+	<string id="zhal">
+		<text>Sorry to hear that... \nIt's up to you, anyway...</text>
+	</string>
+
+
+
+	<string id="mil_bodyguard_dialog_0">
+		<text>What do you want?</text>
+	</string>
+	<string id="mil_bodyguard_dialog_1">
+		<text>I'm looking for the leader of Freedom. I've got extremely important information for him.</text>
+	</string>
+	<string id="mil_bodyguard_dialog_2">
+		<text>Oh, and just how important is it?</text>
+	</string>
+	<string id="mil_bodyguard_dialog_5">
+		<text>I came across a group of Duty members not far from your base.</text>
+	</string>
+	<string id="mil_bodyguard_dialog_6">
+		<text>Uh-oh... Looks like Duty is trying to equalize again... \nOk, you can enter, but make sure to put that piece away. Don't even think of making a mess in here, or you'll be leaving as quickly as you came, feet first.</text>
+	</string>
+	<string id="mil_bodyguard_dialog_7">
+		<text>OK.</text>
+	</string>
+	<string id="mil_cook_common1_0">
+		<text>Good afternoon.</text>
+	</string>
+	<string id="mil_cook_common1_101">
+		<text>Uh-huh!</text>
+	</string>
+	<string id="mil_cook_common1_102">
+		<text>Meaning?</text>
+	</string>
+	<string id="mil_cook_common1_103">
+		<text>Sure thing.</text>
+	</string>
+	<string id="mil_cook_common1_104">
+		<text>What's so funny?</text>
+	</string>
+	<string id="mil_cook_common1_105">
+		<text>Hey, man! Good to see ya!</text>
+	</string>
+	<string id="mil_cook_common1_106">
+		<text>Hello.</text>
+	</string>
+	<string id="mil_cook_common1_107">
+		<text>Long time no see!</text>
+	</string>
+	<string id="mil_cook_common1_108">
+		<text>Have we met before?</text>
+	</string>
+	<string id="mil_cook_common1_109">
+		<text>Errrr.... Yeah! Hehe...</text>
+	</string>
+	<string id="mil_cook_common1_110">
+		<text>To be honest, I can't seem to recall who you are.</text>
+	</string>
+	<string id="mil_cook_common1_111">
+		<text>Hrm... Yeah, it's fine, no problem.</text>
+	</string>
+	<string id="mil_cook_common2_0">
+		<text>What is this place, anyway?</text>
+	</string>
+	<string id="mil_cook_common2_201">
+		<text>This place... a nice little place... It's just a normal place, you know... just some people making a living, hehe...</text>
+	</string>
+	<string id="mil_cook_common2_202">
+		<text>So what?</text>
+	</string>
+	<string id="mil_cook_common2_203">
+		<text>Pfft... You're asking some tough questions, Mr. Stranger!</text>
+	</string>
+	<string id="mil_cook_common2_204">
+		<text>And what if you cut to the chase?</text>
+	</string>
+	<string id="mil_cook_common2_205">
+		<text>Hey, relax! Hold on... well... it's just a normal place! A quiet one. All good all around. Yeah...you relax, alright? Don't get all worked up...</text>
+	</string>
+	<string id="mil_cook_common3_0">
+		<text>And who might you be?</text>
+	</string>
+	<string id="mil_cook_common3_301">
+		<text>Me?</text>
+	</string>
+	<string id="mil_cook_common3_302">
+		<text>Exactly. You. Not me.</text>
+	</string>
+	<string id="mil_cook_common3_303">
+		<text>Haha, that's a good one! Me... What about me? I'm fine... Well, I... I make food... So, there. I'm a chef! The master of slices and spices! You know - parsley, dill, herbs, stuff like that... Bread, too... Right?</text>
+	</string>
+	<string id="mil_cook_common3_304">
+		<text>Got it.</text>
+	</string>
+	<string id="mil_cook_common3_305">
+		<text>Also, tinned foods... condensed milk with sugar... ham in a can... roast beef with tomato dressing... yeah...</text>
+	</string>
+	<string id="mil_cook_common3_306">
+		<text>I got it.</text>
+	</string>
+	<string id="mil_cook_common3_307">
+		<text>French bread... ketchup... eggs... brown bread... cheese, what have you. Wieners, too! And sausages! Fowl... cold, not flying.</text>
+	</string>
+	<string id="mil_cook_common3_308">
+		<text>OK, fine, I understand! Tell me your name at least.</text>
+	</string>
+	<string id="mil_cook_common3_309">
+		<text>Huh?.. Oh! Slavik is my name... that's just a label... No! It's an apron! I've got this white apron... Hey, look... Sit down, don't be a target... 'Cause, that sniper, you know... pick you off! .. They're, you know... They're like that...</text>
+	</string>
+	<string id="mil_cook_common4_0">
+		<text>Isn't there a village nearby?</text>
+	</string>
+	<string id="mil_cook_common4_401">
+		<text>Well...</text>
+	</string>
+	<string id="mil_cook_common4_402">
+		<text>Well, what?</text>
+	</string>
+	<string id="mil_cook_common4_403">
+		<text>Eh?</text>
+	</string>
+	<string id="mil_cook_common4_404">
+		<text>A village.</text>
+	</string>
+	<string id="mil_cook_common4_405">
+		<text>Ahh... There is something. Some food there... condensed milk for one...</text>
+	</string>
+	<string id="mil_cook_common4_406">
+		<text>How do I get there?</text>
+	</string>
+	<string id="mil_cook_common4_407">
+		<text>Eh? Wait. Let me think... Nah, look, do you really need all that? Relax... Sit... Let's sit and have a smoke, OK?</text>
+	</string>
+	<string id="mil_cook_common4_408">
+		<text>I need to get to the village.</text>
+	</string>
+	<string id="mil_cook_common4_409">
+		<text>Alright... we just sit here, have a smoke.. Then we go... I'll take you there. No problem.</text>
+	</string>
+	<string id="mil_cook_common4_410">
+		<text>Don't go to all that trouble. Just tell me how to get there.</text>
+	</string>
+	<string id="mil_cook_common4_411">
+		<text>Sure... Hey, you're really challenging me here! We'll go there together in just a sec. First we just sit down, OK, and...</text>
+	</string>
+	<string id="mil_cook_common5_0">
+		<text>Listen, would you know where I can get some equipment?</text>
+	</string>
+	<string id="mil_cook_common5_501">
+		<text>Equipment? That's some code-speak to me, bro!</text>
+	</string>
+	<string id="mil_cook_common5_502">
+		<text>Equipment. Weapons. Artifacts.</text>
+	</string>
+	<string id="mil_cook_common5_503">
+		<text>Weapons... no... my knife... Want my knife? No? Yeah... Artifacts. What the hell for? Take it easy. C'mon, sit. Light one up with me. Let's talk... about artifacts...</text>
+	</string>
+	<string id="mil_cook_common5_504">
+		<text>Where can I find artifacts in this area?</text>
+	</string>
+	<string id="mil_cook_common5_505">
+		<text>That's easy! Artifacts... We got artifacts up to our ears! You know the radioactive swamp? No? Doesn’t matter. It's there. I mean, the artifacts. Are there. You just stop flapping about. Take it easy. Eh? Artifacts... he-he-he... artifacts-shmartifacts...</text>
+	</string>
+	<string id="mil_cook_common6_0">
+		<text>OK. Take care.</text>
+	</string>
+	<string id="mil_cook_common6_601">
+		<text>Sure... sit down though, you're already here.</text>
+	</string>
+	<string id="mil_cook_common6_602">
+		<text>I'm leaving.</text>
+	</string>
+	<string id="mil_cook_common6_603">
+		<text>Eh? Sure thing... relax... OK? Close the door behind me, I'm leaving... ta-da-da-da...</text>
+	</string>
+	<string id="mil_cook_dialog_0">
+		<text>Come, sit down! We'll have a good time...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_0">
+		<text>Let's have a drink, why don't we?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_1">
+		<text>Sure thing, bro! Pour it!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_2">
+		<text>Well, well... Cheers!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_3">
+		<text>Yes, that was a good one! Hold the bottle... there's some more left.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_4">
+		<text>So, how about one more?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_5">
+		<text>Ahhhh... awesome! Too bad the bottle's been taken care off already. Got some more?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_6">
+		<text>Let me see.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_0">
+		<text>Yeah, here! Hold your shot steady.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_1">
+		<text>He-he... that was neat! A new one right out of nowhere. You got a warehouse full of them or what?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_2">
+		<text>You, umm... Go ahead, drink. I haven't had much practice lately.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_3">
+		<text>To our victory! Yeaaahh... Ahhh, good times, good times!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_4">
+		<text>Yes... to our victory!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_5">
+		<text>C'mon, c'mon, let's do another one... You got an... an-n-nother one, huh?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_6">
+		<text>Let me look...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_0">
+		<text>OK... this will be the last one, alright?... That's all I can handle tonight...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_1">
+		<text>Give it h-h-h-eee... hheere!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_2">
+		<text>Whoa... look at you... Did you drink all of that on your own?...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_3">
+		<text>Hic! Tha-a-at, bro, is the bbb... bottom! Mmmm... Hhhhhm...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_0">
+		<text>I heard something about Freedom having an impressive grenade launcher. Sure would be fun to take a look at that baby.</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_1">
+		<text>What are you getting at, man? You want me to... to give you... to spill the beans?.. What kind of fool do you take me for?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_2">
+		<text>Calm down. I didn't know it was that serious.</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_3">
+		<text>You don't go snooping around for our weapons, got that? Who the hell are you, anyway? I've never seen you before!</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_4">
+		<text>Hey, come on! I only asked a question...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_5">
+		<text>Tsss! Be careful with that, alright?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_6">
+		<text>Done deal.</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_0">
+		<text>I, umm... ahem... I heard you guys got a pretty cool grenade launcher... All I wanna do is just take a look at it, see? Just get a quick glimpse of it... What do you say? Just a real quick look...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_1">
+		<text>Whaat?... You, umm... go to... ah, hell, what was it... I forgot! What were you asking about?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_2">
+		<text>Oh for fuck's sake... Gre-nade laun-cher... I'd like to... see it!</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_3">
+		<text>Nah... that you can't... anything you want, friend, but not that... No can do!</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_4">
+		<text>Umm, ok... I, umm... didn't mean anything by it! Just asking...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_3_0">
+		<text>Hic! Argh... Grenade launcher, huh?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_3_1">
+		<text>W-what?.. Oh! Well, it... it's in the village! We actually had... two of 'em... but those... r-retards! They lost it... wasted it!</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_3_2">
+		<text>Re-really? Wow, those... m-morons...</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_100">
+		<text>Hello, brother. I'm a Duty member and we're here on a mission. Would you like to join us?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1001">
+		<text>Not particularly interested.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1002">
+		<text>Then get our of way way... loner.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_101">
+		<text>I'm up for it.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_102">
+		<text>Excellent. There, behind that hill, is the main breeding ground of those bastards - the "Free" ones - and me and my boys are going to stir it up properly. There's just one little problem. The base has only one entrance and it is well guarded. We thought of busting a hole in the fence, but their sniper in the tower won't let us. I don't want to send my guys to catch his bullets... but you - he'll let you come close and definitely won't shoot on sight. If you take him out, we'll owe you. Plus, if it goes as planned, you'll be able to take any equipment at the base, whatever you want.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_103">
+		<text>Go on.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_104">
+		<text>I've already told you: all you need to do is knock off the sniper at that tower above the fence. \nSo, what do you say?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1041">
+		<text>No, I'm not ready yet.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1042">
+		<text>Then get out of the way.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_105">
+		<text>I'll try.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1051">
+		<text>That's great! As soon as you take him out, we'll start the fireworks.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_106">
+		<text>There's one small problem. Since the base has only one entrance, a well-guarded one at that, we quickly thought of making another one, but...</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_107">
+		<text>But what?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_108">
+		<text>I sent my guy at night to blow a hole in the fence. Well, either their sniper is too good or it just wasn't our day, but my guy went down. Now the dynamite is on the fence, but we can't blow it up.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_109">
+		<text>Why?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_110">
+		<text>I don't want to send my boys under that asshole's bullets, but you stand a great chance of taking him out. He won't shoot you on sight for sure. What do you say?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_111">
+		<text>How much will I get?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_112">
+		<text>Now that's talking business. 2000 from us for the sniper, plus a whole lot of gear at the base. Lots of dead bodies will be there soon, I can promise you that. So, you can help us and help yourself. How about it?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_120">
+		<text>Deal.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_121">
+		<text>Good luck.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_130">
+		<text>First I have to see how it all looks, then I'll tell you.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_131">
+		<text>We'll wait. But not for long.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_200">
+		<text>Thanks for your help, Marked One. Here is your reward.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_201">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_300">
+		<text>We made a deal, didn't we?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_400">
+		<text>So, you knocked off the sniper. Here's your fair compensation.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_401">
+		<text>Gotcha.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_402">
+		<text>Step aside, will you? We need to get ready...</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_403">
+		<text>OK.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_411">
+		<text>Some other time.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_412">
+		<text>Do as you will.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_413">
+		<text>See you.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_420">
+		<text>Will we continue?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_421">
+		<text>What exactly?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_450">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_451">
+		<text>We're about to blow up the fence and get the party going. I can see you're a good shooter - maybe you could take care of the tower snipers? With snipers out of the way, we'll have an easier time getting to that spaz Lukash.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_501">
+		<text>Did you knock off the sniper?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_502">
+		<text>Yes.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_503">
+		<text>Great work! Cleared the road for us... Here's a little something for your troubles.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_504">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_506">
+		<text>What do I have to do?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_507">
+		<text>Take care of the other snipers while we deal with these bastards. I can see you're good at that kind of thing.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_5070">
+		<text>Some other time.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_5071">
+		<text>Well, decide for yourself. I won't make you.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_508">
+		<text>Deal.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_5080">
+		<text>There we go, great.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_601">
+		<text>Don't interfere, Marked One.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_602">
+		<text>OK.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_701">
+		<text>Go on your way.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_702">
+		<text>OK.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_801">
+		<text>What now?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_802">
+		<text>Nothing.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_0">
+		<text>Three assholes down, just like that! You came just in time: didn't blow our cover and came out safe and sound. By the way, I think no one has to know about this, eh?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_1">
+		<text>I don't think so.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_2">
+		<text>Perfect. Are you looking for a way to earn some dough, stalker?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_20">
+		<text>Difficult to say.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_21">
+		<text>What, you don't feel like living anymore?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_22">
+		<text>I guess, I do.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_3">
+		<text>Something like that.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_30">
+		<text>Maybe.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_4">
+		<text>Then follow us, talk to our commander.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_5">
+		<text>Commander?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_6">
+		<text>Sure. Skull will tell you everything himself.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_7">
+		<text>OK.</text>
+	</string>
+	<string id="mil_freedom_commander_1001">
+		<text>What's up, stalker! You're just in time. We're defending against Monolith jerks, and the next wave is about to arrive! Believe it or not, we just had our last sniper knocked off! Can you help? We'll pay back after the fight - you won't be sorry!</text>
+	</string>
+	<string id="mil_freedom_commander_10011">
+		<text>No, I cannot help you.</text>
+	</string>
+	<string id="mil_freedom_commander_10012">
+		<text>That's too bad. Come back if you change your mind.</text>
+	</string>
+	<string id="mil_freedom_commander_1002">
+		<text>I will.</text>
+	</string>
+	<string id="mil_freedom_commander_1003">
+		<text>Great! Go to the tower, there's a sniper rifle and a bunch of ammo. Pick them off from above and don't come down, or you run the risk of getting it from our own guys. Is the assignment clear?</text>
+	</string>
+	<string id="mil_freedom_commander_1004">
+		<text>As clean as a whistle.</text>
+	</string>
+	<string id="mil_freedom_commander_1005">
+		<text>As it should be. I hope to talk to you in the morning. Oh, and don't walk off too far... Or I might think you've decided to run off. And that would mean you-know-what, so keep that in mind! Now, assume your position.</text>
+	</string>
+	<string id="mil_freedom_commander_1007">
+		<text>That's right. OK, let's get to work. A Monolith group might be trying to break through here. That means it's gonna get hot real soon.</text>
+	</string>
+	<string id="mil_freedom_commander_1008">
+		<text>Got it.</text>
+	</string>
+	<string id="mil_freedom_commander_1009">
+		<text>You're right. I hope they won't be too many...</text>
+	</string>
+	<string id="mil_freedom_commander_1010">
+		<text>Where is my place?</text>
+	</string>
+	<string id="mil_freedom_commander_1011">
+		<text>Go to the tower, there's a Dragunov and some ammo. You'll be able to pick them off from above, but don't come down - you may get caught in the crossfire. Is the assignment clear?</text>
+	</string>
+	<string id="mil_freedom_commander_1012">
+		<text>Yes.</text>
+	</string>
+	<string id="mil_freedom_commander_2001">
+		<text>Stake out your own spot 'cause later you won't have time!</text>
+	</string>
+	<string id="mil_freedom_commander_3001">
+		<text>Looks like we took them all down. I say that's enough for today. Thanks for your help! Here, take this - a little bit of money to cheer you up.</text>
+	</string>
+	<string id="mil_freedom_commander_3002">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_freedom_commander_3003">
+		<text>Good luck, Marked One!</text>
+	</string>
+	<string id="mil_freedom_commander_4001">
+		<text>Hey, Marked One! Did Lukash send you?</text>
+	</string>
+	<string id="mil_freedom_commander_4002">
+		<text>Yes. He asked me to help you.</text>
+	</string>
+	<string id="mil_freedom_commander_4003">
+		<text>You're just in time. We're fending off the Monolith jerks, and the next wave is almost here! Believe it or not, we just had our last sniper knocked off! Can you help? We'll pay back after the fight - you won't be sorry!</text>
+	</string>
+	<string id="mil_freedom_commander_5001">
+		<text>Looks like we took them all down. I say that's enough for today. Thanks for your help! Here, take this - a little bit of money to cheer you up.</text>
+	</string>
+	<string id="mil_freedom_commander_5002">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_freedom_commander_5003">
+		<text>Good luck, Marked One.</text>
+	</string>
+	<string id="mil_freedom_commander_common2_0">
+		<text>What's this place?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_1">
+		<text>We call it the Barrier... that's what it basically is. It's about the last normal outpost this side of the Zone's center. It's a sort of buffer, you know, between the people and the final frontier.</text>
+	</string>
+	<string id="mil_freedom_commander_common2_2">
+		<text>What is there beyond it?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_3">
+		<text>Only death... or serving Monolith. "Our Monolith! In your name we..." Damn! \nIn short, no one can go in there, but plenty of filth crawls out of there. That's why we're based here, trying to prevent the muck from infesting the Zone. Like some kind of Jedis, hehe. We also detain the really stupid ones - or at least try not to let them creep too close to the scorcher.</text>
+	</string>
+	<string id="mil_freedom_commander_common2_4">
+		<text>Why do you do that?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_5">
+		<text>Who else but us? Duty? They are the shit when it comes to eradicating monsters and eliminating unwanted stalkers, but you should try some time to make them actually do something useful! Do you see them here? No? That's what I mean. We, on the other hand, do not aim to destroy the creatures that live here. A barrier, a normal barrier - that should be enough. As long as no side crosses the line...</text>
+	</string>
+	<string id="mil_freedom_commander_common2_6">
+		<text>And what if someone does?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_7">
+		<text>Anything can happen. Anything. I don't want to...</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_1000">
+		<text>Halt! Access to the arsenal is restricted to Freedom members only.</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2000">
+		<text>There, now you can enter the arsenal. Except there's a little problem...</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2001">
+		<text>What problem?</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2002">
+		<text>Don't sweat it, it's nothing terrible. The lock is jammed, that's all. If you really can't wait, just shoot it to pieces, I'll replace it later.</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2003">
+		<text>I see.</text>
+	</string>
+	<string id="mil_hunter_dialog_1">
+		<text>Skinflint sent me here to clear off the bloodsuckers.</text>
+	</string>
+	<string id="mil_hunter_dialog_101">
+		<text>So, stalker, what brought you to this sinister place? My advice is run for your life before it's too late!</text>
+	</string>
+	<string id="mil_hunter_dialog_2">
+		<text>Ahh, now that's another matter... Hell only knows what's going on here! A couple of our folks went into the village and never came back. Heck, we're not too keen on dying yet either! We're sitting here, deciding what to do next.</text>
+	</string>
+	<string id="mil_hunter_dialog_201">
+		<text>Hey, bro, way to freak out last night!</text>
+	</string>
+	<string id="mil_hunter_dialog_202">
+		<text>Meaning?</text>
+	</string>
+	<string id="mil_hunter_dialog_203">
+		<text>We were just sitting around and then you barge in piss drunk! And you barge right into the village, right into those bloodsuckers! Good thing we were there to put some brakes on you and make you sleep it off.</text>
+	</string>
+	<string id="mil_hunter_dialog_204">
+		<text>And what are you doing here?</text>
+	</string>
+	<string id="mil_hunter_dialog_205">
+		<text>Hell only knows what's going on here! A couple of our folks went into the village and never came back. Heck, we're not too keen on dying yet either! We're sitting here, deciding what to do next.</text>
+	</string>
+	<string id="mil_hunter_dialog_3">
+		<text>Did you see the bloodsuckers?</text>
+	</string>
+	<string id="mil_hunter_dialog_301">
+		<text>So? How did it go?</text>
+	</string>
+	<string id="mil_hunter_dialog_302">
+		<text>I got rid of them.</text>
+	</string>
+	<string id="mil_hunter_dialog_303">
+		<text>Wow! You rock! Heck, you came out alive, so the next round of drinks is on you!</text>
+	</string>
+	<string id="mil_hunter_dialog_304">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_hunter_dialog_4">
+		<text>No. Our guys were supposed to go to the old water tower; that's probably where they went down. Well, if you made a deal with Skinflint, go there and check it out... Oh, before you go, give us an address, will you? We'll write to your family if something goes wrong.</text>
+	</string>
+	<string id="mil_hunter_dialog_401">
+		<text>Why are you wandering around like a ghost?</text>
+	</string>
+	<string id="mil_hunter_dialog_402">
+		<text>Just looking around.</text>
+	</string>
+	<string id="mil_hunter_dialog_5">
+		<text>Seems to me you're too kind... OK, I'll go.</text>
+	</string>
+	<string id="mil_hunter_dialog_501">
+		<text>What brought you here, to this sinister place?</text>
+	</string>
+	<string id="mil_hunter_dialog_502">
+		<text>Just looking around.</text>
+	</string>
+	<string id="mil_hunter_dialog_503">
+		<text>Was this the best place you could find? This is probably the shittiest spot in the whole Zone...</text>
+	</string>
+	<string id="mil_hunter_dialog_504">
+		<text>What's so bad about this place?</text>
+	</string>
+	<string id="mil_hunter_dialog_505">
+		<text>Hell only knows what's going on here! Looks like the village is now home to a swarm of bloodsuckers. A couple of our folks went into the village and never came back. Heck, we're not too keen on dying yet either, so we're sitting here, deciding what to do next.</text>
+	</string>
+	<string id="mil_hunter_dialog_506">
+		<text>So, you're not sure yourself?</text>
+	</string>
+	<string id="mil_hunter_dialog_507">
+		<text>Right on! If you have nothing else to do and your head isn't working right, you're welcome to take a stroll through the village. If you clear off those critters, Skinflint will surely shell something out for you. Write down an address, will you? We'll notify your family if something goes wrong.</text>
+	</string>
+	<string id="mil_hunter_dialog_508">
+		<text>OK, I'll go check it out.</text>
+	</string>
+	<string id="mil_hunter_dialog_601">
+		<text>You didn't go through the village, did you?</text>
+	</string>
+	<string id="mil_hunter_dialog_602">
+		<text>Yes.</text>
+	</string>
+	<string id="mil_hunter_dialog_603">
+		<text>A couple of our folks went there and didn't come back. Did you happen to see them?</text>
+	</string>
+	<string id="mil_hunter_dialog_604">
+		<text>No, I didn't. Just a few corpses on the ground.</text>
+	</string>
+	<string id="mil_hunter_dialog_605">
+		<text>Did you see bloodsuckers?</text>
+	</string>
+	<string id="mil_hunter_dialog_606">
+		<text>Yep. Go ahead and look for yourself, it's safe now - I mowed them down.</text>
+	</string>
+	<string id="mil_hunter_dialog_607">
+		<text>Wow! That's impressive! Know what... go see Skinflint at our base. He pays for good work.</text>
+	</string>
+	<string id="mil_hunter_dialog_7">
+		<text>OK, I'll go check it out.</text>
+	</string>
+	<string id="mil_hunter_dialog_701">
+		<text>So? How did it go?</text>
+	</string>
+	<string id="mil_hunter_dialog_702">
+		<text>I slaughtered those beasts.</text>
+	</string>
+	<string id="mil_hunter_dialog_703">
+		<text>Wow, you showed them! Know what... go see Skinflint at our base. He pays for good work.</text>
+	</string>
+	<string id="mil_hunter_dialog_704">
+		<text>I will.</text>
+	</string>
+	<string id="mil_hunter_dialog_80">
+		<text>OK, whatever...</text>
+	</string>
+	<string id="mil_hunter_dialog_801">
+		<text>What brought you here?</text>
+	</string>
+	<string id="mil_hunter_dialog_802">
+		<text>Just looking around...</text>
+	</string>
+	<string id="mil_hunter_dialog_803">
+		<text>Was this the best place you could find? This is probably the shittiest spot in the whole Zone...</text>
+	</string>
+	<string id="mil_hunter_dialog_804">
+		<text>What's so bad about this place?</text>
+	</string>
+	<string id="mil_hunter_dialog_805">
+		<text>Ah, hell knows. Looks like bloodsuckers have settled down in the village. A couple of our folks went into the village and never came back. Heck, we're not too keen on dying yet, either!</text>
+	</string>
+	<string id="mil_hunter_dialog_806">
+		<text>So, you're not sure yourself?</text>
+	</string>
+	<string id="mil_hunter_dialog_807">
+		<text>Right on! If you have nothing else to do and your head isn't working right, you're welcome to take a stroll through the village. If you clear off those critters, Skinflint will surely shell something out for you. Write down an address, will you? We'll send a letter to your family if something goes wrong.</text>
+	</string>
+	<string id="mil_hunter_dialog_808">
+		<text>OK, I'll go check it out.</text>
+	</string>
+	<string id="mil_hunter_dialog_901">
+		<text>So? How did it go?</text>
+	</string>
+	<string id="mil_hunter_dialog_902">
+		<text>I slaughtered those beasts.</text>
+	</string>
+	<string id="mil_hunter_dialog_903">
+		<text>Wow, that was awesome! My honest congratulations! And the best thing is, you're still alive...</text>
+	</string>
+	<string id="mil_hunter_dialog_904">
+		<text>Thank you.</text>
+	</string>
+	<string id="mil_leader_start_dialog_10001">
+		<text>Since you helped our guys at the Barrier, you can count on getting some rest on our territory, as well as our help. Oh, and my personal appreciation - a bit of legal tender for you - from this moment on, you're welcome in our group.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1001">
+		<text>Hey, stalker. What do you need?</text>
+	</string>
+	<string id="mil_leader_start_dialog_10011">
+		<text>Nothing much, really.</text>
+	</string>
+	<string id="mil_leader_start_dialog_10012">
+		<text>Then let's get out of here, OK? Time is money.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1100">
+		<text>I saw a group of Duty members in a farmstead near your base. About eight men, well equipped.</text>
+	</string>
+	<string id="mil_leader_start_dialog_11001">
+		<text>Why the hell did you split from the Barrier? Get out of here and don't let me catch sight of you near my base ever again.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1101">
+		<text>Damn, these punks just won't settle down! Fine, we'll have to teach them a lesson. Hey, stalker, want to help us for a reward? Talk to Max, our chief. You two will get a crew together and root out those suckers.</text>
+	</string>
+	<string id="mil_leader_start_dialog_11011">
+		<text>OK.</text>
+	</string>
+	<string id="mil_leader_start_dialog_11012">
+		<text>Good luck, stalker.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1200">
+		<text>I've already dealt with them.</text>
+	</string>
+	<string id="mil_leader_start_dialog_12001">
+		<text>So, you didn't handle the snitch business and failed at the Barrier, too? Get lost from my base and don't ever show up again!</text>
+	</string>
+	<string id="mil_leader_start_dialog_1210">
+		<text>For real? How many of them did you say there were?</text>
+	</string>
+	<string id="mil_leader_start_dialog_1221">
+		<text>Eight men.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1222">
+		<text>You're a speedy one, stalker... OK, so, do you mind helping us out with something else? I'm ashamed to admit that there's a snitch among us. His name is Pavlik. He's leaking valuable info and that must be stopped.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1223">
+		<text>In what way?</text>
+	</string>
+	<string id="mil_leader_start_dialog_1300">
+		<text>You must follow him to the farmstead and discover whose rat he is. He doesn't know you and isn't aware of our conversation either, so...</text>
+	</string>
+	<string id="mil_leader_start_dialog_13001">
+		<text>You think I have work for you to do?</text>
+	</string>
+	<string id="mil_leader_start_dialog_13002">
+		<text>Perhaps.</text>
+	</string>
+	<string id="mil_leader_start_dialog_13003">
+		<text>We've learned there's a rat in our midst, by the name of Pavlik. He's leaking valuable information. We know that for a fact, but don't have proof. Your task is to spy him out and discover who he is singing for. I think he's going to a meet tonight. You'll follow him quietly. Just be careful that he doesn't see you - he's extremely cautious. After you find out the identity of his connection, bump him off and the other guy, too, for good measure.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1301">
+		<text>I'll do it.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1302">
+		<text>We've learned there's a rat in our midst, by the name of Pavlik. He's leaking valuable information. We know that for a fact, but don't have proof. Your task is to spy him out and discover who he is singing for. I think he's going to a meet tonight. You'll follow him quietly. Just be careful that he doesn't see you - he's extremely cautious. After you find out the identity of his connection, bump him off and the other guy, too, for good measure.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1391">
+		<text>No, not now.</text>
+	</string>
+	<string id="mil_leader_start_dialog_14001">
+		<text>There's one thing I wanted to ask you about.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1500">
+		<text>He just left, so you'll have to catch up with him. Remember: you can and should bump him off, but only after he's exposed the agent he's ratting to. You'll have to eliminate the other guy, too.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1501">
+		<text>Got it.</text>
+	</string>
+	<string id="mil_leader_start_dialog_2001">
+		<text>I told you to go talk to Max.</text>
+	</string>
+	<string id="mil_leader_start_dialog_3001">
+		<text>So, the assignment is complete... Good, good. I've got another one for you!</text>
+	</string>
+	<string id="mil_leader_start_dialog_3002">
+		<text>Hrm... What is it?</text>
+	</string>
+	<string id="mil_leader_start_dialog_30021">
+		<text>Sadly, I have to admit there's a snitch in our ranks. His name is Pavlik. He's leaking valuable information, and that must be stopped.</text>
+	</string>
+	<string id="mil_leader_start_dialog_3003">
+		<text>Exactly. I believe he will go to his meet some time between 10 and 11 p.m. It's going to be dark enough to give him some cover from prying eyes, but the nocturnal mutants won't be out yet. Go forth, stalker. After you're done, you will become a member of our group. Remember, you must catch the snitch red-handed! You've got to take him down during his meet, otherwise we won't be able to work out who his contact is and the whole affair would be for nothing.</text>
+	</string>
+	<string id="mil_leader_start_dialog_4001">
+		<text>You're still here?</text>
+	</string>
+	<string id="mil_leader_start_dialog_5001">
+		<text>Great job, Marked One! Here, take this... your payment for taking care of the snitch. You're welcome to rest on our territory whenever you want and you can also count on our help. Only, there's one more affair I'd like you to deal with for me. I hope you're not too tired?</text>
+	</string>
+	<string id="mil_leader_start_dialog_5002">
+		<text>What do you have in mind, exactly?</text>
+	</string>
+	<string id="mil_leader_start_dialog_5003">
+		<text>If you feel up to it, go to the barrier outpost near the Scorcher. We've had reports from observation points claiming heavy activity can be seen beyond the horizon. We suspect that Monolith are planning a new attempt to break through, but perhaps it's just a stray pack of mutants heading for the barrier. Regardless, the guys need extra hands, every gun counts.</text>
+	</string>
+	<string id="mil_leader_start_dialog_5004">
+		<text>Well, you did help the guys at the Barrier, so - relax.</text>
+	</string>
+	<string id="mil_leader_start_dialog_6001">
+		<text>Relax. There's no work right now.</text>
+	</string>
+	<string id="mil_leader_start_dialog_7001">
+		<text>Yeah, you screwed up that mission... that sucks. Still, there's always another chance!</text>
+	</string>
+	<string id="mil_leader_start_dialog_7002">
+		<text>What chance?</text>
+	</string>
+	<string id="mil_leader_start_dialog_7003">
+		<text>As you probably know by now, we are very close to the Brain Scorcher here. We are constantly getting hit by waves of mutants and those Monolith freaks coming from beyond the scorcher, from the center of the Zone. We have therefore set up a defensible barrier nearby to hold back anything that comes from there. Our guys have been holding the line so far, sacrificing their lives to protect us all. We will appreciate it if you'd drop by the barrier whenever you're in the area and lend us a hand. Ammo doesn't grow on trees, and our men are stretched thin as it is in our feud with those Duty chumps, so an extra gun is most welcome. Any time you're in the area, speak to one of ours called Cap - he's the commander at the Barrier - and see if he needs any help. There's usually something to be done... Just ask him what he needs you to do!</text>
+	</string>
+	<string id="mil_leader_start_dialog_7004">
+		<text>OK, I'll do it.</text>
+	</string>
+	<string id="mil_leader_start_dialog_7006">
+		<text>No, I won't do it yet.</text>
+	</string>
+	<string id="mil_leader_start_dialog_7007">
+		<text>Think about our guys, they're gonna get wasted! At this time, you're all I got! There's nobody else available but you... nobody.</text>
+	</string>
+	<string id="mil_leader_start_dialog_8001">
+		<text>You failed the mission, so we might as well kiss those documents good-bye. We have no use for fuckups like you.</text>
+	</string>
+	<string id="mil_leader_start_dialog_8004">
+		<text>Well, you screwed up that mission... that sucks. Still, you did help the guys at the Barrier; heck - you can relax on our territory. In case something comes up, we'll help you.</text>
+		
+	</string>
+	<string id="mil_leader_start_dialog_8005">
+		<text>Got any work?</text>
+	</string>
+	<string id="mil_leader_start_dialog_8006">
+		<text>Not right now.</text>
+	</string>
+	<string id="mil_leader_start_dialog_9001">
+		<text>I've told you - go to the Barrier.</text>
+	</string>
+	<string id="mil_max_dialog_10001">
+		<text>We'll talk after we take down those Duty assholes.</text>
+	</string>
+	<string id="mil_max_dialog_10002">
+		<text>OK.</text>
+	</string>
+	<string id="mil_max_dialog_1001">
+		<text>Lukash sent word about you, said that you'll do. You said you saw Duty guys... at the farmstead?</text>
+	</string>
+	<string id="mil_max_dialog_1100">
+		<text>No.</text>
+	</string>
+	<string id="mil_max_dialog_1101">
+		<text>Hell... Duty's got something up their ass again! Oh well. Come with us, will you?</text>
+	</string>
+	<string id="mil_max_dialog_1102">
+		<text>OK.</text>
+	</string>
+	<string id="mil_max_dialog_1200">
+		<text>Yes.</text>
+	</string>
+	<string id="mil_max_dialog_1201">
+		<text>Are there many of them?</text>
+	</string>
+	<string id="mil_max_dialog_1210">
+		<text>Can't say for sure. I don't think there's too many.</text>
+	</string>
+	<string id="mil_max_dialog_1220">
+		<text>About six to eight people. Reasonably equipped.</text>
+	</string>
+	<string id="mil_max_dialog_2001">
+		<text>Go to Lukash.</text>
+	</string>
+	<string id="mil_max_dialog_3001">
+		<text>Got any questions?</text>
+	</string>
+	<string id="mil_max_dialog_3002">
+		<text>Yes. Lukash told me to intercept the Duty courier on the way from the scorcher to the Dead City. Could you tell me the best place to do that?</text>
+	</string>
+	<string id="mil_max_dialog_3003">
+		<text>Hmm. Best thing would be to catch him before he reaches the farmstead near the passage to Dead City. Reinforcements are sure to be waiting for him there, so you'd have trouble dealing with them all. Plus, that way you'd have to pass through the village, which is a bad thing. Better go East of the village, and fast.</text>
+	</string>
+	<string id="mil_max_dialog_3004">
+		<text>What's there in the village?</text>
+	</string>
+	<string id="mil_max_dialog_3005">
+		<text>Believe me - not a single good thing. Lots of monsters roaming about, and anomalies, too. I'll tell you about that later.</text>
+	</string>
+	<string id="mil_max_dialog_4001">
+		<text>Are congratulations in order?</text>
+	</string>
+	<string id="mil_max_dialog_4002">
+		<text>Yes.</text>
+	</string>
+	<string id="mil_max_dialog_4003">
+		<text>I see you're the right kind of guy! Would you mind doing another small job for me? Get it done and I'll give you a rare artifact!</text>
+	</string>
+	<string id="mil_max_dialog_4004">
+		<text>But what am I supposed to do?</text>
+	</string>
+	<string id="mil_max_dialog_4005">
+		<text>There's this one guy who dug in at the swamp. My boys saw him rushing from the village over hedge and ditch. He must have seen something that knocked a few screws loose in his head. Now he's shooting anyone who comes in sight. You've got to find out what it was he saw, 'cause our people are too afraid to go into the village.</text>
+	</string>
+	<string id="mil_max_dialog_40051">
+		<text>No, not this time.</text>
+	</string>
+	<string id="mil_max_dialog_400511">
+		<text>Well, whatever.</text>
+	</string>
+	<string id="mil_max_dialog_40052">
+		<text>Here's the flash drive I got from the crazy guy.</text>
+	</string>
+	<string id="mil_max_dialog_400521">
+		<text>Hey, thanks, stalker! Take the prize - you've earned it.</text>
+	</string>
+	<string id="mil_max_dialog_400522">
+		<text>Got any ammo for it?</text>
+	</string>
+	<string id="mil_max_dialog_400523">
+		<text>Just what's in the magazine. Sorry, that's all I got. Go see Skinflint, he might have some.</text>
+	</string>
+	<string id="mil_max_dialog_4006">
+		<text>I'll try.</text>
+	</string>
+	<string id="mil_max_dialog_4007">
+		<text>Good luck, then. Don't forget - there's an old minefield, but with the help of a few good old bolts you can go around any mine.</text>
+	</string>
+	<string id="mil_max_dialog_5001">
+		<text>So, what did you learn? What happened to that psycho?</text>
+	</string>
+	<string id="mil_max_dialog_5002">
+		<text>Here's a flash drive - I got it from the crazy guy.</text>
+	</string>
+	<string id="mil_max_dialog_6001">
+		<text>What, already?</text>
+	</string>
+	<string id="mil_max_dialog_7001">
+		<text>What do you want to know?</text>
+	</string>
+	<string id="mil_max_dialog_8001">
+		<text>What's up, stalker! Whatcha got?</text>
+	</string>
+	<string id="mil_max_dialog_8002">
+		<text>I've got business to discuss. Can you show me the way to your boss?</text>
+	</string>
+	<string id="mil_max_dialog_8003">
+		<text>You want Lukash - he's our leader. Go to the main building.</text>
+	</string>
+	<string id="mil_max_dialog_9001">
+		<text>I see you managed alright. Give the documents to Lukash.</text>
+	</string>
+	<string id="mil_max_dialog_9100">
+		<text>Go to Lukash and make your report, then we'll talk, alright?</text>
+	</string>
+	<string id="mil_max_dialog_9101">
+		<text>OK.</text>
+	</string>
+	<string id="mil_max_dialog_11100">
+		<text>I don't have anything for you right now.</text>
+	</string>
+	<string id="mil_max_dialog_11101">
+		<text>OK.</text>
+	</string>
+	<string id="mil_patrol_dialog1_0">
+		<text>Man, you're in the Freedom base! Relax, make yourself at home!</text>
+	</string>
+	<string id="mil_patrol_dialog1_1">
+		<text>I see.</text>
+	</string>
+	<string id="mil_patrol_dialog1_2">
+		<text>Behave, OK? Got it? Try fooling around and you'll be sorry. We had a slow-witted one here once; he pissed everyone off so bad that we made him take a hike on the minefield - naked. You should have heard Skinflint cursing when that dude's arm fell square on his head! That was something special... yeah... So, you got the idea?</text>
+	</string>
+	<string id="mil_patrol_dialog1_3">
+		<text>Gotcha.</text>
+	</string>
+	<string id="mil_patrol_dialog1_4">
+		<text>Good man! Dismissed.</text>
+	</string>
+	<string id="mil_patrol_dialog2_0">
+		<text>Ah, a rookie... Come over a sec.</text>
+	</string>
+	<string id="mil_patrol_dialog2_1">
+		<text>What is it?</text>
+	</string>
+	<string id="mil_patrol_dialog2_10">
+		<text>Where are you going? Stay! It's nice here... and we'd love to have you for dinner tonight.</text>
+	</string>
+	<string id="mil_patrol_dialog2_11">
+		<text>Nah, I'm not that appetizing.</text>
+	</string>
+	<string id="mil_patrol_dialog2_12">
+		<text>What?! Shit, why didn't you tell me that before? You've just been wasting my time. Get lost, ass-face. And this time I'm dead serious...</text>
+	</string>
+	<string id="mil_patrol_dialog2_2">
+		<text>What, you don't know? Oh, you haven't heard the story about what happens to the "slow-witted ones" yet, huh?</text>
+	</string>
+	<string id="mil_patrol_dialog2_3">
+		<text>No, I haven't.</text>
+	</string>
+	<string id="mil_patrol_dialog2_4">
+		<text>Alright, look. Think about it: these are lean times...</text>
+	</string>
+	<string id="mil_patrol_dialog2_5">
+		<text>Meaning?</text>
+	</string>
+	<string id="mil_patrol_dialog2_6">
+		<text>Well, it's simple! A hungry soldier is a bad soldier. And there are so many of us...</text>
+	</string>
+	<string id="mil_patrol_dialog2_7">
+		<text>And?</text>
+	</string>
+	<string id="mil_patrol_dialog2_8">
+		<text>Where could we possibly get enough meat for everyone? We have to do what we can to survive, so it's convenient that you happened by! You look well fed... Plenty of fat around the flanks...</text>
+	</string>
+	<string id="mil_patrol_dialog2_9">
+		<text>Got it.</text>
+	</string>
+	<string id="mil_screw_dialog_1000">
+		<text>You got something that's broken, man?</text>
+	</string>
+	<string id="mil_screw_dialog_1001">
+		<text>Broken?</text>
+	</string>
+	<string id="mil_screw_dialog_1002">
+		<text>Ahhh, you're not here to ask for my help? Whew! I'm getting sick and tired of that. As soon as something breaks, they run to me and start whining about it.</text>
+	</string>
+	<string id="mil_screw_dialog_1003">
+		<text>And who are you?</text>
+	</string>
+	<string id="mil_screw_dialog_1004">
+		<text>I'm a mechanic. A Mr-Fix-It of sorts... I repair guns and whatever else you bring me. Right now, I'm working on these cars.</text>
+	</string>
+	<string id="mil_screw_dialog_1005">
+		<text>How's it going?</text>
+	</string>
+	<string id="mil_screw_dialog_1006">
+		<text>Pfft! Nothing but rubbish. I'm totally beat. Listen, you got any vodka on you? I'd, umm... you... want a nice scope? The best optics there is!</text>
+	</string>
+	<string id="mil_screw_dialog_1100">
+		<text>No.</text>
+	</string>
+	<string id="mil_screw_dialog_1101">
+		<text>It's your loss. If you have some - come in, don't be a stranger.</text>
+	</string>
+	<string id="mil_screw_dialog_1102">
+		<text>OK.</text>
+	</string>
+	<string id="mil_screw_dialog_1200">
+		<text>Here, take it.</text>
+	</string>
+	<string id="mil_screw_dialog_1201">
+		<text>Well, thanks! How nice of you. Now I'll have something to help me relax later on.</text>
+	</string>
+	<string id="mil_screw_dialog_1202">
+		<text>Good luck.</text>
+	</string>
+	<string id="mil_screw_dialog_2000">
+		<text>Don't distract me, I'm thinking...</text>
+	</string>
+	<string id="mil_screw_dialog_4">
+		<text>No way, did you really bring vodka?</text>
+	</string>
+	<string id="mil_trader_dialog_1001">
+		<text>What is it?</text>
+	</string>
+	<string id="mil_trader_dialog_1002">
+		<text>Here's a tricky question - where do I go for things like artifacts and weapons?</text>
+	</string>
+	<string id="mil_trader_dialog_1003">
+		<text>You come to me, with money. Or go to the village and get them for free, but the risks are much higher.</text>
+	</string>
+	<string id="mil_trader_dialog_1004">
+		<text>The village?</text>
+	</string>
+	<string id="mil_trader_dialog_1005">
+		<text>The village. It's full of anomalies - rookies stumble on them all the time. Our guys just left to go there, you can join them if you want.</text>
+	</string>
+	<string id="mil_trader_dialog_1006">
+		<text>Got it.</text>
+	</string>
+	<string id="mil_trader_dialog_2001">
+		<text>What good things did you bring me?</text>
+	</string>
+	<string id="mil_trader_dialog_3001">
+		<text>What will you be needing?</text>
+	</string>
+	<string id="mil_trader_dialog_3002">
+		<text>Nothing... just looking around.</text>
+	</string>
+	<string id="mil_trader_dialog_3003">
+		<text>You should do something useful instead. Especially since I've got something you might be interested in... What do you say, want to earn a little something?</text>
+	</string>
+	<string id="mil_trader_dialog_3004">
+		<text>Interesting...</text>
+	</string>
+	<string id="mil_trader_dialog_3005">
+		<text>I can give you a Crystal if you do me one particular favor. A nasty situation has developed... Lately, no one has been bringing in any artifacts from the village - they are all too scared. They say bloodsuckers have settled there, a whole damn pack apparently. These days, I can't even get a reliable squad to wipe them out - in fact, I'm that close to asking Duty for help!</text>
+	</string>
+	<string id="mil_trader_dialog_3006">
+		<text>Go on.</text>
+	</string>
+	<string id="mil_trader_dialog_3007">
+		<text>There was a team recently that tried to probe the village, see what could be done to clear it. A couple of guys went to the village to scout ahead and didn't come back, and the other three are just sitting there on the outskirts. If you wipe out the bloodsuckers, I'll give you a Crystal. What do you say?</text>
+	</string>
+	<string id="mil_trader_dialog_30071">
+		<text>Not right now.</text>
+	</string>
+	<string id="mil_trader_dialog_30072">
+		<text>Hey, it's your call... Sooner or later someone will clear them off. Meanwhile, the Crystal is rare and rather expensive, too.</text>
+	</string>
+	<string id="mil_trader_dialog_3008">
+		<text>I'll do it.</text>
+	</string>
+	<string id="mil_trader_dialog_3009">
+		<text>Oh, that's swell. If you find more stuff like this, bring it over - I'll pay a good price.</text>
+	</string>
+	<string id="mil_trader_dialog_3101">
+		<text>And?</text>
+	</string>
+	<string id="mil_trader_dialog_3110">
+		<text>They're sitting there, looking around...</text>
+	</string>
+	<string id="mil_trader_dialog_3111">
+		<text>If you help them in their hunt, I'll give you an artifact called Crystal. So, what do you say?</text>
+	</string>
+	<string id="mil_trader_dialog_3200">
+		<text>We had a chat and then went on a walk across the village trying to clear it...</text>
+	</string>
+	<string id="mil_trader_dialog_3201">
+		<text>And? Cut to the chase already!</text>
+	</string>
+	<string id="mil_trader_dialog_3300">
+		<text>We took down some kind of beast, but the guys went down with it. Right as we came to the water tower, we all got crippled by a massive headache, the guys dropped their guns and went down, I could barely see or think straight... That shit-bucket mutant affects your brain. I managed to kill the thing, but it was too late to help the guys.</text>
+	</string>
+	<string id="mil_trader_dialog_3301">
+		<text>That blows. Murk was a skilled stalker. Damn shame. Well, take this artifact for killing the freak, drink one for the boys...</text>
+	</string>
+	<string id="mil_trader_dialog_3310">
+		<text>Well, the guys went hunting and I returned here...</text>
+	</string>
+	<string id="mil_trader_dialog_3311">
+		<text>I see.</text>
+	</string>
+	<string id="mil_trader_dialog_3400">
+		<text>Can I stock up on some equipment here?</text>
+	</string>
+	<string id="mil_trader_dialog_3401">
+		<text>For a fixed price, anything is possible.</text>
+	</string>
+	<string id="mil_trader_dialog_3500">
+		<text>I've already dealt with them.</text>
+	</string>
+	<string id="mil_trader_dialog_3501">
+		<text>Damn, stalker! You're as explosive as diarrhea after an expired can of chili! OK, a deal is a deal, here's your Crystal.</text>
+	</string>
+	<string id="mil_trader_dialog_4001">
+		<text>So, how did the hunting go?</text>
+	</string>
+	<string id="mil_trader_dialog_4002">
+		<text>I killed the monsters.</text>
+	</string>
+	<string id="mil_trader_dialog_4003">
+		<text>How tough was it?</text>
+	</string>
+	<string id="mil_trader_dialog_4004">
+		<text>Average.</text>
+	</string>
+	<string id="mil_trader_dialog_4005">
+		<text>Hmm, interesting... All kinds of guck is spreading from the center of the Zone - but where does it come from?.. OK, take this for your troubles.</text>
+	</string>
+	<string id="mil_trader_dialog_5001">
+		<text>But I asked you to zap those bloodsuckers in the village!</text>
+	</string>
+	<string id="mil_trader_dialog_5002">
+		<text>I changed my mind.</text>
+	</string>
+	<string id="mil_trader_dialog_5003">
+		<text>No problem. Of course, in that case there will be no reward.</text>
+	</string>
+	<string id="mil_trader_dialog_5004">
+		<text>Fine with me.</text>
+	</string>
+	<string id="mil_trader_dialog_5010">
+		<text>I'll try.</text>
+	</string>
+	<string id="mil_trader_dialog_6001">
+		<text>Uh-huh, so, you didn't settle that little problem... Therefore, I'll keep the artifact to myself.</text>
+	</string>
+	<string id="mil_trader_dialog_6002">
+		<text>No arguments from me.</text>
+	</string>
+	<string id="mil_trader_dialog_7001">
+		<text>People have been saying you took care of these bloodsuckers in the village. Is that true?</text>
+	</string>
+	<string id="mil_trader_dialog_7002">
+		<text>That's right.</text>
+	</string>
+	<string id="mil_trader_dialog_7003">
+		<text>Was it tough?</text>
+	</string>
+	<string id="mil_trader_dialog_7004">
+		<text>Average.</text>
+	</string>
+	<string id="mil_trader_dialog_7005">
+		<text>Hmm, interesting... All kind of guck is spreading from the center of the Zone - but where does it come from?.. OK, take this for your troubles.</text>
+	</string>
+	<string id="mil_trader_dialog_8001">
+		<text>So, what have you brought with you?</text>
+	</string>
+	<string id="mil_zoneguard_common1_0">
+		<text>Is there a cook around here?</text>
+	</string>
+	<string id="mil_zoneguard_common1_1">
+		<text>Sure is, how could we do without one! What the heck do you need him for, anyway?</text>
+	</string>
+	<string id="mil_zoneguard_common1_2">
+		<text>Well, I need a little bit of food.</text>
+	</string>
+	<string id="mil_zoneguard_common1_3">
+		<text>He's in his kitchen. Usually, he sits there and mutters.</text>
+	</string>
+	<string id="mil_zoneguard_common1_4">
+		<text>Mutters?</text>
+	</string>
+	<string id="mil_zoneguard_common1_5">
+		<text>What did you expect? A drunk is a drunk. If he couldn't cook, we'd have gotten rid of him a long time ago. He's in the kitchen. I'll tell you how to get there.</text>
+	</string>
+	<string id="mil_zoneguard_common1_6">
+		<text>Thanks for the information.</text>
+	</string>
+	<string id="mil_zoneguard_common1_7">
+		<text>No problem.</text>
+	</string>
+	<string id="mil_zoneguard_common2_0">
+		<text>Who's the boss here?</text>
+	</string>
+	<string id="mil_zoneguard_common2_1">
+		<text>And what's your business with him?</text>
+	</string>
+	<string id="mil_zoneguard_common2_2">
+		<text>I've got information for him.</text>
+	</string>
+	<string id="mil_zoneguard_common2_3">
+		<text>Lukash is our leader. Go to the main building.</text>
+	</string>
+	<string id="mil_zoneguard_common2_4">
+		<text>Got it. Thanks.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_10">
+		<text>Same to you. What brings you here?\n</text>
+	</string>
+	<string id="mil_zoneguard_dialog_100">
+		<text>Who's the boss around here? I've got business to discuss with him.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_1000">
+		<text>Lukash is our leader, you can find him in the main building. But as you enter, make sure to put your piece away - unless you wanna get shot for nothing.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_10000">
+		<text>What for?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_100000">
+		<text>We had some shit happen - once a killer got this close to dropping Lukash. We stopped tolerating any risks after that.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_1000000">
+		<text>Got it.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_10000000">
+		<text>OK, you can go.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_20">
+		<text>So-so. Keep out, don't bother me.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_3">
+		<text>Greetings.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_30">
+		<text>Halt! Who goes there?!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_31">
+		<text>South African swallow!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_32">
+		<text>Ha-ha! Correct! You can pass.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_4">
+		<text>What's this swamp nearby?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_41">
+		<text>A real radioactive puddle. Better not go near it, or you'll get enough rads to make a third arm grow out of your belly button. There's a character in the middle of this swamp, doesn't let anyone come close. Well, I can sympathize with him: who'd want to mix with idiots? 'Cause a normal person would definitely stay away from there.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_42">
+		<text>Who is that guy, anyway?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_43">
+		<text>Hell knows. They say he's one of our folks that's been to the village.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_44">
+		<text>What village?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_45">
+		<text>Well, there is one little hamlet nearby. Full of mutants and anomalies. I haven't been there yet - I only came to this base just recently. Ask Max - he's been here a hundred years.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_5">
+		<text>Listen, where can I stock up on some ammo? Rostok is kind of a long walk from here, I don't feel like going there.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_51">
+		<text>Go to the main building and you'll find it on the first floor.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6">
+		<text>Whassup, rambling man? Looking to drop in at our place, huh?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_601">
+		<text>Something like that.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_602">
+		<text>How about joining us, eh?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_603">
+		<text>How about not. I'm here on business.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_604">
+		<text>C'mon, join us! It's a lot of fun.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_605">
+		<text>I'll think about it.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_607">
+		<text>Talking horse?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_608">
+		<text>Off target.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_609">
+		<text>A-9?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_610">
+		<text>Battleship sunk. Shit, stop tricking me! Got anything else?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_611">
+		<text>Hit me.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_612">
+		<text>Twenty-one. Damn, got me again! You're a slick one. OK, so you dunno the password, do you?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_613">
+		<text>Will you tell me?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_614">
+		<text>Yeah, riiiight.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_615">
+		<text>C'mon, please let me in. I can't spend the night out in the fields, can I?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_616">
+		<text>Why not - the weather is fine, almost like summer. Well, alright, if you pass the test - you can go, if not - get lost.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_617">
+		<text>The test?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_618">
+		<text>Sure. Three things every real man has to know.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_619">
+		<text>I'm not scared. Go ahead.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_620">
+		<text>OK, the easiest one first. Ready? Alright, what is Pamela Anderson's bra size?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6200">
+		<text>34 C.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6201">
+		<text>You're a real idiot. Go fly a kite!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6202">
+		<text>Crap.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6203">
+		<text>35 D.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6204">
+		<text>You're a real idiot. Go take a hike!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6205">
+		<text>36 DD.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6206">
+		<text>Good job! I can tell you're the right kind of man!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6207">
+		<text>Yep, I am.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6208">
+		<text>A bit more difficult now! OK... What's the round capacity of a magazine that goes into the Russian sub-machine gun Bizon?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6300">
+		<text>Twenty-five.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6301">
+		<text>Sixty-eight.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6302">
+		<text>Fifty-four.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6400">
+		<text>Awesome! I'm liking you more and more... don't get me wrong, not that way!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6401">
+		<text>Sure.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6402">
+		<text>On to the third one! What's the flight speed of a South African swallow?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6403">
+		<text>A South African what?!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6404">
+		<text>A Swallow!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6405">
+		<text>How am I supposed to know that?! Do you even have the answer?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6406">
+		<text>Of course not. That's the thing, I can't seem to solve that puzzle... Well, OK, you can pass.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6407">
+		<text>Whoa, man!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_81">
+		<text>OK, wanna try again? Alright. Question: what is Dotty Strangelove's bra size?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_91">
+		<text>You're a pushy sort! I repeat: what's the capacity of the magazine that goes into the Russian SMG Bizon?</text>
+	</string>
+
+
+	<string id="hochu_v_svobodu">
+		<text>I've considered a thing or two... You've got it really cool here, lads. I'm eager to join Freedom!</text>
+	</string>
+	<string id="aha_odumalsa">
+		<text>He-he... So be it, Marked One, I'm glad to have you with us. We lack good fighters like you. Now, to celebrate that, you are welcome to take a peek into our armory and take whatever you want! Talk to the security, he's gonna let you in.</text>
+	</string>
+
+	<string id="mil_freedom_1">
+		<text>Perfect job, Marked One! Here, take this... for dealing with the snitch. You are officially welcome to our territory, whether in joy or in need. Whatever the trouble, you may count on us. By the way, maybe you feel like joining Freedom?</text>
+	</string>
+
+	<string id="mil_freedom_2">
+		<text>I'd love to join!</text>
+	</string>
+
+	<string id="mil_freedom_3">
+		<text>No, thanks.</text>
+	</string>
+
+	<string id="mil_freedom_4">
+		<text>Congratulations, Marked One, now you're one of us. To celebrate that, you are welcome to poke around in our armory for whatever you like there! Talk to the security, he's gonna let you in.</text>
+	</string>
+
+	<string id="mil_freedom_5">
+		<text>Appreciate that.</text>
+	</string>
+
+	<string id="mil_freedom_6">
+		<text>One more thing I'd like to ask you for... Hope you've got enough energy left for a quick job?</text>
+	</string>
+
+	<string id="mil_freedom_7">
+		<text>Hmm, Marked One... I must admit, I am disappointed. I was eager to get someone of your caliber on our side, but if you are unwilling to commit to our cause, I respect your choice. We are not like Duty, we don't force anyone to see things our way with brute force. I'm hoping that one day you will come to see things from our point of view. Until then, just remember, any actions of yours which harm our cause will be met with appropriate retaliation. So long as you are a guest here, you need to abide by our laws and treat the Zone with respect. Also, we will naturally expect from you some type of contribution for our hospitality.</text>
+	</string>
+	
+	<!-- Torgovla transportom u Shurupa. Armeyskie sklady -->
+	<string id="shurup_car_trade_0">
+		<text>Rumors say, you're a real handy man, able to fix up any kind of scrap heap. Have you got some wheels for me? I'd be happy to walk less, you know how it is.</text>
+	</string>
+	<string id="shurup_car_trade_1">
+		<text>We aren't like Duty - we don't drive around the zone, hunting for pseudodog tails on some deep raids out in mutant territory. We've got the Barrier by our side for that. But I do fix some old shitty cars from time to time to do ammunition runs, saves our guys from breaking their backs carrying supplies back and forth. I know that loners are fond of buying wheels for themselves on occasion, at least the rich and the lazy ones do. Had somebody shut down that Brain Scorcher, I'd start my car business here... I can offer you some wheels, sure. But you'll have to pay in advance.</text>
+	</string>
+	<string id="shurup_car_trade_5">
+		<text>No, thanks, I'll take a walk and a breath of fresh air.</text>
+	</string>
+	<string id="shurup_car_trade_6">
+		<text>Sorry, man, I've changed my mind. I don't need the car.</text>
+	</string>
+	<string id="shurup_car_trade_7">
+		<text>I'm sorry too, dude, but the car's being delivered now. So, I'm not giving the money back, but I'll assist you with the matter.</text>
+	</string>
+	<string id="shurup_car_trade_8">
+		<text>Ah... To hell with that, let's have a drink.</text>
+	</string>
+	<!-- Armeyskie sklady -->
+	<string id="shurup_car_trade_2">
+		<text>Just bring it here, I'll drive to wherever I need.</text>
+	</string>
+	<string id="shurup_car_trade_21">
+		<text>Ok then, just take our "draught horse" on the way out. For 10'000 only. I'll fix a new one later...</text>
+	</string>
+	<string id="shurup_car_trade_22">
+		<text>Alright, let's check if you are Mr-Fix-It indeed.</text>
+	</string>
+	<string id="shurup_car_trade_3">
+		<text>Somewhere closer to the stalkers' camp.</text>
+	</string>
+	<string id="shurup_car_trade_31">
+		<text>Ha... Ok... I can arrange a "Moskvich". 20 grand - and it's all yours. In the bloodsuckers village. You can have yourself a Zone safari, a little drive'n'hunt, ha-ha! Damn, why am I not marketing this to the outside yet!?</text>
+	</string>
+	<string id="shurup_car_trade_32">
+		<text>Wow! A "Moskvich"! I like that!!!</text>
+	</string>
+	<!-- Radar -->	
+	<string id="shurup_car_trade_4">
+		<text>Let it be at around the scorcher.</text>
+	</string>
+    <string id="shurup_car_trade_41">
+		<text>18'000 rubles. The devil knows what this car is, but it's yours. It will be waiting for you by the Monolith fanatics' roadblock. Best quality service, see?</text>
+	</string>
+    <string id="shurup_car_trade_42">
+		<text>May I have it on credit? Nope? It's alright anyway...</text>
+	</string>	
+		
+	<!-- Razgovor s Cherepom o dinamite -->	
+	<string id="volkdead_dinamit_1">
+		<text>Do you happen to know anybody around to be interested in a crate of dynamite?</text>
+	</string>
+	<string id="volkdead_dinamit_2">
+		<text>Do you happen to be that goon Wolf had informed me about before he got killed?</text>
+	</string>
+    <string id="volkdead_dinamit_3">
+		<text>No, not me.</text>
+	</string>
+    <string id="volkdead_dinamit_4">
+		<text>I'm not a goon. But I've got your dynamite.</text>
+	</string>	
+	<string id="volkdead_dinamit_3_2">
+		<text>To hell with it, we've got another crate already.</text>
+	</string>
+	<string id="volkdead_dinamit_4_2">
+		<text>Give it here! A crate of dynamite may come in handy some day.</text>
+	</string>	
+	<string id="volkdead_dinamit_3_3">
+		<text>See you.</text>
+	</string>
+	<string id="volkdead_dinamit_4_3">
+		<text>Here, take your dynamite.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_1">
+		<text>I have a question. Have any strangers appeared in your ranks lately?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_2">
+		<text>No one has come to see us in the last week. Although, there was one incident, not quite appropriate, but still.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_3">
+		<text>What happened?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_4">
+		<text>Well, a guy came to me, a stalker. He bought a lot of provisions, ammunition, equipment. He even bought a tent. It looked like he was going on a long hike. He could barely carry all this equipment on his back. So I thought to myself: I wonder why he needed so much? I figured out that he was probably getting supplies for a whole group of people. There was enough food there to last over a week.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_5">
+		<text>Do you remember that stalker's name?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_6">
+		<text>I think it was something like Knopych or Knopik... What do you need him for?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_7">
+		<text>Looking for some people. They must be around here somewhere, near this base. Do you know anything about them?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_8">
+		<text>I don't know anything, but I think Button might be in on it. Apparently, he's involved somehow.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_9">
+		<text>Fair enough. Can you tell me which way this man dragged his stuff?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_10">
+		<text>I'll give you a hint. I had one of our scouts watch him with binoculars for a while, just to see where he was going. I can give you his approximate location, but the information won't be free, you have to do a job for me first.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_11">
+		<text>What needs to be done?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_12">
+		<text>We had a lot of trouble the other day. The leader of our Pathfinders, Miklukha, went missing. He was a cool stalker, almost a legendary figure. He left alone to explore the area behind the barrier and never returned. No one has seen him for a week. Our leader Lukash respected him very much, Miklukha once saved his life. So he says whoever finds Miklukha's body will get a reward. He wants to give the tracker's body to the ground, to bury it, so to speak, like a human being. If you find out where Miklukha has laid his bones, you'll get the information you need from me. Deal?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_13">
+		<text>Did you say behind the Barrier? But that's where the Brain Scorcher is.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_14">
+		<text>Behind the barrier, there is also an area that is not affected. Our guys wanted to raid there, but it didn't work out - there are a lot of those Monolith freaks there. So be careful.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_15">
+		<text>Okay.</text>
+	</string>
+	<string id="skryaga_reward_phrase_1">
+		<text>I found Miklukha's body.</text>
+	</string>
+	<string id="skryaga_reward_phrase_2">
+		<text>Is that so? And where is it located? How did he die?</text>
+	</string>
+	<string id="skryaga_reward_phrase_3">
+		<text>Near the Scorcher, at the edge of the forest. Apparently, Miklukha fell into some strange anomaly... I got out of there by pure chance myself.</text>
+	</string>
+	<string id="skryaga_reward_phrase_4">
+		<text>Oh, the amount of shit the Zone throws at us just to wipe out our brothers, it's baffling... Of course, it's a pity about Miklukha, he was a real pro... About your case: while you were beyond the barrier, this one stalker came to me, started asking me questions about the same group of unknowns as you did. Told me he'd been following them for a long time. But he didn't say anything about...</text>
+	</string>
+	<string id="skryaga_reward_phrase_5">
+		<text>Who was he?</text>
+	</string>
+	<string id="skryaga_reward_phrase_6">
+		<text>His name is Alan, and he's a loner. Don't interrupt me, or I'll forget to tell you the main thing! I told this Alan about you, and he was interested and wanted to get in touch with you. I told him you had gone towards the barrier, and he followed you. You must have missed him.</text>
+	</string>
+	<string id="skryaga_reward_phrase_7">
+		<text>Thanks for the info, I'll try to catch up with him!</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_1">
+		<text>Hello, are you Alan?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_2">
+		<text>In person. I know who you are, you're the Marked One, and you came here in search of a group of unknowns under the command of Waterman. If you have any questions, ask them now, for we don't have much time.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_3">
+		<text>Who is this Waterman and why does he need Strelok?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_4">
+		<text>Waterman is an assassin, a hit-man. Apparently, someone needed to eliminate this Strelok and hired a real professional to do it. I don't know who might have arranged it but they must be loaded with money.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_5">
+		<text>What do you know about Strelok?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_6">
+		<text>He was an experienced stalker, working around the north of the Zone. He was in contact with very few people, mostly preferred to stick with members of his own small group. I personally did not know him and never saw him. But one of the stalkers in his group, nicknamed "Fang", was a close friend of mine, and asked me to help Strelok if something happened to him. Recently I got the news that Fang was dead, and that some unknown stalkers are following Strelok's trail. So I decided to intervene.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_7">
+		<text>You don't know where Strelok is either?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_8">
+		<text>I only have a rough idea, but about that later. Right now my goal is to catch up with Waterman and stop him from killing Strelok. I need your help, which is why I've been waiting for you here. Let's stop the assassin together. I'm well-equipped, and I'm a good shot, but Waterman is a real professional so we'd stand a better chance together. Join me and we'll take him down easy!</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_9">
+		<text>I agree. Where is the killer now?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_10">
+		<text>No, I'm not ready yet.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_11">
+		<text>Great! As they say, two heads are always better than one. So the situation is as follows: Waterman somehow found out that the Strelok has a cache in Pripyat, and by all appearances, it's likely that Strelok himself should be there now. I was told by an acquaintance who works for the scientists that someone recently bought a copy of an experimental protective device for a lot of money from Professor Sakharov at Yantar, which apparently helps the wearer withstand the effect of the Brain Scorcher. I'm pretty convinced that this mystery buyer was in fact Waterman, intent on breaching into Pripyat. Until recently, him and one of his buddies were camping around near the Army Warehouses, he was seen by some Freedom scouts. Then, all of a sudden, he disappeared, most likely after acquiring the protective device and heading towards the barrier. I don't know how he's going to punch through the Monolith forces solo, but there's a possibility he may just succeed. We can not wait a minute longer, it's possible that Waterman is already en-route to Pripyat.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_12">
+		<text>How are we going to catch up with him? I have a protective prototype, and you don't...</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_13">
+		<text>I have one, too. I'm in it to avenge Fang so you're not getting rid of me that easy. You see, I believe that Fang was killed by Waterman and his cronies, they probably tried to get Strelok's whereabouts out of him. So this is why I invested in my own copy of this helmet. It's the same one you have. Now, unless you have any other objections, let's move out.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_14">
+		<text>Come on, let's go!</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_15">
+		<text>Wait, I didn't tell you the main thing: although these helmets are designed to give protection against the effects of the Scorcher, I've heard tales that it doesn't work with absolute certainty. The deeper you go, the stronger the field becomes, and closer to Pripyat I'm told the Scorcher is just too strong for the helmet to deflect anything. I'm not sure how or if Waterman made it through, but if we want to get to Pripyat, we may have to do something about the Scorcher itself.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_16">
+		<text>I see.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_1">
+		<text>%c[255,255,128,128]You need to speak to me?%c[default]</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_2">
+		<text>Yes, Marked One, it looks like it's time to lay our cards on the table.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_3">
+		<text>What are you talking about?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_4">
+		<text>Well, how about the fact that I consider my mission almost completed, and that you are currently the only thing standing in the way of my objective.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_5">
+		<text>Completed? But we haven't found Waterman, we haven't even reached Pripyat yet...</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_6">
+		<text>You won't see any Waterman or any Pripyat, don't worry. And you won't see them because you won't be alive for much longer. That's why I'm going to tell you the whole story from the beginning. It's not like you're going to talk anyway, there's no way out of here.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_7">
+		<text>What are you saying... Did the radiation affect you?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_8">
+		<text>Not at all. It's just that I have nothing to fear now. The Scorcher is off, the most serious obstacle on the way to Pripyat, Chernobyl and the Wish Granter is disabled, the path ahead is open. In any case, I'll be the first to reach the Wish Granter, because you won't be alive to compete with me.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_9">
+		<text>Are you insane? I don't want anything to do with the Wish Granter, my only focus is Strelok and the Waterman!</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_10">
+		<text>Well, as it happens, the Wish Granter is precisely why I'm here. The whole story with Waterman and Strelok was just a ruse I used to persuade you to come with me. Going through the Scorcher is just a technicality thanks to this helmet, I could throw money at the problem and it would go away. However, single-handedly punching through Monolith defenses is a totally different ballgame, it'd be suicide. You must understand, my real mission is above your trivial pursuit for the Strelok, it is above mere human greed for wishes. I represent the interests of the American people, the needs of a whole nation! </text>
+	</string>
+	<string id="alan_demask_dialog_phrase_11">
+		<text>The American people!?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_12">
+		<text>That's right. In case you're struggling to connect the dots, I'll tell you the whole affair from the beginning. You helped me out and it's the least I can do for you before you die. To begin with, I'm not really a stalker, not in the traditional sense. My name is Alan Waters, and I'm an operative with the Special Activities Division of the United States Central Intelligence Agency. I chose the convenient call-sign "Waterman" because of my last name. Is it all becoming clearer to you now?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_13">
+		<text>Damn it.. What a turn of events! A CIA commando spy in the Zone, I can't believe it. Unless you're lying...</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_14">
+		<text>Wouldn't make much sense for me to lie to you now, you'll be dead soon anyway. Why would I waste my time fabricating a story to a corpse? \n \nSo, let me continue. Ever since the second disaster and the emergence of the Zone, the US government has been very interested in the phenomena emerging from the ruins of the Chernobyl power plant. Our satellites are constantly detecting these powerful bursts of unidentified energy, the so-called "emissions", traced to the vicinity of the sarcophagus built over unit 4. Whatever their origin may be, the US military industrial complex would be interested in reverse-engineering and weaponizing these emissions. Think about it: if you create a device generating similar emissions, more powerful and able to act across a vast area of land, then nuclear ordnance would become obsolete. It would be possible to neutralize all enemy combatants across a selected area without any physical damage to infrastructure.. Whoever obtains this technology first will rule the planet. Needless to say, our government had to get to it first, before anyone else does. Many have tried, so far all have failed. We will be the first to succeed.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_15">
+		<text>So you just want to make a new doomsday device... But how does all that relate to the Wish Granter?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_16">
+		<text>We believe that the source of these emissions originates from within the Sarcophagus, from the so called "Wish-Granting Machine". Up until now, all attempts at breaching the center were hampered by the so called "Brain Scorcher" - the origin of which we isolated to this old radar array. The Scorcher formed a protective canopy over the old power-plant and the nearby areas, like an invisible globe separating the Center of the Zone from the outskirts. The electromagnetic energy would fry circuitry, screw with navigation and destroy a human brain in no time. Many have tried to breach it, various military forces including those of Ukraine, Russia, NATO and ourselves, even your own fellow stalkers, they've all tried and perished in doomed expeditions and reckless suicide missions. Bombing the radar site proved fruitless also, believe me, we have tried. Every explosive payload sent to demolish the Scorcher emitter failed to detonate, our scientists nearly blew a gasket trying to figure out why. The only option that remained was to somehow find a protective countermeasure against this radiation. We were at an impasse that only the scientists could work around. Then your pal Strelok apparently beat the eggheads to it. Over a month ago we received some intel that raised quite a few eyebrows at Langley. A solid piece of information suggesting that a lone stalker managed to breach the Scorcher's area of influence. An operation was planned immediately. The primary objective was to capture and extract the Strelok, then interrogate him. He'd be our key into the center. Once we had boots on the ground in the AO, things did not go so smoothly. Besides the botched insertion, tracking Strelok proved difficult.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_17">
+		<text>Yeah I heard all about that, what happened?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_18">
+		<text>Our infiltration to the Zone was planned in the form of the usual entry of newcomers past the military cordon. However, this was our first setback: the area selected for breakthrough was chosen incorrectly and we walked straight into the military checkpoint. We had to break through directly, a fierce firefight ensued. In the skirmish we lost one of our squad members - Dan Zidoff. He had conducted some reconnaissance work in the Zone prior to this op and was designated as point-man, on account of his knowledge of locals and environment. With Dan gone, our mission would prove more difficult than we anticipated. Me and two other operators attempted to track the Strelok alone but predictably we were unsuccessful. Thankfully, Strelok is no longer needed, the ultimate objective of breaching the Scorcher has been accomplished without him. What remains is to secure the sarcophagus by any means necessary, prevent the locals from getting in. I'm expecting the news to spread soon, there will be an entire horde of stalkers pushing for the plant any time now. They'll tear each other up trying to get their wish. They're like children, they don't understand what they're dealing with here. I expect the mutants, anomalies and those fanatics will buy me some time. </text>
+	</string>
+	<string id="alan_demask_dialog_phrase_19">
+		<text>Well, I found Dan's body. He had a flash drive with information about your stash, this is what set me on your trail.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_20">
+		<text>This stash was prepared by one of our assets, a stalker nicknamed Knopik. He was hired for money and knew nothing about the true purpose of the mission. He thought we were rich foreign tourists who had decided to secretly enter the Zone in order to hunt local creatures. Knopik prepared our gear and scouted the way. We had verified information that Strelok had a cache in the dungeons of the Agroprom. That's where we headed after the Cordon.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_21">
+		<text>I take it you were unlucky there, eh?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_22">
+		<text>That's right, we could not find the hideout. There was an intense skirmish between the Ukrainian armed forces and some locals, too much activity for a secure entry. So, me and my partner Maxem decided to retreat and head to the Bar, and from there to the Army Warehouses. While at the bar, we received a heads up about a mysterious stalker poking around the Zone asking questions about Strelok and the group of unknown men tracking him.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_23">
+		<text>Who told you that?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_24">
+		<text>An informant. He said that some stalker called Marked One, with a strange tattoo on his arm, approached him and asked about strangers who matched our description, and asked about Strelok too. I suspected you were one of Strelok's men and wanted to capture and interrogate you for his whereabouts. Instead of going to intercept, I decided to dig in and simply wait; why chase after you, if it was pretty evident you'd track us eventually? Maxem and I set up a temporary camp near the barrier, we knew it was a matter of time before you'd get there. We even had arranged to have you watched to see how you're progressing. When it became clear that you're working with the traders to breach the Brain Scorcher, we decided to let you work and see where it takes us. But there was one more small problem.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_25">
+		<text>Your asset, Knopik?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_26">
+		<text>That's right. He got curious and saw information he shouldn't have seen. He became suspicious, realized that we would've killed him for what he'd found out. So, he decided to go rogue and we did not want to risk him giving you a warning. I arranged to get some hit-men on him as soon as possible; no shortage of bloodthirsty mercenaries without scruples around the Zone, especially if you have the money to pay them. However, just in case Knopik somehow evaded his pursuers and got to you first, I decided on a backup plan. I ordered Maxem to follow the hit-men, and if they failed to do so, to kill Knopik himself. Which he did. However, oddly enough, he never returned from his mission. I suspect you had something to do with that, didn't you?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_27">
+		<text>Actually, yeah I did. Frankly speaking, you made me feel a lot better about wasting him.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_28">
+		<text>Is that so? Anyway, it doesn't matter anymore. All right, now you know the truth. Do you have any last questions?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_29">
+		<text>Yes, one. Why did you tell me all this?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_30">
+		<text>As a final appreciation for your efforts. After all, you were instrumental in helping us accomplish our objective. You helped me shut down the scorcher and allowed me to breach into the center of the Zone, it's the most I could do for you before I waste you. In a way, you were a huge asset to the US government, a real hero, even though the American people will never know your name. For this, I decided to satisfy your curiosity before your death. Yes, you were used as a pawn, get over it and wipe that scowl off your face. For what it's worth, I'm sorry, you were dealt a shit hand. As for Strelok, I lied about Pripyat, I don't know where he is and quite frankly, I don't care what lice infested hole that Zone rat is hiding in. Can't believe I lost such good men crawling through mud, anomalies and freaks searching for that bum. It's good you came along when you did, you did all the hard work. So I hope you understand, this is nothing personal. I'm just eliminating a potential risk and an unfortunate witness. Ofcourse, you killing my buddy Maxem will make this much easier for me. </text>
+	</string>
+	<string id="alan_demask_dialog_phrase_31">
+		<text>Let's get this over with...</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_32">
+		<text>See you on the other side!</text>
+	</string>
+	
+	<string id="alan_demask_alt_dialog_phrase_1">
+		<text>Hello, are you Alan?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_2">
+		<text>In person. I know who you are, you're the Marked One, and you came here in search of a group of unknowns under the command of Waterman. And since you've already disabled the Brain Scorcher, it looks like it's time to lay our cards on the table.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_3">
+		<text>What are you talking about?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_4">
+		<text>Well, how about the fact that I consider my mission almost completed, and that you are currently the only thing standing in the way of my objective.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_5">
+		<text>What mission? Listen, I don't know what you're talking about. Do you know where to find Waterman or not?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_6">
+		<text>Don't worry about Waterman or anything else for that matter, because you won't be alive for much longer. That's why I'm going to tell you the whole story from the beginning. It's not like you're going to talk anyway, there's no way out of here.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_7">
+		<text>What are you saying... Did the radiation affect you?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_8">
+		<text>Not at all. It's just that I have nothing to fear now. The Scorcher is off, the most serious obstacle on the way to Pripyat, Chernobyl and the Wish Granter is disabled, the path ahead is open. In any case, I'll be the first to reach the Wish Granter, because you won't be alive to compete with me.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_9">
+		<text>Are you insane? I don't want anything to do with the Wish Granter, my only focus is Strelok and the Waterman!</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_10">
+		<text>Well, as it happens, the Wish Granter is precisely why I'm here. Going through the Scorcher is just a technicality thanks to this helmet, I could throw money at the problem and it would go away. However, single-handedly punching through Monolith defenses is a totally different ballgame, it'd be suicide. You must understand, my real mission is above your trivial pursuit for the Strelok, it is above mere human greed for wishes. I represent the interests of the American people, the needs of a whole nation! </text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_11">
+		<text>The American people!?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_12">
+		<text>That's right. In case you're struggling to connect the dots, I'll tell you the whole affair from the beginning. You helped me out and it's the least I can do for you before you die. To begin with, I'm not really a stalker, not in the traditional sense. My name is Alan Waters, and I'm an operative with the Special Activities Division of the United States Central Intelligence Agency. I chose the convenient call-sign "Waterman" because of my last name. Is it all becoming clearer to you now?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_13">
+		<text>A CIA commando spy in the Zone, I can't believe it. Unless you're lying...</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_14">
+		<text>Wouldn't make much sense for me to lie to you now, you'll be dead soon anyway. Why would I waste my time fabricating a story to a corpse? \n \nSo, let me continue. Ever since the second disaster and the emergence of the Zone, the US government has been very interested in the phenomena emerging from the ruins of the Chernobyl power plant. Our satellites are constantly detecting these powerful bursts of unidentified energy, the so-called "emissions", traced to the vicinity of the sarcophagus built over unit 4. Whatever their origin may be, the US military industrial complex would be interested in reverse-engineering and weaponizing these emissions. Think about it: if you create a device generating similar emissions, more powerful and able to act across a vast area of land, then nuclear ordnance would become obsolete. It would be possible to neutralize all enemy combatants across a selected area without any physical damage to infrastructure.. Whoever obtains this technology first will rule the planet. Needless to say, our government had to get to it first, before anyone else does. Many have tried, so far all have failed. We will be the first to succeed.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_15">
+		<text>So you just want to make a new doomsday device... But how does all that relate to the Wish Granter?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_16">
+		<text>We believe that the source of these emissions originates from within the Sarcophagus, from the so called "Wish-Granting Machine". Up until now, all attempts at breaching the center were hampered by the so called "Brain Scorcher" - the origin of which we isolated to this old radar array. The Scorcher formed a protective canopy over the old power-plant and the nearby areas, like an invisible globe separating the Center of the Zone from the outskirts. The electromagnetic energy would fry circuitry, screw with navigation and destroy a human brain in no time. Many have tried to breach it, various military forces including those of Ukraine, Russia, NATO and ourselves, even your own fellow stalkers, they've all tried and perished in doomed expeditions and reckless suicide missions. Bombing the radar site proved fruitless also, believe me, we have tried. Every explosive payload sent to demolish the Scorcher emitter failed to detonate, our scientists nearly blew a gasket trying to figure out why. The only option that remained was to somehow find a protective countermeasure against this radiation. We were at an impasse that only the scientists could work around. Then your pal Strelok apparently beat the eggheads to it. Over a month ago we received some intel that raised quite a few eyebrows at Langley. A solid piece of information suggesting that a lone stalker managed to breach the Scorcher's area of influence. An operation was planned immediately. The primary objective was to capture and extract the Strelok, then interrogate him. He'd be our key into the center. Once we had boots on the ground in the AO, things did not go so smoothly. Besides the botched insertion, tracking Strelok proved difficult.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_17">
+		<text>Yeah I heard all about that, what happened?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_18">
+		<text>Our infiltration to the Zone was planned in the form of the usual entry of newcomers past the military cordon. However, this was our first setback: the area selected for breakthrough was chosen incorrectly and we walked straight into the military checkpoint. We had to break through directly, a fierce firefight ensued. In the skirmish we lost one of our squad members - Dan Zidoff. He had conducted some reconnaissance work in the Zone prior to this op and was designated as point-man, on account of his knowledge of locals and environment. With Dan gone, our mission would prove more difficult than we anticipated. Me and two other operators attempted to track the Strelok alone but predictably we were unsuccessful. Thankfully, Strelok is no longer needed, the ultimate objective of breaching the Scorcher has been accomplished without him. What remains is to secure the sarcophagus by any means necessary, prevent the locals from getting in. I'm expecting the news to spread soon, there will be an entire horde of stalkers pushing for the plant any time now. They'll tear each other up trying to get their wish. They're like children, they don't understand what they're dealing with here. I expect the mutants, anomalies and those fanatics will buy me some time. </text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_19">
+		<text>Well, I found Dan's body. He had a flash drive with information about your stash, this is what set me on your trail.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_20">
+		<text>This stash was prepared by one of our assets, a stalker nicknamed Knopik. He was hired for money and knew nothing about the true purpose of the mission. He thought we were rich foreign tourists who had decided to secretly enter the Zone in order to hunt local creatures. Knopik prepared our gear and scouted the way. We had verified information that Strelok had a cache in the dungeons of the Agroprom. That's where we headed after the Cordon.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_21">
+		<text>I take it you were unlucky there, eh?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_22">
+		<text>That's right, we could not find the hideout. There was an intense skirmish between the Ukrainian armed forces and some locals, too much activity for a secure entry. So, me and my partner Maxem decided to retreat and head to the Bar, and from there to the Army Warehouses. While at the bar, we received a heads up about a mysterious stalker poking around the Zone asking questions about Strelok and the group of unknown men tracking him.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_23">
+		<text>Who told you that?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_24">
+		<text>An informant. He said that some stalker called Marked One, with a strange tattoo on his arm, approached him and asked about strangers who matched our description, and asked about Strelok too. I suspected you were one of Strelok's men and wanted to capture and interrogate you for his whereabouts. Instead of going to intercept, I decided to dig in and simply wait; why chase after you, if it was pretty evident you'd track us eventually? Maxem and I set up a temporary camp near the barrier, we knew it was a matter of time before you'd get there. We even had arranged to have you watched to see how you're progressing. When it became clear that you're working with the traders to breach the Brain Scorcher, we decided to let you work and see where it takes us. But there was one more small problem.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_25">
+		<text>Your asset, Knopik?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_26">
+		<text>That's right. He got curious and saw information he shouldn't have seen. He became suspicious, realized that we would've killed him for what he'd found out. So, he decided to go rogue and we did not want to risk him giving you a warning. I arranged to get some hit-men on him as soon as possible; no shortage of bloodthirsty mercenaries without scruples around the Zone, especially if you have the money to pay them. However, just in case Knopik somehow evaded his pursuers and got to you first, I decided on a backup plan. I ordered Maxem to follow the hit-men, and if they failed to do so, to kill Knopik himself. Which he did. However, oddly enough, he never returned from his mission. I suspect you had something to do with that, didn't you?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_27">
+		<text>Actually, yeah I did. Frankly speaking, you made me feel a lot better about wasting him.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_28">
+		<text>Is that so? Anyway, it doesn't matter anymore. All right, now you know the truth. Do you have any last questions?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_29">
+		<text>Yes, one. Why did you tell me all this?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_30">
+		<text>As a final appreciation for your efforts. After all, you were instrumental in helping us accomplish our objective. You helped me shut down the scorcher and allowed me to breach into the center of the Zone, it's the most I could do for you before I waste you. In a way, you were a huge asset to the US government, a real hero, even though the American people will never know your name. For this, I decided to satisfy your curiosity before your death. Yes, you were used as a pawn, get over it and wipe that scowl off your face. For what it's worth, I'm sorry, you were dealt a shit hand. As for Strelok, I lied about Pripyat, I don't know where he is and quite frankly, I don't care what lice infested hole that Zone rat is hiding in. Can't believe I lost such good men crawling through mud, anomalies and freaks searching for that bum. It's good you came along when you did, you did all the hard work. So I hope you understand, this is nothing personal. I'm just eliminating a potential risk and an unfortunate witness. Ofcourse, you killing my buddy Maxem will make this much easier for me. </text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_31">
+		<text>Let's get this over with...</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_32">
+		<text>See you on the other side!</text>
+	</string>	
+	
+	<string id="kosyak_start_dialog_phrase_1">
+		<text>Damn! A client showed up...</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_2">
+		<text>What are you selling and why are you sitting in this barn?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_3">
+		<text>Quiet, man, don't yell... I'm doing business. "Business," you know?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_4">
+		<text>With cannabis or something? I don't give a shit about that.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_5">
+		<text>Come on, what cannabis? Although I do also deal in cannabis, but that's just in my spare time... And you, I see, are a serious man, so for you I have exclusive goods.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_6">
+		<text>What goods?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_7">
+		<text>Morphine. It's useful, especially here in the Zone. You take a few cc's and you can go on a bayonet charge against a regiment of enemies - they won't do shit to you. Plus you get to enjoy a nice relaxation and a good high, of course. It doesn't last long, but you can do a lot in that time. Take it, you won't regret it!</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_8">
+		<text>What do you want for it?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_9">
+		<text>One Goldfish artifact for a couple of cubes, basically for one dose. The price is more than symbolic for such an effect.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_10">
+		<text>Okay, here's the artifact.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_11">
+		<text>Not right now.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_12">
+		<text>Here, take it, but remember: under no circumstances should you try to take several doses at once, or you'll OD in no time! Good luck, sportsman.</text>
+	</string>
+
+	<string id="lucky_start_dialog_phrase_1">
+		<text>Hello, the barkeep told me that you know about electronics and computers.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_2">
+		<text>Did he now, that little... So what's wrong? Let me guess! Is the PDA glitchy? Or is the detector not turning on?</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_3">
+		<text>No, it's more interesting than that. You see this laptop? It's password-encrypted. I need to see what data is on it and that's why I came to you.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_4">
+		<text>Ah, that's unusual, a real request! Well, let me see... Yeah, just like I thought. I can crack this puppy for you. To do it, I need a package of special programs that I wrote for this kind of stuff back in the day... By the way, it's because of these programs that I ended up in this shithole in the first place, so there you go... </text>
+	</string>
+	<string id="lucky_start_dialog_phrase_5">
+		<text>I see, so do you have these programs or not?</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_6">
+		<text>I haven't finished: I was just getting to the fact that I no longer have them in my possession. I kept them in the storage of my PDA, but I managed to lose it. Quite recently, my friends and I were attacked by bandits who had trapped us in the wild territory. They robbed us and wanted to take us hostage because they knew that I, as an electronics specialist, could be ransomed for a big payout from Freedom. I managed to escape from those bastards, but they probably killed my buddies... It's a shame about those guys. But my point is, the PDA with my information was taken by their leader. So if you want me to help you, you'll have to go and get that PDA back for me - I see no other way for you but to confront those bastards head on. It is a bit tough for us Freedom guys to move around since Duty set up their bases and checkpoints, but you can get in without a problem, so think about it.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_7">
+		<text>I'll bring you your PDA with the info. Wait for it.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_8">
+		<text>Okay, I'll think about it.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_9">
+		<text>Great, then I'll throw you the coordinates of my PDA's most recent tracking signal. And be careful: these bandits are very sly and cunning! Leave the laptop with me, it'll be safer here.</text>
+	</string>
+	<string id="lucky_second_dialog_phrase_1">
+		<text>I found those bandits and got your PDA back. It's safe and sound, so take it.</text>
+	</string>
+	<string id="lucky_second_dialog_phrase_2">
+		<text>Thank you very much, it has a lot of valuable information for me. Hope you managed to avenge my mates, those bandits deserved to bite the dust! Now, I'll get to work on your laptop right away, but it may take a while for the programs to crack the password. In the meantime, why don't you go to Lukash and ask him about the "sniper" situation? I can see you're a no-nonsense type of guy, and I frankly couldn't think of a better person for that job. It'll help kill some time while I crack the laptop.</text>
+	</string>
+	<string id="lucky_second_dialog_phrase_3">
+		<text>All right, why not.</text>
+	</string>
+
+	<string id="cherep_treasure_dialog_phrase_1">
+		<text>Yeah, you guys are tough, like something out of a Hollywood movie. Yet you can't take down a single stoner Freedom sniper. What's the matter?</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_2">
+		<text>You know what, why don't you go... We have a serious operation ahead of us, do us a favor, don't play on our nerves! Regarding the sniper, just so you know, we thought of everything. Circumstances interfered! </text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_3">
+		<text>What were these circumstances?</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_4">
+		<text>I ordered a sniper rifle from a technician, but could not pick up in time - we were in too much of a rush. It remained in my cache, and I spent so much money to upgrade it... Hey, you wouldn't happen to need it, would you? I could sell it. It's a powerful rifle, and even with reinforced optics - handmade, you might say! For 40,000 I'll give you information on the location of that cache. Alternatively, you can get your hands on the artifacts "Shell" and "Mama's beads" - I'm heading for a fight so extra protection will be a welcome sight. So what do you think?</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_5">
+		<text>Here's the money.</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_6">
+		<text>Take the Shell and the Beads.</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_7">
+		<text>I have neither.</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_8">
+		<text>Great, here's the info on the stash: it's in a boarded-up hangar near the entrance to our base. I put it on a vertical green tank, so no one would stumble upon it by accident.</text>
+	</string>
+	<string id="lucky_life_dialog_phrase_1">
+		<text>Hi. Did you manage to unlock the laptop?</text>
+	</string>
+	<string id="lucky_life_dialog_phrase_2">
+		<text>Yes, of course! If you meet the owner, tell him he's in desperate need of improving his password habits. As for the contents, there are very few files on it.. \nLet's see, there was an incomprehensible map with notes.. \nSome documents describing something called "Specimen #1" - looks like some weird artifact with unknown properties, photos included.. \nAh, there was also something like a diary; the former owner made something like a list of tasks and ticked them off as he performed them... \nVery strange stuff - I personally understood very little, to be honest. Kinda gives the impression that the owner was a bit crazy, or some type of an eccentric personality... Anyway, I compiled every file together and will send it all over to you so you can work it out on your own.</text>
+	</string>
+	<string id="lucky_life_dialog_phrase_3">
+		<text>Thank you.</text>
+	</string>
+
+	<string id="shurup_conteiner_dialog_phrase_1">
+		<text>Hello, self-made man. I brought a job for you.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_2">
+		<text>Eh, I wouldn't go that far but I get by! Well, what have you got there, show me.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_3">
+		<text>I found some locked box, and I have no idea how to open it. I need access. Would you be able to crack it open?</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_4">
+		<text>Well, let me see... Holy shit, that's a military grade reinforced hard case! Where'd you dig it up?</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_5">
+		<text>Heh, you don't wanna know, anyway it is irrelevant... So, can you open it or not?</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_6">
+		<text>I can open it, but it will take time. In the meantime, prepare an artifact called Mica, and I'll take it as payment. Because it's going to take me a lot of sweat, so I want you to sweat a little yourself.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_7">
+		<text>No, forget about it.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_8">
+		<text>Great, I agree.</text>
+	</string>
+
+	<string id="kandibober_travel_dialog_phrase_1">
+		<text>I have to go to the Barrier.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_2">
+		<text>I'll take you there if you give me two heads of muskrats. Or if you pay three and a half thousand rubles.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_3">
+		<text>Hold your heads.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_4">
+		<text>Here's the money.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_5">
+		<text>I changed my mind.</text>
+	</string>
+
+	<string id="lukash_sniper_dialog_phrase_1">
+		<text>Greetings. Lucky mentioned something about the "sniper" situation?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_2">
+		<text>Lucky told you about that? I should have a word with him about talking too much... Alas, he is right. We do have an uncomfortable situation which I had hoped to keep "in-house", but nevermind that now.. How's your marksmanship?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_3">
+		<text>I'm not complaining, why?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_4">
+		<text>Well, let's just say I wouldn't want to be in your shoes if you are lying... Here's the deal: we have to neutralize a sniper.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_5">
+		<text>Great, I can do that for you. Where's he holed up?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_6">
+		<text>Well, now that you mention it, my marksmanship isn't so great after all...</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_7">
+		<text>Hehehe, what's the matter, your hands trembling all of a sudden? You may want to wash your underpants, I have a feeling this isn't the first time you shat yourself instead of fighting. Come back when you decide to grow a pair, and in the meantime, keep this story to yourself.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_8">
+		<text>In the swamp just North of the base. It won't be so simple, though... You see, he's one of us, a Freedom guy... Or rather, he WAS. The man was solid, a real anarchist and a legend with that rifle of his, let me tell you.. Used to be a hotshot sniper in the Ukrainian Special Forces way back in the day, before some nasty business forced him to seek refuge in the Zone. Since then, he had a problem with the army and authority in general, hated Duty the moment he saw them, so naturally he ended up with us. Once saw him take out a whole Monolith strike force from a kilometer away, did some sniper magic of his where they calculate for wind speed, distance, precipitation and the like... Anyway, he was one of our best, when all of a sudden he went off the rails, literally flipped in an instant. He became a total psycho, screaming like a zombie and firing his rifle at everything that moved, including us. Fucked up, isn't it?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_9">
+		<text>True, although the Zone can have that effect on people.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_10">
+		<text>Ain't that the truth... Anyway, our guys don't really want to take him down, because he was a friend to all of us here. For this reason, I can't rely on our boys to do this.. That being said, someone needs to take that psycho down - he's been harassing our patrols and teams walking the road between the base and the Barrier. Lost a few guys to him already. So I am reaching out to you, an outsider. You have no attachment to this guy, and no one here is gonna get back at you for this, I'll see to it. The boys will understand, they know it needs to happen, they just can't bring themselves to do it, for them it's like putting down a beloved family pet.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_11">
+		<text>Got it. Listen, buddy, I was thinking: only a sniper can kill a sniper, right?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_12">
+		<text>So? You said you were a good shot.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_13">
+		<text>That's right. However, just as a master surgeon needs a scalpel, so does a marksman require a precision rifle with high magnification optics. As luck would have it, I have no such tool.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_14">
+		<text>I see where you're going with this. Here's a sniper scope for you, and you can find a rifle for it yourself. Oh, couple more things; the swamp is in the middle of a mine field, so watch your approach. Secondly, if you find anything on him which could explain why he descended into utter madness, please bring it to me.</text>
+	</string>
+
+	<string id="lukash_sniper_reward_dialog_phrase_1">
+		<text>Your sniper pal is no more.</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_2">
+		<text>So that's it, is it? Problem solved?</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_3">
+		<text>Yeah, he won't trouble you anymore. I searched him as you asked, found his diary..</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_4">
+		<text>Well done! Now, let's take a peek... Hmm, he mentions some kind of Raven right before it all turns into chicken scratch. What's the story with that? He meets this guy and goes off the rails just after?</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_5">
+		<text>I don't know, but I'm gonna find this Raven and ask him myself.</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_6">
+		<text>All right, you do that! You let me know when you figure it out. In the meantime, here's your reward. Oh, and go see Lucky, he's got something for you.</text>
+	</string>
+</string_table>

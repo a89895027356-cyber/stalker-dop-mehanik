@@ -1,0 +1,549 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="news_main_spawn_0">
+  <text>Cordon</text>
+  </string>
+ <string id="news_main_spawn_1">
+  <text>at Cordon</text>
+  </string>
+ <string id="news_main_spawn_2">
+  <text>Garbage</text>
+  </string>
+ <string id="news_main_spawn_3">
+  <text>at the Garbage</text>
+  </string>
+ <string id="news_main_spawn_4">
+  <text>Agroprom Research Institute</text>
+  </string>
+ <string id="news_main_spawn_5">
+  <text>at the Agroprom Research Institute</text>
+  </string>
+ <string id="news_main_spawn_6">
+  <text>Agroprom Tunnels</text>
+  </string>
+ <string id="news_main_spawn_7">
+  <text>in the Agroprom Tunnels</text>
+  </string>
+ <string id="news_main_spawn_8">
+  <text>Dark Valley</text>
+  </string>
+ <string id="news_main_spawn_9">
+  <text>in the Dark Valley</text>
+  </string>
+ <string id="news_main_spawn_10">
+  <text>X-18 lab</text>
+  </string>
+ <string id="news_main_spawn_11">
+  <text>in the X-18 lab</text>
+  </string>
+ <string id="news_main_spawn_12">
+  <text>'Rostok' factory</text>
+  </string>
+ <string id="news_main_spawn_13">
+  <text>at the 'Rostok' factory</text>
+  </string>
+ <string id="news_main_spawn_14">
+  <text>Wild Territory</text>
+  </string>
+ <string id="news_main_spawn_15">
+  <text>on the Wild Territory</text>
+  </string>
+ <string id="news_main_spawn_16">
+  <text>Army Warehouses</text>
+  </string>
+ <string id="news_main_spawn_17">
+  <text>at the Army Warehouses</text>
+  </string>
+ <string id="news_main_spawn_18">
+  <text>Yantar</text>
+  </string>
+ <string id="news_main_spawn_19">
+  <text>at Yantar</text>
+  </string>
+ <string id="news_main_spawn_20">
+  <text>X-18 lab</text>
+  </string>
+ <string id="news_main_spawn_21">
+  <text>in the X-18 lab</text>
+  </string>
+ <string id="news_main_spawn_22">
+  <text>Brain Scorcher</text>
+  </string>
+ <string id="news_main_spawn_23">
+  <text>at the Brain Scorcher</text>
+  </string>
+ <string id="news_main_spawn_24">
+  <text>X-10 lab</text>
+  </string>
+ <string id="news_main_spawn_25">
+  <text>in the X-10 lab</text>
+  </string>
+ <string id="news_main_spawn_26">
+  <text>Pripyat</text>
+  </string>
+ <string id="news_main_spawn_27">
+  <text>in Pripyat</text>
+  </string>
+ <string id="news_main_spawn_28">
+  <text>Chernobyl NPP</text>
+  </string>
+ <string id="news_main_spawn_29">
+  <text>at the Chernobyl NPP</text>
+  </string>
+ <string id="news_main_spawn_30">
+  <text>Chernobyl NPP</text>
+  </string>
+ <string id="news_main_spawn_31">
+  <text>at the Chernobyl NPP</text>
+  </string>
+ <string id="news_main_spawn_32">
+  <text>Chernobyl NPP</text>
+  </string>
+ <string id="news_main_spawn_33">
+  <text>at the Chernobyl NPP</text>
+  </string>
+ <string id="news_main_spawn_34">
+  <text>Containment</text>
+  </string>
+ <string id="news_main_spawn_35">
+  <text>in the Containment</text>
+  </string>
+ <string id="news_main_spawn_36">
+  <text>a controller</text>
+  </string>
+ <string id="news_main_spawn_37">
+  <text>several controllers</text>
+  </string>
+ <string id="news_main_spawn_38">
+  <text>a group of controllers</text>
+  </string>
+ <string id="news_main_spawn_39">
+  <text>many controllers</text>
+  </string>
+ <string id="news_main_spawn_40">
+  <text>a big gathering of controllers</text>
+  </string>
+ <string id="news_main_spawn_41">
+  <text>a chimera</text>
+  </string>
+ <string id="news_main_spawn_42">
+  <text>several chimeras</text>
+  </string>
+ <string id="news_main_spawn_43">
+  <text>a small group of chimeras</text>
+  </string>
+ <string id="news_main_spawn_44">
+  <text>a group of chimeras</text>
+  </string>
+ <string id="news_main_spawn_45">
+  <text>many chimeras</text>
+  </string>
+ <string id="news_main_spawn_46">
+  <text>a poltergeist</text>
+  </string>
+ <string id="news_main_spawn_47">
+  <text>several poltergeists</text>
+  </string>
+ <string id="news_main_spawn_48">
+  <text>a group of poltergeists</text>
+  </string>
+ <string id="news_main_spawn_49">
+  <text>a crowd of poltergeists</text>
+  </string>
+ <string id="news_main_spawn_50">
+  <text>a gathering of poltergeists</text>
+  </string>
+ <string id="news_main_spawn_51">
+  <text>a snork</text>
+  </string>
+ <string id="news_main_spawn_52">
+  <text>several snorks</text>
+  </string>
+ <string id="news_main_spawn_53">
+  <text>a group of snorks</text>
+  </string>
+ <string id="news_main_spawn_54">
+  <text>many snorks</text>
+  </string>
+ <string id="news_main_spawn_55">
+  <text>numerous snorks</text>
+  </string>
+ <string id="news_main_spawn_56">
+  <text>a pseudogiant</text>
+  </string>
+ <string id="news_main_spawn_57">
+  <text>several pseudogiants</text>
+  </string>
+ <string id="news_main_spawn_58">
+  <text>a group of pseudogiants</text>
+  </string>
+ <string id="news_main_spawn_59">
+  <text>a gathering of pseudogiants</text>
+  </string>
+ <string id="news_main_spawn_60">
+  <text>many pseudogiants</text>
+  </string>
+ <string id="news_main_spawn_61">
+  <text>a burer</text>
+  </string>
+ <string id="news_main_spawn_62">
+  <text>several burers</text>
+  </string>
+ <string id="news_main_spawn_63">
+  <text>a group of burers</text>
+  </string>
+ <string id="news_main_spawn_64">
+  <text>a crowd of burers</text>
+  </string>
+ <string id="news_main_spawn_65">
+  <text>many burers</text>
+  </string>
+ <string id="news_main_spawn_66">
+  <text>a bloodsucker</text>
+  </string>
+ <string id="news_main_spawn_67">
+  <text>several bloodsuckers</text>
+  </string>
+ <string id="news_main_spawn_68">
+  <text>a group of bloodsuckers</text>
+  </string>
+ <string id="news_main_spawn_69">
+  <text>many bloodsuckers</text>
+  </string>
+ <string id="news_main_spawn_70">
+  <text>a crowd of bloodsuckers</text>
+  </string>
+ <string id="news_main_spawn_71">
+  <text>a zombie</text>
+  </string>
+ <string id="news_main_spawn_72">
+  <text>several zombies</text>
+  </string>
+ <string id="news_main_spawn_73">
+  <text>a group of zombies</text>
+  </string>
+ <string id="news_main_spawn_74">
+  <text>many zombies</text>
+  </string>
+ <string id="news_main_spawn_75">
+  <text>crowds of zombies</text>
+  </string>
+ <string id="news_main_spawn_76">
+  <text>a boar</text>
+  </string>
+ <string id="news_main_spawn_77">
+  <text>several boars</text>
+  </string>
+ <string id="news_main_spawn_78">
+  <text>a group of boars</text>
+  </string>
+ <string id="news_main_spawn_79">
+  <text>a pack of boars</text>
+  </string>
+ <string id="news_main_spawn_80">
+  <text>a big pack of boars</text>
+  </string>
+ <string id="news_main_spawn_81">
+  <text>a cat</text>
+  </string>
+ <string id="news_main_spawn_82">
+  <text>several cats</text>
+  </string>
+ <string id="news_main_spawn_83">
+  <text>a small group of cats</text>
+  </string>
+ <string id="news_main_spawn_84">
+  <text>a band of cats</text>
+  </string>
+ <string id="news_main_spawn_85">
+  <text>a big band of cats</text>
+  </string>
+ <string id="news_main_spawn_86">
+  <text>a pseudodog</text>
+  </string>
+ <string id="news_main_spawn_87">
+  <text>several pseudodogs</text>
+  </string>
+ <string id="news_main_spawn_88">
+  <text>a small pack of pseudodogs</text>
+  </string>
+ <string id="news_main_spawn_89">
+  <text>a pack of pseudodogs</text>
+  </string>
+ <string id="news_main_spawn_90">
+  <text>a big pack of pseudodogs</text>
+  </string>
+ <string id="news_main_spawn_91">
+  <text>a psi-dog</text>
+  </string>
+ <string id="news_main_spawn_92">
+  <text>several psi-dogs</text>
+  </string>
+ <string id="news_main_spawn_93">
+  <text>a small pack of psi-dogs</text>
+  </string>
+ <string id="news_main_spawn_94">
+  <text>a pack of psi-dogs</text>
+  </string>
+ <string id="news_main_spawn_95">
+  <text>a big pack of psi-dogs</text>
+  </string>
+ <string id="news_main_spawn_96">
+  <text>a blind dog</text>
+  </string>
+ <string id="news_main_spawn_97">
+  <text>several blind dogs</text>
+  </string>
+ <string id="news_main_spawn_98">
+  <text>a small pack of blind dogs</text>
+  </string>
+ <string id="news_main_spawn_99">
+  <text>a pack of blind dogs</text>
+  </string>
+ <string id="news_main_spawn_100">
+  <text>a big pack of blind dogs</text>
+  </string>
+ <string id="news_main_spawn_101">
+  <text>a flesh</text>
+  </string>
+ <string id="news_main_spawn_102">
+  <text>several fleshes</text>
+  </string>
+ <string id="news_main_spawn_103">
+  <text>a group of fleshes</text>
+  </string>
+ <string id="news_main_spawn_104">
+  <text>many fleshes</text>
+  </string>
+ <string id="news_main_spawn_105">
+  <text>crowds of fleshes</text>
+  </string>
+ <string id="news_main_spawn_106">
+  <text>a rodent</text>
+  </string>
+ <string id="news_main_spawn_107">
+  <text>several rodents</text>
+  </string>
+ <string id="news_main_spawn_108">
+  <text>a small band of rodents</text>
+  </string>
+ <string id="news_main_spawn_109">
+  <text>a band of rodents</text>
+  </string>
+ <string id="news_main_spawn_110">
+  <text>a big band of rodents</text>
+  </string>
+ <string id="news_main_spawn_111">
+  <text>a fracture</text>
+  </string>
+ <string id="news_main_spawn_112">
+  <text>several fractures</text>
+  </string>
+ <string id="news_main_spawn_113">
+  <text>a group of fractures</text>
+  </string>
+ <string id="news_main_spawn_114">
+  <text>a gathering of fractures</text>
+  </string>
+ <string id="news_main_spawn_115">
+  <text>numerous fractures</text>
+  </string>
+ <string id="news_main_spawn_116">
+  <text>Is there anybody willing to go hunting?</text>
+  </string>
+ <string id="news_main_spawn_117">
+  <text>Easy prey!</text>
+  </string>
+ <string id="news_main_spawn_118">
+  <text>Is anybody interested in mutant parts?</text>
+  </string>
+ <string id="news_main_spawn_119">
+  <text>Are there any brave stalkers willing to go hunting?</text>
+  </string>
+ <string id="news_main_spawn_120">
+  <text>One can earn a lot, if not a coward!</text>
+  </string>
+ <string id="news_main_spawn_121">
+  <text>Hunting time! Anybody wanna join? It ain't to be done alone, you know...</text>
+  </string>
+ <string id="news_main_spawn_122">
+  <text>There's a nice chance to make good money! Not for the chicken-hearted...</text>
+  </string>
+ <string id="news_main_spawn_123">
+  <text>Somebody's bare bones lying here...</text>
+  </string>
+ <string id="news_main_spawn_124">
+  <text>Stay alert!</text>
+  </string>
+ <string id="news_main_spawn_125">
+  <text>Who's with me to waste the scum?</text>
+  </string>
+ <string id="news_main_spawn_126">
+  <text>Somebody's got torn to bits, it seems...</text>
+  </string>
+ <string id="news_main_spawn_127">
+  <text>No way am I going there alone! God save my bacon.</text>
+  </string>
+ <string id="news_main_spawn_128">
+  <text>Anybody feel like going on a safari?</text>
+  </string>
+ <string id="news_main_spawn_129">
+  <text>Keep your eyes open!</text>
+  </string>
+ <string id="news_main_spawn_130">
+  <text>That was close!</text>
+  </string>
+ <string id="news_main_spawn_131">
+  <text>I almost thought that was the end... Barely managed to save my ass!</text>
+  </string>
+ <string id="news_main_spawn_132">
+  <text>I took a roundabout way so as not to get in harm's way.</text>
+  </string>
+ <string id="news_main_spawn_133">
+  <text>Be careful there.</text>
+  </string>
+ <string id="news_main_spawn_134">
+  <text>Exercise caution!</text>
+  </string>
+ <string id="news_main_spawn_135">
+  <text>Better stay away from there.</text>
+  </string>
+ <string id="news_main_spawn_136">
+  <text>No way through there now.</text>
+  </string>
+ <string id="news_main_spawn_137">
+  <text>It's preferable to avoid that place.</text>
+  </string>
+ <string id="news_main_spawn_138">
+  <text>God bless my luck!</text>
+  </string>
+ <string id="news_main_spawn_139">
+  <text>Blood splatters... Scraps of flesh and guts... Somebody's had a bad day...</text>
+  </string>
+ <string id="news_main_spawn_140">
+  <text>What to do.. That is the question!</text>
+  </string>
+ <string id="news_main_spawn_141">
+  <text>Shit luck! No way through there...</text>
+  </string>
+ <string id="news_main_spawn_142">
+  <text>Mind the danger!</text>
+  </string>
+ <string id="news_main_spawn_143">
+  <text>It's nothing more than a waste of time.</text>
+  </string>
+ <string id="news_main_spawn_144">
+  <text>Naah... This ain't a way to make money. Won't even pay for the ammo.</text>
+  </string>
+ <string id="news_main_spawn_145">
+  <text>Are you suggesting we hunt together? Thanks, but I'm out. No time for trifles.</text>
+  </string>
+ <string id="news_main_spawn_146">
+  <text>It's nothing major...</text>
+  </string>
+ <string id="news_main_spawn_147">
+  <text>Are you asking to hunt together? Hmm... Why not!</text>
+  </string>
+ <string id="news_main_spawn_148">
+  <text>Where was that, you say? Send me the coordinates and lets hunt!</text>
+  </string>
+ <string id="news_main_spawn_149">
+  <text>I may join. Way more fun to do this in a group!</text>
+  </string>
+ <string id="news_main_spawn_150">
+  <text>I would like to join the hunt, if you don't mind.</text>
+  </string>
+ <string id="news_main_spawn_151">
+  <text>So many of them! Everywhere you walk! Lets waste them! Anybody coming along?!</text>
+  </string>
+ <string id="news_main_spawn_152">
+  <text>So many... High time to wipe them out!</text>
+  </string>
+ <string id="news_main_spawn_153">
+  <text>Hm... This ain't right.</text>
+  </string>
+ <string id="news_main_spawn_154">
+  <text>Where the hell do they come from? So many of them! They must be put down before they become a real threat.</text>
+  </string>
+ <string id="news_main_spawn_155">
+  <text>Damn it... No way to poke around in there now...</text>
+  </string>
+ <string id="news_main_spawn_156">
+  <text>Shit! Just when I needed to pass through there! Is there anybody around heading the same way? Maybe we can partner up and punch through.</text>
+  </string>
+ <string id="news_main_spawn_157">
+  <text>So many of them... Where do they keep coming from?..</text>
+  </string>
+ <string id="news_main_spawn_158">
+  <text>Fuck! What should I do now?</text>
+  </string>
+ <string id="news_main_spawn_159">
+  <text>Guys! Whoever's got the balls, lets clean up area! Anybody eager to do a noble deed?</text>
+  </string>
+ <string id="news_main_spawn_160">
+  <text>Heh! No safe way to get there any longer...</text>
+  </string>
+ <string id="news_main_spawn_161">
+  <text>How did you manage to make it through?!</text>
+  </string>
+ <string id="news_main_spawn_162">
+  <text>Consider yourself lucky you got out alive...</text>
+  </string>
+ <string id="news_main_spawn_163">
+  <text>Saw</text>
+  </string>
+ <string id="news_main_spawn_164">
+  <text>Noticed</text>
+  </string>
+ <string id="news_main_spawn_165">
+  <text>Spotted</text>
+  </string>
+ <string id="news_main_spawn_166">
+  <text>Made out</text>
+  </string>
+ <string id="news_main_spawn_167">
+  <text>Happened to see</text>
+  </string>
+ <string id="news_main_spawn_168">
+  <text>Discovered</text>
+  </string>
+ <string id="news_main_spawn_169">
+  <text>Came across</text>
+  </string>
+ <string id="news_main_spawn_170">
+  <text>Stumbled upon</text>
+  </string>
+ <string id="news_main_spawn_171">
+  <text>Nearly bumped into</text>
+  </string>
+ <string id="news_main_spawn_172">
+  <text>Met</text>
+  </string>
+ <string id="news_main_spawn_173">
+  <text>Watched</text>
+  </string>
+ <string id="news_main_spawn_174">
+  <text>a wink or two ago.</text>
+  </string>
+ <string id="news_main_spawn_175">
+  <text>a couple of minutes ago.</text>
+  </string>
+ <string id="news_main_spawn_176">
+  <text>less than half an hour ago.</text>
+  </string>
+ <string id="news_main_spawn_177">
+  <text>about half an hour ago.</text>
+  </string>
+ <string id="news_main_spawn_178">
+  <text>less than one hour ago.</text>
+  </string>
+ <string id="news_main_spawn_179">
+  <text>about one hour ago.</text>
+  </string>
+ <string id="news_main_spawn_180">
+  <text>an hour and a half ago.</text>
+  </string>
+  <string id="news_main_spawn_181">
+  <text>today.</text>
+  </string>
+ </string_table>

@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+<!--Kvest na ubiystvo Fraera-->
+	<string id="trader_relation_bandit_1">
+		<text>Listen, I got into some kinda misunderstanding with the "family", and they've been gunning for me. I don't want to keep clashing with them. Can you fix things up for me?</text>
+	</string>
+	<string id="trader_relation_bandit_2">
+		<text>Yeah, the lads ain't feeling good about you. They bitch about you here and there that you've been acting up recently. I can shut these stool pigeons up for ya, 10 large and the boys won't be a pain in the ass anymore.</text>
+	</string>
+	<string id="trader_relation_bandit_3">
+		<text>Ya've really shook them up, man, they're fixing to slice you open and hang you with your own guts! The mess can be fixed up though, we pay the right people and make things right! Gimme 30 large and I'll act on your behalf. </text>
+	</string>
+	<string id="trader_relation_bandit_4">
+		<text>Every major gang in the Zone is gunning for you right now! The "family" is pissed off and they're offering a lot of money to have you brought back to them, dead or alive. If ya don't wanna get blown up next time you're strolling around the place, ya'll have to cough up some serious cash - 50 G's!</text>
+	</string>
+	<string id="trader_relation_bandit_5">
+		<text>No more chewing the fat. Here's the money.</text>
+	</string>
+	<string id="trader_relation_bandit_6">
+		<text>The game ain't worth that much. To hell with these freaks.</text>
+	</string>
+	<string id="trader_relation_bandit_7">
+		<text>Well, Good conquers Evil once more! So does the cash, he-he... Here it is.</text>
+	</string>
+    <string id="kkill_fraer_done_0">
+	    <text>I've wasted that piece of shit, Friar.</text>
+	</string>
+	<string id="kill_fraer_0">
+	    <text>What kind of job have you got for me?</text>
+	</string>
+	<string id="kill_fraer_1">
+	    <text>I've got a job fit for a cold cat like you. There's this one bonehead blundering around too much, trying to become some type of leader... He's been pushing a lotta dirt my way, doing his best to frame me... Goofing around like this ruins my appetite, he's gotta get cut outta the picture! Whack this cocksucker and you'll get paid well. Whatever people blab about out there, you can be sure that Borov is one to keep his word! Waste that motherless fuck and I'll present ya with a kick ass reward.</text>
+	</string>
+	<string id="kill_fraer_2">
+	    <text>Oh yeah? What's this "motherless fuck's" name?</text>
+	</string>
+    <string id="kill_fraer_3">
+	    <text>Heh, they call him Friar. But be sure to wack him silently, don't make a scene now, ok?</text>
+	</string>
+	<string id="kill_fraer_4">
+	    <text>No problem! He won't even see it coming.</text>
+	</string>
+	<string id="kill_fraer_5">
+	    <text>No way, sorry. I'm not willing to get mixed up in your arguments just now.</text>
+	</string>
+	<string id="borov_meet_again_0">
+	    <text>It's ice cold around here! I like it...</text>
+	</string>
+	<string id="borov_meet_again_1">
+	    <text>Ya wanna chit-chat about something?</text>
+	</string>
+	<string id="borov_meet_again_2">
+	    <text>I'm fed up with the life of a loner. I wanna join the mob.</text>
+	</string>
+	<string id="borov_meet_again_3">
+	    <text>So be it. Pay 10 grand in tribute for the common fund and consider yourself one of the "family".</text>
+	</string>
+	<string id="borov_meet_again_4">
+	    <text>Nah, nothing. I was around here and just dropped by.</text>
+	</string>
+	<string id="borov_meet_again_5">
+	    <text>I haven't got enough dough on me now. I'll drop in later.</text>
+	</string>
+	<string id="borov_meet_again_6">
+	    <text>Sure thing. Here, take the money.</text>
+	</string>
+	<string id="chto_namutil_0">
+	    <text>What's that mess you got into with Duty?</text>
+	</string>
+	<string id="chto_namutil_1">
+	    <text>Help me, lad. Waste that faggot calling himself Bullet! He's getting on my nerves! The "family" will be grateful to you, for sure, we don't forget a good favor! Whack that schmuck and I'll hand over a location of a Duty stash. One that apparently belongs to the legendary Skull - a top honcho over there, I tell you. I'll stay here and wait for you.</text>
+	</string>
+	<string id="chto_namutil_2">
+	    <text>Sure thing, I'll help with... eh... "the matter". But - no bullshit, bud, make sure you don't disappear!</text>
+	</string>
+	<string id="chto_namutil_3">
+	    <text>No way, man! Screw you...</text>
+	</string>
+	<string id="chto_namutil_4">
+	    <text>Ok, dude, but when our guys get you, they gonna make ya eat your own liver!</text>
+	</string>
+	<string id="chto_namutil_5">
+	    <text>See those blind dogs making the rounds over there, huh? If you keep chewing me out, I'll make them chew YOU out, scum. Farewell...</text>
+	</string>
+	<!--Plennyy bandit ryadom s dolgovcem na vhode-->
+	<string id="cherep_treasure_0">
+	    <text>I've buried your problem. So, what about Skull's stash, you got the location? Or were you just bullshitting?</text>
+	</string>
+	<string id="cherep_treasure_1">
+	    <text>It ain't bullshit, I swear. There's a hiding hole, which that smart-ass Skull uses to keep some trophies. It's in one of the garages behind the fence near the road from the Bar to Army Warehouses. Rumor is that he recently stashed away a sweet rifle recently, maybe it's in there. There's a stash in the for sure, man, I'm not cheating you! Maybe there's some cool stuff, you never know, but it's all yours now...</text>
+	</string>
+	<string id="cherep_treasure_2">
+	    <text>Well, ok then... Keep praying for the rumor to have been true.</text>
+	</string>
+<!--Dialogi c telohranitelyami Borova-->
+	<string id="prebandit_0">
+	    <text>Hey, hold it! Where the hell ya heading?</text>
+	</string>
+	<string id="prebandit_1">
+	    <text>Eh, me... eh... To Borov...</text>
+	</string>
+	<string id="prebandit_2">
+	    <text>To Borov? What d'you want?</text>
+	</string>
+	<string id="prebandit_3">
+	    <text>There's some business for us to talk over.</text>
+	</string>
+<!--Vstuplenie v Bandity cherez Borova-->
+	<string id="borov_ask_document_0">
+	<text>You wanted to talk something over, didn't you?</text>
+	</string>	
+	<string id="borov_ask_document_1">
+	<text>Sure I did! Have you brought the documents?</text>
+	</string>	
+	<string id="borov_ask_document_2">
+	<text>Not yet.</text>
+	</string>
+	<string id="borov_ask_document_3">
+	<text>That sucks! I ain't gonna wait for ages! Get it?</text>
+	</string>
+	<string id="borov_ask_document_4">
+	<text>I think I do.</text>
+	</string>
+	<string id="borov_ask_document_5">
+	<text>Yes, here you are.</text>
+	</string>
+	<string id="borov_ask_document_6">
+	<text>Not bad, Marked One. Well, I'm a man of my word. You've settled the matter alright - you get the key to the lab. You must be a real action man, if you've got the balls to go down into those catacombs. Wanna join us?</text>
+	</string>
+	<string id="borov_ask_document_7">
+	<text>Hell, yeah! Why not?</text>
+	</string>
+	<string id="borov_ask_document_8">
+	<text>Thanks for the proposal, but I'll pass, got things to take care of.</text>
+	</string>
+	<string id="borov_ask_document_9">
+	    <text>We are quits for now, then... My boys will leave you be while you exit. Don't try coming back again though, they'll be weapons free next time they see you, he-heh...</text>
+	</string>
+	<string id="borov_ask_document_10">
+	    <text>Farewell.</text>
+	</string>
+	<string id="borov_ask_document_11">
+	    <text>Not bad, Marked One. Well, I'm a man of my word. You've settled the matter for us - you get the key to the lab.</text>
+	</string>
+	<string id="borov_enter_bandit_0">
+		<text>Be good, man.</text>
+	</string>
+	<string id="borov_enter_bandit_1">
+		<text>Wow! It's THE Marked One himself! Have heard a lot about you! Mostly horrible things, by the way. The rumor is you arrived in on one of those Death Trucks, and actually survived! And what a cool nickname you've got: The "Marked One". Makes mine sounds stupid in comparison, "Borov", gimme a break...</text>
+	</string>
+		<string id="borov_enter_bandit_2">
+		<text>Snitch has sent me.</text>
+	</string>	
+	<string id="borov_enter_bandit_3">
+		<text>Snitch, you say? Hmm... Ok, what are you here for?</text>
+	</string>
+	<string id="borov_enter_bandit_4">
+		<text>I've got a business opportunity...</text>
+	</string>
+	<string id="borov_enter_bandit_5">
+		<text>What kind of business? C'mon, get on with it,  start talkin'!</text>
+	</string>
+	<string id="borov_enter_bandit_6">
+		<text>I need a key that you carry, the one that allegedly fits to an underground blast door around here...</text>
+	</string>	
+		<string id="borov_enter_bandit_7">
+		<text>What makes you think I'm interested in handing it over?</text>
+	</string>
+	<string id="borov_enter_bandit_8">
+		<text>I can pay.</text>
+	</string>
+	<string id="borov_enter_bandit_9">
+		<text>Oh, you carry a lot of cash? Maybe I should ask my lads here to check your pockets... Heh, relax, just breakin' your balls a little bit! You're lucky that Snitch vouched for you, we like having someone who can pull strings for us at the Bar, so we're not about to rough up one of his clients... We try to keep up an honest reputation here! Alright, look, you're here, you want something, it just so happens I want something too. I need a small job taken care of by someone capable, an outsider, you in?</text>
+	</string>
+	<string id="borov_enter_bandit_10">
+		<text>What kind of small job? To kill somebody, I suppose?</text>
+	</string>
+	<string id="borov_enter_bandit_11">
+		<text>Why does everybody assume that all we're after is killing and slaughter?? We are businessmen, first and foremost, we like to make money and sometimes murder makes that difficult. Like in this case, all I need is for you to discreetly retrieve some documents from the Barkeep, so that no one can isolate it to me or to my guys over there. He keeps the docs in his room, watched by his guards. If you succeed, the key is yours. Hell, I'll even give you an opportunity to join our organization. How about it, Marked One? We got a deal?</text>
+	</string>
+	<string id="borov_enter_bandit_12">
+		<text>Sounds doable. I'm in.</text>
+	</string>
+	<string id="borov_enter_bandit_13">
+		<text>I'm not ready yet.</text>
+	</string>
+	<string id="borov_enter_bandit_14">
+		<text>I came here after a tip-off from one of your guys.</text>
+	</string>
+	<string id="borov_enter_bandit_15">
+		<text>I know. You've helped him. That's why nobody touched you. I'm listening.</text>
+	</string>
+	<string id="borov_enter_bandit_16">
+		<text>Oh, you carry a lot of cash? Maybe I should ask my lads here to check your pockets... Heh, relax, just breakin' your balls a little bit! See, the thing is, I know exactly why you're interested in this key, and on who's behalf that is, he-heh... We've got our people over at the Bar, we hear things! For this reason, I'm gonna throw you a bone and offer you a job that I think is within your abilities to take care of, the key will be your payment.</text>
+	</string>
+	<string id="borov_enter_bandit_17">
+		<text>I know. You've helped him. More than that - you've had a hand in Bullet's death. All that makes you welcome here. Would you like to join us? We need more heavy hitters like you...</text>
+	</string>
+	
+<!--Vstuplenie v Bandity cherez Borova-->
+	<string id="start_dialog_1">
+		<text>Why are you staring at me like this?</text>
+	</string>
+	<string id="start_dialog_2">
+		<text>Oh, my God! Who are you?!</text>
+	</string>
+		<string id="start_dialog_3">
+		<text>I used to be a human long ago... Got exposed to something, started to change into what you see. I wasn't lucky enough to die, so... I keep existing in this container.</text>
+	</string>
+
+<!--Originalnie dialogi-->
+	<string id="val_escort_captive_dialog_11">
+		<text>Bandits! Those sons of bitches were taking me to the old factory. I don't know what they were planning to do with me there. I saw them take another guy in there before and I never saw him after that. They've got another one of ours, Serega. They keep him in the basement... in that big unfinished building there. Help him, would ya? Otherwise they'll... you know...</text>
+	</string>
+	<string id="val_escort_captive_dialog_2">
+		<text>Do you know what they've got there at the factory?</text>
+	</string>
+	<string id="val_escort_captive_dialog_21">
+		<text>I haven't heard much. All I know is that their boss Borov has some type of key around his neck that fits to the underground door there. Supposed to lead into some type of lab, or something... I did hear that Borov has been eager to get inside, but can't without the second half of the key. Now, if you're thinking of trying to get inside that compound, think twice before you do. It's full of thugs.</text>
+	</string>
+	<string id="val_escort_captive_dialog_211">
+		<text>Gotcha. Thanks, I'll keep it in mind.</text>
+	</string>
+	<string id="val_escort_captive_dialog_3">
+		<text>I'll try to help your man.</text>
+	</string>
+	<string id="val_escort_captive_dialog_41">
+		<text>It's a shame about my partner... He was a great guy. But still, I owe you.</text>
+	</string>
+	<string id="val_escort_captive_dialog_411">
+		<text>These things happen.</text>
+	</string>
+	<string id="val_escort_captive_dialog_51">
+		<text>Thanks for your help!</text>
+	</string>
+	<string id="val_escort_captive_dialog_511">
+		<text>Bye.</text>
+	</string>
+	<string id="val_escort_captive_dialog_61">
+		<text>You don't give a damn about people. What's there to discuss between you and me?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21">
+		<text>Thanks! You got my partner out of there! Here, take this - it's from the bottom of my heart.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2111">
+		<text>Deal.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212">
+		<text>I guess you must know this area well. What's interesting here?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2121">
+		<text>To the North there's a bandit camp. To the East - an old factory. To the Southwest - a deserted pig farm, and some kind of gate beyond it... I can't say what's there, never been that far.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21211">
+		<text>Would you tell me more about the bandit camp?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212111">
+		<text>Hmm, what about it... They settled in an unfinished building straight North of here. Their leader is Borov - a real animal, that bastard. That's why they sent us here, to finish him off.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21212">
+		<text>What's happening at the factory?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212121">
+		<text>We managed to find out that there is some kind of vault there. Only it's guarded like Fort Knox.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2121211">
+		<text>What kind of vault? What's inside it?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21212111">
+		<text>I don't know, it's sealed shut with some type of blast door, real heavy. The only thing I do know is that Borov has one half of the key to this entrance.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21213">
+		<text>A real pig farm? With actual pigs?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212131">
+		<text>Drooling for some pork chops already, huh? Heck, the Zone is full of boars! Take a bite of one of those and you won't be needing a flashlight anymore - that's how bad you'll be glowing in the dark! OK, OK, just kidding... The farm has long been abandoned and is now home to some stalkers. They didn't make a good impression on me, though, and I usually trust my gut feeling.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21214">
+		<text>What's this gate you were talking about?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212141">
+		<text>I can't figure it out. Just an old gate, except it's locked and well guarded. We haven't set foot in there.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21215">
+		<text>I see, thanks.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212151">
+		<text>You're welcome! Come back any time.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_213">
+		<text>Just the two of you went on a scouting raid?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2131">
+		<text>There was another guy, Serega. Went missing, probably got himself captured by Borov's gang... He's probably still held there, dead or alive.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_214">
+		<text>Take care.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_31">
+		<text>So, friend... What's going to happen with me now?.. Thanks. At least you tried to help. And I do keep my word.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_41">
+		<text>Thanks for your help! What else did you want to know about?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_61">
+		<text>You refused to help when I asked you. We have nothing to discuss. Get lost.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_611">
+		<text>Bye.</text>
+	</string>
+	<string id="val_prisoner_hello_11">
+		<text>Hey, buddy! Help me! I'm a Duty scout. Help me get out!</text>
+	</string>
+	<string id="val_prisoner_hello_111">
+		<text>I'll try.</text>
+	</string>
+	<string id="val_prisoner_hello_112">
+		<text>There's nothing I can do for you.</text>
+	</string>
+	<string id="val_prisoner_hello_21">
+		<text>Thanks, brother! I owe you one. Look what I was able to find out - it might prove useful to you, who knows... Borov - the one who calls the shots - has collected quite a lot of goodies. He's got a piece of the key to the lower level at the old factory. I heard the guards yapping, they said there used to be some kind of lab there. Thing is, getting close to Borov isn't so simple.</text>
+	</string>
+	<string id="val_prisoner_hello_211">
+		<text>Thanks for the information.</text>
+	</string>
+	<string id="val_prisoner_hello_2111">
+		<text>It's time for me to get back to our guys. Something tells me we'll be lucky to get out of here alive...</text>
+	</string>
+	<string id="val_prisoner_hello_21111">
+		<text>Good luck.</text>
+	</string>
+	<string id="val_prisoner_hello_31">
+		<text>We gotta get outta here before these bastards decide to check this place out! Need something? Get it quick!</text>
+	</string>
+	<string id="val_prisoner_hello_311">
+		<text>Nope, nothing.</text>
+	</string>
+	<string id="val_prisoner_hello_41">
+		<text>Hey! There's a switch over there on the wall - it opens the cell door.</text>
+	</string>
+	<string id="val_prisoner_hello_411">
+		<text>OK, I'll look.</text>
+	</string>
+	<string id="val_rob_dialog_11">
+		<text>Hey, want an awesome gun? I found a little something near Yantar... a stash, I guess. There was this Gauss rifle among other things. I tell you, this thing rocks - anyone within a hundred meters of it is as good as dead... You can have it for just 800.</text>
+	</string>
+	<string id="val_rob_dialog_111">
+		<text>Here's the money.</text>
+	</string>
+	<string id="val_rob_dialog_112">
+		<text>Thanks, but no thanks.</text>
+	</string>
+	<string id="val_rob_dialog_113">
+		<text>Nah, keep it. Money is hard to come by.</text>
+	</string>
+	<string id="val_rob_dialog_21">
+		<text>Got the money? Hurry up. I've had a lot of customers... They'll be coming back soon.</text>
+	</string>
+	<string id="val_rob_dialog_3">
+		<text>Excellent. Wait here, I'll go get it.</text>
+	</string>
+	<string id="val_rob_dialog_31">
+		<text>Waiting.</text>
+	</string>
+	<string id="val_sos_dialog_11">
+		<text>Hey, gimme a medkit!</text>
+	</string>
+	<string id="val_sos_dialog_111">
+		<text>Here you are.</text>
+	</string>
+	<string id="val_sos_dialog_112">
+		<text>Sorry, I don't have a medkit.</text>
+	</string>
+	<string id="val_sos_dialog_21">
+		<text>Thanks, you bailed me out for real. If I live long enough to see you again, I'll try to pay you back. Right now all I can spare is a juicy tip. OK, to the South of here, there's a farm where some easygoing stalkers set up camp. One of them is selling a Gauss rifle real cheap, just 800. I was going to buy it, and then got knee deep in shit... So, if you've got the dough, go right ahead.</text>
+	</string>
+	<string id="val_sos_dialog_211">
+		<text>Thanks for the information.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_4111">
+		<text>I owe you, and I always repay my debts. Let's go.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_41111">
+		<text>Excellent. Now we'll tear everyone up.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_4112">
+		<text>Sorry, I have other plans.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_41121">
+		<text>Well, good luck then.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_412">
+		<text>Bye.</text>
+	</string>
+<string id="otday_habar_phrase_1">     <text>Hello. I need those things Fedka gave you, it belongs to Sidorovich, the trader at the Cordon.</text>
+	</string>
+
+<string id="otday_habar_phrase_2">     <text>How did you... What are you talking about?</text>
+</string>
+
+<string id="otday_habar_phrase_3">     <text>Don't deny it, I have proof. In his notebook, Fedka mentioned a deal with you.</text>
+</string>
+<string id="otday_habar_phrase_4">     <text>Who the hell are you? Get the fuck out of here, I don't know you and I don't know any Fedka! Get out of here and mind your own business!</text>
+</string>
+<string id="otday_habar_phrase_5">     <text>There's no point in denying it. Give the stuff back if you don't want any trouble on your head.</text>
+</string>
+<string id="otday_habar_phrase_6">     <text>Get this through your head, bitch! If you don't clear out of here right now, I'll punch your fuckin' lights out! Fuck off!!</text>
+</string>
+<string id="otday_habar_phrase_7">     <text>Oh, no, I have a better idea. How about I take this shooter here, and rearrange your stupid face with some lead, like this?</text>
+</string>
+<string id="otday_habar_phrase_8">     <text>Hey man, alright, don't shoot! I was just kidding, man, trying to get the measure of you, that's all! I get it, you're a serious guy and you don't piss around. What were you saying? About that stuff, you say it belongs to Sid? Fedka tried to set me up, that's all! He didn't tell me it was stolen goods!</text>
+</string>
+<string id="otday_habar_phrase_9">     <text>Atta' boy, that's the way to go! And there you was, trying to convince me you don't know any Fedka. Where are the trader's things?!</text>
+</string>
+<string id="otday_habar_phrase_10">     <text>I had them, I... I had them. I hid them in a secluded place, I just forgot which one - I know a lot of such places...</text>
+</string>
+<string id="otday_habar_phrase_11">     <text>I see you're trying to pull a fast one on me again, ain't ya?</text>
+</string>
+<string id="otday_habar_phrase_12">     <text>What are you talking about!? I told you all that I know, you're way too jumpy. I'm not stupid enough to throw away loot. I honestly don't remember the exact place, but when I hid it, I marked it in my PDA.</text>
+</string>
+<string id="otday_habar_phrase_13">     <text>So send it over! What are you waiting for, need me to say "please"?</text>
+</string>
+<string id="otday_habar_phrase_14">     <text>I can't... I-I lost my PDA a while ago. Along with all the information that was on it...</text>
+</string>
+<string id="otday_habar_phrase_15">     <text>Huh, that's awfully convenient. My gun here is telling me that you're bullshitting again!</text>
+</string>
+<string id="otday_habar_phrase_16">     <text>Honestly, I'm not trying to deceive you man, I really lost the PDA, for crying out loud!! I can tell you where it happened. You can try to find it yourself, though it's unlikely you'll succeed, I've been looking for it myself for a long time...</text>
+</string>
+<string id="otday_habar_phrase_17">     <text>Give me the coordinates of where you planted it. I'll take a look. If it's a trap, I'll burn you alive.</text>
+</string>
+<string id="otday_habar_phrase_18">     <text>Here you go.</text>
+</string>
+<string id="otday_pda_phrase_1">     <text>Surprise, dickhead! Nice try with trying to feed me to a fucking pseudo-giant! I'm gonna shove that PDA right up your ass, sideways! Come here!!</text>
+</string>
+<string id="otday_pda_phrase_2">     <text>Hey man, what the fuck? How was I supposed to know what's crawling around out there?? This is the Zone, man, you just got shit luck... Forget about it, you pulled through and found the thing, right?</text>
+</string>
+<string id="otday_pda_phrase_3">     <text>Shit luck is what you're about to get if you keep wasting my time. Take your PDA and tell me where Sid's stuff is!</text>
+</string>
+<string id="otday_pda_phrase_4">     <text>Okay, I'm pulling up the stash location. Files... down, down... Here, on this farm. Behind one of the trees, near the fence. I'll send it through to your PDA.</text>
+</string>
+
+<string id="hitruga_quest_dialog_phrase_1">     <text>Hey, who are you? What do you want from me?</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_2">     <text>Calm down, man, I'm not a thug, so don't make any noise. I've got something to talk to you about.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_3">     <text>Oh yeah? What's that?</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_4">     <text>I'm Sneaky, a mercenary. I was sent here on assignment but I encountered a complication. Supposed to be a simple contract hit, just to ice some mark, but the guy got smart when he realized he was targeted and went to cry to Duty. Now he's under their protection, and my boss is due a status report. If my command finds out I haven't done the job, they'll cut me loose, they don't tolerate failure. Give me a hand, try to kill the bastard! You do this for me, I'll hand over some pretty rare artifacts! What do you think?</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_5">     <text>I don't want to kill a man for profit.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_6">     <text>Why not.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_7">     <text>All right! Let me give you some intel on the mark: this dude is a digger nicknamed "the Dark Archaeologist". They call him that because he makes a living excavating antique World War II weapons. Rumor has it that he got a hold of a wartime Nazi map which contains locations of hidden stockpiles of supplies. Well, as it happens, this archaeologist then made an agreement with Duty to hand over these locations for payment. Unlike him, they have the logistical ability to smuggle that stuff out of the Zone, so they agreed to deal with him as they stand to make a fat profit. Think about it: there's a lot of collectors out there who'd give their left nut for some genuine historical pieces, and apparently there's supposed to be a lot of guns in those stockpiles. There's a large group that doesn't want to see Duty get rich, so they paid to silence this "Dark Archaeologist" before he finalizes his deal. Here's the good thing, he definitely hasn't told them yet, he's using that info like a bargaining chip in the hope that Duty keeps sheltering him. He knows that as soon as he hands over the map, his value decreases dramatically. All you need to do is infiltrate the AO and terminate the target, simple enough? </text>
+</string>
+<string id="hitruga_quest_dialog_phrase_8">     <text>You got info on his current location?</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_9">     <text>Yes, last known whereabouts place him at the Garbage, near the Duty roadblock on the road to the Bar. The Duty stiffs are keeping an eye on him, they've been warned that he has a price on his head and that mercs are coming to collect, so they won't let any of our people go near there. You're an independent, though, nothing's gonna stop you from getting in.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_10">     <text>All right, I'll be there soon. Get your reward ready.</text>
+</string>
+
+<string id="hitruga_reward_dialog_phrase_1">     <text>Hey, I did the deed. The archaeologist is dead, Duty won't get the weapons.</text>
+</string>
+<string id="hitruga_reward_dialog_phrase_2">     <text>Well done, man! Here's the reward you deserve:</text>
+</string>
+
+<string id="hitruga_reward_2_dialog_phrase_1">     <text>I took that Archaeologist out. Duty won't get the weapons.</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_2">     <text>You sure about that, pal? Be serious now, do I look like a rookie?</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_3">     <text>I don't understand, don't you believe me?</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_4">     <text>Don't take me for an idiot! I followed you to the roadblock and watched your approach with binoculars. You didn't waste the Archaeologist, instead you came back here and tried to trick me. Well, that didn't work out the way you planned, did it? Now, I've got to waste you to ensure you don't blab!</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_5">     <text>We'll see.</text>
+</string>
+
+	<string id="borch_travel_dialog_phrase_1">
+		<text>Take me to the bandit base.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_2">
+		<text>No, I'm not taking anyone over to the bandits; we're on thin ice with them. How about I take you to the abandoned gas station? You got a couple of boar hooves? I'm a little short on trophies and I can take payment that way. And if not, then give me four and a half thousand rubles - then I'll drive you.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_3">
+		<text>Take the hooves.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_4">
+		<text>I'll pay.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_5">
+		<text>No, I've changed my mind.</text>
+	</string>
+
+
+	<string id="borov_strelka_dialog_phrase_1">
+		<text>I want to join your gang.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_2">
+		<text>So, you wanna put your name down as one of my guys? You see, I don't accept just about anyone. So why don't you tell me who the hell do you think you are if you think you can roll with us?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_3">
+		<text>Let's just say I know a thing or two about robbery, I have experience.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_4">
+		<text>I'm just a regular guy, want to make some money.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_5">
+		<text>I'm just another stalker, why?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_6">
+		<text>Oh, so you're an ex-con, are ya? How many stays have you had at the iron hotel?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_7">
+		<text>I never went to jail.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_8">
+		<text>I had one stretch.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_9">
+		<text>What article was you in prison for?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_10">
+		<text>For hooliganism and robbery.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_11">
+		<text>I'm not asking you what you were in jail for, you tell me WHICH ARTICLE you were in jail for!</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_12">
+		<text>Look, man, I don't remember. There's a lot of codes in those articles, I don't know. I groped a passerby, you know? Pinched his wallet.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_13">
+		<text>You don't get it, do you? We're on a totally different league here, we've all done serious time and many of us were cliqued up with major players on the outside. And what are you - a cheap pickpocket, a scumbag, a purse-cutting thief, and you're standing there, asking to join my group of professionals. We consider people like you to be nothing but cockroaches, so if you want to join our gang so badly, all I can offer you is a place by the crapper, where you and your kind belong! It's here under my room, one floor below. You'll always be busy mopping up floors, cleaning up trash and dumping stiffs in the cesspit, and, of course, keeping the latrine clean and tidy. Got it?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_14">
+		<text>You didn't, did you? But I did, and that's how I know you don't have what it takes. That you're a cheap pickpocket, a scumbag, a purse-cutting thief who wants to join an organization of real killers. We consider people like you to be nothing but cockroaches, so if you want to join our gang so badly, all I can offer you is a place by the crapper, where you and your kind belong! It's here under my room, one floor below. You'll always be busy mopping up floors, cleaning up trash and dumping stiffs in the cesspit, and, of course, keeping the latrine clean and tidy. Got it?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_15">
+		<text>Fuck you!</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_16">
+		<text>You wanna make money, eh? Good attitude for business, maybe you'll do. However, if you want to become a respected man around here and earn your suit, you're gonna have to put in some work around here. You like making money, so this should be a no-brainer for you. You do an errand for me, and who knows, maybe you'll earn your stripes if you do a good job.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_17">
+		<text>What kind of errand?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_18">
+		<text>Two of my gladiators attacked a stalker for not paying back the debt he owed us. Most reasonable people would cough something up to settle accounts or pay off points, but this guy ain't so clever. He's found some pals with a mutual distaste for our honest business and plans to bring them along the next time my boys come to make their pickups. Usually this would be a simple matter of going to collect, two guys more than enough to intimidate - but this guy is planning to put up a fight this time and he won't be alone. We need you as extra muscle, oversee the meeting and make sure heads roll if the stalkers get wise on us.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_19">
+		<text>What kind of outfit are you running here that you can't even squeeze one schmuck out of his lunch money?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_20">
+		<text>You got balls mouthing off to me like that, I have half a mind to just feed you to my boys! Listen, the problem is not with us, the problem is that you loners are unreasonable, you borrow money and then lack the integrity to pay it back like a real man would! Then you go skulking around with your fellow rats and team up, knowing that the only way you'll stand a chance against us is in large groups. How many rats in this particular pack - who the fuck knows, but it is clear that it's not gonna be two or three. So, your job is simple, prove you're not a rat like those loners and go back up my guys. You got it?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_21">
+		<text>Got it. Where are they?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_22">
+		<text>They're in the courtyard near the gate, getting ready. Go up to them, tell them I sent you as a backup. They won't like it, try not to provoke them, they hate rats!</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_23">
+		<text>Okay.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_24">
+		<text>Heh, a stalker begging to join us? This must be a first! You loners are nothing but packs of filthy rats, dirty pigs, scumbags and rejects. You are like our servants, we make you go roll around in the mud for us, picking up swag and getting mangled in anomalies while we wait to collect our cut for protecting your useless hide. Why would I want a lowly serf like you to join my elite group here?? Get out of here and don't even dare to leave a single speck of your dust, or we'll make you clean it up.</text>
+	</string>
+
+	<string id="kaligula_second_dialog_phrase_1">
+		<text>Are we there?</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_2">
+		<text>Yeah. That guy over there by the fence is the one that refuses to pay up. Go to him and tell him to give you the money, then come back to us.</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_3">
+		<text>Why don't you come with me?</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_4">
+		<text>What, you need us to hold your hand? Boss sent you to help us out, so listen to my orders and go do what I say! Go ahead tough guy, get the money for us, and we'll see what you're made of.</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_5">
+		<text>Okay.</text>
+	</string>
+
+
+	<string id="grigor_first_dialog_phrase_1">
+		<text>Hey you, we're here to collect! How about you hand over the money you owe and put this behind you.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_2">
+		<text>I don't recognize you, did those retards over there bring you along as backup? You're not really a part of their group, are you? You look like a normal person, why would you get mixed up with these scumbags.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_3">
+		<text>None of your fucking business! Give me the money or I'll blow your head off!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_3_1">
+		<text>No.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_4">
+		<text>You wouldn't understand.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_5">
+		<text>What's not to understand? Oh, man, why are so many decent people like you turning to banditry lately? We could all get along and live peacefully, the Zone is a big place and there are plenty of artifacts for us all. So tell me: what makes someone like you decide that it's better to make money by shaking down hard working stalkers? Why don't you join up with us. Together we'll collect plenty of artifacts and will not be left without money, none of us go hungry and there's plenty left over for a vodka or two. Think about it, if we all showed a little bit more solidarity and united together for survival, there would be no one out there willing to resort to crime and robbery, bandits would cease to exist.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_6">
+		<text>I don't have time for your fancy speeches. Give me the money! Now!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_6_1">
+		<text>No.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_7">
+		<text>All right, you make a good point. What about those retards back there?</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_8">
+		<text>We'll get rid of them. Don't worry, you made a good decision friend: there are some pals of mine hidden around, waiting for the signal to attack. So, you joining us? Grigorovich's company won't tolerate getting shaken down anymore, believe me.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_9">
+		<text>I'll help. Give the signal, let's take down the bandits together!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_9_1">
+		<text>Good!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_10">
+		<text>You're pissing me off!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_10_1">
+		<text>No.</text>
+	</string>
+
+
+	<string id="kaligula_first_dialog_phrase_1">
+		<text>I'm from the boss about that thing. I'm supposed to help you out.</text>
+	</string>
+	<string id="kaligula_first_dialog_phrase_2">
+		<text>You're all we get?? Better than nothing I guess, let's see what you can do. You heard the story? I put this one sucker on the meter, trying to squeeze him a little bit, and he goes off running to his friends for backup. Now we think he's planning to step up... Fuck him! We've gotta be cautious about this. We planned the meet at the gas station just across the street from our place. That motherfucker said he's apparently agreed to settle his debt, but we heard different. If there's any problem, you open up and take care of it, alright? Don't piss about or I'll find you in hell.</text>
+	</string>
+	<string id="kaligula_first_dialog_phrase_3">
+		<text>Let's move.</text>
+	</string>
+
+
+	<string id="borov_strelka_finish_dialog_phrase_1">
+		<text>I went to the meet with your gladiators.</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_2">
+		<text>So what's up?</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_3">
+		<text>You were right, the stalker ambushed us with his pals, we took them out.</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_4">
+		<text>That takes some skill, proves to me you're a real man! Stories are gonna spread, now no one around here has any right to give you shit without good reason, and you will answer only to one guy, me! Understand?</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_5">
+		<text>I got it, boss. So have I earned those stripes now? Do I get a suit?</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_6">
+		<text>Don't be stupid, you've got your stripes, you're a part of the group. The part about the suit was just a metaphor, a suit in the Zone would be about as useful as an ashtray on a motorbike!</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_7">
+		<text>Great.</text>
+	</string>
+
+
+	<string id="kaligula_pobeda_dialog_phrase_1">
+		<text>You good, man?</text>
+	</string>
+	<string id="kaligula_pobeda_dialog_phrase_2">
+		<text>F-f-fucking stalker cunts, they wanted to fuck us up, but they didn't finish the job! I thought it was gonna be the end of us for a second there. Now they're all in the dirt, fuck them all!</text>
+	</string>
+	<string id="kaligula_pobeda_dialog_phrase_3">
+		<text>Let's go.</text>
+	</string>
+
+	<string id="neron_pobeda_dialog_phrase_1">
+		<text>All good?</text>
+	</string>
+	<string id="neron_pobeda_dialog_phrase_2">
+		<text>Man, Caligula's been clipped, fuck! That's gonna drive the boss up the fucking wall... You do what you want, but I'll go camp out somewhere and sit tight until he gets over it. Laters.</text>
+	</string>
+	<string id="neron_pobeda_dialog_phrase_3">
+		<text>Come on.</text>
+	</string>
+
+
+	<string id="kaligula_planshet_dialog_phrase_1">
+		<text>All good?</text>
+	</string>
+	<string id="kaligula_planshet_dialog_phrase_2">
+		<text>We're good man, shit, things got pretty intense there for a second! It's crazy they didn't manage to hit even one of us. Fuck 'em, hope the mutants piss on their corpses. Listen, man, why don't you go over to that prick who owes us money and find out what he's got in his pockets? I've gotta have a smoke to calm the nerves, my hands are still shaking.</text>
+	</string>
+	<string id="kaligula_planshet_dialog_phrase_3">
+		<text>Let me see.</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_1">
+		<text>I found this tablet on him.</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_2">
+		<text>What about the money? I don't get it, he didn't have any dough on him or what?!</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_3">
+		<text>No, just the tablet.</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_4">
+		<text>Shit, should've known that motherfucker would show up to the meet without any money! Anyway, no reason to sit around here with these stinking carcasses. Let's go back to base, think about it on the way.</text>
+	</string>
+
+	<string id="grigor_second_dialog_phrase_1">
+		<text>Looks like everything's taken care of?</text>
+	</string>
+	<string id="grigor_second_dialog_phrase_2">
+		<text>Yeah. Good for you, man, supporting the free stalkers! I never doubted you. Look, I want to thank you properly. I do not have anything with me now, but that's not a problem: go to my friend in the bar, his name is Bald. I'll tell him you helped us, and he'll thank you.</text>
+	</string>
+	<string id="grigor_second_dialog_phrase_3">
+		<text>Okay.</text>
+	</string>
+
+	<string id="new_mamay_start_dialog_phrase_1">
+		<text>What, surprised to see me here? I'm running the show now, hehe!</text>
+	</string>
+	<string id="new_mamay_start_dialog_phrase_2">
+		<text>You're quick, I'm impressed.</text>
+	</string>
+	<string id="new_mamay_start_dialog_phrase_3">
+		<text>I'm not one for wasting time. While Borov was being carried out feet first, I got myself up to speed. You're a real good shot, did a real number on him! No one would've recognized him if it weren't for his clothing. By the way, you can keep the rifle with which you shot our former bumpkin, as a reward.</text>
+	</string>
+	<string id="new_mamay_start_dialog_phrase_4">
+		<text>Thank you for that.</text>
+	</string>
+</string_table>
+nk you for that.</text>
+	</string>
+<

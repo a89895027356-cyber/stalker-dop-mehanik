@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="pri_merc_1_name">
+    <text>Steve Dinar</text>
+  </string>
+  <string id="pri_merc_2_name">
+    <text>Hans Hendrik</text>
+  </string>
+  <string id="pri_merc_3_name">
+    <text>Michael Smith</text>
+  </string>
+  <string id="pri_merc_4_name">
+    <text>William Stone</text>
+  </string>
+  <string id="buiniy_name">
+    <text>Violent</text>
+  </string>
+</string_table>

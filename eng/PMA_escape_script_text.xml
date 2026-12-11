@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="PMA_escape_0">
+  <text>Marked One! To hell with that artifact, just drop it by later. Rush to the trailer by the road, some stalkers urgently need help there! Those idiots decided to fire at a heli, damn them! I've sent you the coordinates.</text>
+  </string>
+ <string id="PMA_escape_1">
+  <text>Sidorovich</text>
+  </string>
+ <string id="PMA_escape_2">
+  <text>Marked One! Rush to the trailer by the road, some stalkers urgently need help there! Those idiots decided to fire at a heli, damn them! I've sent you the coordinates.</text>
+  </string>
+ <string id="PMA_escape_3">
+  <text>That was a mistake, Marked One. However, you've passed the trial. As for Wolf and his lads - it's up to you how to deal them now. I'm waiting for you to establish another task.</text>
+  </string>
+ <string id="PMA_escape_4">
+  <text>Marked One! Why the hell did my boys die?</text>
+  </string>
+ <string id="PMA_escape_5">
+  <text>Good for you, Marked One! Keep on like that and you gonna make plenty of new friends. Drop at my place, there's some business to talk over.</text>
+  </string>
+ <string id="PMA_escape_6">
+  <text>Marked One! Drop by when you are not far away. I must thank you for rescuing Tolik.</text>
+  </string>
+ <string id="PMA_escape_7">
+  <text>Wolf</text>
+  </string>
+ </string_table>

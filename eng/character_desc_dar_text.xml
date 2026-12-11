@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="dar_stalker_explorer_name">
+    <text>Jack</text>
+  </string>
+  <string id="dar_corpse_default_name">
+    <text>Unknown</text>
+  </string>
+  <string id="dar_stalker_explorer_bio">
+    <text>Experienced stalker. Always keeps his eyes open.</text>
+  </string>
+  <string id="dar_corpse_default_bio">
+    <text>No information available.</text>
+  </string>
+</string_table>

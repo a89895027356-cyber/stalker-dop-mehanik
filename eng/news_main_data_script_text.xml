@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="news_main_data_0">
+  <text>Connection established.</text>
+  </string>
+ <string id="news_main_data_1">
+  <text>Signal transmission resumed.</text>
+  </string>
+ <string id="news_main_data_2">
+  <text>Connecting to network...</text>
+  </string>
+ <string id="news_main_data_3">
+  <text>Connecting to server...</text>
+  </string>
+ <string id="news_main_data_4">
+  <text>Server not connected.</text>
+  </string>
+ <string id="news_main_data_5">
+  <text>Connection lost.</text>
+  </string>
+ <string id="news_main_data_6">
+  <text>Transmission impossible - no connection.</text>
+  </string>
+ <string id="news_main_data_7">
+  <text>No signal.</text>
+  </string>
+ <string id="news_main_data_8">
+  <text>%c[255,0,255,0]PDA\n%c[default]</text>
+  </string>
+ <string id="news_main_data_9">
+  <text>%c[255,255,0,0]PDA\n%c[default]</text>
+  </string>
+ </string_table>

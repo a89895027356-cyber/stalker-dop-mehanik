@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+    <string id="talk_about_psy_emission">
+		<text>Well, there are two well known sources of psi-emissions: the ill famed Brain Scorcher and of-course the "Yantar" plant territory.
+		It's apparently the reason behind the high number of zombies emerging from the area.
+		It is rumored that there's one more powerful emitter at the Chernobyl Nuclear Power Plant and it is the one that causes psi-storms. But nobody has been there, so it's up to you to decide whether to believe it or not.</text>
+	</string>
+	<string id="talk_about_zombied_stalker_1">
+		<text>The main difference lies in the behavioral patterns: when undisturbed by anything, zombies keep staggering aimlessly here and there without any apparent purpose. They can be recognized from a distance by their characteristic wobbly gait and inarticulate muttering. 
+They never apply any tactical maneuvering in combat, they don't use formations, they don't take cover, no bounding or suppressive fire. They head straight for the danger, intent on killing it by any means necessary and with virtually no skill.</text>
+	</string>
+	<string id="talk_about_zombied_stalker_2">
+		<text>Zombified stalkers are, in fact, just ordinary people who suffered from the full impact of psi-emissions, sustaining irreversible damage of several regions of their brain. Their mind, behavior and reflexes will have been turned less acute, with some memories lingering behind as well. As a result of this brain damage, they will often attack without scruples and cannot be reasoned with. They lead a very simple, almost animalistic existence in small packs, not unlike wolves.</text>
+	</string>
+	<string id="talk_about_zombied_stalker_3">
+		<text>Most effective, of course, is putting several sharp shots in the zombie's head, because shooting at the body and extremities will accomplish nothing. You'll simply waste your ammo, as the zombie continues to function even despite terrible injuries. From what is known so far, a zombie's brain no longer relies on oxygen to function, so blood loss and oxygen deprivation ceases to be a factor. Direct destruction of the brain function is the only way, unless you prefer to waste ammo in destroying the zombie's body significantly enough to prevent further ability to move.</text>
+	</string>
+	<string id="talk_about_snork_1">
+		<text>It seems that they are human beings who underwent horrific mutation, much like many of the Zone's animals. It is not known what influences these mutations to occur and why it doesn't happen to every human being who spends a while in the Zone, but one thing is for sure. The mutation gives snorks extreme physical agility and reflexes, as well as a cunning animal instinct, the price is a total loss of higher human cognition. These animal instincts help them survive in Zone, prevent them from straying into danger such as anomalies or other dangerous mutants. I've heard theories that suggest any stalker caught outside during a blowout can become corrupted in this way, not sure if there is any substance to it, though.</text>
+	</string>
+	<string id="talk_about_snork_2">
+		<text>They have other abilities which I didn't mention: they can regenerate from damage at an alarmingly fast rate, which is common for all of the Zone's creations. They have excellent predatory skill, they know how to cunningly stalk prey without making any noise and prefer to strike from behind, much like large cats. Also, much like cats, they have very sharp scotopic vision, this is why they thrive in pitch dark places and don't require any light.
+One notable feature of their enhanced agility is their jumping, they're very well known for their tendency to pounce at their prey from a long distance, upwards of 10 meters. This is due to a mutation of the hind legs, their tendons and muscles become very durable and act like a spring under tension, which then propels them forward when the energy is released. This is why they tend to move around on all fours, their legs don't work the same as before and they are in effect no longer bipedal creatures. So, in essence, don't underestimate their speed, their ability to leap at you and of-course the blows administered with their hind legs, they have enough energy to shatter your bones.</text> 
+  	</string>
+	<string id="talk_about_snork_3">
+		<text>They really like dark areas, preferably within strong radiation fields, and interestingly enough, around the "Brain Scorcher" in particular. These areas give snorks unique advantages when hunting big prey, such as humans. We get affected by such areas, they simply do not. 
+Always be prepared to encounter snorks down inside artificial tunnels and caves, in basements and old ruins. \nTheir numbers increase towards the center of the Zone, you won't see many of them out on the peripheries, near the borders.</text>
+	</string>
+	<string id="talk_about_snork_4">
+		<text>Not by Psy-Dogs, that's for sure. Although snorks may be reduced to simple animals, they have still got traces of human-like alpha activity in their brain current, which is different from that of Chernobyl dogs. While a Psy-Dog may influence a human mind, they cannot control it. We believe it may be the same for a snork.
+		Now, Controllers on the other hand... That is a difficult question to answer. There are no places in the periphery of the Zone to be inhabited by both kinds, so we have never had a chance to observe a snork influenced by a controller. 
+		Closer to the center, however, the population density of mutants increases greatly and thus this possibility is more likely the closer one gets to the Chernobyl power plant. The main question is if a snork's brain has enough of the "human-like basis" left for a controller to establish a psi-connection. For now, this remains simply an open ended scientific theory.</text>
+	</string>
+	<string id="talk_about_snork_5">
+		<text>Well, there are plenty of mysteries surrounding snorks, which are as of yet unexplained. Why are they often seen wearing military gear such as gas masks, army boots and weapon holsters? Why do they have distinct injuries around the spinal column? In fact, why are they all so much alike in general?! As we have established, they don't breed - no female individuals have been identified - so how do they manage to keep their numbers up? 
+When the Zone first emerged, many of the initial disaster responders died tragically, perhaps this is what became of them? And perhaps blowouts are responsible for the continuous replenishment of their numbers. And has anyone ever seen or heard of a snork dying of natural causes like old age? Found any bones? Any body fragments signifying natural decomposition? There are no answers for that yet.</text>
+	</string>
+	<string id="talk_about_snork_6">
+		<text>Of-course. I suppose that the similarities between all snorks comes from their origin - one and the same starting template for all of them. Where this template came from is another thing. But there is no doubt that they descend from humans. 
+		There must be a reason for these creatures' emergence and similarities, whether they are some types of clones or duplicates, or whether their mutation simply works by stripping away anything unique and reverting to a baseline template. Either way, exterminating them will only be possible once we identify precisely their point of origin and the means by which they replenish.</text>
+	</string>
+	<string id="talk_about_snork_7">
+		<text>Hmph, you want to know if snorks mate with each other? No, there are no females in snork packs, because there are no women in the Zone. Even if a woman came to the Zone and was theoretically turned into a snork, I doubt she would be capable of reproduction. All male specimens tested and autopsied have been found to be completely sterile, and field observations have noticed a complete lack of any basic mating instinct. This makes us hope for the utter elimination of their kind by means of proper clean-up operations of their lairs, and understanding the factors behind their creation. Snorks are most certainly the result of some terrible fate befalling stalkers in the Zone, perhaps we could learn how to reverse it or prevent it from happening in the first place.</text>
+	</string>
+	<string id="talk_about_chimera_1">
+		<text>The origin of chimeras is unknown. As a matter of fact, this is true for most other mutants as well... Chimeras are remarkably viable and exceptionally malicious. Once one of them has you in its sights, it will never let you go. It will continue coming for you until one of you is dead, regardless of how much danger you may pose to it. This apparent lack of a survival instinct makes the chimera extremely dangerous and unique, it won't retreat in fear like a wounded dog, normal survival behaviors such as limping away from a stronger opponent do not apply here. Also, unlike a dog, the contact pressure of the mutant's maxilla is comparable to that of an industrial press...
+		 Chimeras prey on everything indiscriminately, even when not hungry. Hunting is like a sport to them, they toy with their prey like a cat and mouse, they don't scoff at eating carrion but would much rather prefer to hunt living prey for this reason. When hungry, the predator becomes even more dangerous and expands hunting range, straying into new territories. It is precisely at this stage when most stalkers report their encounters, often with deadly consequences. A hungry chimera straying into stalker territory always results in bloodshed. When desperately hungry, cannibalism is not unheard of and a chimera may even attack other representatives of its own kind for nourishment. Everything is on the food-chain, bloodsuckers, snorks, boar, flesh and of-course, humans... There's something feline in nature about these beasts, something sadistic, impetuous and deadly silent. Just like large hunting cats out in the African Savanna, it will eat its prey alive, almost always starting by devouring the soft underbelly and genitalia. In essence, it is the Bengal Tiger of the Zone.</text>
+	</string>
+	<string id="talk_about_chimera_2">
+		<text>A Chimera attacks by leaping at prey, often getting very close from behind in complete silence. If the initial leap connects with the victim, then most of the time the victim doesn't have a chance to even realize what happened before they are rammed into the ground by the weight of the beast. If the leap happens to miraculously miss the intended target, the predator will swiftly vanish into the scenery for a short while, leaving the prey perplexed and confused. The whole attack can be so silent that it's entirely possible the target would never even see the monster as it leaps, and pass off the disturbance in the air and shrubbery as a hallucination or just a sudden breeze... 
+		The beast knows how to keep still, lay low and remain camouflaged in the environment, so chances are you won't be able to spot it if it doesn't want to be found. For this reason it prefers to hunt in fields and other areas with grass and shrubbery. On the other hand, if you're an experienced stalker with a keen eye and you know what you're looking for, there is some chance you'll spot the beast squatting in the shrubbery near you, just a split second before it leaps in your direction. Here's hoping you have a good trigger reflex if that ever happens to you.</text>
+	</string>
+	<string id="talk_about_chimera_3">
+		<text>You see, this creature's behavior is utterly unpredictable. It can be neither understood nor rationally explained from an evolutionary point of view. I have tried researching chimeras once upon a time, tried to locate one in the wild so that field observations could be made to catalog behavioral patterns such as mating, hierarchical preferences or activity habits. It wasn't very long until I realized that nothing would come out of it. Our attempts to make contact with the monster were unsuccessful. What else could I tell you. Though it has two heads, they seem to share a singular mind... And there was a feeling that this mind is somewhere far away, detached from the body, like the body is just a tool to be recklessly cast away... 
+		Every chimera seems to have its own unique qualities and habits, like they have a personality. That makes any careful observation of a solitary individual absolutely useless when the results are applied to another one. What good is advice on a Chimera's sleeping patterns to a hunter stalker, when another Chimera has a different personality and happens to, for example, enjoy a pleasant stroll at sunrise as opposed to the moonlight?? 
+		Despite appearing to be a brutal, bloodthirsty beast, I suppose it very well may be in possession of some form of higher intellect, a rare trait indeed amongst the Zone's creations. Trying to communicate with it is so far completely out of the question, and I would not advise you to try and strike up a conversation with it, should you ever be unlucky enough to encounter one.</text>
+	</string>
+	<string id="talk_about_chimera_4">
+		<text>Some Chimeras have developed a unique ability, no idea how, but it seems to work similarly to how an electric eel is capable of delivering a powerful electric shock in defense. This new variant shows no difference from an ordinary chimera in its outward appearance. This so called "electro-chimera" is capable of generating and accumulating a potent static charge of electricity, which, upon discharge, is capable of arcing and striking anything grounded within a 2 to 5 meter radius. If the soil in the area happens to be saturated with anomalous energy, the radius of this discharge may go up to 15 to 20 meters.</text>
+	</string>
+	<string id="talk_about_chimera_5">
+		<text>Because the static discharge travels along the ground, the most lethal energy potential will radiate horizontally in proportion to their source, whereas any vertical distance from the ground will quickly negate the threat level posed by this electrical discharge. So, relatively safe distances from the ground are reached at around 3 to 4 meters. Naturally, these factors are greatly influenced by precipitation, especially heavy rainfall during a thunderstorm. \nFamiliarity with this feature has helped some hunters survive encounters with electrochimeras, the solution is to climb up to a great height as quickly as possible before it has the chance to offload on you. Jumping at the precise moment of the discharge may potentially work, but I wouldn't risk my life testing that theory. 
+		If you're planning to hunt one of them, consider investing in some type of protective gear that works against high voltage. Also, remember, this is still a Chimera, so climbing up on top of a large container or rock is not going to mean you're safe, it can still be quite capable of leaping up at you. If you put yourself in that situation with no way out, might as well serve yourself up to it on a plate with a side of salt and pepper.</text>
+	</string>
+	<string id="talk_about_chimera_6">
+		<text>It is significant to note that sometimes the so called "Kolobok" artifacts are found in the gastrointestinal tracts of chimeras. I've had a few brought in by Duty and I've done a few autopsies, and this is the trend I have observed.
+		I venture to give utterance to my theory that swallowing of these artifacts makes ordinary chimeras become electro-chimeras. 
+\nSadly, I was not able to explicitly confirm this link between artifact consumption and the ability to generate electric fields. I do not know how these organs have come to exist, how they work, how well they perform at accumulation and discharge of electrical energy nor anything about their potency. This is all due to one simple reason, namely the fact that nobody has ever succeeded in capturing a chimera alive! All the specimens that have been delivered to us turned out to be in a very poor condition, a testament to their apparent resilience to damage and the brutal gunfight that was necessary to put them down. To put bluntly, the Duty soldiers who killed them had to unload a significant amount of firepower to put them down, and in all cases the end result was something that resembled an industrial accident at a sausage factory.</text>
+	</string>
+<string id="talk_about_krovosos_1">
+<text>Although everybody in the Zone has heard about bloodsuckers, there are few men lucky enough to have survived an encounter with that monster to be able to talk about it. As for me, I have seen them only on some photos. According to witnesses, bloodsuckers are tall, stooping, humanoid creatures with many tentacles around their mouth. Apparently, these mutants prefer solitude, though sometimes they have been spotted in groups of up to 5 specimens. 
+Their favorite areas of dwelling are abandoned places like catacombs, tunnels, damp basements and industrial ruins. Notorious sighting spots are in the vicinity of the Agroprom Research Institute and the tunnels beneath it, also some encounters are regularly reported in around the Dark Valley and the Wild Territory near the Duty base. Of course... there is also the infamous abandoned settlement by the Army Warehouses. Stalkers even refer to it by an aptly chosen moniker - "the Bloodsucker Village". \nBloodsuckers are most well known for their distinguished characteristic - 
+the ability to become almost invisible to the naked eye. They mostly use it while hunting, as a superior form of camouflage while they try to approach their prey undetected. Once a specimen gets close enough to the victim, the mutant strikes forth with its feeler tentacles, instantly wrapping them around a vital area, the neck in particular. This attack is always followed by a forceful extraction of blood while the monster holds the prey tight with its powerful arms, preventing any attempt at fighting back. Loss of consciousness is very swift, we're talking seconds here, and these last few seconds of awareness are naturally going to be filled with agony and terror as the realization of what's happening sinks in just before the darkness creeps in. Mortality rate is absolute, there are no known survivors of this process, perhaps that's not such a bad thing. Imagine having to live with trauma like that...</text>
+</string>
+<string id="talk_about_krovosos_2">
+<text>If one were to ever run into a bloodsucker, my advice would be to first learn to differentiate
+between the different behavioral states that these mutants most often exhibit. Knowing the creature's intentions will provide a huge advantage. Naturally, upon spotting a bloodsucker, the most probable behavior you will observe is a straight out aggressive attack. You will be immediately charged by the bloodsucker, which will most likely use its ability to camouflage itself and vanish from your field of view. It will then run around you with alarming speed, trying to throw you off guard and hit you from the back or flanks, spelling certain death. Aside from their feelers, they also have very powerful, clawed arms which can eviscerate you with a single swipe. For this reason, this is the most dangerous stage of the attack where mistakes are deadly, so cover all your sectors and pay attention to sounds! This will often be your one and only warning, keep in mind that this beast is heavy and you can hear its footsteps and deep breathing as it gets closer. Based on that sound, you'll be able to predict its location and maybe catch some sight of it, even if it's just a ripple in the air. You won't have much time so don't delay in firing on suspected locations. If you manage to wound it, you can temporarily render it visible as pain apparently seems to disable its ability for camouflage. 
+It is also very important not to give way to panic, whatever you do, don't turn your back on it and try to flee! I assure you that a bloodsucker can easily outrun any professional athlete and give Usain Bolt a run for his money, never-mind some overloaded stalker wearing a gas mask. Put simply, if you get into this situation, your only options are to fight or die, nothing in between. \nNow, another type of common behavior you may observe during a bloodsucker encounter is known as the quiescent mode, which actually means that the mutant is as of yet completely unaware of your presence! The most reasonable action here will be to retreat quietly, paying attention to where you place your feet as you retrace your steps. You don't want to risk stepping on a dry branch or shards of glass, or worse yet, tripping over something. If you were lucky enough not to awaken the beast on approach, your reward will be the opportunity to avoid a dangerous fight, but only if you are cautious. Of course, if you are over there for the purpose of hunting these mutants, then this is also the perfect opportunity to get off a lethal shot, right for the head. Just keep in mind that although likely to be solitary, it's not uncommon to find more than one close by to each other. Always assume that there are more threats around the corner, heed on the side of caution!</text>
+</string>
+<string id="talk_about_krovosos_3">
+<text>Well, the undamaged tentacles of a bloodsucker are a very interesting object of research, 
+and the relative rarity of this particular organ will guarantee to fetch a decent price. Most probably they originate from mutated mouth organs - tongue, 
+cheeks and lower jaw. The tentacles contain razor sharp, hollow fangs which act like hypodermic needles - when wrapped around a human neck, these fangs will be forcefully inserted into the arteries and other blood vessels, allowing the beast to very rapidly extract and consume copious amounts of blood from the victim. The effect is similar to having your throat cut, the high blood pressure will rapidly force arterial blood out of your body, and right into the maw of the bloodsucker. This blood loss is so rapid that the brain will very quickly starve of oxygen, allowing the victim to lose consciousness within a matter of a few seconds. A very merciful fate indeed, for I found no traces of natural anesthesia in these tentacles, which is quite unusual for a blood sucking creature. Most animals which feed on blood, such as mosquitoes, leeches or ticks, they will often begin the feeding process by first injecting a substance which numbs the area before blood extraction takes place. Bloodsuckers have no such feature, they simply evolved to kill their prey outright without any concern for causing pain. They do not intend for you to survive this process, they won't just discreetly suck a bit of blood while you sleep only to slip away quietly before you wake up and swat it down, oh no... They will get their tentacles around you and bleed you dry, leaving nothing but a desiccated, mummified corpse for the other stalkers to find... To conclude all that I've mentioned, learn the bloodsucker's behavior, fight to the death, do not flee and always assume there is more than one. It's best to err on the side of caution on this one. This prudent caution is what differentiates veteran stalkers from dead stalkers.</text>
+</string>
+<string id="talk_about_plaque_rat_1">
+<text>There's a theory which suggests that these plagued rats are a byproduct of medical testing, it's very likely that a few specimens escaped from vivariums and began to replicate in the Zone, along with whatever disease they are carrying. The nature of the plague is very intricate in design, and leads me to guess that it is man-made in origin. This would explain why there is such a high congregation of these rats around the area of the X-18 complex. I've had a look at a few specimens, it appears as if their brain tissues have been genetically altered so as to be used as a substrate for cultivation of mutant flies. Whether the rats were exposed deliberately and then passed disease through mating, or whether they just strayed into a contaminated area, I cannot say.</text>
+</string>
+<string id="talk_about_plaque_rat_2">
+<text>The flies are carriers of a pathogen which causes intense mutation of the cerebrum and thus prepares favorable conditions for larvae to breed inside of it. The flies are small enough to fit into the nasal passage of these small rodents, where they will begin the process of laying eggs in the area closest to the brain. It is during this process that the flies deposit the pathogen they carry which quickly penetrates the blood-brain barrier and begins immediately to attack the cellular structure of the brain in order to cause changes to DNA. The subsequent mutation of DNA strands causes irreversible changes to the brain, altering bio-chemistry and triggering releases of neurotransmitters which in turn lead to the brain's Ph becoming acidic in nature. In this state, the brain becomes most favorable for the larvae, however this also invariably results in physical damage to the brain and a state of partial-death, whereby higher brain functions are disabled. \n \nBy the time the eggs hatch and the larvae begin burrowing into the cranial cavity, the brain is fully primed for consumption and gestation while the victim remains in a nearly comatose state, focusing only on basic survival functions like eating and sleeping. The larvae will then slowly eat portions of the brain, then turn into pupa and hatch into full grown flies. The flies will locate the holes in the skull made by the larvae upon entry and evacuate through the nose. Subject's survival depends on how much time it takes for the larvae to mature into pupa, quick transformations mean less consumption of brain matter, and thus higher chances of surviving. I don't have enough data at the moment to find out what influences that time period, but one thing is for sure. Even if you survive the process, your brain is damaged for good and you're no better than a vegetable. This is the way in which the creators of the disease likely intended for it to progress, essentially a brand new form of malaria which is propagated by a fast spreading insect and leads to certain death. \n \nThis is actually my main fear, if this was indeed created in a lab, then it was likely done so with the precise intention of being a bio-weapon, especially if you consider the nature of these clandestine facilities around the Zone. A perfect place where no one can interfere with research, no matter how unethical. From what I've come to realize, these flies can indeed gestate on the human brain as well. Fortunately, for some reason, that pathogen has a limited effect on the human brain and can for the most part be swiftly defeated by the immune system, although some degree of cognitive damage is still possible. I believe the science team behind the pathogen were likely close to finding a solution, all it would take is to change the DNA of the pathogen in order to work better with human genetic code, as opposed to that of a rodent. I  wouldn't be surprised if they also had human test subjects to work on. I'd imagine they would start with trying to alter brain chemistry in another way to prime the organ for gestation, or perhaps they'd use immuno-suppressants first to allow the pathogen a fair chance at damaging the brain. Dreadful for the victims, either way. \n \nInterestingly enough, the flies have appeared to take a particular interest in zombies, I believe that the damage done to zombie brains or immune systems during their creation has allowed the pathogen to attack the cerebrum and enabled larvae to successfully gestate within the cranium, effectively causing the zombies to become the only successful "human" breeding grounds for the flies. For this reason, I'd like to remind you to avoid getting up close to any zombies, unless you want to attract any of these contaminated flies. Probably won't kill you, but it may have an effect on your cognition. If you think you've been exposed, I'd say take antibiotics as soon as humanly possible.</text>
+</string>
+<!--Kruglov i Semenov rasskazyvayut o zone-->
+<string id="talk_about_horrortime_1">
+<text>Ok, listen. Regarding the Zone, it is appropriate to say that periods of relative stability are followed by short phases of instability - Blowouts. 
+Phases of instability are notable for having an effect on the positioning of anomalies, emergence of fresh artifacts and the behavioral activities of mutants. 
+Sometimes these phases are followed by changes in the distribution of psionic fields, resulting in localized emissions - the so called "Psi-Surges", also known as "Horror Time". 
+During these psi-surges a number of unstable short-living phantasms and floating anomalies may be observed. Psi-surges cause exposed stalkers to suffer from vertigo, severe headaches and hallucinations. 
+Most of the symptoms caused by these psi-storms disappear without trace as soon as the Psi-Surge is over.</text>
+</string>
+<string id="talk_about_horrortime_2">
+<text>That's right. The floating anomalies are formed when the old anomalies are replaced with new ones. This means that the floating anomalies are likely the manifestation of an intermediate phase between two stable allocations of ordinary anomalies. 
+That is why the floating anomalies are temporary in nature and mostly disappear by the end of Psi-Surges.</text>
+</string>
+
+<string id="talk_about_horrortime_3">
+<text>Phantoms are a result of the psi-fields' interference with the human consciousness and perception. It has been determined that the quantity, form and type of phantoms depend entirely on the psychic state of the individual experiencing this phenomenon.  
+For this reason, every individual will see something different. Some may see many apparitions and figments of an altered perception, some may see merely one or two. Obviously, such phantoms are non-material, merely manifestations of the effect which psi-fields have on the human brain.</text>
+</string>
+
+<!--Dialogi s odinochkami na Svalke-->
+<string id="stalker_garbage_1">
+<text>The Zone can be more addictive than any drug! Stay on the outskirts for a week and you'll see for yourself. Something starts gnawing you, encouraging you to walk deeper, closer to the center and ironically closer to your death... 
+Every stalker feels this pull, this motivation to go further and further into the Zone, where the danger increases exponentially. 
+This is truly the primary motivation behind stalkers penetrating deeper into the Zone, for no rational mind would enter such hell with no guarantee of reward and pitiful pay. Stalkers make excuses, try to rationalize their decision to themselves and to others, that they have no other choice, that they're in it for the money and the goodies. That it is mostly due to profit that people come deeper into the Zone, where the likelihood of finding a decent artifact increases in proportion with the danger. Back in the day, when it all started and the Zone came to be, artifacts used to bring enormous profits. It wasn't easy money at all, but... It was certainly worth the effort. Back then, I would have believed their explanations. Now, I am not so sure, a common artifact can hardly afford you a decent meal at times. How is that adequate motivation to push into this misery?
+People change here, they turn from rookie prospectors into real stalkers. Some of them eventually give up the charade and stop thinking about profit entirely, they begin to fully embrace the Zone and all its dangers and mysteries. Ironically, this is the point at which they become experts, and this is when the Zone rewards them with bounties.</text>
+</string>
+<string id="stalker_garbage_2">
+<text>The artifact trade is still marginally profitable, if executed correctly you can stand to make a neat profit on even common artifacts, you just have to be prudent with your spending... Splurging money on protective gear, medication, nutritious meals and ample water supplies, all of these can deplete your profits in a blink. Sure, they'll enable you to live longer, but you'll then have to delve into more anomalies, then once you sell the artifacts you'll need to get patched up, and have your gear fixed so that you can live another day and dive into even more anomalies. The end result is a vicious circle, you're not making money, you're just running into danger for nothing as all the money you stand to make has to be spent to get you fixed up. The trick here is to fetch the artifacts and not have to spend a single dime doing it. Stalkers who figure that system out stand to get pretty rich eventually. Problem is, the most profitable artifacts are located in amongst the most dangerous anomalies, acidic, thermal, can't go into that without a protective suit, but if you go in with a protective suit, that will get damaged and you'll need it fixed, this is expensive. See the paradox here?</text>
+</string>
+<string id="stalker_garbage_3">
+<text>At the beginning, the scientists kept bombarding stalkers with orders in exchange for exorbitant rewards, private collectors bribed the military and kept hanging about near the borders, buying everything the stalkers brought to them. 
+It got much more difficult for us now. Of course, the artifacts keep appearing after every blowout, but many of them are no longer worth the risk you have to face to get them. 
+The scientists and collectors have got plenty of them by now, so the laws of supply and demand had their effect. Common artifacts such as "Wrenched", "Jellyfish" and the like can barely be sold for any value at this point, so many experienced stalkers don't even bother picking them up. Small wonder, those little cheap bastards will give off harmful radiation and then you're stuck holding the bill for anti-rad meds or vodka.
+They're a real joy for rookies, though! Better for them to enjoy those low-cost artifacts on the peripheries, keeps them away from raiding deeper into the center of the Zone before they pick up sufficient experience. A rookie deep in the Zone is a dead man. Proved by the Zone itself.</text>
+</string>
+<string id="stalker_garbage_4">
+<text>Of course I do. "Kolobok", "Battery" and other middlings are still worth quite a lot, so nobody has any scruples about picking them up. And it would be very good luck indeed to find a "Soul"! The scientists are still begging for this rare artifact, but few stalkers were lucky enough to find even a single one of these illusive artifacts... 
+Some have been found, sure, but they are almost never sold off for any price! Only a complete fool would agree to sell the only one he had - it's advantages and effects on the human body are really remarkable. I think the only other artifact with similar properties is the "Red Star", and that's a transmute. In case you don't know, transmutes are very expensive artificial artifacts that one may order at professor Sakharov's laboratory at Yantar. But one has to get there first...</text>
+</string>
+ <string id="about_zombie_start">
+  <text>Where do zombified stalkers come from?</text>
+  </string>
+ <string id="about_zombie_2">
+  <text>What are the sources of these psi-emissions?</text>
+  </string>
+ <string id="about_zombie_3">
+  <text>But zombified stalkers may be encountered in various different places, not just the sites you mentioned. So, there must be other sources.</text>
+  </string>
+ <string id="about_zombie_4">
+  <text>Indeed. Stalkers may also become zombified due to having been affected by a psi-anomaly, or if they have been under the influence of a controller.</text>
+  </string>
+ <string id="about_zombie_5">
+  <text>How can one tell a zombified stalker from a normal one?</text>
+  </string>
+ <string id="about_zombie_6">
+  <text>What is the most effective way to kill a zombie?</text>
+  </string>
+ <string id="about_zombie_8">
+  <text>What do zombified stalkers usually carry?</text>
+  </string>
+ <string id="about_zombie_9">
+  <text>Usually a dead zombified stalker will have some moldy food, some spare rounds for his weapon and maybe remnants of medical supplies. In a nutshell, don't keep your hopes up for any significant valuables, as they no longer feel drawn to hoarding treasure.</text>
+  </string>
+ <string id="about_zombie_end">
+  <text>Thank you very much for such detailed information.</text>
+  </string>
+ <string id="about_snork_1">
+  <text>Unlike zombified stalkers with their atrophied intellect, snorks don't have any real intelligence at all other than a hunting instinct like with other mutants. Despite their humanoid origins, they may be regarded as base animals.</text>
+  </string>
+ <string id="about_snork_2">
+  <text>So they used to be people..</text>
+  </string>
+ <string id="about_snork_3">
+  <text>Know anything about any other attributes?</text>
+  </string>
+ <string id="about_snork_4">
+  <text>So it seems like they have evolved to ambush their prey rather than chase it. Have any female specimens ever been encountered?</text>
+  </string>
+ <string id="about_snork_6">
+  <text>Where can they be encountered most often?</text>
+  </string>
+ <string id="about_snork_7">
+  <text>Are snorks subject to mental control?</text>
+  </string>
+ <string id="about_snork_8">
+  <text>Wow, you know pretty much everything about snorks.</text>
+  </string>
+ <string id="about_snork_9">
+  <text>But I bet you have got all sorts of hypotheses ready to answer these questions, haven't you?</text>
+  </string>
+ <string id="about_snork_end">
+  <text>How soon before mankind solves all the mysteries of the Zone, I wonder...</text>
+  </string>
+ <string id="about_snorks">
+  <text>Who, or what, are snorks?</text>
+  </string>
+ <string id="chimera_tactics">
+  <text>It seems to be the most lethal entity in the Zone. How does it hunt?</text>
+  </string>
+ <string id="what_other_regularities_chimera">
+  <text>What other regularities are there in its behavior?</text>
+  </string>
+ <string id="about_electrical_chimera">
+  <text>But an ordinary chimera, even with all its might, is nothing compared to the electrical chimera. What can you tell me about them?</text>
+  </string>
+ <string id="what_tactics_with_chimeras">
+  <text>What tactics should be used during encounters with electro-chimeras?</text>
+  </string>
+ <string id="reason_for_electrical_chimera">
+  <text>What is the reason for the chimeras' electrical charge?</text>
+  </string>
+ <string id="thx_for_information">
+  <text>Thanks for this vital information.</text>
+  </string>
+ <string id="about_the_chimeras">
+  <text>About the chimeras. Something like that was likely bred in a laboratory, as far as it seems to me.</text>
+  </string>
+ <string id="about_a_bloodsuker">
+  <text>About the bloodsuckers. What the hell are these creatures?</text>
+  </string>
+ <string id="encountering_a_bloodsucker">
+  <text>What must one do upon encountering a bloodsucker?</text>
+  </string>
+ <string id="about_bloodsucker">
+  <text>Still, some stalkers actually dare to hunt bloodsuckers for a living. There's some market for their organs, I guess.</text>
+  </string>
+ <string id="detailed_account_of_the_mutants_zone">
+  <text>Could you give me a detailed account of the mutants of the Zone?</text>
+  </string>
+ <string id="which_of_them">
+  <text>Which of them you would like to hear about?</text>
+  </string>
+ <string id="how_does_stalker">
+  <text>How does a stalker get along around here?</text>
+  </string>
+ <string id="be_good">
+  <text>Be good.</text>
+  </string>
+ <string id="why_so">
+  <text>Why so?</text>
+  </string>
+ <string id="you_gather_artifacts">
+  <text>Do you gather the artifacts too?</text>
+  </string>
+ <string id="about_zone_start">
+  <text>You are a scientist. Can you tell me something interesting and important about the Zone?</text>
+  </string>
+ <string id="about_zone_1">
+  <text>What would you like to hear about?</text>
+  </string>
+ <string id="about_zone_2">
+  <text>About the "Horror Time", if you please.</text>
+  </string>
+ <string id="about_zone_3">
+  <text>Are floating anomalies unstable as well?</text>
+  </string>
+ <string id="about_zone_4">
+  <text>Where do the phantoms during that "Horror Time" appear from?</text>
+  </string>
+ <string id="about_zone_end">
+  <text>Thank you very much for the interesting information.</text>
+  </string>
+</string_table>

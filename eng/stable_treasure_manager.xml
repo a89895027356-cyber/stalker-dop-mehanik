@@ -1,0 +1,1328 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_found_new_treasure">
+		<text>Information about stash</text>
+	</string>
+	
+<!-- Tayiniki na Agroprome -->
+	<string id="agr_secret_0000_name">
+		<text>A combat trophy</text>
+	</string>
+	<string id="agr_secret_0000_descr">
+		<text>Some dickhead has wasted almost half of our lot! Had a very interesting gun... I should pick it up.</text>
+	</string>
+	<string id="agr_secret_0001_name">
+		<text>Geek's stash</text>
+	</string>
+	<string id="agr_secret_0001_descr">
+		<text>One former egghead is used to keeping things here... I should take a look some day.</text>
+	</string>
+	<string id="agr_secret_0002_name">
+		<text>Under the cross</text>
+	</string>
+	<string id="agr_secret_0002_descr">
+		<text>Some guy couldn't think anything better than to bury some goodies under the cross by the bush.</text>
+	</string>
+	<string id="agr_secret_0003_name">
+		<text>A surgeon's backpack</text>
+	</string>
+	<string id="agr_secret_0003_descr">
+		<text>Someone got wasted there, some sort of doctor from what I hear. Have to check it out.</text>
+	</string>
+	<string id="agr_secret_0004_name">
+		<text>Hot-shot's loot</text>
+	</string>
+	<string id="agr_secret_0004_descr">
+		<text>Someone skilled supposedly hides his stuff here. They say he was a member of some demolition squad...</text>
+	</string>
+	<string id="agr_secret_0005_name">
+		<text>A drug crate</text>
+	</string>
+	<string id="agr_secret_0005_descr">
+		<text>I must get more of that stuff! Gives one hell of a kick!</text>
+	</string>
+	<string id="agr_secret_0006_name">
+		<text>Ezz's knapsack</text>
+	</string>
+	<string id="agr_secret_0006_descr">
+		<text>There's some of my stuff here. Whoever dares to take it - I'm gonna work him over!</text>
+	</string>
+	<string id="agr_secret_0007_name">
+		<text>By the three cisterns</text>
+	</string>
+	<string id="agr_secret_0007_descr">
+		<text>I stole some damn rare shit from the soldiery! I must hide it before I get mugged.</text>
+	</string>
+	<string id="agr_secret_0008_name">
+		<text>Backpack is in the porthole</text>
+	</string>
+	<string id="agr_secret_0008_descr">
+		<text>When taking care of some goons yesterday, I spotted their stash. Need to empty it myself before anybody finds out...</text>
+	</string>
+	<string id="agr_secret_0009_name">
+		<text>Radioactive chest</text>
+	</string>
+	<string id="agr_secret_0009_descr">
+		<text>I swindled some greenhorn out of his artifacts. Better stash them before he gets wise.</text>
+	</string>
+	<string id="agr_secret_0010_name">
+		<text>Gun crate</text>
+	</string>
+	<string id="agr_secret_0010_descr">
+		<text>I got some shithead and he had a nice piece on him...</text>
+	</string>
+	<string id="agr_secret_0011_name">
+		<text>Merc's box</text>
+	</string>
+	<string id="agr_secret_0011_descr">
+		<text>Need to find out! That dude was supposed to contact me yesterday. Maybe he got wasted?</text>
+	</string>
+	<string id="agr_secret_0012_name">
+		<text>The bag on the support beam</text>
+	</string>
+	<string id="agr_secret_0012_descr">
+		<text>Wow! Some asshole has got a grip on cool artifacts!</text>
+	</string>
+	<string id="agr_secret_0013_name">
+		<text>Trash bin</text>
+	</string>
+	<string id="agr_secret_0013_descr">
+		<text>We've fucked up some dupe! Man, he had nice stuff oh him!</text>
+	</string>
+	<string id="agr_secret_0014_name">
+		<text>Safe under the tree</text>
+	</string>
+	<string id="agr_secret_0014_descr">
+		<text>We've got a shared stash with the lads for hunting - a fridge with vodka and snacks...</text>
+	</string>
+	<string id="agr_secret_0015_name">
+		<text>Things in the stash</text>
+	</string>
+	<string id="agr_secret_0015_descr">
+		<text>Left some good things in the stash for later.</text>
+	</string>
+	<string id="agr_secret_0016_name">
+		<text>Radioactive pipe</text>
+	</string>
+	<string id="agr_secret_0016_descr">
+		<text>Got some cool things recently! Enough to get myself a nice rifle...</text>
+	</string>
+	<string id="agr_secret_0017_name">
+		<text>The pile</text>
+	</string>
+	<string id="agr_secret_0017_descr">
+		<text>A cool gun is always useful, saved it for later!</text>
+	</string>
+	<string id="agr_secret_0018_name">
+		<text>Drugstore under the bush</text>
+	</string>
+	<string id="agr_secret_0018_descr">
+		<text>Zmey has got a stash here with medicine and stuff...</text>
+	</string>
+	<string id="agr_secret_0019_name">
+		<text>Archive box</text>
+	</string>
+	<string id="agr_secret_0019_descr">
+		<text>A Dutyer has kicked the bucket here. A good guy he was... Must tell his fellows to take the ammunition.</text>
+	</string>
+	<string id="agr_secret_0020_name">
+		<text>Under the trap door</text>
+	</string>
+	<string id="agr_secret_0020_descr">
+		<text>Must hide some trophies where no one cares to look...</text>
+	</string>
+	<string id="agr_secret_0021_name">
+		<text>Under the bush by the wall</text>
+	</string>
+	<string id="agr_secret_0021_descr">
+		<text>Nice, nice... Some hunter's got a good safe! I must take a look.</text>
+	</string>
+	<string id="agr_secret_0022_name">
+		<text>Stolen box</text>
+	</string>
+	<string id="agr_secret_0022_descr">
+		<text>How fortunate! Such a box may be cashed in nicely!</text>
+	</string>
+	<string id="agr_secret_0023_name">
+		<text>Agroprom safe</text>
+	</string>
+	<string id="agr_secret_0023_descr">
+		<text>How did such a piece make its way here, I wonder? Ok, the most important thing is that it's mine now!</text>
+	</string>
+	<string id="agr_secret_0024_name">
+		<text>The body of the truck</text>
+	</string>
+	<string id="agr_secret_0024_descr">
+		<text>Nice move! Some soldier hid his stuff into MY stash! I should check this gift of fortune...</text>
+	</string>
+	<string id="agr_secret_0025_name">
+		<text>Rotted log</text>
+	</string>
+	<string id="agr_secret_0025_descr">
+		<text>WTF?! I had a damn warehouse there! Some bastards took out everything! I must find a new hiding place...</text>
+	</string>
+	<string id="agr_secret_0026_name">
+		<text>Governor's crate</text>
+	</string>
+	<string id="agr_secret_0026_descr">
+		<text>Nice life some governor was living here... Was he a Chechen separatist, I wonder?..</text>
+	</string>
+	<string id="agr_secret_0027_name">
+		<text>Locksmith's inventory</text>
+	</string>
+	<string id="agr_secret_0027_descr">
+		<text>Who was this locksmith??? He's kitted out like Bin Laden...</text>
+	</string>
+	
+<!-- Tayiniki v podzemelii Agroproma -->
+	<string id="agr_u_secret_0000_name">
+		<text>Bandits' communal "fund"</text>
+	</string>
+	<string id="agr_u_secret_0000_descr">
+		<text>Some footpads caught a rookie and tortured him, bastards. I should check their stash for his stuff...</text>
+	</string>
+	<string id="agr_u_secret_0001_name">
+		<text>Cop's garbage</text>
+	</string>
+	<string id="agr_u_secret_0001_descr">
+		<text>The lads and I have wasted a louse here. I had the feeling he was a damn cop...</text>
+	</string>
+	<string id="agr_u_secret_0002_name">
+		<text>Bloodsucker's chest</text>
+	</string>
+	<string id="agr_u_secret_0002_descr">
+		<text>I went for the stuff and saw... A shitting bloodsucker! Left behind a huge dunghill! Keeps stinking until now! Gotta remove my stuff from there.</text>
+	</string>
+	<string id="agr_u_secret_0003_name">
+		<text>Mole's hole</text>
+	</string>
+	<string id="agr_u_secret_0003_descr">
+		<text>Supplies for emergencies only, you know the place...</text>
+	</string>
+	<string id="agr_u_secret_0004_name">
+		<text>Some dolt's stuff</text>
+	</string>
+	<string id="agr_u_secret_0004_descr">
+		<text>Look out guys! I've wasted some dolt yesterday and there was a cool weapon on him! Put it in the usual place!</text>
+	</string>
+	
+<!-- Tayiniki v Bare -->	
+	<string id="bar_secret_0000_name">
+		<text>For a rainy day</text>
+	</string>
+	<string id="bar_secret_0000_description">
+		<text>The local economy is suffering from inflation, nobody has got any idea of how it'll turn out from day to day. I ought to store up some goodies...</text>
+	</string>
+	<string id="bar_secret_0001_name">
+		<text>Chemist's stuff</text>
+	</string>
+	<string id="bar_secret_0001_description">
+		<text>There used to be an experienced stalker around here who made repellent salve from pseudodogs' shit... Must've gotten himself wasted but left his stash behind, he-he...</text>
+	</string>
+	<string id="bar_secret_0002_name">
+		<text>Leftovers after a picnic</text>
+	</string>
+	<string id="bar_secret_0002_description">
+		<text>We've had a picnic with the guys yesterday. Too many drinks... Vasyok even got into some gutter "for a bath", and the idiot lost his stuff!</text>
+	</string>
+	<string id="bar_secret_0003_name">
+		<text>Lame's hideaway</text>
+	</string>
+	<string id="bar_secret_0003_description">
+		<text>Lame got something from Duty yesterday and hid it. I should check it out before he squanders it on drink.</text>
+	</string>
+	<string id="bar_secret_0004_name">
+		<text>Supplies in the bunker</text>
+	</string>
+	<string id="bar_secret_0004_description">
+		<text>Ammo for the Duty's security checkpoint is stored in a bunker, but nobody's keeping an eye on the chest.</text>
+	</string>
+	<string id="bar_secret_0005_name">
+		<text>Dutyer's stash</text>
+	</string>
+	<string id="bar_secret_0005_description">
+		<text>I saw how a Dutyer stuck something in the pipe by the gate. Must be checked!</text>
+	</string>
+	<string id="bar_secret_0006_name">
+		<text>Goon's stash</text>
+	</string>
+	<string id="bar_secret_0006_description">
+		<text>Goon mentioned he got hold of a cool gun. Yesterday he got wasted by some motherfuckers... High time to check his stash.</text>
+	</string>
+	<string id="bar_secret_0007_name">
+		<text>Cool stuff</text>
+	</string>
+	<string id="bar_secret_0007_description">
+		<text>Fixed some things for Dutyers and got some nice stuff from them!</text>
+	</string>
+	<string id="bar_secret_0008_name">
+		<text>Switchboard with a secret stash</text>
+	</string>
+	<string id="bar_secret_0008_description">
+		<text>Some Dutyer is fed up with service and is gathering supplies to make a run for it...</text>
+	</string>
+	<string id="bar_secret_0009_name">
+		<text>Sniper stash on the tower</text>
+	</string>
+	<string id="bar_secret_0009_description">
+		<text>Saw a Duty marksman hide something on the tower. It MUST be emptied! Opportunities like that don't happen every day...</text>
+	</string>
+	<string id="bar_secret_0010_name">
+		<text>Doctor's stash</text>
+	</string>
+	<string id="bar_secret_0010_description">
+		<text>Some dick, probably the Duty medic, kept lurking about in one spot yesterday. I'm sure to find something there.</text>
+	</string>
+	<string id="bar_secret_0011_name">
+		<text>Petro's hide</text>
+	</string>
+	<string id="bar_secret_0011_description">
+		<text>Got hit when robbing some Dutyers, had to drop the stuff here...</text>
+	</string>
+	<string id="bar_secret_0012_name">
+		<text>A veteran's stash</text>
+	</string>
+	<string id="bar_secret_0012_description">
+		<text>Had a party with the Duty guys yesterday... Man, I can't remember shit! But still managed to note the place I had put my things...</text>
+	</string>
+	<string id="bar_secret_0013_name">
+		<text>My storage</text>
+	</string>
+	<string id="bar_secret_0013_description">
+		<text>That's it, growing little by little. A bit more, and I can leave this damn Zone forever!</text>
+	</string>
+	<string id="bar_secret_0014_name">
+		<text>Some mercs' stuff</text>
+	</string>
+	<string id="bar_secret_0014_description">
+		<text>When escaping the mercs I had robbed, had to drop off some stuff - too damn heavy to run with...</text>
+	</string>
+	<string id="bar_secret_0015_name">
+		<text>Explosive cache</text>
+	</string>
+	<string id="bar_secret_0015_description">
+		<text>Had a chat with guys from the demolition squad. Learned plenty of new things and stole some things as well... Life's hard!</text>
+	</string>
+	<string id="bar_secret_0016_name">
+		<text>Helping ecologists</text>
+	</string>
+	<string id="bar_secret_0016_description">
+		<text>Dropped by at Yantar recently... Those bastards just HAD to be helped with excess inventory, ha-ha!</text>
+	</string>
+	<string id="bar_secret_0017_name">
+		<text>Ammo crate</text>
+	</string>
+	<string id="bar_secret_0017_description">
+		<text>Hid some crap in a crate. Otherwise how do I survive without ammo and grenades on a bad day?!</text>
+	</string>
+	<string id="bar_secret_0018_name">
+		<text>Dick's crap</text>
+	</string>
+	<string id="bar_secret_0018_description">
+		<text>That dick I've wasted yesterday had some strange armor on him! Seems to be nice, but also slightly radioactive...</text>
+	</string>
+	<string id="bar_secret_0019_name">
+		<text>Spy's secret hide</text>
+	</string>
+	<string id="bar_secret_0019_description">
+		<text>Saw some spy try to disguise himself and infiltrate the Duty HQ... But his sharp tongue got him into such a mess at the bar!!! Better keep my mouth shut about his stash.</text>
+	</string>
+	
+<!-- Tayiniki na Kordone -->
+	<string id="esc_secret_0000_name">
+		<text>Train car above the bridge</text>
+	</string>
+	<string id="esc_secret_0000_descr">
+		<text>How can one respect those military officers?! "Stand there! Come here!"... Got a cool weapon as a trophy and now they tell me to throw it away...</text>
+	</string>
+	<string id="esc_secret_0001_name">
+		<text>A perished stalker's things</text>
+	</string>
+	<string id="esc_secret_0001_descr">
+		<text>I saw a stalker go down under an anomaly by the train tunnel in the woods. Seemed like he had some pretty good stuff.</text>
+	</string>
+	<string id="esc_secret_0002_name">
+		<text>The cross by the bandits' camp</text>
+	</string>
+	<string id="esc_secret_0002_descr">
+		<text>The chest with stolen goods has been moved on and hidden. Need to prepare to retrieve it.</text>
+	</string>
+	<string id="esc_secret_0003_name">
+		<text>Bandits' warehouse</text>
+	</string>
+	<string id="esc_secret_0003_descr">
+		<text>It is impossible to supply everybody with everything, because there's plenty of "everybody" and too little of "everything"...</text>
+	</string>
+	<string id="esc_secret_0004_name">
+		<text>Acid's cache</text>
+	</string>
+	<string id="esc_secret_0004_descr">
+		<text>Got fed up of those assholes! Had to take to my heels and hide some stuff.</text>
+	</string>
+	<string id="esc_secret_0005_name">
+		<text>Shelter in the cellar</text>
+	</string>
+	<string id="esc_secret_0005_descr">
+		<text>I should hide the gun until it is time to teach those fuckers a lesson!</text>
+	</string>
+	<string id="esc_secret_0006_name">
+		<text>Safe on the farm</text>
+	</string>
+	<string id="esc_secret_0006_descr">
+		<text>I've been hiding stuff for a rainy day here. So much of it that I'm almost thinking of getting out!</text>
+	</string>
+	<string id="esc_secret_0007_name">
+		<text>Convenient hideaway</text>
+	</string>
+	<string id="esc_secret_0007_descr">
+		<text>So damn many goons around! I have to keep my eyes open and stash the good stuff...</text>
+	</string>
+	<string id="esc_secret_0008_name">
+		<text>Somebody's stuff</text>
+	</string>
+	<string id="esc_secret_0008_descr">
+		<text>Lads mentioned some dick hanging about there. Maybe I should search around for whatever he stashed...</text>
+	</string>
+	<string id="esc_secret_0009_name">
+		<text>Thug's cache</text>
+	</string>
+	<string id="esc_secret_0009_descr">
+		<text>I must hide "something" before these bitches grab it. Maybe I should just waste them all!</text>
+	</string>
+	<string id="esc_secret_0010_name">
+		<text>Mercs' warehouse</text>
+	</string>
+	<string id="esc_secret_0010_descr">
+		<text>Found a nice gun. Better hide it here for some time...</text>
+	</string>
+	<string id="esc_secret_0011_name">
+		<text>Attic in the village</text>
+	</string>
+	<string id="esc_secret_0011_descr">
+		<text>Found out from Lihoi that the secret stash is in the attic. He was talking too much so we shut him up for good.</text>
+	</string>
+	<string id="esc_secret_0012_name">
+		<text>A good place</text>
+	</string>
+	<string id="esc_secret_0012_descr">
+		<text>Went out hunting... Had a good time! Dropped off some goodies for next time.</text>
+	</string>
+	<string id="esc_secret_0013_name">
+		<text>Profiteer's stash</text>
+	</string>
+	<string id="esc_secret_0013_descr">
+		<text>We seem to have found the hiding place of the profiteer who had been dealing with that asshole from the roadblock. Must get our ammo back and kick his ass!</text>
+	</string>
+	<string id="esc_secret_0014_name">
+		<text>The valuables of the commander</text>
+	</string>
+	<string id="esc_secret_0014_descr">
+		<text>The commander got drunk and started waving his gun around. Had to knock him out and hide the piece.</text>
+	</string>
+	<string id="esc_secret_0015_name">
+		<text>By a country road</text>
+	</string>
+	<string id="esc_secret_0015_descr">
+		<text>Some oafs kept muttering about some stash of theirs by the road with lots of good crap inside...</text>
+	</string>
+	<string id="esc_secret_0016_name">
+		<text>The robbers' cellar</text>
+	</string>
+	<string id="esc_secret_0016_descr">
+		<text>Hardly managed to return to my buddies after that one. Found a good weapon with no ammo on my way. I should get some rounds for it.</text>
+	</string>
+	<string id="esc_secret_0017_name">
+		<text>Gas pipe</text>
+	</string>
+	<string id="esc_secret_0017_descr">
+		<text>Had to choke some prick to retrieve the debt... I stashed it, ought to retrieve it when it's safer.</text>
+	</string>
+	<string id="esc_secret_0018_name">
+		<text>Lost crate</text>
+	</string>
+	<string id="esc_secret_0018_descr">
+		<text>WTF?! Those rookie idiots forgot to bring back our ammo crate!!! I'll kill'em!</text>
+	</string>
+	<string id="esc_secret_0019_name">
+		<text>Tower at the check-point</text>
+	</string>
+	<string id="esc_secret_0019_descr">
+		<text>Arseholes keep coming here! They settled right by my stash, I hope they don't find it! I may run out of ammo if they decide to stick around...</text>
+	</string>
+	
+<!-- Tayiniki na Svalke -->
+	<string id="gar_secret_0000_name">
+		<text>Bandits' storage</text>
+	</string>
+	<string id="gar_secret_0000_descr">
+		<text>My friend got robbed, damn it! I'll get his stuff back and then I'll wipe the scumbags out!</text>
+	</string>
+	<string id="gar_secret_0001_name">
+		<text>Old crane</text>
+	</string>
+	<string id="gar_secret_0001_descr">
+		<text>Holy shit! Just stripped some jerk of his stuff when a Duty patrol appeared! Had to hide everything.</text>
+	</string>
+	<string id="gar_secret_0002_name">
+		<text>Grizzly's things</text>
+	</string>
+	<string id="gar_secret_0002_descr">
+		<text>Some shithead hired Grizzly to waste one guy... And equipped him with some nice things, really special!</text>
+	</string>
+	<string id="gar_secret_0003_name">
+		<text>Pipe on the North pile</text>
+	</string>
+	<string id="gar_secret_0003_descr">
+		<text>Stowed the goodies away in a pipe at the garbage.</text>
+	</string>
+	<string id="gar_secret_0004_name">
+		<text>Stash in the scrap metal</text>
+	</string>
+	<string id="gar_secret_0004_descr">
+		<text>Some strange shit happening.. A weird looking man digging around in the scrap metal, hiding something. He wasn't scared of the radiation, that's some x-files shit...</text>
+	</string>
+	<string id="gar_secret_0005_name">
+		<text>Iron furnace next to the cistern.</text>
+	</string>
+	<string id="gar_secret_0005_descr">
+		<text>Made a profitable raid on an ammo warehouse. Was it of the Duty or the Army - I don't give a shit, but the stuff was good.</text>
+	</string>
+	<string id="gar_secret_0006_name">
+		<text>Pipe on the East pile</text>
+	</string>
+	<string id="gar_secret_0006_descr">
+		<text>Wasted some oaf who had sworn at my buddy... And he turned out to be a Dutyer! Had some sweet equipment, we hid the body and the loot!</text>
+	</string>
+	<string id="gar_secret_0007_name">
+		<text>Nobody's backpack</text>
+	</string>
+	<string id="gar_secret_0007_descr">
+		<text>I told Kolya-Brute: "Don't try to go there!" Of course the idiot didn't listen..</text>
+	</string>
+	<string id="gar_secret_0008_name">
+		<text>The belongings of the murdered one</text>
+	</string>
+	<string id="gar_secret_0008_descr">
+		<text>We've figured out who was betraying our lads to the military! Wasted the piece of shit, had some cool stuff!</text>
+	</string>
+	<string id="gar_secret_0009_name">
+		<text>Rotted stump</text>
+	</string>
+	<string id="gar_secret_0009_descr">
+		<text>I've got a weapon to waste that scum! He's doomed! He and his fellow mercs!</text>
+	</string>
+	<string id="gar_secret_0010_name">
+		<text>Log in the forest</text>
+	</string>
+	<string id="gar_secret_0010_descr">
+		<text>Lads say that guy is no longer alive. Good thing I remember where he used to keep stuff...</text>
+	</string>
+	<string id="gar_secret_0011_name">
+		<text>Storage of the Strelok faction</text>
+	</string>
+	<string id="gar_secret_0011_descr">
+		<text>Strelok and his men are said to have gotten wasted... And they used to carry cool guns. Got some info about their stashes to check out.</text>
+	</string>
+	<string id="gar_secret_0012_name">
+		<text>Secret stash in the car</text>
+	</string>
+	<string id="gar_secret_0012_descr">
+		<text>The Long One and I stumbled upon some soldier. Had to teach him a lesson -  taught him how to be polite and how to share with others... We stashed the gifts nearby.</text>
+	</string>
+	<string id="gar_secret_0013_name">
+		<text>Stalker's backpack in the bus</text>
+	</string>
+	<string id="gar_secret_0013_descr">
+		<text>Here's the extra supplies for those who helped Bes. No idea what happened to them...</text>
+	</string>
+	<string id="gar_secret_0014_name">
+		<text>Bathroom supplies</text>
+	</string>
+	<string id="gar_secret_0014_descr">
+		<text>Those goons are crazy! Hiding stuff in the lavatory! The stink there nearly corrodes the gas mask! The only wise thing is - whoever approaches - dies.</text>
+	</string>
+	<string id="gar_secret_0015_name">
+		<text>Safe in the South pile.</text>
+	</string>
+	<string id="gar_secret_0015_descr">
+		<text>Some prick used to prance around here selling medkits, some kinda doctor. His medicine couldn't help him, but it sure will help us later!</text>
+	</string>
+	<string id="gar_secret_0016_name">
+		<text>Storage in the scrap metal yard</text>
+	</string>
+	<string id="gar_secret_0016_descr">
+		<text>Some really crazy dickhead he was! Made necklaces out of mutants' tails, eyes, fangs and shit like that. Used to hide his disgusting shit around here.</text>
+	</string>
+	<string id="gar_secret_0017_name">
+		<text>Supplies in the chest</text>
+	</string>
+	<string id="gar_secret_0017_descr">
+		<text>Some motherfucker arranged for a weapon and supplies for himself. What does he need the silencer for? I know where he had it stashed...</text>
+	</string>
+	<string id="gar_secret_0018_name">
+		<text>Pipe by the bus</text>
+	</string>
+	<string id="gar_secret_0018_descr">
+		<text>I stuck the habar into the pipe at the garbage. It won't stay there for long.</text>
+	</string>
+	<string id="gar_secret_0019_name">
+		<text>Backpack in the ruins</text>
+	</string>
+	<string id="gar_secret_0019_descr">
+		<text>They say some scientists perished there. I must have a look - they always have some cool things on them.</text>
+	</string>
+	<string id="gar_secret_0020_name">
+		<text>Chest at the roadblock</text>
+	</string>
+	<string id="gar_secret_0020_descr">
+		<text>Our stuff was seized by Duty. I have to get it back somehow..</text>
+	</string>
+	<string id="gar_secret_0021_name">
+		<text>Backpack of Weakling</text>
+	</string>
+	<string id="gar_secret_0021_descr">
+		<text>They say that Weakling croaked at the Garbage - need to drop by to check out the goods. Otherwise there'll be many interested parties coming in.</text>
+	</string>
+	<string id="gar_secret_0022_name">
+		<text>Drunkard's string bag</text>
+	</string>
+	<string id="gar_secret_0022_descr">
+		<text>Robbers murdered the bum who used to wander about and gathered cans... I ought to check out his bag - he could've found something really useful...</text>
+	</string>
+	<string id="gar_secret_0023_name">
+		<text>Under the dipper</text>
+	</string>
+	<string id="gar_secret_0023_descr">
+		<text>One poor devil perished here - didn't notice an anomaly. Sorry for him. Must check his stuff, though.</text>
+	</string>
+	<string id="gar_secret_0024_name">
+		<text>Secret among concrete blocks</text>
+	</string>
+	<string id="gar_secret_0024_descr">
+		<text>One smartass rambo used to patrol around here killing mutants. Don't know what weapon he used, but I know where he could've stashed it.</text>
+	</string>
+	
+<!-- Tayiniki na Voennih Skladah -->
+	<string id="mil_secret_0000_name">
+		<text>Sniper's stash in the log</text>
+	</string>
+	<string id="mil_secret_0000_description">
+		<text>The very moment I finished camouflaging my stash, that damn bloodsucker turned up! Had to make off quickly.</text>
+	</string>
+	<string id="mil_secret_0001_name">
+		<text>Stash in the furnace</text>
+	</string>
+	<string id="mil_secret_0001_description">
+		<text>Got in there in search for something interesting and decided to drop some of my stuff there.</text>
+	</string>
+	<string id="mil_secret_0002_name">
+		<text>Secret stash in KAMAZ</text>
+	</string>
+	<string id="mil_secret_0002_description">
+		<text>Once saw some loner tinkering around here. He must've gotten himself killed, gotta check out if there's anything left...</text>
+	</string>
+	<string id="mil_secret_0003_name">
+		<text>Undertaker's treasure</text>
+	</string>
+	<string id="mil_secret_0003_description">
+		<text>I saw Undertaker find something right before a bloodsucker chased him away. Should take a look just in case...</text>
+	</string>
+	<string id="mil_secret_0004_name">
+		<text>Freedomer's hide</text>
+	</string>
+	<string id="mil_secret_0004_description">
+		<text>Saw some Freedom fool drop something there. Too high to notice I was watching him...</text>
+	</string>
+	<string id="mil_secret_0005_name">
+		<text>Treasure in the tower</text>
+	</string>
+	<string id="mil_secret_0005_description">
+		<text>A wonderful place for a secret stash! Plenty of damn bloodsuckers there to keep away the curious, only issue is getting to it...</text>
+	</string>
+	<string id="mil_secret_0006_name">
+		<text>Furnace secret stash</text>
+	</string>
+	<string id="mil_secret_0006_description">
+		<text>Man, that is gonna be a story to tell! Bloodsuckers, mercs, then a fucking controller... Barely got away! Had to drop some stuff to run faster.</text>
+	</string>
+	<string id="mil_secret_0007_name">
+		<text>Secret stash in a wreck</text>
+	</string>
+	<string id="mil_secret_0007_description">
+		<text>Was torturing a Monolithian the other day... So, the fanatic said his cache is wired up to blow! You never know with these bastards, should I risk it?</text>
+	</string>
+	<string id="mil_secret_0008_name">
+		<text>Dangerous secret</text>
+	</string>
+	<string id="mil_secret_0008_description">
+		<text>Don't remember how I got there, but the place was almost glowing with radiation! How do I get my stuff back, I wonder...</text>
+	</string>
+	<string id="mil_secret_0009_name">
+		<text>Some oaf's stash</text>
+	</string>
+	<string id="mil_secret_0009_description">
+		<text>Saw some oaf slink in there and back. I must take a look.</text>
+	</string>
+	<string id="mil_secret_0010_name">
+		<text>Backpack with equipment</text>
+	</string>
+	<string id="mil_secret_0010_description">
+		<text>Had to drop off some gear, too tired to carry it... Must rest up and retrieve it before anyone else does!</text>
+	</string>
+	<string id="mil_secret_0011_name">
+		<text>Secret stash on a hill</text>
+	</string>
+	<string id="mil_secret_0011_description">
+		<text>Some idiot asked me to help him hide his stuff... Nice move! Big thanks, ha-ha!</text>
+	</string>
+	<string id="mil_secret_0012_name">
+		<text>Chest from the helicopter</text>
+	</string>
+	<string id="mil_secret_0012_description">
+		<text>Rumors are that mercs have shot down a chopper to get its cargo... Maybe something's left in there...</text>
+	</string>
+	<string id="mil_secret_0013_name">
+		<text>Secret in the tombstone</text>
+	</string>
+	<string id="mil_secret_0013_description">
+		<text>Buried my buddy along with some of his stuff. I'm sure he wouldn't mind if I dug it up when times get lean.</text>
+	</string>
+	<string id="mil_secret_0014_name">
+		<text>Secret stump</text>
+	</string>
+	<string id="mil_secret_0014_description">
+		<text>Got a nice outfit at "Rostok". Better hide it for a rainy day.</text>
+	</string>
+	<string id="mil_secret_0015_name">
+		<text>Stash up on the crane</text>
+	</string>
+	<string id="mil_secret_0015_description">
+		<text>That was a right piss-up yesterday! Woke up in the cabin of a crane all covered with puke! The devil knows how I had got up there, but I had to leave something behind on the way down...</text>
+	</string>
+	<string id="mil_secret_0016_name">
+		<text>The agreed-upon stash</text>
+	</string>
+	<string id="mil_secret_0016_description">
+		<text>Me and Hairy are planning a raid against Duty soon. Hid the equipment for the job in an old scrapheap.</text>
+	</string>
+	<string id="mil_secret_0017_name">
+		<text>Stuff in the log</text>
+	</string>
+	<string id="mil_secret_0017_description">
+		<text>Had to hide my valuables from greedy vultures. So many of them nowadays! I'm gonna take them out, then retrieve the stuff.</text>
+	</string>
+	<string id="mil_secret_0018_name">
+		<text>Pipe with goods</text>
+	</string>
+	<string id="mil_secret_0018_description">
+		<text>I concealed some stuff in a pipe for any hard times ahead...</text>
+	</string>
+	<string id="mil_secret_0019_name">
+		<text>Healing habar</text>
+	</string>
+	<string id="mil_secret_0019_description">
+		<text>They say stealing is a sin, yet if I don't steal, I die. Suicide is an even bigger sin, and I'm no sinner. I hid the goods here.</text>
+	</string>
+	<string id="mil_secret_0020_name">
+		<text>Goodies in the log</text>
+	</string>
+	<string id="mil_secret_0020_description">
+		<text>A nice log for a cache here! Rest in piece, unknown soldier with cool outfit...</text>
+	</string>
+	<string id="mil_secret_0021_name">
+		<text>Explosive stash</text>
+	</string>
+	<string id="mil_secret_0021_description">
+		<text>What a nice stash I stumbled upon!!! Start praying, bastards!</text>
+	</string>
+	<string id="mil_secret_0022_name">
+		<text>Something in the tunnel</text>
+	</string>
+	<string id="mil_secret_0022_description">
+		<text>Noticed some stiff hanging around that tunnel with anomalies. What was he doing there?.. Gotta check it out.</text>
+	</string>
+	<string id="mil_secret_0023_name">
+		<text>Chest with goods</text>
+	</string>
+	<string id="mil_secret_0023_description">
+		<text>I know the exact place that shit is hidden! I must pick it up before the owner comes for it.</text>
+	</string>
+	<string id="mil_secret_0024_name">
+		<text>Untidy's hiding place</text>
+	</string>
+	<string id="mil_secret_0024_description">
+		<text>Untidy mentioned that he picked up something interesting from those stoners...</text>
+	</string>
+	<string id="mil_secret_0025_name">
+		<text>Smelly chest</text>
+	</string>
+	<string id="mil_secret_0025_description">
+		<text>I was passing nearby when I smelt something awful. I thought something was rotting nearby, but it was coming from a chest! Not sure if I should even try to open it...</text>
+	</string>
+	<string id="mil_secret_0026_name">
+		<text>Steel hatch stash</text>
+	</string>
+	<string id="mil_secret_0026_description">
+		<text>Organized some storage under the hatch. I will need it when we start the operation against those fanatics.</text>
+	</string>
+	<string id="mil_secret_0027_name">
+		<text>Mysterious chest</text>
+	</string>
+	<string id="mil_secret_0027_description">
+		<text>Saw a chest hidden away but had no time to poke around, need to remember it for later.</text>
+	</string>
+	<string id="mil_secret_0028_name">
+		<text>Trunk with goodies</text>
+	</string>
+	<string id="mil_secret_0028_description">
+		<text>Some habar got locked in the trunk... I should set it free!</text>
+	</string>
+	
+<!-- Tayiniki v Pripati -->
+	<string id="pri_secret_0000_name">
+		<text>Strelok's loot</text>
+	</string>
+	<string id="pri_secret_0000_description">
+		<text>They say this stash belongs to Strelok himself! Got to see what he dropped in there before he went to the NPP.</text>
+	</string>
+	<string id="pri_secret_0001_name">
+		<text>Veterans' habar</text>
+	</string>
+	<string id="pri_secret_0001_description">
+		<text>Supposedly this hiding place was used by a group of veterans who actually bypassed the Scorcher a long time ago. Who knows what became of them, I'm more interested in what's inside.</text>
+	</string>
+	<string id="pri_secret_0002_name">
+		<text>Monolith's gift</text>
+	</string>
+	<string id="pri_secret_0002_description">
+		<text>One of those fanatics has made a stash in the kindergarten. I must check it out... Better watch out for booby traps.</text>
+	</string>
+	<string id="pri_secret_0003_name">
+		<text>Fang's stash</text>
+	</string>
+	<string id="pri_secret_0003_description">
+		<text>Fang's stuff was buried in Pripyat, beneath the monument.</text>
+	</string>
+	<string id="pri_secret_0004_name">
+		<text>Ammo supply point</text>
+	</string>
+	<string id="pri_secret_0004_description">
+		<text>The army guys had a supply point there. Gonna search around for any ammo, of course...</text>
+	</string>
+	
+<!-- Tayiniki na Radare -->
+	<string id="rad_secret_0000_name">
+		<text>Murk's treasure</text>
+	</string>
+	<string id="rad_secret_0000_description">
+		<text>The cross is on the way to the scorcher, didn't go any further, hid everything there under it.</text>
+	</string>
+	<string id="rad_secret_0001_name">
+		<text>Goodies of the dead stalker</text>
+	</string>
+	<string id="rad_secret_0001_description">
+		<text>Some stalker perished here, and his goodies are still lying around... I feel bad for the kid! He could've become an astronaut, you never know!</text>
+	</string>
+	<string id="rad_secret_0002_name">
+		<text>Just a safe</text>
+	</string>
+	<string id="rad_secret_0002_description">
+		<text>The lads and me once went to the forest (had to bury a stiff). I noticed some safe there, didn't want others to know so I'll come back for it later.</text>
+	</string>
+	<string id="rad_secret_0003_name">
+		<text>Crash site</text>
+	</string>
+	<string id="rad_secret_0003_description">
+		<text>Only a damn fool would fly in range of the Scorcher! To hell with him, I must check the place of the crash for goodies.</text>
+	</string>
+	<string id="rad_secret_0004_name">
+		<text>Supplies of Danila's group</text>
+	</string>
+	<string id="rad_secret_0004_description">
+		<text>Back when nobody even dreamed of pushing through the Radar, Danila and his group were searching for ways into Pripyat. Some say Strelok was with them... Gotta check their stash!</text>
+	</string>
+	<string id="rad_secret_0005_name">
+		<text>Goodies of a dead faction leader</text>
+	</string>
+	<string id="rad_secret_0005_description">
+		<text>They say that the leader of some former faction croaked here. The faction is long gone but the stuff may still be there!</text>
+	</string>
+	
+<!-- Tayiniki na Rostke -->
+	<string id="ros_secret_0000_name">
+		<text>Pharmacist's stash</text>
+	</string>
+	<string id="ros_secret_0000_description">
+		<text>A former pharmacist used to camp here. Who killed him, I wonder... Maybe he left something behind.</text>
+	</string>
+	<string id="ros_secret_0001_name">
+		<text>Secret stash under the cross</text>
+	</string>
+	<string id="ros_secret_0001_description">
+		<text>Nice stuff that guy had on him, may he rest in peace... But it's such a waste to bury him with useful gear, I'm gonna fix that!</text>
+	</string>
+	<string id="ros_secret_0002_name">
+		<text>Chest under the small house</text>
+	</string>
+	<string id="ros_secret_0002_description">
+		<text>Some nice stuff there, I think I'll help myself to some of it. Who can I thank for such a wonderful donation?</text>
+	</string>
+	<string id="ros_secret_0003_name">
+		<text>Knucklehead's backpack</text>
+	</string>
+	<string id="ros_secret_0003_description">
+		<text>Only a genuine fool would hide his stuff by simply putting it under some stairs!</text>
+	</string>
+	<string id="ros_secret_0004_name">
+		<text>Stash behind the tree</text>
+	</string>
+	<string id="ros_secret_0004_description">
+		<text>I have to drop some of my things here. I'll pick them up after I deal with that shithead...</text>
+	</string>
+	<string id="ros_secret_0005_name">
+		<text>Medkit in the garage</text>
+	</string>
+	<string id="ros_secret_0005_description">
+		<text>I must not forget about it and hide it somewhere else before somebody grabs it.</text>
+	</string>
+	<string id="ros_secret_0006_name">
+		<text>An ecologist's grave</text>
+	</string>
+	<string id="ros_secret_0006_description">
+		<text>Saw some mercenaries murder an ecologist the other day... Strange that they didn't loot his body, they just buried him along with his stuff. Must dig it up, it's such a waste.</text>
+	</string>
+	<string id="ros_secret_0007_name">
+		<text>Backpack with equipment</text>
+	</string>
+	<string id="ros_secret_0007_description">
+		<text>Don't remember shit about it... But I marked it down, so it's sure to be nice...</text>
+	</string>
+	<string id="ros_secret_0008_name">
+		<text>Chest in a safe spot</text>
+	</string>
+	<string id="ros_secret_0008_description">
+		<text>Nice gun in there, I saw Vasya Rhino himself stashing it. Should take care of it before it gets rusty...</text>
+	</string>
+	<string id="ros_secret_0009_name">
+		<text>Stash under the roof</text>
+	</string>
+	<string id="ros_secret_0009_description">
+		<text>God knows how to get there, but I must figure it out. Urgently!</text>
+	</string>
+	<string id="ros_secret_0010_name">
+		<text>Safe in the house</text>
+	</string>
+	<string id="ros_secret_0010_description">
+		<text>Cool stuff here, indeed! Who put it here, I wonder?..</text>
+	</string>
+	<string id="ros_secret_0011_name">
+		<text>Possible hideaway</text>
+	</string>
+	<string id="ros_secret_0011_description">
+		<text>Strange place to be lingering around. Better check it out...</text>
+	</string>
+	<string id="ros_secret_0012_name">
+		<text>Armani's stuff</text>
+	</string>
+	<string id="ros_secret_0012_description">
+		<text>Why do they always have better stuff?! Bastards! I must help them share it around!</text>
+	</string>
+	<string id="ros_secret_0013_name">
+		<text>Club's stash</text>
+	</string>
+	<string id="ros_secret_0013_description">
+		<text>Kill them all! Take everything from the stash! We've been born for war!</text>
+	</string>
+	<string id="ros_secret_0014_name">
+		<text>Concrete treasure</text>
+	</string>
+	<string id="ros_secret_0014_description">
+		<text>Must hide the gun. A real gift from Uncle Sam.</text>
+	</string>
+	<string id="ros_secret_0015_name">
+		<text>Rookie's stuff</text>
+	</string>
+	<string id="ros_secret_0015_description">
+		<text>Some newbie turned up here, fucking shit for brains... Tragically, he slipped on a banana peel and fell right on top of a sharp knife... About three or four times in a row...</text>
+	</string>
+	<string id="ros_secret_0016_name">
+		<text>A stash at the construction site</text>
+	</string>
+	<string id="ros_secret_0016_description">
+		<text>Such cool shit here! Whoever brought it in has some real connections!</text>
+	</string>
+	<string id="ros_secret_0017_name">
+		<text>Vovan's stash</text>
+	</string>
+	<string id="ros_secret_0017_description">
+		<text>Vovan went off for a piss and stayed around there for a long time. I wonder what he was hiding...</text>
+	</string>
+	<string id="ros_secret_0018_name">
+		<text>A chest with medicine</text>
+	</string>
+	<string id="ros_secret_0018_description">
+		<text>In case of any critical emergencies, I've arranged for a backup stash of medication. Only to be accessed as a last resort.</text>
+	</string>
+	<string id="ros_secret_0019_name">
+		<text>Chest in the crane</text>
+	</string>
+	<string id="ros_secret_0019_description">
+		<text>Elk arranged a stash for himself there. He thought he was being clever! Then walked right into an \"Electro\"! It was like a New Years Eve fireworks show!</text>
+	</string>
+	<string id="ros_secret_0020_name">
+		<text>Strange hatch</text>
+	</string>
+	<string id="ros_secret_0020_description">
+		<text>The devil knows who this guy is, but he keeps putting stuff here. I'll wait till he fucks off, then I'll poke around!</text>
+	</string>
+	<string id="ros_secret_0021_name">
+		<text>Guard's equipment</text>
+	</string>
+	<string id="ros_secret_0021_description">
+		<text>Some scientists passed here on an expedition. The mercenaries wasted both them and their guards, dumped the equipment along with the bodies...</text>
+	</string>
+	<string id="ros_secret_0022_name">
+		<text>Small chest under the roof</text>
+	</string>
+	<string id="ros_secret_0022_description">
+		<text>Stashed the goods, now it's time to say hi to mercs! They've become too insolent lately...</text>
+	</string>
+	<string id="ros_secret_0023_name">
+		<text>A hollow pipe</text>
+	</string>
+	<string id="ros_secret_0023_description">
+		<text>I've got to rob this hide, there's a damn good gun there!</text>
+	</string>
+	<string id="ros_secret_0024_name">
+		<text>Personal stash</text>
+	</string>
+	<string id="ros_secret_0024_description">
+		<text>Gotta hide my stuff and make a note before I forget about it.</text>
+	</string>
+	<string id="ros_secret_0025_name">
+		<text>Indian's backpack</text>
+	</string>
+	<string id="ros_secret_0025_description">
+		<text>This goon made a lot of money - he ordered plenty of equipment. I'm gonna help him out with some of it.</text>
+	</string>
+	
+<!-- Tayiniki v Temnoy Doline -->
+	<string id="val_secret_0000_name">
+		<text>Secret stash under the cross</text>
+	</string>
+	<string id="val_secret_0000_description">
+		<text>How much did we drink yesterday, I wonder... Feeling SO bad today... Sick to the bones... Had to drop some goodies here...</text>
+	</string>
+	<string id="val_secret_0001_name">
+		<text>A log with a trap</text>
+	</string>
+	<string id="val_secret_0001_description">
+		<text>Had to hide a part of my belongings. Placed a trap there. Whoever tries to poke his nose is sure to lose it.</text>
+	</string>
+	<string id="val_secret_0002_name">
+		<text>Backpack under the bridge</text>
+	</string>
+	<string id="val_secret_0002_description">
+		<text>Stuck the backpack under the bridge. Let it stay there until I get back.</text>
+	</string>
+	<string id="val_secret_0003_name">
+		<text>Car with the secret stash</text>
+	</string>
+	<string id="val_secret_0003_description">
+		<text>Lucky me! Got something special from the Boss. I'll pick it up on my way back.</text>
+	</string>
+	<string id="val_secret_0004_name">
+		<text>A weed stump</text>
+	</string>
+	<string id="val_secret_0004_description">
+		<text>Shared some booze with a rookie. He got so wasted that started giving out his stuff! Green as grass, that one! Put his shit in the usual place.</text>
+	</string>
+	<string id="val_secret_0005_name">
+		<text>Basement storage</text>
+	</string>
+	<string id="val_secret_0005_description">
+		<text>My companion and me came across a well hidden storage in the basement. Hid some stuff there...</text>
+	</string>
+	<string id="val_secret_0006_name">
+		<text>Duty soldier's stash</text>
+	</string>
+	<string id="val_secret_0006_description">
+		<text>Saw some dopey Duty meathead hide something in a pipe. He thinks himself clever... We'll empty his stash in no time!</text>
+	</string>
+	<string id="val_secret_0007_name">
+		<text>Pine tree backpack</text>
+	</string>
+	<string id="val_secret_0007_description">
+		<text>Saw some idiot tripping on acid around here when he started shouting: "Look! There's backpacks growing on this tree!" I thought he was hallucinating, but I'd better check...</text>
+	</string>
+	<string id="val_secret_0008_name">
+		<text>Government chest</text>
+	</string>
+	<string id="val_secret_0008_description">
+		<text>One guy stole some crate from a military warehouse. He said it had been very heavy... He had to leave it behind and hide it. One must keep his mouth shut about such things...</text>
+	</string>
+	<string id="val_secret_0009_name">
+		<text>Personal goods chest</text>
+	</string>
+	<string id="val_secret_0009_description">
+		<text>Poker, damn him, keeps winning stuff from the guys in the group! He won't get anything from me, though, all my good stuff is stashed.</text>
+	</string>
+	<string id="val_secret_0010_name">
+		<text>Hatch for sewage</text>
+	</string>
+	<string id="val_secret_0010_description">
+		<text>I'll keep my stuff here until I'm back from the expedition. I hope it's safe...</text>
+	</string>
+	<string id="val_secret_0011_name">
+		<text>Stalker's backpack</text>
+	</string>
+	<string id="val_secret_0011_description">
+		<text>Threw the backpack under a tree. Otherwise, I wouldn't have escaped the bandits.</text>
+	</string>
+	<string id="val_secret_0012_name">
+		<text>Stolen newbie's stuff</text>
+	</string>
+	<string id="val_secret_0012_description">
+		<text>Can't believe my luck! Some newbie wanted to do a number two and I promised to look after his stuff. He even gave me some money in advance!!! Sucker!</text>
+	</string>
+	<string id="val_secret_0013_name">
+		<text>Hidden safe</text>
+	</string>
+	<string id="val_secret_0013_description">
+		<text>Everybody says Borov is a cool cat. I don't care! I've been pinching goodies from him for ages and will continue to do so!</text>
+	</string>
+	<string id="val_secret_0014_name">
+		<text>Warehouse hideaway</text>
+	</string>
+	<string id="val_secret_0014_description">
+		<text>Some equipment has been placed here for our sniper. He is to eliminate a number of very dangerous criminals.</text>
+	</string>
+	<string id="val_secret_0015_name">
+		<text>Doublet's stash</text>
+	</string>
+	<string id="val_secret_0015_description">
+		<text>Fucking Barkeep sent me to this damn lab! I must drop down some stuff to reduce weight. The devil only knows what kind of shit lurks down there.</text>
+	</string>
+	<string id="val_secret_0016_name">
+		<text>Chest with goods</text>
+	</string>
+	<string id="val_secret_0016_description">
+		<text>We clipped some kid the other day... Jesus! So many cool things he had on him! Ours now!</text>
+	</string>
+	<string id="val_secret_0017_name">
+		<text>Butcher's secret</text>
+	</string>
+	<string id="val_secret_0017_description">
+		<text>There used to be a guy around here who collected mutant parts. Said he had orders placed for them. If he left anything behind, I can pawn it in Yantar!</text>
+	</string>
+	<string id="val_secret_0018_name">
+		<text>Stash in the switchboard</text>
+	</string>
+	<string id="val_secret_0018_description">
+		<text>Some jerk stashed a sweet piece for himself. A little bashing up loosened his tongue, now it's time to go retrieve it.</text>
+	</string>
+	<string id="val_secret_0019_name">
+		<text>Chest for Vasya</text>
+	</string>
+	<string id="val_secret_0019_description">
+		<text>I've placed the necessary stuff for Vasya in the chest, just the way we had agreed. A hard job he's got! But there will be several goons less in this world.</text>
+	</string>
+	<string id="val_secret_0020_name">
+		<text>Our rookie's backpack</text>
+	</string>
+	<string id="val_secret_0020_description">
+		<text>The lads and I played a joke on our rookie - we hid his backpack. All of us laid out laughing as he still keeps searching for it!</text>
+	</string>
+	<string id="val_secret_0021_name">
+		<text>My equipment</text>
+	</string>
+	<string id="val_secret_0021_description">
+		<text>Hardly managed to get out of that slaughterhouse. Had to stash the stuff but the loot was worth it. I'll get the stuff back some day.</text>
+	</string>
+	<string id="val_secret_0022_name">
+		<text>Safe at the gas station</text>
+	</string>
+	<string id="val_secret_0022_description">
+		<text>Found a safe at the gas station and hid my goods in it. Seems like nobody ever goes there. I should find out why...</text>
+	</string>
+	<string id="val_secret_0023_name">
+		<text>Chest on the cistern</text>
+	</string>
+	<string id="val_secret_0023_description">
+		<text>Dragged the chest up the cistern. Please, Jesus, let nobody find it!..</text>
+	</string>
+	<string id="val_secret_0024_name">
+		<text>Desperado's hide</text>
+	</string>
+	<string id="val_secret_0024_description">
+		<text>Some Spaniard, Banderas himself, came for some artifacts right to our place!!! He didn't want to give us an autograph but shared the location of his stash...</text>
+	</string>
+	<string id="val_secret_0025_name">
+		<text>Trappers' goods</text>
+	</string>
+	<string id="val_secret_0025_description">
+		<text>Nice hunting it was, I tell you! No more boars left there! We should take the bag to Ansor for him to cook it up... I'm craving his meat pie!</text>
+	</string>
+	<string id="val_secret_0026_name">
+		<text>Nice stash</text>
+	</string>
+	<string id="val_secret_0026_description">
+		<text>I've arranged a deal with some sergeant at the checkpoint - 500 for all. That's what I call a lucky day! Gotta stash it before others catch wind.</text>
+	</string>
+	<string id="val_secret_0027_name">
+		<text>Abandoned habar</text>
+	</string>
+	<string id="val_secret_0027_description">
+		<text>Some soldier left his habar here... Maybe he thought we're all honest men!</text>
+	</string>
+	<string id="val_secret_0028_name">
+		<text>Borov's hide</text>
+	</string>
+	<string id="val_secret_0028_description">
+		<text>Used to put stuff in a safe - some motherfuckers pilfered almost everything! Cannot trust anyone! Robbers and goons everywhere!</text>
+	</string>
+	<string id="val_secret_0029_name">
+		<text>Backpack in a secret place</text>
+	</string>
+	<string id="val_secret_0029_description">
+		<text>Assisted one moron yesterday. I was passing by and heard screams: "Help! I'm getting killed!" Went there and helped... Killed him. Hid his stuff for later.</text>
+	</string>
+	<string id="val_secret_0030_name">
+		<text>Nondescript chest</text>
+	</string>
+	<string id="val_secret_0030_description">
+		<text>Just imagine! I found the prick who stole my shit! I beat him to a pulp and he told me where he put my stuff before I choked him!</text>
+	</string>
+	<string id="val_secret_0031_name">
+		<text>Hidden rucksack</text>
+	</string>
+	<string id="val_secret_0031_description">
+		<text>Hid the rucksack under the car, nobody will bother looking there. At least I hope so.</text>
+	</string>
+	<string id="val_secret_0032_name">
+		<text>Lost stuff</text>
+	</string>
+	<string id="val_secret_0032_description">
+		<text>Decided to take a leak today... How would I know there was a pseudodog sleeping there?! And I pissed on it! Almost had my dick bitten off! Legged it so fast that I left my stuff behind...</text>
+	</string>
+	
+<!-- Tayiniki v X16 -->
+	<string id="x16_secret_0000_name">
+		<text>Goodies in the electrical outlets</text>
+	</string>
+	<string id="x16_secret_0000_description">
+		<text>A scout of ours climbed in there, never came out. His stuff is probably pretty intact.</text>
+	</string>
+	<string id="x16_secret_0001_name">
+		<text>Ghost's stuff</text>
+	</string>
+	<string id="x16_secret_0001_description">
+		<text>The legendary stalker Ghost croaked here. I bet he stashed something for an emergency, and I think I know exactly where to look!</text>
+	</string>
+	
+<!-- Tayiniki v X18 -->
+	<string id="x18_secret_0000_name">
+		<text>Smoke's abandoned stuff</text>
+	</string>
+	<string id="x18_secret_0000_description">
+		<text>Smoke obviously got high before the raid. When he got inside he started shouting: "Drums are flying! Crates keep hitting me!" He fled and left his stuff, now I have to go and get it!</text>
+	</string>
+	<string id="x18_secret_0001_name">
+		<text>Abandoned backpack</text>
+	</string>
+	<string id="x18_secret_0001_description">
+		<text>Some moron I was with got incapacitated. As I carried him out, I realized he left his backpack behind... Should come back for it another time...</text>
+	</string>
+	
+<!-- Tayiniki na Yantare -->
+	<string id="yan_secret_0000_name">
+		<text>Cache of Expedition-2</text>
+	</string>
+	<string id="yan_secret_0000_description">
+		<text>After the anomalous activity has increased, had to return to base and leave supplies behind in storage.</text>
+	</string>
+	<string id="yan_secret_0001_name">
+		<text>Old safe</text>
+	</string>
+	<string id="yan_secret_0001_description">
+		<text>Fine stash if not for one thing: plenty of snorks there! Wait until I get a grenade launcher...</text>
+	</string>
+	<string id="yan_secret_0002_name">
+		<text>Pipe with goods</text>
+	</string>
+	<string id="yan_secret_0002_description">
+		<text>I'm going to the lab now and must remember take the stuff on my way back. Nice things in there!</text>
+	</string>
+	<string id="yan_secret_0003_name">
+		<text>Backpack behind the garages</text>
+	</string>
+	<string id="yan_secret_0003_description">
+		<text>What is wrong with this place? Mutants all around! Had to dump by backpack and leg it!</text>
+	</string>
+	<string id="yan_secret_0004_name">
+		<text>Backpack with the loot</text>
+	</string>
+	<string id="yan_secret_0004_description">
+		<text>We were just about to pick up the stuff when those jerks turned up... Had to get outta there quick!</text>
+	</string>
+	<string id="yan_secret_0005_name">
+		<text>A bus with goodies</text>
+	</string>
+	<string id="yan_secret_0005_description">
+		<text>Swindled an egghead out of his habar, stashed it for later. Must remember to come back for that one!</text>
+	</string>
+	<string id="yan_secret_0006_name">
+		<text>The loot in the car</text>
+	</string>
+	<string id="yan_secret_0006_description">
+		<text>Hell knows who drove it here, but their intentions obviously had nothing to do with peace and love... Note to self, search it for leftovers.</text>
+	</string>
+	<string id="yan_secret_0007_name">
+		<text>Old backpack</text>
+	</string>
+	<string id="yan_secret_0007_description">
+		<text>They say there's some goods stashed there, but they can't get to it because of the radiation.</text>
+	</string>
+	<string id="yan_secret_0008_name">
+		<text>Mysterious stash</text>
+	</string>
+	<string id="yan_secret_0008_description">
+		<text>One dude mentioned this place, said there was a gun inside or something. Must check it out...</text>
+	</string>
+	<string id="yan_secret_0009_name">
+		<text>Backpack of the daredevil</text>
+	</string>
+	<string id="yan_secret_0009_description">
+		<text>They say a military stalker went there and almost made it, but predictably he got wasted. Now how do I get his stuff without getting fried?</text>
+	</string>
+	<string id="yan_secret_0010_name">
+		<text>Cache of Expedition-1</text>
+	</string>
+	<string id="yan_secret_0010_description">
+		<text>Those four-eyes from the lab found something really special there. Snorks are stopping them from retrieving it...</text>
+	</string>
+	<string id="yan_secret_0011_name">
+		<text>Scientist's gear</text>
+	</string>
+	<string id="yan_secret_0011_description">
+		<text>They say a scientist died there with some interesting things on him. I should try to poke around...</text>
+	</string>
+	<string id="yan_secret_0012_name">
+		<text>Researcher's storage</text>
+	</string>
+	<string id="yan_secret_0012_description">
+		<text>Vitya Tie said that some ecologist had kicked the bucket there. He was out there studying artifacts... Maybe he found something.</text>
+	</string>
+	<string id="yan_secret_0013_name">
+		<text>Assistant's stuff</text>
+	</string>
+	<string id="yan_secret_0013_description">
+		<text>This new scientist assistant was performing tests when something came out of the shrubbery and devoured him! Nothing left now but the outfit!</text>
+	</string>
+	<string id="yan_secret_0014_name">
+		<text>Thompson's gear</text>
+	</string>
+	<string id="yan_secret_0014_description">
+		<text>A strange zombie dwells at Yantar. They say he used to be a scientist, then got too close to the emission. Gotta make sure to check his body once this emission dies down.</text>
+	</string>
+</string_table>
