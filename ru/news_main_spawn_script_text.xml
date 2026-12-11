@@ -1,549 +1,549 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="news_main_spawn_0">
-  <text>Кордон</text>
+  <text>РљРѕСЂРґРѕРЅ</text>
   </string>
  <string id="news_main_spawn_1">
-  <text>на Кордоне</text>
+  <text>РЅР° РљРѕСЂРґРѕРЅРµ</text>
   </string>
  <string id="news_main_spawn_2">
-  <text>Свалка</text>
+  <text>РЎРІР°Р»РєР°</text>
   </string>
  <string id="news_main_spawn_3">
-  <text>на Свалке</text>
+  <text>РЅР° РЎРІР°Р»РєРµ</text>
   </string>
  <string id="news_main_spawn_4">
-  <text>НИИ Агропром</text>
+  <text>РќРР РђРіСЂРѕРїСЂРѕРј</text>
   </string>
  <string id="news_main_spawn_5">
-  <text>на Агропроме</text>
+  <text>РЅР° РђРіСЂРѕРїСЂРѕРјРµ</text>
   </string>
  <string id="news_main_spawn_6">
-  <text>Подвалы Агропрома</text>
+  <text>РџРѕРґРІР°Р»С‹ РђРіСЂРѕРїСЂРѕРјР°</text>
   </string>
  <string id="news_main_spawn_7">
-  <text>в подвалах Агропрома</text>
+  <text>РІ РїРѕРґРІР°Р»Р°С… РђРіСЂРѕРїСЂРѕРјР°</text>
   </string>
  <string id="news_main_spawn_8">
-  <text>Темная Долина</text>
+  <text>РўРµРјРЅР°СЏ Р”РѕР»РёРЅР°</text>
   </string>
  <string id="news_main_spawn_9">
-  <text>в Темной Долине</text>
+  <text>РІ РўРµРјРЅРѕР№ Р”РѕР»РёРЅРµ</text>
   </string>
  <string id="news_main_spawn_10">
-  <text>Лаборатория X18</text>
+  <text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ X18</text>
   </string>
  <string id="news_main_spawn_11">
-  <text>в лаборатории x18</text>
+  <text>РІ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё x18</text>
   </string>
  <string id="news_main_spawn_12">
-  <text>Завод 'Росток'</text>
+  <text>Р—Р°РІРѕРґ 'Р РѕСЃС‚РѕРє'</text>
   </string>
  <string id="news_main_spawn_13">
-  <text>на заводе 'Росток'</text>
+  <text>РЅР° Р·Р°РІРѕРґРµ 'Р РѕСЃС‚РѕРє'</text>
   </string>
  <string id="news_main_spawn_14">
-  <text>Дикая территория</text>
+  <text>Р”РёРєР°СЏ С‚РµСЂСЂРёС‚РѕСЂРёСЏ</text>
   </string>
  <string id="news_main_spawn_15">
-  <text>на Дикой территории</text>
+  <text>РЅР° Р”РёРєРѕР№ С‚РµСЂСЂРёС‚РѕСЂРёРё</text>
   </string>
  <string id="news_main_spawn_16">
-  <text>Армейские склады</text>
+  <text>РђСЂРјРµР№СЃРєРёРµ СЃРєР»Р°РґС‹</text>
   </string>
  <string id="news_main_spawn_17">
-  <text>на Армейских складах</text>
+  <text>РЅР° РђСЂРјРµР№СЃРєРёС… СЃРєР»Р°РґР°С…</text>
   </string>
  <string id="news_main_spawn_18">
-  <text>Янтарь</text>
+  <text>РЇРЅС‚Р°СЂСЊ</text>
   </string>
  <string id="news_main_spawn_19">
-  <text>на Янтаре</text>
+  <text>РЅР° РЇРЅС‚Р°СЂРµ</text>
   </string>
  <string id="news_main_spawn_20">
-  <text>Лаборатория x16</text>
+  <text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ x16</text>
   </string>
  <string id="news_main_spawn_21">
-  <text>в лаборатории X16</text>
+  <text>РІ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё X16</text>
   </string>
  <string id="news_main_spawn_22">
-  <text>Радар</text>
+  <text>Р Р°РґР°СЂ</text>
   </string>
  <string id="news_main_spawn_23">
-  <text>на Радаре</text>
+  <text>РЅР° Р Р°РґР°СЂРµ</text>
   </string>
  <string id="news_main_spawn_24">
-  <text>Лаборатория X10</text>
+  <text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ X10</text>
   </string>
  <string id="news_main_spawn_25">
-  <text>в лаборатории X10</text>
+  <text>РІ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё X10</text>
   </string>
  <string id="news_main_spawn_26">
-  <text>Припять</text>
+  <text>РџСЂРёРїСЏС‚СЊ</text>
   </string>
  <string id="news_main_spawn_27">
-  <text>в Припяти</text>
+  <text>РІ РџСЂРёРїСЏС‚Рё</text>
   </string>
  <string id="news_main_spawn_28">
-  <text>ЧАЭС</text>
+  <text>Р§РђР­РЎ</text>
   </string>
  <string id="news_main_spawn_29">
-  <text>на ЧАЭС</text>
+  <text>РЅР° Р§РђР­РЎ</text>
   </string>
  <string id="news_main_spawn_30">
-  <text>ЧАЭС</text>
+  <text>Р§РђР­РЎ</text>
   </string>
  <string id="news_main_spawn_31">
-  <text>на ЧАЭС</text>
+  <text>РЅР° Р§РђР­РЎ</text>
   </string>
  <string id="news_main_spawn_32">
-  <text>ЧАЭС</text>
+  <text>Р§РђР­РЎ</text>
   </string>
  <string id="news_main_spawn_33">
-  <text>на ЧАЭС</text>
+  <text>РЅР° Р§РђР­РЎ</text>
   </string>
  <string id="news_main_spawn_34">
-  <text>Саркофаг</text>
+  <text>РЎР°СЂРєРѕС„Р°Рі</text>
   </string>
  <string id="news_main_spawn_35">
-  <text>в Саркофаге</text>
+  <text>РІ РЎР°СЂРєРѕС„Р°РіРµ</text>
   </string>
  <string id="news_main_spawn_36">
-  <text>контроллёра</text>
+  <text>РєРѕРЅС‚СЂРѕР»Р»С‘СЂР°</text>
   </string>
  <string id="news_main_spawn_37">
-  <text>несколько контроллёров</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РєРѕРЅС‚СЂРѕР»Р»С‘СЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_38">
-  <text>группу контроллёров</text>
+  <text>РіСЂСѓРїРїСѓ РєРѕРЅС‚СЂРѕР»Р»С‘СЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_39">
-  <text>толпу контроллёров</text>
+  <text>С‚РѕР»РїСѓ РєРѕРЅС‚СЂРѕР»Р»С‘СЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_40">
-  <text>большое скопление контроллёров</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ РєРѕРЅС‚СЂРѕР»Р»С‘СЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_41">
-  <text>химеру</text>
+  <text>С…РёРјРµСЂСѓ</text>
   </string>
  <string id="news_main_spawn_42">
-  <text>несколько химер</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ С…РёРјРµСЂ</text>
   </string>
  <string id="news_main_spawn_43">
-  <text>группу химер</text>
+  <text>РіСЂСѓРїРїСѓ С…РёРјРµСЂ</text>
   </string>
  <string id="news_main_spawn_44">
-  <text>стадо химер</text>
+  <text>СЃС‚Р°РґРѕ С…РёРјРµСЂ</text>
   </string>
  <string id="news_main_spawn_45">
-  <text>большое стадо химер</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃС‚Р°РґРѕ С…РёРјРµСЂ</text>
   </string>
  <string id="news_main_spawn_46">
-  <text>полтергейста</text>
+  <text>РїРѕР»С‚РµСЂРіРµР№СЃС‚Р°</text>
   </string>
  <string id="news_main_spawn_47">
-  <text>несколько полтергейстов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РїРѕР»С‚РµСЂРіРµР№СЃС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_48">
-  <text>группу полтергейстов</text>
+  <text>РіСЂСѓРїРїСѓ РїРѕР»С‚РµСЂРіРµР№СЃС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_49">
-  <text>толпу полтергейстов</text>
+  <text>С‚РѕР»РїСѓ РїРѕР»С‚РµСЂРіРµР№СЃС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_50">
-  <text>большое скопление полтергейстов</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ РїРѕР»С‚РµСЂРіРµР№СЃС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_51">
-  <text>снорка</text>
+  <text>СЃРЅРѕСЂРєР°</text>
   </string>
  <string id="news_main_spawn_52">
-  <text>несколько снорков</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ СЃРЅРѕСЂРєРѕРІ</text>
   </string>
  <string id="news_main_spawn_53">
-  <text>группу снорков</text>
+  <text>РіСЂСѓРїРїСѓ СЃРЅРѕСЂРєРѕРІ</text>
   </string>
  <string id="news_main_spawn_54">
-  <text>толпу снорков</text>
+  <text>С‚РѕР»РїСѓ СЃРЅРѕСЂРєРѕРІ</text>
   </string>
  <string id="news_main_spawn_55">
-  <text>большое скопление снорков</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ СЃРЅРѕСЂРєРѕРІ</text>
   </string>
  <string id="news_main_spawn_56">
-  <text>псевдогиганта</text>
+  <text>РїСЃРµРІРґРѕРіРёРіР°РЅС‚Р°</text>
   </string>
  <string id="news_main_spawn_57">
-  <text>несколько псевдогигантов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РїСЃРµРІРґРѕРіРёРіР°РЅС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_58">
-  <text>группу псевдогигантов</text>
+  <text>РіСЂСѓРїРїСѓ РїСЃРµРІРґРѕРіРёРіР°РЅС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_59">
-  <text>толпу псевдогигантов</text>
+  <text>С‚РѕР»РїСѓ РїСЃРµРІРґРѕРіРёРіР°РЅС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_60">
-  <text>большое скопление псевдогигантов</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ РїСЃРµРІРґРѕРіРёРіР°РЅС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_61">
-  <text>бюрера</text>
+  <text>Р±СЋСЂРµСЂР°</text>
   </string>
  <string id="news_main_spawn_62">
-  <text>несколько бюреров</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ Р±СЋСЂРµСЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_63">
-  <text>группу бюреров</text>
+  <text>РіСЂСѓРїРїСѓ Р±СЋСЂРµСЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_64">
-  <text>толпу бюреров</text>
+  <text>С‚РѕР»РїСѓ Р±СЋСЂРµСЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_65">
-  <text>большое скопление бюреров</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ Р±СЋСЂРµСЂРѕРІ</text>
   </string>
  <string id="news_main_spawn_66">
-  <text>кровососа</text>
+  <text>РєСЂРѕРІРѕСЃРѕСЃР°</text>
   </string>
  <string id="news_main_spawn_67">
-  <text>несколько кровососов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_68">
-  <text>группу кровососов</text>
+  <text>РіСЂСѓРїРїСѓ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_69">
-  <text>толпу кровососов</text>
+  <text>С‚РѕР»РїСѓ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_70">
-  <text>большое скопление кровососов</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_71">
-  <text>зомби</text>
+  <text>Р·РѕРјР±Рё</text>
   </string>
  <string id="news_main_spawn_72">
-  <text>несколько зомби</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ Р·РѕРјР±Рё</text>
   </string>
  <string id="news_main_spawn_73">
-  <text>группу зомби</text>
+  <text>РіСЂСѓРїРїСѓ Р·РѕРјР±Рё</text>
   </string>
  <string id="news_main_spawn_74">
-  <text>толпу зомби</text>
+  <text>С‚РѕР»РїСѓ Р·РѕРјР±Рё</text>
   </string>
  <string id="news_main_spawn_75">
-  <text>огромную толпу зомби</text>
+  <text>РѕРіСЂРѕРјРЅСѓСЋ С‚РѕР»РїСѓ Р·РѕРјР±Рё</text>
   </string>
  <string id="news_main_spawn_76">
-  <text>кабана</text>
+  <text>РєР°Р±Р°РЅР°</text>
   </string>
  <string id="news_main_spawn_77">
-  <text>несколько кабанов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РєР°Р±Р°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_78">
-  <text>группу кабанов</text>
+  <text>РіСЂСѓРїРїСѓ РєР°Р±Р°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_79">
-  <text>стадо кабанов</text>
+  <text>СЃС‚Р°РґРѕ РєР°Р±Р°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_80">
-  <text>большое стадо кабанов</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃС‚Р°РґРѕ РєР°Р±Р°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_81">
-  <text>кота</text>
+  <text>РєРѕС‚Р°</text>
   </string>
  <string id="news_main_spawn_82">
-  <text>несколько котов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РєРѕС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_83">
-  <text>небольшую стаю котов</text>
+  <text>РЅРµР±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ РєРѕС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_84">
-  <text>стаю котов</text>
+  <text>СЃС‚Р°СЋ РєРѕС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_85">
-  <text>большую стаю котов</text>
+  <text>Р±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ РєРѕС‚РѕРІ</text>
   </string>
  <string id="news_main_spawn_86">
-  <text>псевдособаку</text>
+  <text>РїСЃРµРІРґРѕСЃРѕР±Р°РєСѓ</text>
   </string>
  <string id="news_main_spawn_87">
-  <text>несколько псевдособак</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РїСЃРµРІРґРѕСЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_88">
-  <text>небольшую стаю псевдособак</text>
+  <text>РЅРµР±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ РїСЃРµРІРґРѕСЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_89">
-  <text>стаю псевдособак</text>
+  <text>СЃС‚Р°СЋ РїСЃРµРІРґРѕСЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_90">
-  <text>большую стаю псевдособак</text>
+  <text>Р±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ РїСЃРµРІРґРѕСЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_91">
-  <text>пси-собаку</text>
+  <text>РїСЃРё-СЃРѕР±Р°РєСѓ</text>
   </string>
  <string id="news_main_spawn_92">
-  <text>несколько пси-собак</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РїСЃРё-СЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_93">
-  <text>небольшую стаю пси-собак</text>
+  <text>РЅРµР±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ РїСЃРё-СЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_94">
-  <text>стаю пси-собак</text>
+  <text>СЃС‚Р°СЋ РїСЃРё-СЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_95">
-  <text>большую стаю пси-собак</text>
+  <text>Р±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ РїСЃРё-СЃРѕР±Р°Рє</text>
   </string>
  <string id="news_main_spawn_96">
-  <text>слепого пса</text>
+  <text>СЃР»РµРїРѕРіРѕ РїСЃР°</text>
   </string>
  <string id="news_main_spawn_97">
-  <text>несколько слепых псов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ СЃР»РµРїС‹С… РїСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_98">
-  <text>небольшую стаю слепых псов</text>
+  <text>РЅРµР±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ СЃР»РµРїС‹С… РїСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_99">
-  <text>стаю слепых псов</text>
+  <text>СЃС‚Р°СЋ СЃР»РµРїС‹С… РїСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_100">
-  <text>большую стаю слепых псов</text>
+  <text>Р±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ СЃР»РµРїС‹С… РїСЃРѕРІ</text>
   </string>
  <string id="news_main_spawn_101">
-  <text>плоть</text>
+  <text>РїР»РѕС‚СЊ</text>
   </string>
  <string id="news_main_spawn_102">
-  <text>несколько плотей</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РїР»РѕС‚РµР№</text>
   </string>
  <string id="news_main_spawn_103">
-  <text>группу плотей</text>
+  <text>РіСЂСѓРїРїСѓ РїР»РѕС‚РµР№</text>
   </string>
  <string id="news_main_spawn_104">
-  <text>стадо плотей</text>
+  <text>СЃС‚Р°РґРѕ РїР»РѕС‚РµР№</text>
   </string>
  <string id="news_main_spawn_105">
-  <text>большое стадо плотей</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃС‚Р°РґРѕ РїР»РѕС‚РµР№</text>
   </string>
  <string id="news_main_spawn_106">
-  <text>тушкана</text>
+  <text>С‚СѓС€РєР°РЅР°</text>
   </string>
  <string id="news_main_spawn_107">
-  <text>несколько тушканов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ С‚СѓС€РєР°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_108">
-  <text>стайку тушканов</text>
+  <text>СЃС‚Р°Р№РєСѓ С‚СѓС€РєР°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_109">
-  <text>стаю тушканов</text>
+  <text>СЃС‚Р°СЋ С‚СѓС€РєР°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_110">
-  <text>большую стаю тушканов</text>
+  <text>Р±РѕР»СЊС€СѓСЋ СЃС‚Р°СЋ С‚СѓС€РєР°РЅРѕРІ</text>
   </string>
  <string id="news_main_spawn_111">
-  <text>излома</text>
+  <text>РёР·Р»РѕРјР°</text>
   </string>
  <string id="news_main_spawn_112">
-  <text>несколько изломов</text>
+  <text>РЅРµСЃРєРѕР»СЊРєРѕ РёР·Р»РѕРјРѕРІ</text>
   </string>
  <string id="news_main_spawn_113">
-  <text>группу изломов</text>
+  <text>РіСЂСѓРїРїСѓ РёР·Р»РѕРјРѕРІ</text>
   </string>
  <string id="news_main_spawn_114">
-  <text>толпу изломов</text>
+  <text>С‚РѕР»РїСѓ РёР·Р»РѕРјРѕРІ</text>
   </string>
  <string id="news_main_spawn_115">
-  <text>большое скопление изломов</text>
+  <text>Р±РѕР»СЊС€РѕРµ СЃРєРѕРїР»РµРЅРёРµ РёР·Р»РѕРјРѕРІ</text>
   </string>
  <string id="news_main_spawn_116">
-  <text>Есть желающие поохотиться?</text>
+  <text>Р•СЃС‚СЊ Р¶РµР»Р°СЋС‰РёРµ РїРѕРѕС…РѕС‚РёС‚СЊСЃСЏ?</text>
   </string>
  <string id="news_main_spawn_117">
-  <text>Лёгкая добыча!</text>
+  <text>Р›С‘РіРєР°СЏ РґРѕР±С‹С‡Р°!</text>
   </string>
  <string id="news_main_spawn_118">
-  <text>Шкурка нужна кому?</text>
+  <text>РЁРєСѓСЂРєР° РЅСѓР¶РЅР° РєРѕРјСѓ?</text>
   </string>
  <string id="news_main_spawn_119">
-  <text>Есть отважные сталкеры, желающие поохотиться?</text>
+  <text>Р•СЃС‚СЊ РѕС‚РІР°Р¶РЅС‹Рµ СЃС‚Р°Р»РєРµСЂС‹, Р¶РµР»Р°СЋС‰РёРµ РїРѕРѕС…РѕС‚РёС‚СЊСЃСЏ?</text>
   </string>
  <string id="news_main_spawn_120">
-  <text>Можно неплохо заработать на шкурке, если не боитесь!</text>
+  <text>РњРѕР¶РЅРѕ РЅРµРїР»РѕС…Рѕ Р·Р°СЂР°Р±РѕС‚Р°С‚СЊ РЅР° С€РєСѓСЂРєРµ, РµСЃР»Рё РЅРµ Р±РѕРёС‚РµСЃСЊ!</text>
   </string>
  <string id="news_main_spawn_121">
-  <text>Можно поохотиться! Кто составит компанию? Одному-то не с руки.</text>
+  <text>РњРѕР¶РЅРѕ РїРѕРѕС…РѕС‚РёС‚СЊСЃСЏ! РљС‚Рѕ СЃРѕСЃС‚Р°РІРёС‚ РєРѕРјРїР°РЅРёСЋ? РћРґРЅРѕРјСѓ-С‚Рѕ РЅРµ СЃ СЂСѓРєРё.</text>
   </string>
  <string id="news_main_spawn_122">
-  <text>Есть шанс неплохо заработать, если не испугаетесь.</text>
+  <text>Р•СЃС‚СЊ С€Р°РЅСЃ РЅРµРїР»РѕС…Рѕ Р·Р°СЂР°Р±РѕС‚Р°С‚СЊ, РµСЃР»Рё РЅРµ РёСЃРїСѓРіР°РµС‚РµСЃСЊ.</text>
   </string>
  <string id="news_main_spawn_123">
-  <text>И косточки чьи-то обглоданные лежат...</text>
+  <text>Р РєРѕСЃС‚РѕС‡РєРё С‡СЊРё-С‚Рѕ РѕР±РіР»РѕРґР°РЅРЅС‹Рµ Р»РµР¶Р°С‚...</text>
   </string>
  <string id="news_main_spawn_124">
-  <text>Не расслабляйтесь.</text>
+  <text>РќРµ СЂР°СЃСЃР»Р°Р±Р»СЏР№С‚РµСЃСЊ.</text>
   </string>
  <string id="news_main_spawn_125">
-  <text>Кто со мной тварей мочить?</text>
+  <text>РљС‚Рѕ СЃРѕ РјРЅРѕР№ С‚РІР°СЂРµР№ РјРѕС‡РёС‚СЊ?</text>
   </string>
  <string id="news_main_spawn_126">
-  <text>Кого-то порвали, кажись...</text>
+  <text>РљРѕРіРѕ-С‚Рѕ РїРѕСЂРІР°Р»Рё, РєР°Р¶РёСЃСЊ...</text>
   </string>
  <string id="news_main_spawn_127">
-  <text>Не стал соваться в одиночку - своя шкура дороже.</text>
+  <text>РќРµ СЃС‚Р°Р» СЃРѕРІР°С‚СЊСЃСЏ РІ РѕРґРёРЅРѕС‡РєСѓ - СЃРІРѕСЏ С€РєСѓСЂР° РґРѕСЂРѕР¶Рµ.</text>
   </string>
  <string id="news_main_spawn_128">
-  <text>Сафари никто не заказывал?</text>
+  <text>РЎР°С„Р°СЂРё РЅРёРєС‚Рѕ РЅРµ Р·Р°РєР°Р·С‹РІР°Р»?</text>
   </string>
  <string id="news_main_spawn_129">
-  <text>Будьте настороже.</text>
+  <text>Р‘СѓРґСЊС‚Рµ РЅР°СЃС‚РѕСЂРѕР¶Рµ.</text>
   </string>
  <string id="news_main_spawn_130">
-  <text>Еле ноги унёс.</text>
+  <text>Р•Р»Рµ РЅРѕРіРё СѓРЅС‘СЃ.</text>
   </string>
  <string id="news_main_spawn_131">
-  <text>Думал, конец мой пришёл. Ноги сами унесли.</text>
+  <text>Р”СѓРјР°Р», РєРѕРЅРµС† РјРѕР№ РїСЂРёС€С‘Р». РќРѕРіРё СЃР°РјРё СѓРЅРµСЃР»Рё.</text>
   </string>
  <string id="news_main_spawn_132">
-  <text>Обошёл стороной от греха подальше.</text>
+  <text>РћР±РѕС€С‘Р» СЃС‚РѕСЂРѕРЅРѕР№ РѕС‚ РіСЂРµС…Р° РїРѕРґР°Р»СЊС€Рµ.</text>
   </string>
  <string id="news_main_spawn_133">
-  <text>Поаккуратнее там.</text>
+  <text>РџРѕР°РєРєСѓСЂР°С‚РЅРµРµ С‚Р°Рј.</text>
   </string>
  <string id="news_main_spawn_134">
-  <text>Будьте осторожны!</text>
+  <text>Р‘СѓРґСЊС‚Рµ РѕСЃС‚РѕСЂРѕР¶РЅС‹!</text>
   </string>
  <string id="news_main_spawn_135">
-  <text>Лучше туда не соваться.</text>
+  <text>Р›СѓС‡С€Рµ С‚СѓРґР° РЅРµ СЃРѕРІР°С‚СЊСЃСЏ.</text>
   </string>
  <string id="news_main_spawn_136">
-  <text>Теперь туда ходу нет.</text>
+  <text>РўРµРїРµСЂСЊ С‚СѓРґР° С…РѕРґСѓ РЅРµС‚.</text>
   </string>
  <string id="news_main_spawn_137">
-  <text>Предпочёл сделать ноги.</text>
+  <text>РџСЂРµРґРїРѕС‡С‘Р» СЃРґРµР»Р°С‚СЊ РЅРѕРіРё.</text>
   </string>
  <string id="news_main_spawn_138">
-  <text>Слава Богу, ноги быстрые...</text>
+  <text>РЎР»Р°РІР° Р‘РѕРіСѓ, РЅРѕРіРё Р±С‹СЃС‚СЂС‹Рµ...</text>
   </string>
  <string id="news_main_spawn_139">
-  <text>Кровь... Ошмётки кровавые... Кому-то не повезло...</text>
+  <text>РљСЂРѕРІСЊ... РћС€РјС‘С‚РєРё РєСЂРѕРІР°РІС‹Рµ... РљРѕРјСѓ-С‚Рѕ РЅРµ РїРѕРІРµР·Р»Рѕ...</text>
   </string>
  <string id="news_main_spawn_140">
-  <text>Чтоб я делал, если бы ветер в их сторону был? Вопрос...</text>
+  <text>Р§С‚РѕР± СЏ РґРµР»Р°Р», РµСЃР»Рё Р±С‹ РІРµС‚РµСЂ РІ РёС… СЃС‚РѕСЂРѕРЅСѓ Р±С‹Р»? Р’РѕРїСЂРѕСЃ...</text>
   </string>
  <string id="news_main_spawn_141">
-  <text>Прям засада... Ни проехать, ни пройти...</text>
+  <text>РџСЂСЏРј Р·Р°СЃР°РґР°... РќРё РїСЂРѕРµС…Р°С‚СЊ, РЅРё РїСЂРѕР№С‚Рё...</text>
   </string>
  <string id="news_main_spawn_142">
-  <text>Остерегайтесь!</text>
+  <text>РћСЃС‚РµСЂРµРіР°Р№С‚РµСЃСЊ!</text>
   </string>
  <string id="news_main_spawn_143">
-  <text>Только время зря терять.</text>
+  <text>РўРѕР»СЊРєРѕ РІСЂРµРјСЏ Р·СЂСЏ С‚РµСЂСЏС‚СЊ.</text>
   </string>
  <string id="news_main_spawn_144">
-  <text>Не... На этом много не заработаешь. Патроны дороже.</text>
+  <text>РќРµ... РќР° СЌС‚РѕРј РјРЅРѕРіРѕ РЅРµ Р·Р°СЂР°Р±РѕС‚Р°РµС€СЊ. РџР°С‚СЂРѕРЅС‹ РґРѕСЂРѕР¶Рµ.</text>
   </string>
  <string id="news_main_spawn_145">
-  <text>Предлагаешь поохотиться вместе? Нет уж. На мелочь только отвлекаться.</text>
+  <text>РџСЂРµРґР»Р°РіР°РµС€СЊ РїРѕРѕС…РѕС‚РёС‚СЊСЃСЏ РІРјРµСЃС‚Рµ? РќРµС‚ СѓР¶. РќР° РјРµР»РѕС‡СЊ С‚РѕР»СЊРєРѕ РѕС‚РІР»РµРєР°С‚СЊСЃСЏ.</text>
   </string>
  <string id="news_main_spawn_146">
-  <text>Подумаешь... Эка невидаль...</text>
+  <text>РџРѕРґСѓРјР°РµС€СЊ... Р­РєР° РЅРµРІРёРґР°Р»СЊ...</text>
   </string>
  <string id="news_main_spawn_147">
-  <text>Предлагаешь составить компанию на охоте? Хм... Это можно.</text>
+  <text>РџСЂРµРґР»Р°РіР°РµС€СЊ СЃРѕСЃС‚Р°РІРёС‚СЊ РєРѕРјРїР°РЅРёСЋ РЅР° РѕС…РѕС‚Рµ? РҐРј... Р­С‚Рѕ РјРѕР¶РЅРѕ.</text>
   </string>
  <string id="news_main_spawn_148">
-  <text>Где, говоришь, видел? Координаты скинь - поохотимся.</text>
+  <text>Р“РґРµ, РіРѕРІРѕСЂРёС€СЊ, РІРёРґРµР»? РљРѕРѕСЂРґРёРЅР°С‚С‹ СЃРєРёРЅСЊ - РїРѕРѕС…РѕС‚РёРјСЃСЏ.</text>
   </string>
  <string id="news_main_spawn_149">
-  <text>Могу составить компанию. Вместе веселее эту дрянь отстреливать.</text>
+  <text>РњРѕРіСѓ СЃРѕСЃС‚Р°РІРёС‚СЊ РєРѕРјРїР°РЅРёСЋ. Р’РјРµСЃС‚Рµ РІРµСЃРµР»РµРµ СЌС‚Сѓ РґСЂСЏРЅСЊ РѕС‚СЃС‚СЂРµР»РёРІР°С‚СЊ.</text>
   </string>
  <string id="news_main_spawn_150">
-  <text>Могу присоединиться к охоте, если возьмёшь.</text>
+  <text>РњРѕРіСѓ РїСЂРёСЃРѕРµРґРёРЅРёС‚СЊСЃСЏ Рє РѕС…РѕС‚Рµ, РµСЃР»Рё РІРѕР·СЊРјС‘С€СЊ.</text>
   </string>
  <string id="news_main_spawn_151">
-  <text>Вот их развелось! Шагнуть свободно некуда! Мочить тварей! Кто со мной?!</text>
+  <text>Р’РѕС‚ РёС… СЂР°Р·РІРµР»РѕСЃСЊ! РЁР°РіРЅСѓС‚СЊ СЃРІРѕР±РѕРґРЅРѕ РЅРµРєСѓРґР°! РњРѕС‡РёС‚СЊ С‚РІР°СЂРµР№! РљС‚Рѕ СЃРѕ РјРЅРѕР№?!</text>
   </string>
  <string id="news_main_spawn_152">
-  <text>Развелось... Отстреливать их давно пора!</text>
+  <text>Р Р°Р·РІРµР»РѕСЃСЊ... РћС‚СЃС‚СЂРµР»РёРІР°С‚СЊ РёС… РґР°РІРЅРѕ РїРѕСЂР°!</text>
   </string>
  <string id="news_main_spawn_153">
-  <text>Мда... Непорядок.</text>
+  <text>РњРґР°... РќРµРїРѕСЂСЏРґРѕРє.</text>
   </string>
  <string id="news_main_spawn_154">
-  <text>Вот развелось! И откуда берутся, блин! Отстреливать надо, пока не поздно!</text>
+  <text>Р’РѕС‚ СЂР°Р·РІРµР»РѕСЃСЊ! Р РѕС‚РєСѓРґР° Р±РµСЂСѓС‚СЃСЏ, Р±Р»РёРЅ! РћС‚СЃС‚СЂРµР»РёРІР°С‚СЊ РЅР°РґРѕ, РїРѕРєР° РЅРµ РїРѕР·РґРЅРѕ!</text>
   </string>
  <string id="news_main_spawn_155">
-  <text>Вот блин... Теперь туда и не сунешься...</text>
+  <text>Р’РѕС‚ Р±Р»РёРЅ... РўРµРїРµСЂСЊ С‚СѓРґР° Рё РЅРµ СЃСѓРЅРµС€СЊСЃСЏ...</text>
   </string>
  <string id="news_main_spawn_156">
-  <text>Эх, ёлки... А мне как раз мимо идти... Кому в ту же сторону? Может, вместе-то проскочим?</text>
+  <text>Р­С…, С‘Р»РєРё... Рђ РјРЅРµ РєР°Рє СЂР°Р· РјРёРјРѕ РёРґС‚Рё... РљРѕРјСѓ РІ С‚Сѓ Р¶Рµ СЃС‚РѕСЂРѕРЅСѓ? РњРѕР¶РµС‚, РІРјРµСЃС‚Рµ-С‚Рѕ РїСЂРѕСЃРєРѕС‡РёРј?</text>
   </string>
  <string id="news_main_spawn_157">
-  <text>Развелось тварей разных... Откуда только берутся?</text>
+  <text>Р Р°Р·РІРµР»РѕСЃСЊ С‚РІР°СЂРµР№ СЂР°Р·РЅС‹С…... РћС‚РєСѓРґР° С‚РѕР»СЊРєРѕ Р±РµСЂСѓС‚СЃСЏ?</text>
   </string>
  <string id="news_main_spawn_158">
-  <text>Ёмть! И что делать теперь?</text>
+  <text>РЃРјС‚СЊ! Р С‡С‚Рѕ РґРµР»Р°С‚СЊ С‚РµРїРµСЂСЊ?</text>
   </string>
  <string id="news_main_spawn_159">
-  <text>Мужики! Кто здоровьем не обижен - может, зачистим территорию - сделаем доброе дело?</text>
+  <text>РњСѓР¶РёРєРё! РљС‚Рѕ Р·РґРѕСЂРѕРІСЊРµРј РЅРµ РѕР±РёР¶РµРЅ - РјРѕР¶РµС‚, Р·Р°С‡РёСЃС‚РёРј С‚РµСЂСЂРёС‚РѕСЂРёСЋ - СЃРґРµР»Р°РµРј РґРѕР±СЂРѕРµ РґРµР»Рѕ?</text>
   </string>
  <string id="news_main_spawn_160">
-  <text>Хех! Теперь туда дорожка заказана...</text>
+  <text>РҐРµС…! РўРµРїРµСЂСЊ С‚СѓРґР° РґРѕСЂРѕР¶РєР° Р·Р°РєР°Р·Р°РЅР°...</text>
   </string>
  <string id="news_main_spawn_161">
-  <text>И как ты жив-то остался?</text>
+  <text>Р РєР°Рє С‚С‹ Р¶РёРІ-С‚Рѕ РѕСЃС‚Р°Р»СЃСЏ?</text>
   </string>
  <string id="news_main_spawn_162">
-  <text>Считай - повезло, что живым ушёл...</text>
+  <text>РЎС‡РёС‚Р°Р№ - РїРѕРІРµР·Р»Рѕ, С‡С‚Рѕ Р¶РёРІС‹Рј СѓС€С‘Р»...</text>
   </string>
  <string id="news_main_spawn_163">
-  <text>видел</text>
+  <text>РІРёРґРµР»</text>
   </string>
  <string id="news_main_spawn_164">
-  <text>заметил</text>
+  <text>Р·Р°РјРµС‚РёР»</text>
   </string>
  <string id="news_main_spawn_165">
-  <text>засёк</text>
+  <text>Р·Р°СЃС‘Рє</text>
   </string>
  <string id="news_main_spawn_166">
-  <text>разглядел</text>
+  <text>СЂР°Р·РіР»СЏРґРµР»</text>
   </string>
  <string id="news_main_spawn_167">
-  <text>увидал</text>
+  <text>СѓРІРёРґР°Р»</text>
   </string>
  <string id="news_main_spawn_168">
-  <text>обнаружил</text>
+  <text>РѕР±РЅР°СЂСѓР¶РёР»</text>
   </string>
  <string id="news_main_spawn_169">
-  <text>нарвался на</text>
+  <text>РЅР°СЂРІР°Р»СЃСЏ РЅР°</text>
   </string>
  <string id="news_main_spawn_170">
-  <text>напоролся на</text>
+  <text>РЅР°РїРѕСЂРѕР»СЃСЏ РЅР°</text>
   </string>
  <string id="news_main_spawn_171">
-  <text>чуть не налетел на</text>
+  <text>С‡СѓС‚СЊ РЅРµ РЅР°Р»РµС‚РµР» РЅР°</text>
   </string>
  <string id="news_main_spawn_172">
-  <text>повстречал</text>
+  <text>РїРѕРІСЃС‚СЂРµС‡Р°Р»</text>
   </string>
  <string id="news_main_spawn_173">
-  <text>наблюдал</text>
+  <text>РЅР°Р±Р»СЋРґР°Р»</text>
   </string>
  <string id="news_main_spawn_174">
-  <text>Только что</text>
+  <text>РўРѕР»СЊРєРѕ С‡С‚Рѕ</text>
   </string>
  <string id="news_main_spawn_175">
-  <text>Несколько минут назад</text>
+  <text>РќРµСЃРєРѕР»СЊРєРѕ РјРёРЅСѓС‚ РЅР°Р·Р°Рґ</text>
   </string>
  <string id="news_main_spawn_176">
-  <text>Менее получаса назад</text>
+  <text>РњРµРЅРµРµ РїРѕР»СѓС‡Р°СЃР° РЅР°Р·Р°Рґ</text>
   </string>
  <string id="news_main_spawn_177">
-  <text>Около получаса назад</text>
+  <text>РћРєРѕР»Рѕ РїРѕР»СѓС‡Р°СЃР° РЅР°Р·Р°Рґ</text>
   </string>
  <string id="news_main_spawn_178">
-  <text>Менее часа назад</text>
+  <text>РњРµРЅРµРµ С‡Р°СЃР° РЅР°Р·Р°Рґ</text>
   </string>
  <string id="news_main_spawn_179">
-  <text>Около часа назад</text>
+  <text>РћРєРѕР»Рѕ С‡Р°СЃР° РЅР°Р·Р°Рґ</text>
   </string>
  <string id="news_main_spawn_180">
-  <text>Часа полтора назад</text>
+  <text>Р§Р°СЃР° РїРѕР»С‚РѕСЂР° РЅР°Р·Р°Рґ</text>
   </string>
  <string id="news_main_spawn_181">
-  <text>Сегодня</text>
+  <text>РЎРµРіРѕРґРЅСЏ</text>
   </string>
  </string_table>
