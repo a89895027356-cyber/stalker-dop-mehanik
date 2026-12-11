@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
   <string id="pri_merc_1_name">
-    <text>РЎС‚РёРІ Р”РµРЅР°СЂ</text>
+    <text>Стив Денар</text>
   </string>
   <string id="pri_merc_2_name">
-    <text>Р“Р°РЅСЃ РҐРµРЅРґСЂРёРє</text>
+    <text>Ганс Хендрик</text>
   </string>
   <string id="pri_merc_3_name">
-    <text>РњР°Р№РєР» РЎРјРёС‚С‚</text>
+    <text>Майкл Смитт</text>
   </string>
   <string id="pri_merc_4_name">
-    <text>РЈРёР»СЊСЏРј РЎС‚РѕСѓ</text>
+    <text>Уильям Стоу</text>
   </string>
   <string id="buiniy_name">
-    <text>Р‘СѓР№РЅС‹Р№</text>
+    <text>Буйный</text>
   </string>
 </string_table>

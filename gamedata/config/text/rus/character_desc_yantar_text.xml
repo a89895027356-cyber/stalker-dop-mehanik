@@ -1,30 +1,30 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
   <string id="prof_petrov_name">
-    <text>Р”РѕРєС‚РѕСЂ РџРµС‚СЂРѕРІ</text>
+    <text>Доктор Петров</text>
   </string>
   <string id="assistent_name">
-    <text>РђСЃСЃРёСЃС‚РµРЅС‚ Р’Р°РЅСЋС€РєРёРЅ</text>
+    <text>Ассистент Ванюшкин</text>
   </string>
   <string id="bacha_name">
-    <text>РњР°Р№РѕСЂ Р‘Р°С‡РёРЅСЃРєРёР№</text>
+    <text>Майор Бачинский</text>
   </string>
   <string id="nikita_name">
-    <text>РќРёРєРёС‚Р° Р›.</text>
+    <text>Никита Л.</text>
   </string>
   <string id="trofim_name">
-    <text>РўСЂРѕС„РёРј</text>
+    <text>Трофим</text>
   </string>
   <string id="iskatel_13_name">
-    <text>РђР±РѕСЂРёРіРµРЅ</text>
+    <text>Абориген</text>
   </string>
   <string id="iskatel_14_name">
-    <text>Р‘РѕС†РјР°РЅ</text>
+    <text>Боцман</text>
   </string>
   <string id="basta_stalker_name">
-    <text>Р‘Р°СЃС‚Р°</text>
+    <text>Баста</text>
   </string>
   <string id="tompson_name">
-    <text>РўРѕРјРїСЃРѕРЅ</text>
+    <text>Томпсон</text>
   </string>
 </string_table>
