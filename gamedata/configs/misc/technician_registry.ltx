@@ -1,0 +1,29 @@
+; Radiophobia 3 — Advanced Technician System
+; Data registry scaffold.
+;
+; IMPORTANT:
+; Do not add item section IDs until they are extracted from the exact
+; Radiophobia 3 1.20.28 + Seb's Pack V20.2 source archives.
+; Ordinary and unique entries must remain disjoint.
+;
+; Planned data contract (field names are addon-owned, not engine fields):
+; [ats_item_<stable_id>]
+; class = ordinary | unique
+; game_section = <verified in-game section ID>
+; source = radiophobia_1.20 | sebs_pack_v20_2
+; upgrade_set = <verified upgrade set ID>
+;
+; [ats_upgrade_<stable_id>]
+; target_class = ordinary | unique
+; target_item = <stable item ID>
+; category = weapon_accuracy | weapon_recoil | weapon_reload |
+;            weapon_reliability | weapon_ergonomics | weapon_attachment |
+;            armor_ballistic | armor_radiation | armor_chemical |
+;            armor_electric | armor_weight | armor_mutant
+; effect = <runtime effect contract to be implemented after hook audit>
+; cost = <integer>
+; materials = <verified material section>:<count>
+; prerequisites = <optional prerequisite IDs>
+;
+; This file intentionally contains no active item or upgrade sections yet.
+; Empty-by-design until source IDs and runtime semantics are verified.
