@@ -1,39 +1,39 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="stas_chujoi_name">
-    <text>Стас Чужой</text>
+    <text>РЎС‚Р°СЃ Р§СѓР¶РѕР№</text>
   </string>
   <string id="leha_slon_name">
-    <text>Леха Слон</text>
+    <text>Р›РµС…Р° РЎР»РѕРЅ</text>
   </string>
   <string id="izlom_escape_name">
-    <text>Хрыч</text>
+    <text>РҐСЂС‹С‡</text>
   </string>
   <string id="muzikant_name">
-    <text>Музыкант</text>
+    <text>РњСѓР·С‹РєР°РЅС‚</text>
   </string>
   <string id="cherv_name">
-    <text>Червь</text>
+    <text>Р§РµСЂРІСЊ</text>
   </string>
   <string id="nastavnik_name">
-    <text>Наставник</text>
+    <text>РќР°СЃС‚Р°РІРЅРёРє</text>
   </string>
   <string id="iskatel_1_name">
-    <text>Сивый</text>
+    <text>РЎРёРІС‹Р№</text>
   </string>
   <string id="iskatel_2_name">
-    <text>Змей</text>
+    <text>Р—РјРµР№</text>
   </string>
   <string id="esc_telo_name">
-    <text>Неизвестный</text>
+    <text>РќРµРёР·РІРµСЃС‚РЅС‹Р№</text>
   </string>
   <string id="esc_stalker_fedka_name">
-    <text>Федька</text>
+    <text>Р¤РµРґСЊРєР°</text>
   </string>
   <string id="esc_stalker_izgoy_name">
-    <text>Изгой</text>
+    <text>РР·РіРѕР№</text>
   </string>
   <string id="sidr_guard_name">
-    <text>Серёга Сталин</text>
+    <text>РЎРµСЂС‘РіР° РЎС‚Р°Р»РёРЅ</text>
   </string>
 </string_table>
