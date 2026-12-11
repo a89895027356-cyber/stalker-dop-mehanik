@@ -1,865 +1,1263 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
-	<string id="rad_stone_blood">
-	  <text>«Радиоактивный  кровь камня»</text>
-	</string>
-	<string id="rad_stone_blood_descr">
-	  <text>Радиоактивный артефакт «Кровь камня», собранный для Сидоровича.</text>
-	</string>
 
-   <string id="mobile_changer_1_n">
-      <text>Записка Сивого</text>
-   </string>  
-   <string id="mobile_changer_1_d">
-      <text>Записка Сивого.</text>
-   </string>
-
-    <string id="mobile_changer_2_n">
-        <text>Дневник Змея</text>
-    </string>	
-    <string id="mobile_changer_2_d">
-        <text>Дневник Змея.</text>
-    </string>
-
-    <string id="mobile_changer_3_n">
-        <text>Записи Ушастого</text>
-    </string>	
-    <string id="mobile_changer_3_d">
-        <text>Записи Ушастого.</text>
-    </string>
-
-    <string id="mobile_changer_4_n">
-        <text>Блокнот Карася</text>
-    </string>
-    <string id="mobile_changer_4_d">
-        <text>Блокнот Карася.</text>
-    </string>
- 
-    <string id="mobile_changer_5_n">
-        <text>Записка Пацюка</text>
-    </string>
-    <string id="mobile_changer_5_d">
-        <text>Записка Пацюка.</text>
-    </string>
- 
-    <string id="mobile_changer_6_n">
-        <text>Отчет Длинного</text>
-    </string>
-    <string id="mobile_changer_6_d">
-        <text>Отчет Длинного.</text>
-    </string>
- 
-    <string id="mobile_changer_7_n">
-        <text>Путевые заметки Болта</text>
-    </string>
-    <string id="mobile_changer_7_d">
-        <text>Путевые заметки Болта.</text>
-    </string>
- 
-    <string id="mobile_changer_8_n">
-        <text>Дневник Козыря</text>
-    </string>
-    <string id="mobile_changer_8_d">
-        <text>Дневник Козыря.</text>
-    </string>
- 
-    <string id="mobile_changer_9_n">
-        <text>Записная книжка Зеленого</text>
-    </string>
-    <string id="mobile_changer_9_d">
-        <text>Записная книжка Зеленого.</text>
-    </string>
- 
-    <string id="mobile_changer_10_n">
-        <text>Блокнот Романтика</text>
-    </string>
-    <string id="mobile_changer_10_d">
-        <text>Блокнот Романтика.</text>
-    </string>
- 
-    <string id="mobile_changer_11_n">
-        <text>Рукопись Сказочника</text>
-    </string>
-    <string id="mobile_changer_11_d">
-        <text>Рукопись Сказочника.</text>
-    </string>
- 
-    <string id="mobile_changer_12_n">
-        <text>Заметки Сухого</text>
-    </string>
-    <string id="mobile_changer_12_d">
-        <text>Заметки Сухого.</text>
-    </string>
- 
-    <string id="mobile_changer_13_n">
-        <text>Тетрадь Аборигена</text>
-    </string>
-    <string id="mobile_changer_13_d">
-        <text>Тетрадь Аборигена.</text>
-    </string>
- 
-    <string id="mobile_changer_14_n">
-        <text>Папка Боцмана</text>
-    </string>
-    <string id="mobile_changer_14_d">
-        <text>Папка Боцмана.</text>
-    </string>
- 
-    <string id="mobile_changer_15_n">
-        <text>Журнал Знахаря</text>
-    </string>
-    <string id="mobile_changer_15_d">
-        <text>Журнал Знахаря.</text>
-    </string>
- 
-    <string id="mobile_changer_16_n">
-        <text>Записи Индейца</text>
-    </string>
-    <string id="mobile_changer_16_d">
-        <text>Записи Индейца.</text>
-    </string>
- 
-    <string id="mobile_changer_17_n">
-        <text>Планшет Капитана</text>
-    </string>
-    <string id="mobile_changer_17_d">
-        <text>Планшет Капитана.</text>
-    </string>
-
-    <string id="crazy_pda_n">
-        <text>КПК Сумасшедшего</text>
-    </string>
-    <string id="crazy_pda_d">
-        <text>КПК Сумасшедшего</text>
-    </string>
-
- 
-     <string id="mayak_n">
-        <text>Маячок военных</text>
-    </string>
-    <string id="mayak_d">
-        <text>Маячок военных.</text>
-    </string>
- 
- 
- 
-     <string id="konteiner_name">
-        <text>Контейнер наемников</text>
-    </string>
-
- 
-
-   <string id="strannik_klad_name">
-      <text>Сокровище странника</text>
-   </string>
-   <string id="strannik_klad_desc">
-      <text>Сокровище странника.</text>
-   </string>
-   
-   <string id="kod_fleshka">
-      <text>Флэш-накопитель Странника</text>
-   </string>
-   
-   <string id="kod_fleshka_1_desc">
-      <text>Флешка Странника. Первая часть информации.</text>
-   </string>
-
-   <string id="kod_fleshka_2_desc">
-      <text>Флешка Странника. Вторая часть информации.</text>
-   </string>
-
-   <string id="kod_fleshka_3_desc">
-      <text>Флешка Странника. Третья часть информации.</text>
-   </string>
-
-   <string id="kod_fleshka_4_desc">
-      <text>Флешка Странника. Четвертая часть информации.</text>
-   </string>
-
-   <string id="kod_fleshka_5_desc">
-      <text>Флешка Странника. Пятая часть информации.</text>
-   </string>
-
-   <string id="kod_fleshka_6_desc">
-      <text>Флешка Странника. Шестая часть информации.</text>
-   </string>
-
-   <string id="kod_fleshka_7_desc">
-      <text>Флешка Странника. Седьмая часть информации.</text>
-   </string>
-
-
-
-	<string id="item_svoboda_pda_desc">
-		<text>КПК, принадлежавший сталкеру из группировки "Свобода". Ценен, если будет продан правильному человеку.</text>
-	</string>
-	<string id="item_svoboda_pda_name">
-		<text>КПК Свободовца</text>
-	</string>
-	<string id="item_dolg_pda_desc">
-		<text>КПК, принадлежавший сталкеру из группировки "Долг". Ценен, если продать его правильному человеку.</text>
-	</string>
-	<string id="item_dolg_pda_name">
-		<text>КПК Долговца</text>
-	</string>
-
-
-	<string id="item_pda_sniper_desc">
-		<text>КПК, принадлежащий снайперу.</text>
-	</string>
-	<string id="item_pda_sniper_name">
-		<text>КПК Снайпера</text>
-	</string>
-
-
-	<string id="svoboda_leader_pda_d">
-		<text>КПК лидера Свободы.</text>
-	</string>
-	<string id="svoboda_leader_pda_n">
-		<text>КПК лидера Свободы</text>
-	</string>
-
-   <string id="iids_name">
-      <text>IIDS-17B</text>
-   </string>
-   <string id="iids_17b_desc">
-      <text>Инфракрасный излучатель "Sokolov Model 17-B".</text>
-   </string>
-   <string id="steve_denard_key">
-      <text>Ключ "Стива Денарта"</text>
-   </string>
-
-
-   <string id="bomba_zaryad_n">
-      <text>Высокомощный заряд</text>
-   </string>
-   <string id="bomba_zaryad_d">
-      <text>Заряд повышенной мощности с таймером.</text>
-   </string>
-   
-
-   <string id="remkit_ork_name">
-      <text>Набор инструментов "ОРК-42"</text>
-   </string>
-   <string id="remkit_ork_desc">
-      <text>Набор инструментов для настройки и обслуживания точного оборудования и приборов. В руках опытного мастера это ценный и полезный предмет.</text>
-   </string>
-
-   <string id="remkit_rkb_name">
-      <text>Набор инструментов "РКБ-86у"</text>
-   </string>
-   <string id="remkit_rkb_desc">
-      <text>Набор инструментов для работы с измерительным и электрическим оборудованием, а также для слесарных работ. Профессионал сможет извлечь из них пользу.</text>
-   </string>
-   
-   
-   	<string id="st_sharpening_stones">
-		<text>Набор точильных камней</text>
-	</string>
-	<string id="st_sharpening_stones_descr">
-		<text>Тупые ножи и инструменты? Суперпрактичный набор из трёх точильных камней для каждого, упакованный в красивую сумку из полиэстера. Больше никаких свободных точильных камней, которые скользят по ящикам и царапают все вокруг, теперь все на своих местах. Для идеальной заточки в набор включены три важных зерна для предварительного шлифования, заточки и последующей зачистки лезвия, чтобы вы могли добиться бритвенно-острой режущей кромки.</text>
-	</string>
-
-
-
-	<string id="st_drug_coagulant">
-		<text>Барвинок</text>
-	</string>
-	<string id="st_drug_coagulant_descr">
-		<text>«Викасол» — синтетический аналог витамина К. Основное действие заключается в повышении свёртываемости крови. Пользуется спросом среди сталкеров, поскольку позволяет организму быстрее рубцевать рваные раны. Обладает продолжительным действием.</text>
-	</string>
-	<string id="st_drug_psy_blockade">
-		<text>Пси-блокада</text>
-	</string>
-	<string id="st_drug_psy_blockade_descr">
-		<text>Наркотический препарат, блокирующий лавинообразные нервные импульсы. В последствии у употребившего наблюдается кратковременная потеря каких-либо эмоциональных переживаний. В Зоне используется для противодействия аномальным полям с пси-активностью, а за Зоной, насколько известно, препарат применения не нашёл. Таблетка длительного действия.</text>
-	</string>
-	<string id="st_drug_radioprotector">
-		<text>Радиопротектор</text>
-	</string>
-	<string id="st_drug_radioprotector_descr">
-		<text>Радиопротектор «Индралин-Б190» входил в состав личных аптечек работников АЭС. Появился в Зоне как замена излишне токсичному цистамину гидрохлорида (РС1). Уменьшает воздействие гамма-излучения на ткани живого организма. Данный препарат желательно применять превентивно, до облучения, поскольку он не оказывает мгновенного эффекта. Обладает продолжительным действием.</text>
-	</string>
-
-
+<!--
+	MEDICAL
+-->
 
    <string id="Herkules">
-      <text>Геркулес</text>
+      <text>Hercules</text>
    </string>
    <string id="enc_equipment_herkules">
-      <text>Основной компонент этого препарата - анаболический андроген, искусственный стероид, по химическому составу напоминающий тестостерон. Часто используется сталкерами во время длительных рейдов для снижения мышечной усталости. Значительно увеличивает грузоподъемность. Эффект от препарата длительный.</text>
+		<text>An anabolic androgen, or artificial steroid resembling that of testosterone. Often used by stalkers during long raids to reduce muscle fatigue. Significantly increases weight-carrying capacity.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
    </string>
 
-	<string id="st_batteries">
-		<text>Батарейки</text>
+	<string id="st_morphine">
+		<text>Morphine</text>
 	</string>
-	<string id="st_batteries_descr">
-		<text>Упаковка батареек. Предназначены для зарядки фонарика. Не забывайте регулярно менять.</text>
+	<string id="st_morphine_descr">
+		<text>An iron ampoule containing a powerful dose of morphine used to relieve severe or agonizing pain and suffering. Designed as field equipment for military personnel.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="st_drug_psy_blockade">
+		<text>Psy-block</text>
+	</string>
+	<string id="st_drug_psy_blockade_descr">
+		<text>A drug that blocks nerve impulses. Consumption induces short-term loss of all emotion. Used exclusively in the Zone to counteract the effects of anomalous psy-fields.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="st_drug_radioprotector">
+		<text>Radioprotectant</text>
+	</string>
+	<string id="st_drug_radioprotector_descr">
+		<text>B190 Indraline radioprotectant, included in medkits issued to nuclear power plant personnel. Used in the Zone instead of the excessively toxic PC1 cysteamine hydrochloride, repeated use of which often causes death. Reduces the effects of gamma radiation on live tissue. Best consumed before exposure, as effects are not instant.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="st_drug_coagulant">
+		<text>Vinca</text>
+	</string>
+	<string id="st_drug_coagulant_descr">
+		<text>An artificial equivalent of vitamin K, Ukrainian Vikasolum is used to increase the speed of blood coagulation.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+<!--
+	CONSUMABLES
+-->
+
+	<string id="drink_cigar2">
+		<text>Cigarettes (Soviet)</text>
+	</string>
+	<string id="st_drink_cigar2_descr">
+		<text>A pack of budget, strong cigarettes of average quality. Genuine USSR flavor has been carefully preserved.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,128,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Unhealthy\n \n
+		</text>
 	</string>
 
 	<string id="drink_cigar0">
-		<text>Пачка "Мальборо"</text>
-	</string>
+		<text>Cigarettes (Western)</text>
+		</string>
 	<string id="st_drink_cigar0_descr">
-		<text>Сигареты марки Marlboro. Они относятся к своему классу. Сильные, головокружительные ощущения, но они, как правило, в умеренной степени улучшают ваше моральное и психическое состояние ценой легкой сонливости. Сталкеры-ветераны признаются, что нет ничего лучше, чем сигарета после встречи с контролером.</text>
-        </string>
-	<string id="drink_cigar2">
-		<text>Пачка сигарет неизвестной марки</text>
-	</string>
-	<string id="st_drink_cigar2_descr">
-		<text>Сигаретная пачка неизвестной марки. Сильные, они вызывают кашель и духоту, а также имеют свойство сильно утомлять. С другой стороны, они наверняка очистят ваш разум. Хорошо успокаивают нервы после встречи с контролером.</text>
-        </string>
-	<string id="st_morphine">
-		<text>Ампула с морфином</text>
-	</string>
-	<string id="st_morphine_descr">
-		<text>Железная ампула, разработанная как полевое снаряжение для военно-полевого персонала для мгновенного снятия боли. В этой ампуле содержится мощная доза морфина. В клинической медицине морфин считается золотым стандартом опиоидных анальгетиков, используемых для облегчения сильной или мучительной боли и страданий. Как и другие опиоиды, такие как оксикодон, гидроморфон и диацетилморфин (героин), морфин действует непосредственно на центральную нервную систему (ЦНС), снимая боль. Вводится в руку или бедро.</text>
+		<text>Western cigarettes imported from outside the Zone. They are somewhat rare and are therefore quite valuable.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,128,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Unhealthy\n \n
+		</text>
 	</string>
 
-	<string id="prayer_book">
-		<text>Молитвенник</text>
-	</string>
+<!--
+	UTILITY
+-->
 
-	<string id="item_backpack">
-		<text>Рюкзак</text>
+	<string id="st_batteries">
+		<text>Batteries</text>
+	</string>
+	<string id="st_batteries_descr">
+		<text>A pack of batteries intended for use in your flashlight. Remember to change regularly.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		</text>
 	</string>
 
 	<string id="st_repair_suit">
-		<text>Костюм/шлем ремнабор</text>
+		<text>Outfit/Helmet Repair Kit</text>
 	</string>
 	<string id="st_repair_suit_descr">
-		<text>Перетащите и наложите на костюм или шлем, который собираетесь ремонтировать.\nНабор очень прочных ниток, игл и заплаток из высокопрочных материалов. Поможет вам всегда поддерживать ваш костюм или шлем в хорошем состоянии.</text>
+		<text>A set of very strong threads, needles and patches made of high-durability materials to be used in outfit and helmet repair.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		%c[0,255,255,255]COMPATIBILITY: %c[0,170,170,170]Outfits &amp; Helmets\n \n
+		%c[0,255,165,0]Drag and drop on item to repair\n \n
+		%c[0,255,165,0]Repairs 30 condition\n \n
+		</text>
+	</string>
+
+	<string id="st_sharpening_stones">
+		<text>Knife Repair Kit</text>
+	</string>
+	<string id="st_sharpening_stones_descr">
+		<text>A grindstone set for sharpening blades and knives.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		%c[0,255,255,255]COMPATIBILITY: %c[0,170,170,170]Knives &amp; Blades\n \n
+		%c[0,255,165,0]Drag and drop on item to repair\n \n
+		%c[0,255,165,0]Repairs 30 condition\n \n
+		</text>
 	</string>
 
 	<string id="st_repair_weapon">
-		<text>Оружейный ремнабор</text>
+		<text>Weapon Repair Kit</text>
 	</string>
 	<string id="st_repair_weapon_descr">
-		<text>Перетащите на огнестрельное оружие, которое вы собираетесь ремонтировать.\nСодержит инструменты, которые позволят вам отремонтировать оружие в той или иной степени.</text>
+        <text>A kit containing oils, solvents, basic cleaning equipment and specialized tools used for disassembly and maintenance of weapon mechanisms. Comes standard with a set of spare firearm parts.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		%c[0,255,255,255]COMPATIBILITY: %c[0,170,170,170]Firearms\n \n
+		%c[0,255,165,0]Drag and drop on item to repair\n \n
+		%c[0,255,165,0]Repairs 30 condition\n \n
+		</text>
         </string>
 
+<!--
+	DEVICES
+-->
 
-	<string id="miklukha_pda">
-		<text>Пда Миклухи</text>
+	<string id="amk_metka">
+		<text>GPS Beacon</text>
 	</string>
-	<string id="miklukha_pda_desc">
-		<text>Пда Миклухи.</text>
+	<string id="amk_metka_s">
+		<text>GPS Beacon</text>
 	</string>
-
-
-
-	<string id="st_clearsky_fp">
-		<text>Нашивка «Чистого неба»</text>
-	</string>
-	<string id="st_clearsky_fp_descr">
-		<text>На этой нашивке фракции изображен восход солнца на фоне чистого голубого неба в сопровождении голубей. Он призван передать стремление фракции к оздоровлению Зоны, а также ее неприятие конфликтов. Среди тех, кто сталкивался с Новиковым и Каланчой, широко распространено мнение, что "Чистое небо" хочет постепенно снизить частоту и тяжесть выбросов и других аномальных катаклизмов.
-		</text>
-	</string>
-	
-	<string id="st_freedom_fp">
-		<text>Нашивка «Свободы»</text>
-	</string>
-	<string id="st_freedom_fp_descr">
-		<text>На эмблеме фракции изображен зеленый волк на черном фоне рядом с украинским флагом. В целом, дизайн призван передать социальную природу и любовь "Свободы" к земле, а также их непоколебимую решимость и коллективную хищную злобность в бою. Однако зачем анархистам понадобился флаг какой-либо страны в качестве части дизайна, остается загадкой.
-		</text>
-	</string>
-	
-	<string id="st_stalker_fp">
-		<text>Нашивка вольного сталкера</text>
-	</string>
-	<string id="st_stalker_fp_descr">
-		<text>Эту нашивку обычно носят неприсоединившиеся сталкеры, а у наемников она считается коллекционным предметом, который они обменивают на таинственного покупателя. Поскольку одиночки многочисленны, но часто разрозненны и одиноки, они считаются легкой добычей более организованных и хищных группировок в Зоне.
-		</text>
-	</string>
-	
-	<string id="st_ecolog_fp">
-		<text>Нашивка учёного</text>
-	</string>
-	<string id="st_ecolog_fp_descr">
-		<text>На этой эмблеме фракции изображена пара золотых крыльев на бело-голубом фоне. Эти нашивки высоко ценятся на черном рынке Зоны, так как, пришив их к костюму, сталкер может пройти практически везде, не опасаясь приставаний со стороны других группировок. Однако экологи почти никогда не расстаются со своими нашивками добровольно, хотя это не останавливает менее щепетильных обитателей Зоны.
-		</text>
-	</string>
-	
-	<string id="st_bandit_fp">
-		<text>Нашивка бандита</text>
-	</string>
-	<string id="st_bandit_fp_descr">
-		<text>На этой нашивке изображен расколотый черный череп на фоне белого щита. Этот символ полностью соответствует представлениям некоторых лидеров фракции о том, что они не простые головорезы, а повелители собственных феодальных толп, наводящие порядок среди тех, кто принимает их "защиту", и безжалостно карающие каждого, кто осмелится бросить им вызов.
-		</text>
-	</string>
-	
-	<string id="st_dolg_fp">
-		<text>Нашивка «Долга»</text>
-	</string>
-	<string id="st_dolg_fp_descr">
-		<text>На эмблеме фракции изображено золотое перекрестие на фоне красно-черного щита. В целом, дизайн призван намекнуть на военные корни фракции, но не умаляя их главной роли - стоических, кровавых солдат, которые должны постоянно сражаться с Зоной ради мира за ее пределами.
-		</text>
-	</string>
-	
-	<string id="st_monolith_fp">
-		<text>Нашивка «Монолита»</text>
-	</string>
-	<string id="st_monolith_fp_descr">
-		<text>На этой эмблеме изображен набор крыльев на фоне золотого солнца - возможно, это символ легендарного Исполнителя желаний. Наиболее интригующим аспектом этой нашивки является то, что она принадлежит людям, которым, как считается, промыли мозги, и больше нигде не встречается. Таким образом, существование этой нашивки означает, что либо войска Монолита сохраняют более высокий уровень креативности, чем считалось ранее... либо их тайно снабжает неизвестная внешняя сила. Эти нашивки высоко ценятся среди других группировок, так как являются хорошим способом доказать, что человек способен регулярно сражаться с Монолитом и остаться в живых - способность, которую очень уважают ветераны Зоны.
-		</text>
-	</string>
-	
-	<string id="st_army_fp">
-		<text>Нашивка военного</text>
-	</string>
-	<string id="st_army_fp_descr">
-		<text>Эта нашивка представляет собой полноценный военный герб. На нем изображены три щита, центральный из которых выполнен в цветах украинского флага с двумя мечами в сальтире за ним. Вокруг щитов - золотые лавры. Очевидно, что военные в Зоне считают себя прежде всего защитниками и миротворцами. Выполняют ли они эту роль на самом деле - вопрос, вызывающий ожесточенные споры.
-		</text>
-	</string>
-	
-	<string id="st_merc_fp">
-		<text>Нашивка наёмника</text>
-	</string>
-	<string id="st_merc_fp_descr">
-		<text>На этой значке фракции изображена синяя хищная птица на черном фоне. Он призван отразить характер Мерков как фракции холодных, точных и высокомобильных солдат удачи, готовых в любой момент захватить или уничтожить свою цель.
+	<string id="enc_amk_metka">
+		<text>A very useful tracking device recently imported into the Zone. Initially introduced by a contractor wishing to strike a contract deal with the Duty faction, there was an "accidental" disappearance of the sample devices which led to Duty supplying the scientists at Yantar with the device where they were able to reverse-engineer and mass-produce the device with a selection of upgrades/modifications.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
 		</text>
 	</string>
 
-	<string id="detector_name">
-		<text>Дозиметр "ДКС-04"</text>
+	<string id="item_detector_yantar_name">
+		<text>PP-4a Psi-emission Detector</text>
+	</string>
+	<string id="item_detector_yantar_desc">
+		<text>A PP-4a model psi-emission detector.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
-
-
-	<string id="note_name">
-		<text>Записка</text>
+	<string id="yan_good_psy_helmet_name">
+		<text>Psi-helmet (Calibrated)</text>
+	</string>
+	<string id="yan_good_psy_helmet_desc">
+		<text>A psy-helmet with the ability to withstand the unusual mind-altering psy-frequencies of the various DUGA emitters within the Chernobyl Exclusion Zone, developed under the leadership of Sakharov at the research station near Yantar. When activated, the helmet projects an invisible dome near the user, acting on the energized particles released by the Shell artefact, thanks to which most of the radiation is extinguished, with remnants being reflected by the protection system built directly into the helmet’s body.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
-
-
-	<string id="csky_patch">
-		<text>Нашивка сталкера «Чистого неба»</text>
+	<string id="yan_bad_psy_helmet_name">
+		<text>Psi-helmet (Uncalibrated)</text>
 	</string>
-	<string id="csky_patch_description">
-		<text>Нашивка, сорванная с костюма сталкера «Чистого неба».</text>
-	</string>
-
-	<string id="freedom_patch">
-		<text>Нашивка «Свободы»</text>
-	</string>
-	<string id="freedom_patch_description">
-		<text>Нашивка, сорванная с костюма свободовца.</text>
+	<string id="yan_bad_psy_helmet_desc">
+		<text>An uncalibrated psy-helmet with the ability to withstand the unusual mind-altering psy-frequencies of the various DUGA emitters within the Chernobyl Exclusion Zone, developed under the leadership of Sakharov at the research station near Yantar. When activated, the helmet projects an invisible dome near the user, acting on the energized particles released by the Shell artefact, thanks to which most of the radiation is extinguished, with remnants being reflected by the protection system built directly into the helmet’s body.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
-	<string id="stalker_patch">
-		<text>Нашивка вольного сталкера</text>
+<!--
+	STORY
+-->
+
+	<string id="alan_disc">
+		<text>"Anomalous Album"</text>
 	</string>
-	<string id="stalker_patch_description">
-		<text>Нашивка, сорванная с костюма вольного сталкера.</text>
+	<string id="alan_disc_desc">
+		<text>Alan Waters - "Anomalous Album"
+		</text>
 	</string>
 
-	<string id="ecolog_patch">
-		<text>Нашивка учёного</text>
+	<string id="barman_document">
+		<text>Barkeep's Documents</text>
 	</string>
-	<string id="ecolog_patch_description">
-		<text>Нашивка, сорванная с костюма эколога.</text>
+	<string id="barman_document_description">
+		<text>Documents containing maps, photos and a nondescript floppy disc.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
+
+	<string id="basta_chasy">
+		<text>Basta's Watch</text>
+	</string>
+	<string id="basta_chasy_desc">
+		<text>A wristwatch belonging to a stalker nicknamed Basta.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_key_x18_name">
+		<text>Borov's Key</text>
+	</string>
+	<string id="item_key_x18_desc">
+		<text>An electronic key to the underground Lab X-18.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_flash_esc_name">
+		<text>Captive Stalker's Flash Drive</text>
+	</string>
+	<string id="item_flash_esc_desc">
+		<text>A flash drive belonging to the captive stalker.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_dynamite_esc_name">
+		<text>Crate of Explosives</text>
+	</string>
+	<string id="item_dynamite_esc_desc">
+		<text>A heavy wooden crate containing a large collection of explosives.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_flash_crazy_mil_name">
+		<text>Crazy Stalker's Flash Drive</text>
+	</string>
+	<string id="item_flash_crazy_mil_desc">
+		<text>A flash drive belonging to the Crazy stalker.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_decoder_name">
+		<text>Decoder</text>
+	</string>
+	<string id="item_decoder_desc">
+		<text>A powerful electronic lock pick. Strangely enough, it does not seem to be an all-purpose thieves' instrument but rather has been created with a specific electronic lock in mind.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_medalyon2">
+		<text>Dog Tags</text>
+	</string>
+	<string id="item_medalyon2_desc">
+		<text>Dog tags engraved with the number "2".\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_medalyon">
+		<text>Dog Tags</text>
+	</string>
+	<string id="item_medalyon_desc">
+		<text>Dog tags engraved with the number "3".\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_dolg_pda_name">
+        <text>Dutyer's PDA</text>
+    </string>
+    <string id="item_dolg_pda_desc">
+        <text>PDA that belonged to a stalker from the Duty faction. Valuable if sold to the right person.\n \n
+        %c[0,255,255,255]PROPERTIES:\n
+        %c[0,255,255,255] • %c[0,255,255,0]Valuable\n \n
+        </text>
+    </string>
+
+    <string id="item_svoboda_pda_name">
+        <text>Freedomer's PDA</text>
+    </string>
+    <string id="item_svoboda_pda_desc">
+        <text>PDA that belonged to a stalker from the Freedom faction. Valuable if sold to the right person.\n \n
+        %c[0,255,255,255]PROPERTIES:\n
+        %c[0,255,255,255] • %c[0,255,255,0]Valuable\n \n
+        </text>
+    </string>
+
+	<string id="item_fedka_bloknot_name">
+		<text>Fedka's Diary</text>
+	</string>
+	<string id="item_fedka_bloknot_desc">
+		<text>A small leather-covered notebook badly damaged by moisture. Most of the writing is hard to read but the last pages seem legible.\n \n
+		Entry 1:\n
+		"Why not make extra money the way Vovan suggested? Sidorovich is a pusher and a miser in life... he will quickly restore his business after this case anyway. I'll have no trouble getting myself some nice gear and I'll make some extra money too. Vovan said he'd take all the loot for a good price. I should think about how to do it all without risking my ass.\n \n
+		Entry 2:\n
+		"Okay, I think I have an idea. I'd better get this simpleton I've found to help me out. No one in the camp is friends with him anyway. Everyone just makes fun of his sluggishness. He could be of use to me. I just need to get him to warm up to me..." \n \n
+		Entry 3:\n
+		"Today I've thought it over. If I can smoke out Sidorovich and clear out his bunker, I'll go straight to the Dark Valley. I'll join the bandits there, so nobody from the Trader's group will ever fuck with me. I'll make that pathetic rookie take the fall for me and let everyone believe that he's my accomplice, then leave him behind to throw off pursuit!\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="cvetok">
+		<text>Fern Flower</text>
+	</string>
+	<string id="cvetok_desc">
+		<text>\n \nA flower of a species yet-unknown to science.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="goldsphere_part_1">
+		<text>Golden Sphere (Part 1)</text>
+	</string>
+	<string id="goldsphere_part_1_desc">
+		<text>The first part of the legendary Golden Sphere artifact.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="goldsphere_part_2">
+		<text>Golden Sphere (Part 2)</text>
+	</string>
+	<string id="goldsphere_part_2_desc">
+		<text>The second part of the legendary Golden Sphere artifact.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="goldsphere_part_3">
+		<text>Golden Sphere (Part 3)</text>
+	</string>
+	<string id="goldsphere_part_3_desc">
+		<text>The third part of the legendary Golden Sphere artifact.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="grigor_planshet">
+		<text>Grigorovich's Tablet</text>
+	</string>
+	<string id="grigor_planshet_desc">
+		<text>A hiking tablet containing documents and maps of familiar territories with various markings. There are several photos of artifacts, as well as lists of incomprehensible abbreviations and numbers.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_doc_x16_name">
+		<text>Lab X-16 Documents</text>
+	</string>
+	<string id="item_doc_x16_desc">
+		<text>A plastic document file from Lab X-16. You'd need a degree in biology to understand a word of what it says.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_doc_x18p1_name">
+		<text>Lab X-18 Documents (Part 1)</text>
+	</string>
+	<string id="item_doc_x18p2_name">
+		<text>Lab X-18 Documents (Part 2)</text>
+	</string>
+	<string id="item_doc_x18p3_name">
+		<text>Lab X-18 Documents (Part 3)</text>
+	</string>
+	<string id="item_doc_x18p4_name">
+		<text>Lab X-18 Documents (Part 4)</text>
+	</string>
+	<string id="item_doc_x18p5_name">
+		<text>Lab X-18 Documents (Part 5)</text>
+	</string>
+	<string id="item_doc_x18_desc">
+		<text>A thick pile of scientific documents containing terms, formulas and a number of diagrams.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_pda_lucky_name">
+		<text>Lucky's PDA</text>
+	</string>
+	<string id="item_pda_lucky_desc">
+		<text>A PDA belonging to Lucky. Contains a lot of specialized information, understandable only to an experienced programmer.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="jekan_rukopis">
+		<text>Manuscript</text>
+	</string>
+	<string id="jekan_rukopis_desc">
+		<text>It looks like an attempt by one of the stalkers to collect local folklore into one compilation.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_quest_case_02_name">
+		<text>Military Briefcase</text>
+	</string>
+	<string id="item_quest_case_02_desc">
+		<text>A fireproof briefcase containing important documents.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="manowar_guitar">
+		<text>Musician's Guitar</text>
+	</string>
+	<string id="manowar_guitar_desc">
+		<text>An old worn Soviet six-string guitar. The deck has a semi-erased inscription on it which reads "Manowar".\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="monolit_zapiska">
+		<text>Note From Charon</text>
+	</string>
+	<string id="monolit_zapiska_desc">
+		<text>"I had to take the third part of the Sphere from this hiding place, so the Prophet Theseus told me. I saw him in a dream. He turned to me and said that I should give him a part of the Sphere because soon the barbarians will come to the Eternal City and it must not fall into their hands. The prophet said he would wait for me north of the Chernobyl nuclear power plant. That's where I'll go, after praying to the Great Monolith.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="mercs_zapiska">
+		<text>Note With Instructions</text>
+	</string>
+	<string id="mercs_zapiska_desc">
+		<text>"...Ara, this container is a package for our friend in Pripyat. Make sure it gets to him safely. The client said that he was going to set up camp in the ruins, north of the Bus Station. Two other people would be with him. Payment is on delivery."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_docs_hiden_pri_name">
+		<text>Pripyat Stash Documents</text>
+	</string>
+	<string id="item_docs_hiden_pri_desc">
+		<text>A worn manuscript in leather binding, written by Strelok. It might explain some of the Zone's secrets.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_flash_eco_rost_name">
+		<text>Professor Kruglov's Flash Drive</text>
+	</string>
+	<string id="item_flash_eco_rost_desc">
+		<text>A flash drive belonging to Professor Kruglov.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="voron_notebook">
+		<text>Raven's Notebook</text>
+	</string>
+	<string id="voron_notebook_desc">
+		<text>A password-protected notebook belonging to Raven. This model is made in a protected case, allowing the laptop to withstand falls and be more resistant to vibration, dust and moisture.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="sidor_habar">
+		<text>Sidorovich's Stolen Goods</text>
+	</string>
+	<string id="sidor_habar_desc">
+		<text>A large backpack, densely stuffed with ammunition, first-aid kits, canned goods and other things belonging to Sidorovich.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="crazy_diary">
+		<text>Sniper's Diary</text>
+	</string>
+	<string id="crazy_diary_desc">
+		<text>"Yesterday I had an appointment with this Raven. When I met him, he gave me a package. My task would be to give it to the right person in a day's time at the old hut in the middle of the swamp. He also asked me to keep our deal quiet and gave me two rare artifacts to keep my mouth shut about the affair. Told me one of them is good for back pain.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_fleshka2">
+		<text>Sniper's Flash Drive</text>
+	</string>
+	<string id="item_fleshka2_desc">
+		<text>A flash drive belonging to an unknown sniper. The data from it can be downloaded to your PDA.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_pda_sniper_name">
+		<text>Sniper's PDA</text>
+	</string>
+	<string id="item_pda_sniper_desc">
+		<text>PDA belonging to the sniper.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_flash_gslinger_agro_name">
+		<text>Strelok's Flash Drive</text>
+	</string>
+	<string id="item_flash_gslinger_agro_desc">
+		<text>A flash drive belonging to Strelok.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_fleshka_map">
+		<text>Trespasser's Flash Drive</text>
+	</string>
+	<string id="item_fleshka_map_desc">
+		<text>A flash drive belonging to the unknown man killed at Cordon. The data from it can be downloaded to your PDA.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="item_PDA_tiran_name">
+		<text>Tyran's PDA</text>
+	</string>
+	<string id="item_PDA_tiran_desc">
+		<text>A PDA belonging to Tyran.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="vovan_pda">
+		<text>Vovan's PDA</text>
+	</string>
+	<string id="vovan_pda_desc">
+		<text>A PDA in extremely bad condition that no longer turns on. The screen is crushed, the keyboard is torn off and the back cover is missing.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!--
+	PATCHES
+-->
 
 	<string id="bandit_patch">
-		<text>Нашивка бандита</text>
+		<text>Bandit Faction Patch</text>
 	</string>
 	<string id="bandit_patch_description">
-		<text>Нашивка, сорванная с костюма бандита.</text>
+		<text>An insignia torn from the uniform of a bandit.</text>
+	</string>
+	<string id="st_bandit_fp">
+		<text>Bandit Faction Patch</text>
+	</string>
+	<string id="st_bandit_fp_descr">
+		<text>An insignia torn from the uniform of a bandit.</text>
+	</string>
+
+	<string id="csky_patch">
+		<text>Clear Sky Faction Patch</text>
+	</string>
+	<string id="csky_patch_description">
+		<text>An insignia torn from a uniform of the Clear Sky faction.</text>
+	</string>
+	<string id="st_clearsky_fp">
+		<text>Clear Sky Faction Patch</text>
+	</string>
+	<string id="st_clearsky_fp_descr">
+		<text>An insignia torn from a uniform of the Clear Sky faction.</text>
 	</string>
 
 	<string id="duty_patch">
-		<text>Нашивка «Долга»</text>
+		<text>Duty Faction Patch</text>
 	</string>
 	<string id="duty_patch_description">
-		<text>Нашивка, сорванная с костюма долговца.</text>
+		<text>An insignia torn from a uniform of the Duty faction.</text>
+	</string>
+	<string id="st_dolg_fp">
+		<text>Duty Faction Patch</text>
+	</string>
+	<string id="st_dolg_fp_descr">
+		<text>An insignia torn from a uniform of the Duty faction.</text>
 	</string>
 
-	<string id="monolith_patch">
-		<text>Нашивка «Монолита»</text>
+	<string id="ecolog_patch">
+		<text>Ecologist Faction Patch</text>
 	</string>
-	<string id="monolith_patch_description">
-		<text>Нашивка, сорванная с костюма монолитовца.</text>
+	<string id="ecolog_patch_description">
+		<text>An insignia torn from the uniform of an ecologist.</text>
+	</string>
+	<string id="st_ecolog_fp">
+		<text>Ecologist Faction Patch</text>
+	</string>
+	<string id="st_ecolog_fp_descr">
+		<text>An insignia torn from the uniform of an ecologist.</text>
 	</string>
 
-	<string id="army_patch">
-		<text>Нашивка военного</text>
+	<string id="freedom_patch">
+		<text>Freedom Faction Patch</text>
 	</string>
-	<string id="army_patch_description">
-		<text>Нашивка, сорванная с униформы военного.</text>
+	<string id="freedom_patch_description">
+		<text>An insignia torn from a uniform of the Freedom faction.</text>
+	</string>
+	<string id="st_freedom_fp">
+		<text>Freedom Faction Patch</text>
+	</string>
+	<string id="st_freedom_fp_descr">
+		<text>An insignia torn from a uniform of the Freedom faction.</text>
+	</string>
+
+	<string id="stalker_patch">
+		<text>Loner Faction Patch</text>
+	</string>
+	<string id="stalker_patch_description">
+		<text>An insignia torn from the uniform of a loner.</text>
+	</string>
+	<string id="st_stalker_fp">
+		<text>Loner Faction Patch</text>
+	</string>
+	<string id="st_stalker_fp_descr">
+		<text>An insignia torn from the uniform of a loner.</text>
 	</string>
 
 	<string id="merc_patch">
-		<text>Нашивка наёмника</text>
+		<text>Mercenary Faction Patch</text>
 	</string>
 	<string id="merc_patch_description">
-		<text>Нашивка, сорванная с костюма наёмника.</text>
-	</string>
-	
-	
-		<string id="barman_document_description">
-		<text>Содержит карты, фотографии и дискету</text>
-	</string>
-	<string id="barman_document">
-		<text>Документы бармена</text>
-	</string>
-	<string id="item test1">
-		<text>Это тестовая строка для вещмешка.</text>
-	</string>
-	<string id="item test2">
-		<text>Это ещё одна тестовая строка для вещмешка.</text>
-	</string>
-	<string id="item_case_esc_desc">
-		<text>Кейс с документами. Сделан из огнеупорного материала.</text>
-	</string>
-	<string id="item_decoder_desc">
-		<text>Нечто вроде мощной электронной отмычки. Похоже, что она создавалась с целью взломать какой-то специфический электронный замок. Как ни странно, конструкция не подразумевает универсальности - она создавалась для конкретного замка и не способна взламывать какие-либо другие коды.</text>
-	</string>
-	<string id="item_decoder_name">
-		<text>Декодер</text>
-	</string>
-	<string id="item_detector_yantar_desc">
-		<text>Устройство для замеров пси-излучения.</text>
-	</string>
-	<string id="item_detector_yantar_name">
-		<text>Сенсор ПП-4а</text>
-	</string>
-	<string id="item_doc_x16_desc">
-		<text>Полиэтиленовый файл с документами. Без учёной степени по биологии сложно что-то в них понять.</text>
-	</string>
-	<string id="item_doc_x16_name">
-		<text>Документы из лаборатории Х-16</text>
-	</string>
-	<string id="item_doc_x18_desc">
-		<text>Толстая стопка научных бумаг. Сплошные термины, формулы и диаграммы.</text>
-	</string>
-	<string id="item_doc_x18p1_name">
-		<text>Документы из Х-18, часть 1</text>
-	</string>
-	<string id="item_doc_x18p2_name">
-		<text>Документы из Х-18, часть 2</text>
-	</string>
-	<string id="item_doc_x18p3_name">
-		<text>Документы из Х-18, часть 3</text>
-	</string>
-	<string id="item_doc_x18p4_name">
-		<text>Документы из Х-18, часть 4</text>
-	</string>
-	<string id="item_doc_x18p5_name">
-		<text>Документы из Х-18, часть 5</text>
-	</string>
-	<string id="item_docs_hiden_pri_desc">
-		<text>Потёртая рукопись в кожаной обложке. Написана самим Стрелком. Судя по заглавиям, в ней раскрываются некоторые загадки Зоны.</text>
-	</string>
-	<string id="item_docs_hiden_pri_name">
-		<text>Документы из Припяти</text>
-	</string>
-	<string id="item_dynamite_esc_desc">
-		<text>Тяжёлый деревянный ящик с надписями «Взрывоопасно» на нескольких языках.</text>
-	</string>
-	<string id="item_dynamite_esc_name">
-		<text>Ящик с динамитом</text>
-	</string>
-	<string id="item_flash_crazy_mil_desc">
-		<text>Флэш-диск - удобное устройство для переноса информации.</text>
-	</string>
-	<string id="item_flash_crazy_mil_name">
-		<text>Флэшка сумасшедшего</text>
-	</string>
-	<string id="item_flash_eco_rost_desc">
-		<text>Флэш-диск - удобное устройство для переноса информации.</text>
-	</string>
-	<string id="item_flash_eco_rost_name">
-		<text>Флэшка профессора Круглова</text>
-	</string>
-	<string id="item_flash_esc_desc">
-		<text>Флэш-диск - удобное устройство для переноса информации.</text>
-	</string>
-	<string id="item_flash_esc_name">
-		<text>Флэшка пленного</text>
-	</string>
-	<string id="item_flash_gslinger_agro_desc">
-		<text>Флэш-диск - удобное устройство для переноса информации.</text>
-	</string>
-	<string id="item_flash_gslinger_agro_name">
-		<text>Флэшка Стрелка</text>
-	</string>
-	<string id="item_key_x18_desc">
-		<text>Электронный ключ от подземной лаборатории Х-18.</text>
-	</string>
-	<string id="item_key_x18_name">
-		<text>Ключ Борова</text>
-	</string>
-	<string id="item_krot_flash">
-		<text>Флэшка Крота</text>
-	</string>
-	<string id="item_pda_lucky_desc">
-		<text>Карманный персональный компьютер. Незаменимое устройство в Зоне.</text>
-	</string>
-	<string id="item_pda_lucky_name">
-		<text>КПК Счастливчика</text>
-	</string>
-	<string id="item_pda_tiran_desc">
-		<text>Карманный персональный компьютер. Незаменимое устройство в Зоне.</text>
-	</string>
-	<string id="item_pda_tiran_name">
-		<text>КПК Тирана</text>
-	</string>
-	<string id="item_quest_case_02_desc">
-		<text>Кейс с документами. Сделан из огнеупорного материала.</text>
-	</string>
-	<string id="item_quest_case_02_name">
-		<text>Документы военных</text>
-	</string>
-	<string id="item_case_esc_name">
-		<text>Документы с блокпоста</text>
-	</string>
-	<string id="yan_bad_psy_helmet_desc">
-		<text>Ненастроенный прототип, разработанный учёными для защиты от ПСИ-излучения.</text>
-	</string>
-	<string id="yan_bad_psy_helmet_name">
-		<text>Ненастроенный пси-шлем</text>
-	</string>
-	<string id="yan_good_psy_helmet_desc">
-		<text>Настроенный прототип, разработанный учёными для защиты от ПСИ-излучения.</text>
-	</string>
-	<string id="yan_good_psy_helmet_name">
-		<text>Настроенный пси-шлем</text>
-	</string>
-	<string id="amk_metka">
-		<text>GPS-маячок</text>
-	</string>
-	<string id="amk_metka_s">
-		<text>GPS-маячок</text>
-	</string>
-	<string id="enc_amk_metka">
-		<text>GPS-маячок. В Зоне появился не так давно, но пользуется бешеной популярностью за счёт универсальности и приемлемой цены. Изначально, опытный образец был завезён на территорию "Долга" для демонстрации и заключения сделки на поставку крупных партий таких маячков. Однако "случайная" пропажа тестовой версии накануне встречи представителей обеих сторон дала глубокую трещину в отношениях с поставщиком. Долгие и взаимовыгодные отношения Воронина и Сахарова пришлись тут, как нельзя кстати, и с помощью местного торговца опытный образец маячка попал в руки учёных полевой лаборатории, что на Янтаре. Там же он был модернизирован, а также поставлен на массовое производство для нужд всех страждущих. Оригинальная версия не сохранилась в связи с прямой модернизацией опытного образца. Модернизированная версия отличается в положительную сторону тем, что позволяет ставить цифровую подпись на маячке (кириллица, к сожалению, не поддерживается) и синхронизировать её с КПК владельца. На базе исследований системы защиты от пси-воздействия, учёные добились того, что маячок не даёт помех, и обнаружение его сторонним человеком практически невозможно. Учитывая тот факт, что GPS-маячок производится собственными силами лаборатории Сахарова, то и цены учёного более приемлемые, нежели у перекупщиков.</text>
-	</string>
-	<string id="treasure_detector_name">
-		<text>Дозиметр</text>
-	</string>
-	<string id="treasure_abundant_artefact_name">
-		<text>Часто встречающиеся артефакты</text>
-	</string>
-	<string id="treasure_scarce_artefact_name">
-		<text>Редкие артефакты</text>
-	</string>
-	<string id="treasure_rarity_artefact_name">
-		<text>Редчайшие артефакты</text>
-	</string>
-	<string id="treasure_medecine_name">
-		<text>Медикаменты</text>
-	</string>
-	<string id="treasure_grenade_name">
-		<text>Гранаты</text>
-	</string>
-	<string id="treasure_wpngrenade_name">
-		<text>Гранаты для подствольника</text>
-	</string>
-	<string id="treasure_drink_name">
-		<text>Напитки</text>
-	</string>
-	<string id="treasure_ammo_name">
-		<text>Патроны</text>
-	</string>
-	<string id="treasure_mutant_name">
-		<text>Части монстров</text>
-	</string>
-	<string id="treasure_addon_name">
-		<text>Аддоны к оружию</text>
-	</string>
-	<string id="treasure_eat_name">
-		<text>Еда</text>
-	</string>
-	<string id="item_fedka_bloknot_name">
-		<text>Дневник Федьки</text>
-	</string>
-	<string id="item_fedka_bloknot_desc">
-		<text>Небольшой блокнот в кожанной обложке. Половина записей сильно пострадала от влаги, но на последних страницах можно разобрать следующее: \n Запись 1. \n "Почему бы не подзаработать таким путем, который предложил мне Вован? Сидор этот - барыга и жмот по жизни, он все равно после такого дела быстро восстановит свой бизнес. А я без лишних проблем раздобуду себе неплохую снарягу, да еще и деньжат подзаработаю, - Вован сказал, что возьмет всю добычу по неплохой цене. Надо бы помозговать на тем, как бы это все провернуть без риска для своей жопы." \n Запись2. \n "Так, кажеться есть идея. Надо бы приобщить к моему делу этого простака Изгоя. Все равно с ним никто кроме меня в лагере не дружит, все только насмехаються над его нерасторопностью. А мне это может стать подспорьем..." \n Запись3, \n "Сегодня окончательно все продумал. Если удасться выкурить Сидора и обнести его бункер, то сразу буду драпать в Темную долину. А там примкну к бандитам и хрен кто из сталкерской братии меня найдет, да и Вован подсуетиться, если что. Этого лоха Изгоя подставлю вместо себя - пускай все подумают, что он мой сообщник, и вымещивают злобу на нем!"</text>
-	</string>
-	<string id="item_medalyon2">
-		<text>Металлический жетон на цепочке.</text>
-	</string>
-	<string id="item_medalyon2_desc">
-		<text>Металлический жетон на цепочке. На жетоне выгравирована цифра "2".</text>
-	</string>
-	<string id="item_medalyon">
-		<text>Металлический жетон на цепочке.</text>
-	</string>
-	<string id="item_medalyon_desc">
-		<text>Металлический жетон на цепочке. На жетоне выгравирована цифра "3".</text>
-	</string>
-	<string id="item_fleshka_map_desc">
-		<text>Флешка, принадлежавшая неизвестному, убитому на Кордоне. Данные из нее можно скачать в свой ПДА.</text>
-	</string>
-	<string id="item_fleshka_map">
-		<text>Флешка неизвестного.</text>
-	</string>
-	<string id="item_zapiska_01_desc">
-		<text>Третий, мы оставляем эти вещи тебе. Ждать тебя у нас нет времени, поэтому мы направляемся на Агропром - там один сталкер по кличке Махновец подскажет нам где может находиться логово Стрелка. Если ты ранен или у тебя проблемы - оставайся на Кордоне и попытайся связаться с агентом, он в данный момент находиться в Баре и в курсе всех дел. Удачи. \n Водяной.</text>
-	</string>
-	<string id="item_zapiska_02_desc">
-		<text>Второй, отправляйся на Бар и проследи за теми бездарями, которых мы наняли для ликвидации агента. Если что - подстрахуешь их. Когда справишься сразу же не задерживаясь отправляйся на Армейские склады, в наш лагерь. Клиент должен скоро подойти. Удачи. \n Водяной.</text>
-	</string>
-	<string id="vovan_pda_desc">
-		<text>Прибор в крайне плохом состоянии: экран раздавлен, клавиатура стерта, задняя крышка отсутствует. При попытке включить девайс ничего не происходит.</text>
-	</string>
-	<string id="vovan_pda">
-		<text>ПДА Вована</text>
-	</string>
-	<string id="sidor_habar_desc">
-		<text>Большой рюкзак, плотно набитый разной утварью: патронами, аптечками, консервами и другими вещами. Все это принадлежит торговцу.</text>
-	</string>
-	<string id="sidor_habar">
-		<text>Хабар Сидоровича</text>
-	</string>
-	<string id="basta_chasy">
-		<text>Часы Басты</text>
-	</string>
-	<string id="basta_chasy_desc">
-		<text>Наручные часы, принадлежавшие сталкеру по кличке Баста.</text>
-	</string>
-	<string id="item_fleshka2_desc">
-		<text>Флешка, принадлежавшая неизвестному снайперу. Данные из нее можно скачать в свой ПДА.</text>
-	</string>
-	<string id="item_fleshka2">
-		<text>Флешка снайпера.</text>
-	</string>
-	<string id="cvetok">
-		<text>"Цветок папоротника"</text>
-	</string>
-	<string id="cvetok_desc">
-		<text>Очередное творение Зоны - цветок неизвестного науке вида. Подобного рода образцом могут быть заинтересованы ученые. Свойства абсолютно не изучены, следует быть осторожным в обращении.</text>
-	</string>
-	<string id="item_rukzak">
-		<text>Переносной рюкзак из плотной непромокаемой ткани. Его можно оборудовать как персональный тайник.</text>
-	</string>
-	<string id="vint_desc">
-		<text>Морфин относиться к группе алкалоидов. Используеться для облегчения боли. Широкое применение морфина во время Американской гражданской войны привело к возникновению морфиновой зависимости у более 400 тысяч человек. Стоит избегать передозировки. \n %c[255,255,128,128]Препарат дает неуязвимость на короткое время%c[default]</text>
-	</string>
-	<string id="vint_name">
-		<text>Морфин</text>
-	</string>
-	<string id="shevron_desc">
-		<text>Медальйон со странным символом в виде солнца, крыла и ленты с надписью "Монолит".</text>
-	</string>
-	<string id="af_nightvision_1">
-		<text>ПНВ II поколения</text>
-	</string>
-	<string id="af_nightvision_1_desc">
-		<text>Прибор ночного виденья второго поколения. В конструкцию входит электронно-лучевой усилитель с микроканальной пластиной, за счет которого происходит усиление попадаемого в обьектив прибора излучения. С помощью прибора можно разглядеть обьекты в условиях очень плохого освещения, например, в безлунную ночь.</text>
-	</string>
-	<string id="af_nightvision_2">
-		<text>ПНВ III поколения</text>
-	</string>
-	<string id="af_nightvision_2_desc">
-		<text>Прибор ночного виденья третьего поколения. Отличаеться от приборов второго поколения более качественным изображением и большей чувствительностью. Достигнуть этого удалось за счет использования полупроводникового материала арсенида галлия, который ускоряет процесс преобразования фотонов в электроны. Подобные приборы в настоящее время используються американскими военными.</text>
-	</string>
-	<string id="af_nightvision_3">
-		<text>ПНВ IV поколения</text>
-	</string>
-	<string id="af_nightvision_3_desc">
-		<text>Прибор ночного виденья четвертого поколения. Имеет встроенный стробируемый усилитель за счет которого прибор может подстраиваться под резкие изменения степени освещенности путем включения или отключения напряжения на фотокатоде. Дает наилучшее усиление и качество изображения.</text>
-	</string>
-	<string id="voron_notebook">
-		<text>Ноутбук Ворона</text>
-	</string>
-	<string id="voron_notebook_desc">
-		<text>Ноутбук Panasonic TOUGHBOOK CF-52. Данная модель выполнена в защищенном исполнении, что позволяет ноутбуку выдерживать падения и быть устойчивым к вибрациям, попаданию пыли и влаги. Вход в систему заблокирован паролем.</text>
-	</string>
-	<string id="item_pda_lucky_name">
-		<text>ПДА Счастливчика</text>
-	</string>
-	<string id="item_pda_lucky_desc">
-		<text>Карманный компьютер, принадлежащий Счастливчику. Содержит много специализированной информации, понятной только програмисту со стажем.</text>
-	</string>
-	<string id="alan_disc">
-		<text>"Аномальный альбом"</text>
-	</string>
-	<string id="alan_disc_desc">
-		<text>Alan Waters - "Аномальный альбом"</text>
-	</string>
-	<string id="manowar_guitar">
-		<text>Гитара Музыканта</text>
-	</string>
-	<string id="manowar_guitar_desc">
-		<text>Старая потертая советская гитрара-шестиструнка. На деке полустертая надпись "Manowar".</text>
-	</string>
-	<string id="goldsphere_part_1">
-		<text>Первая часть "Золотого Шара"</text>
-	</string>
-	<string id="goldsphere_part_1_desc">
-		<text>Первая часть легендарного артефакта "Золотой Шар"</text>
-	</string>
-	<string id="goldsphere_part_2">
-		<text>Вторая часть "Золотого Шара"</text>
-	</string>
-	<string id="goldsphere_part_2_desc">
-		<text>Вторая часть легендарного артефакта "Золотой Шар"</text>
-	</string>
-	<string id="goldsphere_part_3">
-		<text>Третья часть "Золотого Шара"</text>
-	</string>
-	<string id="goldsphere_part_3_desc">
-		<text>Третья часть легендарного артефакта "Золотой Шар"</text>
-	</string>
-	<string id="monolit_zapiska">
-		<text>Записка Харона</text>
-	</string>
-	<string id="monolit_zapiska_desc">
-		<text>Харон: "Мне пришлось забрать третью часть Сферы Солнца из этого тайника, так велел мне Пророк Тесей. Я видел его во сне, он обратился ко мне и сказал, что я должен передать ему часть Сферы, потому что скоро варвары придут в Вечный Город и она не должна попасть в их руки. Пророк сказал, что будет ждать меня севернее ЧАЭС. Туда я и отправлюсь, предварительно помолившись Великому Монолиту"</text>
-	</string>
-	<string id="jekan_rukopis">
-		<text>Рукопись</text>
-	</string>
-	<string id="jekan_rukopis_desc">
-		<text>Похоже, что перед нами попытка одного из сталкеров собрать местный фолькльор в один сборник.</text>
-	</string>
-	<string id="razved_sila_zapiska_desc">
-		<text>"... Да прибудет сила Великого Монолита со всеми теми, кто бореться во имя Его! Да не коснеться тень сомнения верных слуг Его, посланных в чужие варварские земли! Помни, о послушник: если пред тобой станет выбор - быть разоблаченным или погибнуть, то смело выбирай смерть, - за это Великий Монолит вознесет тебя на небеса. Нет прощения трусам, выбравшим плен, ибо уделом их никчемной жизни станет позор. Священные слова да упомнит избранный для великого дела: "Сила побеждает"!"</text>
-	</string>
-	<string id="black_magnetto">
-		<text>Чёрный магнит</text>
-	</string>
-	<string id="black_magnetto_desc">
-		<text>Таинственный предмет, который по легенде Зона подбрасывает мародерам вместо ценных артефактов в тела убитых сталкеров. Ветераны говорят, что она подобным образом "наказывает" тех, кто слишком часто обворовывает мертвых, потому что "Чёрный магнит" отбирает у своего владельца жизненные силы и энергию, кроме того, от него очень трудно избавиться. Что касаеться ученых, то у них есть своя точка зрения: доктором Петровым была разработана теория о т.н. "артефакте-хамелеоне" - организме-паразите, который может принимать облик обычного артефакта и питаться лимфой своего хозяина, впитывая ее через кожный покров. В любом случае, избавиться от "Магнита" можно только в том случае, если кто-то добровольно согласиться забрать его у незадачливого владельца</text>
-	</string>
-	<string id="maslo_desc">
-		<text>Пузырек с машинным маслом. За неимением ружейной смазки сталкеры используют его для обслуживания совего оружия.</text>
-	</string>
-	<string id="maslo">
-		<text>Машинное масло</text>
-	</string>
-	<string id="konteiner_desc">
-		<text>Металлический контейнер, запертый на замок. Внутри что-то тяжелое и твердое. Самостоятельно открыть контйнер не получиться, возможно стоит обратиться за помощью к тем, кто владеет нужным инструментом, или же просто отыскать владельца сего добра, у которого найдеться ключ.</text>
-	</string>
-	<string id="key_desc">
-		<text>Ключ от контейнера.</text>
-	</string>
-	<string id="mercs_zapiska_desc">
-		<text>"...Ара, этот контейнер - посылка нашему другу в Припять. Позаботься о том, чтобы она дошла до него в целости и сохранности. Клиента сообщил, что собирался устроить лагерь в развалинах, севернее Автобусной станции. С ним будут еще 2 человека. Оплата - на месте."</text>
-	</string>
-	<string id="mercs_zapiska">
-		<text>Записка с инструкцией.</text>
-	</string>
-	<string id="crazy_diary">
-		<text>Дневник снайпера.</text>
-	</string>
-	<string id="crazy_diary_desc">
-		<text>Вчера мне назначил встречу этот Ворон. Когда мы встретились с ним, он дал мне какой-то сверток. Мое задание будет заключаться в том, чтобы передать его нужному человеку, который через день будет на условленном месте - у старой избушке посреди болотца. Еще он просил, чтобы я поменьше о нашей сделке распостранялся и за секретность информации выдал мне аж 2 редких артефакта: "Слюду" и какое-то "Око", - сказал, что от болей в спине неплохо помогает, надо будет попробовать...</text>
-	</string>
-	<string id="grigor_planshet">
-		<text>Планшет Григоровича</text>
-	</string>
-	<string id="grigor_planshet_desc">
-		<text>Походный планшет с документами. В основном, это карты знакомых территорий с различными пометками, смысл которых известен только их владельцу. Есть несколько фотографий артефактов, а также списки непонятных сокращений и цифр.</text>
+		<text>An insignia torn from the uniform of a mercenary.</text>
+	</string>	
+	<string id="st_merc_fp">
+		<text>Mercenary Faction Patch</text>
+	</string>
+	<string id="st_merc_fp_descr">
+		<text>An insignia torn from the uniform of a mercenary.</text>
 	</string>
 
-	<string id="part_carlic_hand_name">
-		<text>Рука карлика</text>
+	<string id="army_patch">
+		<text>Military Faction Patch</text>
 	</string>
-	<string id="part_carlic_hand">
-		<text>Рука уродливого карлика. Об этих мутантах известно совсем немного, и неопределенность их стоимости - это авантюра, так как за них могут не заплатить большую сумму. Однако учёные могут заинтересоваться этим предметом.</text>
-	</string>	
-	
-	
+	<string id="army_patch_description">
+		<text>An insignia torn from a uniform of the Ukrainian army.</text>
+	</string>
+	<string id="st_army_fp">
+		<text>Military Faction Patch</text>
+	</string>
+	<string id="st_army_fp_descr">
+		<text>An insignia torn from a uniform of the Ukrainian army.</text>
+	</string>
+
+	<string id="monolith_patch">
+		<text>Monolith Faction Patch</text>
+	</string>
+	<string id="monolith_patch_description">
+		<text>An insignia torn from a uniform of the Monolith faction.</text>
+	</string>
+	<string id="st_monolith_fp">
+		<text>Monolith Faction Patch</text>
+	</string>
+	<string id="st_monolith_fp_descr">
+		<text>An insignia torn from a uniform of the Monolith faction.</text>
+	</string>
+
+<!--
+	UI
+-->
+
+	<string id="treasure_ammo_name">
+		<text>Ammo</text>
+	</string>
+	<string id="treasure_detector_name">
+		<text>Detectors</text>
+	</string>
+	<string id="treasure_abundant_artefact_name">
+		<text>Common Artifacts</text>
+	</string>
+	<string id="treasure_scarce_artefact_name">
+		<text>Rare Artifacts</text>
+	</string>
+	<string id="treasure_rarity_artefact_name">
+		<text>Rarest Artifacts</text>
+	</string>
+	<string id="treasure_medecine_name">
+		<text>Medicine</text>
+	</string>
+	<string id="treasure_grenade_name">
+		<text>Grenades</text>
+	</string>
+	<string id="treasure_wpngrenade_name">
+		<text>Underbarrel Launcher Grenades</text>
+	</string>
+	<string id="treasure_drink_name">
+		<text>Drinks</text>
+	</string>
+	<string id="treasure_mutant_name">
+		<text>Monster Parts</text>
+	</string>
+	<string id="treasure_addon_name">
+		<text>Weapon Attachments</text>
+	</string>
+	<string id="treasure_eat_name">
+		<text>Food</text>
+	</string>
+
+<!--
+	OTHER/UNKNOWN
+-->
+
+<!-- added name strings for document categorization -->
+	<string id="item_case_esc">
+		<text>Fireproof Briefcase</text>
+	</string>
+	<string id="item_case_esc_name">
+		<text>Fireproof Briefcase</text>
+	</string>
+	<string id="item_case_esc_desc">
+		<text>A fireproof briefcase containing important documents.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!-- added name strings for document categorization -->
+	<string id="item_zapiska_01">
+		<text>Instructions</text>
+	</string>
+	<string id="item_zapiska_01_name">
+		<text>Instructions</text>
+	</string>
+	<string id="item_zapiska_01_desc">
+		<text>"Third, we left these things for you. We don't have time to wait, so we're going to Agroprom. There's a stalker named Makhnovets who can tell us where the Streloks's lair might be. If you're wounded or you have a problem, stay at Cordon and try to contact the agent. At the moment, he's at the Bar and aware of the situation. Good luck.\n
+		- Waterman\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!-- added name strings for document categorization -->
+	<string id="item_zapiska_02">
+		<text>Instructions</text>
+	</string>
+	<string id="item_zapiska_02_name">
+		<text>Instructions</text>
+	</string>
+	<string id="item_zapiska_02_desc">
+		<text>"Second, go to the Bar and keep an eye on those slackers we hired to eliminate the agent. You'll back them up if there's a problem. When you've done that, go straight to the our camp at the Army Warehouses. The client should be here soon. Good luck.\n
+		- Waterman\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!-- added description string for document categorization -->
+	<string id="item_krot_flash">
+		<text>Mole's Flash Drive</text>
+	</string>
+	<string id="item_krot_flash_desc">
+		<text>A flash drive belonging to Mole.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!-- added description string for document categorization -->
+	<string id="item_case_esc_name">
+		<text>Outpost Documents</text>
+	</string>
+	<string id="item_case_esc_desc">
+		<text>Outpost documents.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="rad_stone_blood">
+		<text>Radioactive Stone Blood</text>
+	</string>
+	<string id="rad_stone_blood_descr">
+		<text>\n \nA radioactive "Stone Blood" artefact collected for Sidorovich.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Artifact\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="rukzak">
+		<text>Backpack</text>
+	</string>
+	<string id="item_rukzak">
+		<text>A portable backpack made of thick waterproof fabric. It can be equipped as a personal stash.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		%c[0,255,165,0]Use to create a portable stash
+		</text>
+	</string>
+
+<!-- added name strings for document categorization -->
+	<string id="shevron">
+		<text>Monolith Medallion</text>
+	</string>
+	<string id="shevron_name">
+		<text>Monolith Medallion</text>
+	</string>
+	<string id="shevron_desc">
+		<text>A medallion with a strange symbol in the shape of a sun, a wing and a ribbon with the word "Monolith" inscribed on it.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="razved_sila_zapiska">
+		<text>Monolith Ramblings</text>
+	</string>
+	<string id="razved_sila_zapiska_desc">
+		<text>"...May the power of the Great Monolith be with all those who fight in His name! May the shadow of doubt not touch His faithful servants sent to foreign barbarian lands! Remember, O novice: if the choice comes before you, to be exposed or to perish, then bravely choose death, for which the Great Monolith will take you to heaven. There is no forgiveness for the coward who chooses captivity, for the fate of their worthless life will be shame. Sacred words may he who is chosen for the great cause remember: 'Strength conquers!'"\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="steve_key">
+		<text>Padlock Key</text>
+	</string>
+	<string id="key_desc">
+		<text>The key to the padlocked metal container.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="merc_container">
+		<text>Padlocked Container</text>
+	</string>
+	<string id="merc_container_desc">
+		<text>A padlocked metal container. There's something heavy inside.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!--
+	ADDED
+-->
+
+	<string id="abor_note">
+		<text>Aboriginal's Notebook</text>
+	</string>
+	<string id="abor_note_descr">
+		<text>Aboriginal's notebook.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="backpack_explosives">
+		<text>Backpack with Explosives</text>
+	</string>
+	<string id="backpack_explosives_descr">
+		<text>Explosion requires a detonator. Force is equal to a pile of grenades.
+		</text>
+	</string>
+
+	<string id="bolts_notes">
+		<text>Bolt's Travel Notes</text>
+	</string>
+	<string id="bolts_notes_descr">
+		<text>Travel notes belonging to Bolt.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="botsman_folder">
+		<text>Botsman's Folder</text>
+	</string>
+	<string id="botsman_folder_descr">
+		<text>A folder of documents belonging to Botsman.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="captains_tablet">
+		<text>Captain's Tablet</text>
+	</string>
+	<string id="captains_tablet_descr">
+		<text>The captain's tablet.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="crazy_stal_pda">
+		<text>Crazy Stalker's PDA</text>
+	</string>
+	<string id="crazy_stal_pda_descr">
+		<text>A PDA belonging to the crazy stalker.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="Detonator">
+		<text>Detonator</text>
+	</string>
+	<string id="detonator_descr">
+		<text>Detonator for explosives. Explosion radius of around 50 meters.
+		</text>
+	</string>
+
+	<string id="eeyore_notes">
+		<text>Eeyore's Notes</text>
+	</string>
+	<string id="eeyore_notes_descr">
+		<text>Notes belonging to Eeyore.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="explosives">
+		<text>Explosives</text>
+	</string>
+	<string id="explosives_descr">
+		<text>A detonator is required to initialize an explosion. Destroys everything within a radius of a few meters.
+		</text>
+	</string>
+
+	<string id="note_green">
+		<text>Green's Notebook</text>
+	</string>
+	<string id="note_green_descr">
+		<text>A notebook containing important documents belonging to Green.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="high_power_charge">
+		<text>High Power Charge</text>
+	</string>
+	<string id="high_power_charge_descr">
+		<text>Increased power charge with timer.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="iids17b">
+		<text>IIDS-17B</text>
+	</string>
+	<string id="iids17b_descr">
+		<text>Sokolov Model 17-B infrared radiator.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="note_kara">
+		<text>Karas' Notebook</text>
+	</string>
+	<string id="note_kara_descr">
+		<text>A notebook belonging to Karas.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="longs_report">
+		<text>Long's Report</text>
+	</string>
+	<string id="longs_report_descr">
+		<text>Long's report.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="miklukha_pda">
+		<text>Miklukha's PDA</text>
+	</string>
+	<string id="miklukha_pda_descr">
+		<text>A PDA belonging to Miklukha.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="mil_beacon">
+		<text>Military Beacon</text>
+	</string>
+	<string id="mil_beacon_descr">
+		<text>A military beacon.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="sukhoi_notes">
+		<text>Notes of Sukhoi</text>
+	</string>
+	<string id="sukhoi_notes_descr">
+		<text>Notes of Sukhoi.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="kit_ork42">
+		<text>ORK-42 Toolkit</text>
+	</string>
+	<string id="kit_ork42_descr">
+		<text>A set of tools for setting up and maintaining precision equipment and instruments. In the hands of a skilled craftsman it's a valuable and useful item.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="note_patsyuk">
+		<text>Patsyuk's Note</text>
+	</string>
+	<string id="note_patsyuk_descr">
+		<text>A note belonging to Patsyuk.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="razved_sila_zapiska">
+		<text>Prayer Book</text>
+	</string>
+	<string id="razved_sila_zapiska_descr">
+		<text>A religious book containing many different prayers.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="records_indian">
+		<text>Records of the Indian</text>
+	</string>
+	<string id="records_indian_descr">
+		<text>Records of the indian.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="kitrkb86">
+		<text>RKB-86u Toolkit</text>
+	</string>
+	<string id="kitrkb86_descr">
+		<text>A set of tools for setting up and maintaining precision equipment and instruments. In the hands of a skilled craftsman it's a valuable and useful item.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="note_romantic">
+		<text>Romantic's Notebook</text>
+	</string>
+	<string id="note_romantic_descr">
+		<text>Romantic's notebook.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="seevy_note">
+		<text>Seevy's Note</text>
+	</string>
+	<string id="seevy_note_descr">
+		<text>A note from Seevy.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="diary_snake">
+		<text>Serpent's Diary</text>
+	</string>
+	<string id="diary_snake_descr">
+		<text>A diary belonging to Serpent.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="manu_storyteller">
+		<text>The Storyteller's Manuscript</text>
+	</string>
+	<string id="manu_storyteller_descr">
+		<text>The Storyteller's manuscript.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="wanderer_flash">
+		<text>The Wanderer's Flash Drive</text>
+	</string>
+	<string id="wanderer_flash1_descr">
+		<text>Part 1 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="wanderer_flash2_descr">
+		<text>Part 2 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="wanderer_flash3_descr">
+		<text>Part 3 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="wanderer_flash4_descr">
+		<text>Part 4 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="wanderer_flash5_descr">
+		<text>Part 5 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="wanderer_flash6_descr">
+		<text>Part 6 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="wanderer_flash7_descr">
+		<text>Part 7 of the information.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="treasure_wan">
+		<text>The Wanderer's Treasure</text>
+	</string>
+	<string id="treasure_wan_descr">
+		<text>Treasure belonging to the Wanderer.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="trump_diary">
+		<text>Trump's Diary</text>
+	</string>
+	<string id="trump_diary_descr">
+		<text>A diary belonging to Trump.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!-- UNUSED
+
+	<string id="item test1">
+		<text>This is an ITEM test string</text>
+	</string>
+	<string id="item test2">
+		<text>This is another ITEM test string</text>
+	</string>
+
+	<string id="st_stash_note">
+		<text>Note</text>
+	</string>
+	<string id="st_stash_note_descr">
+		<text>A note with some scribbles containing stash coordinates of some kind.</text>
+	</string>
+
+	<string id="af_nightvision_1">
+		<text>NVG Gen II</text>
+	</string>
+	<string id="af_nightvision_1_desc">
+		<text>A second generation night vision device that provides the ability to see in poor lighting conditions by converting dim light into electrons.</text>
+	</string>
+
+	<string id="af_nightvision_2">
+		<text>NVG Gen III</text>
+	</string>
+	<string id="af_nightvision_2_desc">
+		<text>A third generation night vision device that provides the ability to see in poor lighting conditions by converting dim light into electrons. This model differs from the second generation devices with better image quality and greater sensitivity.</text>
+	</string>
+
+	<string id="af_nightvision_3">
+		<text>NVG Gen IV</text>
+	</string>
+	<string id="af_nightvision_3_desc">
+		<text>A fourth generation night vision device that provides the ability to see in poor lighting conditions by converting dim light into electrons. This model differs from the third generation devices by being able to adjust to sudden changes in illumination a gives the best gain and image quality.</text>
+	</string>
+
+	<string id="black_magnetto">
+		<text>Black magnet</text>
+	</string>
+	<string id="black_magnetto_desc">
+		<text>A mysterious object which, according to legend, the Zone disguises to the eyes of marauders as valuable artifacts hidden within the belongings of dead stalkers. Veterans say that it punishes those who too often steal from the dead because the black magnet will attach itself to whomever grabs it and will slowly drain their vitality until death.</text>
+	</string>
+
+	<string id="maslo">
+		<text>Machine Oil</text>
+	</string>
+	<string id="maslo_desc">
+		<text>A vial of machine oil. In the absence of gun oil, stalkers use it to maintain their weapons.</text>
+	</string>
+
+	<string id="vint_name">
+		<text>Morphine</text>
+	</string>
+	<string id="vint_desc">
+		<text>Morphine belongs to a group of opiate alkaloids and has been widely used in combat by many military forces due to its capability of bringing relief to catastrophic injuries. Notoriously addictive, frequent use may result in a dependency while overuse may risk overdose.\n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		%c[0,255,165,0]Grants short-term invulnerability\n \n
+		</text>
+	</string>
+
+-->
+
 </string_table>

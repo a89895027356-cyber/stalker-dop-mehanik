@@ -1,48 +1,48 @@
 	<string id="gar_angar">
-		<text>Заброшенный ангар</text>
+		<text>Abandoned Hangar</text>
 	</string>
 	<string id="gar_bandit_agr">
-		<text>Лагерь бандитов на выходе с Агропрома</text>
+		<text>Bandit Camp by the exit from Agroprom</text>
 	</string>
 	<string id="gar_bandit_post">
-		<text>Укрепрайон бандитов по дороге на Агропром</text>
+		<text>Bandit base on the road to Agroprom</text>
 	</string>
 	<string id="gar_bandits_leader">
-		<text>Рейд бандитов, возглавляемый паханом</text>
+		<text>Bandit raid led by the boss</text>
 	</string>
 	<string id="gar_boars_nest">
-		<text>Скопление кабанов</text>
+		<text>Horde of boars</text>
 	</string>
 	<string id="gar_car_graveyard">
-		<text>Кладбище брошенной техники</text>
+		<text>Vehicle Scrapyard</text>
 	</string>
 	<string id="gar_dogs_in_forest">
-		<text>Лес, в котором много собак</text>
+		<text>Dog-infested forest</text>
 	</string>
 	<string id="gar_dolg_blokpost">
-		<text>Блокпост «Долга» по дороге к бару</text>
+		<text>Duty checkpoint on the road to the Bar</text>
 	</string>
 	<string id="gar_hellcar">
-		<text>Группа сталкеров-нейтралов зовёт на помощь</text>
+		<text>A group of neutral stalkers calling for help</text>
 	</string>
 	<string id="gar_newbie">
-		<text>Новичок, испуганный и уставший</text>
+		<text>A scared and tired rookie</text>
 	</string>
 	<string id="gar_secret1">
-		<text>Тайник, оставленный новичком</text>
+		<text>The rookie's secret stash</text>
 	</string>
 	<string id="gar_seriy">
-		<text>Группа Серого</text>
+		<text>Seriy's group</text>
 	</string>
 	<string id="gar_swamp">
-		<text>«Гримпенская трясина»</text>
+		<text>The Grimpen Mire</text>
 	</string>
 	<string id="gar_trash1">
-		<text>Кучи мусора с аномалиями и артефактами</text>
+		<text>Piles of rubbish with anomalies and artifacts</text>
 	</string>
 	<string id="gar_tunnel">
-		<text>Железнодорожный тоннель</text>
+		<text>Railroad Tunnel</text>
 	</string>
 	<string id="gar_wounded_help">
-		<text>Сигнал SOS. Очевидно, раненый сталкер.</text>
+		<text>SOS signal. Probably a wounded stalker.</text>
 	</string>

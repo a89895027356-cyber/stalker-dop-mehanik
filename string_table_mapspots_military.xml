@@ -1,93 +1,93 @@
 	<string id="mil_cap_hint">
-		<text>Поговорить с командиром блокпоста «Барьер»</text>
+		<text>Talk to Barrier checkpoint commander</text>
 	</string>
 	<string id="mil_courier_hint1">
-		<text>Проследить за стукачом</text>
+		<text>Follow the snitch</text>
 	</string>
 	<string id="mil_courier_hint2">
-		<text>Дождаться пока стукач вызовет информатора</text>
+		<text>Wait for the snitch to call the agent</text>
 	</string>
 	<string id="mil_courier_hint3">
-		<text>Убить стукача</text>
+		<text>Kill the snitch</text>
 	</string>
 	<string id="mil_courier_hint4">
-		<text>Убить информатора</text>
+		<text>Kill the informer</text>
 	</string>
 	<string id="mil_crazy_hint">
-		<text>Взять флэшку у сумасшедшего сталкера</text>
+		<text>Take the crazy stalker's flash drive from him</text>
 	</string>
 	<string id="mil_dolg_khutor">
-		<text>Хутор «Долга»</text>
+		<text>Duty farmstead</text>
 	</string>
 	<string id="mil_freedom_sniper">
-		<text>Убить снайпера</text>
+		<text>Kill the sniper</text>
 	</string>
 	<string id="mil_hunters_hint1">
-		<text>Поговорить с Угрюмым</text>
+		<text>Talk to Murk</text>
 	</string>
 	<string id="mil_hunters_hint2">
-		<text>Вернуться к Скряге</text>
+		<text>Go back to Skinflint</text>
 	</string>
 	<string id="mil_kill_dolg_hint">
-		<text>Уничтожить отряд «Долга»</text>
+		<text>Destroy the Duty squad</text>
 	</string>
 	<string id="mil_kill_lukash_hint">
-		<text>Убить Лукаша</text>
+		<text>Kill Lukash</text>
 	</string>
 	<string id="mil_miser_hint">
-		<text>Скряга</text>
+		<text>Skinflint</text>
 	</string>
 	<string id="mil_report_to_max_hint">
-		<text>Доложить Максу</text>
+		<text>Report to Max</text>
 	</string>
 	<string id="mil_return_to_lukash_hint">
-		<text>Доложить Лукашу</text>
+		<text>Report to Lukash</text>
 	</string>
 	<string id="mil_return_to_max_hint">
-		<text>Отдать флэшку Максу</text>
+		<text>Give the flash drive to Max</text>
 	</string>
 	<string id="mil_rg6_hint1">
-		<text>Найти повара на базе «Свободы»</text>
+		<text>Find the cook in the Freedom base</text>
 	</string>
 	<string id="mil_rg6_hint2">
-		<text>Поговорить с поваром</text>
+		<text>Talk to Chef</text>
 	</string>
 	<string id="mil_rg6_hint3">
-		<text>Забрать РГ-6 из схрона в деревне</text>
+		<text>Take the grenade launcher from the stash in the village</text>
 	</string>
 	<string id="mil_watertower_hint">
-		<text>Водонапорная башня</text>
+		<text>Water tower</text>
 	</string>
              <string id="mil_cherep_hint">
-		<text>Череп</text>
+		<text>Skull</text>
 	</string>  
 	<string id="ogsm_stalker_hide">
-		<text>Укрытие сталкеров</text>
+		<text>Stalker hideout</text>
 	</string>
 	<string id="ogsm_bandit_hide">
-		<text>Укрытие бандитов</text>
+		<text>Bandit hideout</text>
 	</string>
 	<string id="ogsm_military_hide">
-		<text>Укрытие военных</text>
+		<text>Military hideout</text>
 	</string>
 	<string id="ogsm_killer_hide">
-		<text>Укрытие наемников</text>
+		<text>Merc hideout</text>
 	</string>
 	<string id="ogsm_dolg_hide">
-		<text>Укрытие "Долга"</text>
+		<text>Duty hideout</text>
 	</string>
 	<string id="ogsm_freedom_hide">
-		<text>Укрытие "Свободы"</text>
+		<text>Freedom hideout</text>
 	</string>
 	<string id="ogsm_monolith_hide">
-		<text>Укрытие "Монолита"</text>
+		<text>Monolith hideout</text>
 	</string>
 	<string id="ogsm_ecolog_hide">
-		<text>Укрытие экологов</text>
+		<text>Ecologist hideout</text>
 	</string>
 	<string id="ogsm_common_hide">
-		<text>Укрытие</text>
+		<text>Hideout</text>
 	</string>
 	<string id="talk_to_dealer">
-		<text>Кто-то обратился ко мне как к Стрелку... Надо разведать...</text>
+		<text>Someone addressed me as Strelok... It must be checked out...</text>
 	</string>

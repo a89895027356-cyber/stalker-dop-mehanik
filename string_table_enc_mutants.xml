@@ -1,307 +1,414 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
-	<string id="dead_monster_need_knife">
-	  <text>Нужен нож, чтобы срезать трофей\nперетащить труп (SHIFT+$$ACTION_USE$$)</text>
-	</string>
-   <string id="dead_monster_use">
-      <text>Вырезать трофей ($$ACTION_USE$$)\nперетащить труп (SHIFT+$$ACTION_USE$$)</text>
-   </string>
-   <string id="dead_monster_used">
-      <text>Поврежденная туша\nперетащить труп (SHIFT+$$ACTION_USE$$)</text>
-   </string>
-   <string id="farcry_knife_needed">
-      <text>Вы должны вооружиться ножом, чтобы разрезать трофей.</text>
-   </string>
-	<string id="psy_dog">
-		<text>Чернобыльский пёс</text>
-	</string>
-	<string id="enc_mutant_psydog">
-<text>Эта, на первый взгляд, обычная серая псевдособака, на самом деле опаснее своих сородичей буквально в десятки раз. Данная особь способна генерировать десятки собственных фантомов, которые готовы наносить далеко не воображаемые увечья своей жертве. Природа данного явления неизвестна, ведь ученым до сих пор не удалось поймать чернобыльского пса живьем. Данные твари в малых количествах обитают только вблизи "Выжигателя", однако, вполне возможно, что глубоко на Севере Зоны их гораздо больше. Именно по причине недоступности тех мест, феномен чернобыльского пса остается столь малоизученным. Ученым остается лишь теоретизировать. Некоторые высказывают догадки, что чернобыльские псы обладают уникальными пси-способностями, дающими им своеобразные задатки интеллекта - это могло быть вызвано "обратным" эффектом "Выжигателя мозгов". Только так можно объяснить уникальное поведение тварей: псы окружают свою жертву с разных сторон, генерируют десятки фантомов и после этого как бы "наблюдают со стороны" за процессом умервщления своей жертвы...</text>
-	</string>
 
-	<string id="electrochimera">
-		<text>Электрохимера</text>
-	</string>
-	<string id="enc_mutant_electrochimera">
-<text>Особи, обитающие преймущественно рядом с местами скоплений электрических аномалий и получающие от таких мест дополнительную энергоподпитку. Крайне живучие и представляют собой более опасного противника, чем обычные химеры, из-за способности наносить дополнительные повреждения электрическими разрядами. О происхождении электрохимер в Зоне ходит много легенд и слухов. Бывалые сталкеры, имеющие за плечами не одну ходку к "Выжигателю", утверждают, что эти мутанты появились в результате странного выброса, случившегося пару лет назад. Немногие оставшиеся в живых очевидцы рассказывают о внезапном подземном толчке в районе "Выжигателя мозгов" и гигантском электрическом разряде, вырвавшимся из подземной лаборатории, в буквальном смысле испепелившим все живое в радиусе 3-х километров. Выжили только несколько химер, которые в результате катаклизма обрели аномальные способности и разбрелись по Зоне...</text>
-	</string>
+<!--
+	ITEMS
+-->
 
-	<string id="psy-burer">
-		<text>Пси-бюрер</text>
-	</string>
-	<string id="enc_mutant_psyburer">
-<text>Еще одно жуткое порождение тёмных подземелий Зоны. Этого злобного мутанта от сородичей отличает наличие странной пси-ауры. Видимо, способность телепатически сканировать окружающую местность у этого карлика постепенно переросла в способность "выкачивать" пси-энергию своей жертвы. Бывалые сталкеры, имевшие честь повстречаться с пси-бюрером и благополучно при этом слинять, рассказывают о жуткой мигрени, эффекте "старого кино" в глазах и полной дезориентации в пространстве. При этом, сталкеры также рассказывают о странных звуках, которые они слышали во время процедуры "выкачивания" своих мозгов. Одни уверены, что это души загубленных бюрером сталкеров взывали о помощи, другие же говорят, что эти стоны - вечная боль самого карлика, которую он передает телепатически своей жертве перед смертью...</text>
-	</string>
-
-	<string id="Zombie_rusty">
-		<text>Зомби-камикадзе</text>
-	</string>
-	<string id="enc_mutant_zombie_rusty">
-		<text>Никто до сих пор не может точно сказать - существует ли такой феномен как зомби-камикадзе или нет. Причина этому - полное отсутствие каких-либо вещественных доказательств и... свидетелей тоже. Еще с 2010 года ходит странная легенда, что однажды группа Стрелка на подходе к центру Зоны увидела целую толпу несущейся на огромной скорости нежити. Эти ходячие, точнее "бегущие" трупы взрывались при контакте с любым живым препятствием: - будь то кровосос или обычная крыса. После такого "контакта" не выживала ни жертва, ни, разумеется, сам охотник... Стараясь не навлечь на себя беду, легендарные сталкеры решили обойти стороной нежить, но... не успели. Пара оставшихся зомби-камикадзе уже направлялась в их сторону. К счастью, сталкеры смогли их расстрелять еще издалека. Говорят, что Клык после этого в качестве трофея носил с собой руку одного из этих зомби. Она пылала жаром и таинственным образом защищала сталкера от радиоактивного излучения...</text>
-	</string>
-
-	<string id="rusty_name">
-		<text>Исследование Сахарова</text>
-	</string>
-	<string id="rusty_zombie_research_text">
-		<text>...Сталкер по прозвищу "Меченый" притащил необычайный артефакт. Другой сталкер, Призрак, как-то рассказывал о подобной вещи, но тогда это выглядело слишком неправдоподобно... Итак, объект номер 75-АФ - рука взрывного зомби. Необычайные свойства руки так называемого "зомби-камикадзе" напрямую связаны с воздействием аномалии жарка. Как и прочие артефакты этой аномалии, рука способна защищать от радиации... Но это ещё не всё. Она обладает и целебными свойствами: выводит из организма токсичные вещества и способствует регенерации тканей. Судя по всему, у зомби-камикадзе чрезычайно ускорен метаболизм. Возможно, этим и можно объяснить их способность взрываться. Их ткани, с чересчур нестабильной структурой, наполнены серным газом и, будучи разогретыми аномальным воздействием жарки, при повреждении просто взрываются. Но в спокойном состоянии она ускоряет регенерацию. В отличии от других гражданских зомби, эти - ЖИВЫЕ, в прямом смысле слова. Особое строение нервных клеток свидетельствует о том, что эти существа способны даже управлять скоростью своих обменных процессов. Они обладают, своего рода, групповым интеллектом - одни жертвуют собой ради пропитания других. Только так можно объяснить их суицидальные наклонности. Это просто невероятные существа. Сколько информации можно было бы получить, если поймать такого зомби живым. Но я подозреваю, что это просто невозможно, учитывая их "взрывной  характер". Я переправляю объект 75-АФ в центральную лабораторию для более детального исследования. Профессор Сахаров, А.П.</text>
-	</string>
-
-	<string id="Zombie_plague">
-		<text>Чумной зомби</text>
-	</string>
-	<string id="enc_mutant_zombie_plague">
-		<text>Кто сказал что в зоне нет насекомых? До недавнего времени все действительно так считали, пока группа Федьки Насоса, близко подобравшаяся к "Выжигателю", не встретилась со странным существом. Единственный выживший, Федька рассказал, что сначала они приняли его за обычного зомби, блуждающего в поисках падали. Но вдруг, сталкеры услышали странный гул, больше похожий на жужжание, доносящийся от этого ходячего трупа. Странный звук становился всё громче и громче по мере приближения зомби. И вдруг всё вокруг стало непроглядно черным, сталкеров облепили тысячи мелких паразитов, которые могли пробраться даже сквозь самый надежный защитный костюм. Самого Федьку едва спас лишь герметичный скафандр, который он недавно получил от экологов в награду за хорошую работу. Сами ученые, которым в первую очередь сталкер и рассказал о своей страшной встрече, утверждают, что этот, так называемый "чумной" зомби, благодаря радиации и своим разлагающимся тканям стал идеальным "домом" и "транспортом" для мутировавших насекомых. Теперь паразиты атакуют всё, что может стать угрозой для их улья и стремительно распространяются, подобно чуме, с одних зомби на других...</text>
-	</string>
-
-	<string id="Zombie">
-		<text>Гражданский зомби</text>
-	</string>
-	<string id="enc_mutant_zombie_general">
-		<text>Воздействие "Выжигателя мозгов" полностью разрушает структуру личности, оставляя только телесную оболочку. Побродив немного по Зоне, лишённые разума тела начинают превращаться в настоящих зомби. Из рефлексов у них остаются лишь самые примитивные, оружие и одежда скоро приходят в негодность. В результате зомби представляют собой не что иное, как медлительные полутрупы, для которых существует лишь два рефлекса: еда и сон. Зомби совершенно неразборчивы при выборе пищи и питья, поэтому их тела буквально пропитаны радиацией и токсинами. Как правило, эти существа бесцельно бродят по Зоне или, словно трупы, валяются внутри заброшенных построек. Однако лишь только зомби почует близкое присутствие человека, он сразу же пытается атаковать. Умудрённые опытом сталкеры стараются обходить эти неуклюжие опустошенные оболочки...</text>
-	</string>
-
-	<string id="Zombieg">
-		<text>Зомби-призрак</text>
-	</string>
-	<string id="enc_mutant_zombieg_general">
-		<text>Никто не может объяснить такой феномен, как "зомби-призрак". Эти странные существа отличаются от обычного зомби тем, что у них полностью разрушена не только структура личности, но и тело. Они больше походят на призрачные энергетические сущности, чем на живые трупы. Видимо, именно поэтому, зомби-призрак несколько более живуч, чем обычный зомби...</text>
-	</string>
-
-	<string id="Chimera">
-		<text>Химера</text>
-	</string>
-	<string id="enc_mutant_chimera_general">
-<text>Результат генетических экспериментов по программе "УЖАЗ" (универсальное животное-защитник). Длинна тела 1.4 м. Очень умная, сильная и быстрая тварь. Прячется, обходит со спины. Дублированная система внутренних органов и дополнительный мозг делает процесс ее умерщвления весьма проблематичным. Способна к регенерации. Биологических врагов мало. В движении напоминает пантеру. Единственные достойные противники в мире зоны - чернобыльский пес и псевдогигант.</text>
-	</string>
-
-	<string id="Fracture">
-		<text>Излом</text>
-	</string>
-	<string id="enc_mutant_fracture_general">
-<text>Неизвестные мутации. То ли результат экспериментов, то ли результат воздействия Зоны на оставшихся людей. Гипертрофия конечности. Владеет слабой телепатией. Внешне похож на человека. Сутулится и прячет свою псевдоконечность под плащом. Издали напоминает горбатого бродягу. Хитер. Пытается приманить сталкеров разговором или просьбой. В момент, когда сталкер поворачивается спиной, распрямляется и атакует своей мощной конечностью. Ест крыс, собак, плоть. С некоторой вероятностью может преследовать сталкера, подбираясь во время сна.</text>
-	</string>
-
-	<string id="Burer">
-		<text>Бюрер</text>
-	</string>
-	<string id="enc_mutant_burer_general">
-<text>Уродливые желто-белые карлики обитают в подземельях, их чувствительные к свету глаза слепнут при ярком освещении. В подземельях устраивают ловушки на сталкеров и ученых. Стараются перекрывать все выходы при помощи крупного мусора, обломков и балок. У карликов мощные руки, которыми они разрывают свои жертвы. Карлики ведут войну со слепыми псами. Характер чрезвычайно мерзкий, нервическая злоба заставляет их совершать дикие и неожиданные поступки. Сильно развиты предчувствие и телекинетические способности. Предчувствие помогает без визуального контакта почувствовать врага и предположить его местоположение, а телекинез позволяет манипулировать достаточно крупными объектами на расстоянии, метать их во врага, наносить мощные телекинетические удары по противнику. Способности, характер, развитой интеллект делает их одними из самых опасных противников в темных местах Зоны. Старая байка, рассказанная у костра: ...военный сталкер крался по темным коридорам, продираясь сквозь завалы разнообразного индустриального мусора - балки, ржавые конструкции, бетонные блоки и т.д. В руках АК74, на поясе детектор жизненных форм. Эээх.. нам бы такие. Вдруг детектор подает тихий сигнал - крупная живая масса на расстоянии 10 метров. Сталкер отключл звук детектора и замер в темном углу, в трех метрах от него проход через который предположительно пойдет нечто. Детектор показывает приближении живой массы - восемь метров, семь, шесть, пять; пять; пять: Оно что-то почувствовало! Сталкер держал проход на прицеле, ему казалось, что темнота немного сгустилась. Нечто стоит в пяти метрах дальше по проходу и кажется, тоже ждет. Тут в проход медленно и беззвучно влетает кирпич, немного вращается, зависает в двух метрах напротив сталкера. Тишина ни чем не нарушается. Кирпич, качнувшись немного, разворачивается в воздухе, немного поднимается и с размахом летит в сталкера. Получив ощутимый удар кирпичом, сталкер не выдержал и бросился в проход, атаковать нечто, но его встретила лавина летящих кирпичей...
-</text>
-	</string>
-
-	<string id="Cat">
-		<text>Кот-баюн</text>
-	</string>
-	<string id="enc_mutant_cat_general">
-		<text>Некоторые кошки, попавшие под влияние Зоны, выжили и обзавелись весьма необычными способностями. Чернобыльские коты научились издавать звуки особых частот, вызывающие у человека резкий упадок сил, угнетенное состояние психики и легкую сонливость. Если же одинокому сталкеру попадеться на пути целая стая таких "баюнов", то они вполне могут усыпить незадачливого искателя приключений, а затем, пользуясь случаем, знатно закусить человечинкой. Не рекомендуеться подпускать к себе более чем на 10-15 метров.</text>
-	</string>
-
-	<string id="Blind">
-		<text>Слепой пёс</text>
-	</string>
-	<string id="enc_mutant_blind_general">
-		<text>Лабораторные исследования в области селекции, включали експерименты с генетическим материалом породистых собак. Предпологалось что нов. вид собаки можно будет более еффективно использовать для охраны периметра зоны. Извесно что "искуственно" выведеные породы не так приспособленны к противостоянию внешним факторам как, их дикие сородичи. Задачей експерементаторов было показать степень влияния "диких" генов на приспособленость к внешним природным и антропогенным факторам. Было решено заменить некоторые участки хромосом современных пород собак, высокогомологичными участками диких видов. В результате таких манипуляций трансгенные собаки зоны преобрели несколько измененные свойства от диких собак. Иными словами, их исскуственно приблизили к дикому состоянию. После кетастрофы, некоторые лабораторные образцы покинули лабораторию и в зоне стали скрещиватся с мутантными одичавшими родственниками. Соответственно они приобрели новые свойства. Вот и получился такой себе генетический коктейль. Благодаря огромному разнообразию исходного генетического материала, собаки зоны супер приспособлены, т.к. имеют в своём геноме множество "спящих" генов, и просто нейтральных мутаций которые, при изменении условий, могут проявиться как позитивные. Неудивительно, что естественный отбор прошли только конкурентно способные особи, поэтому в зоне, на сегодняшний день, можно обнаружить весьма хищых представителей собачьих.</text>
-	</string>
-
-	<string id="Bloodsucker">
-		<text>Кровосос</text>
-	</string>
-	<string id="enc_mutant_bloodsucker_general">
-		<text>Полулегендарный монстр. Матёрые сталкеры описывают его, как высокого сутулого гуманоида с множеством щупалец на месте рта. По их словам, с помощью щупалец данное существо питается: впивается ими в шею жертвы, парализует свою добычу и высасывает её кровь. После такой процедуры от человека остаётся лишь высохшая, напоминающая мумию, оболочка. Наиболее удивительное в кровососе - его способность становится невидимым. Судя по всему, именно эти создания ответственны за смерть большого количества сталкеров. Мало кто из очевидцев остался в живых, и, судя по рассказам этих счастливчиков, для обитания кровососы предпочитают сырые места вроде болот и подземелий.</text>
-	</string>
-
-	<string id="Boar">
-		<text>Кабан</text>
-	</string>
-	<string id="enc_mutant_boar_general">
-		<text>Крупный зверь, достигающий полутора метров в холке. Своей живучестью и агрессивностью данное животное превосходит своих родственников вне Зоны и не уступает большинству мутантов. Мутагенные процессы, обусловленные воздействием радиации и аномалий, в значительной степени сказались на облике этих млекопитающих: местами облысели, а местами, наоборот, обросли очень длинной жёсткой шерстью. Копыта зверей изменили свою форму и стали более острыми, приобрели некоторое сходство с когтями; зрачки обесцветились; на облысевшей голове проявились пигментационные пятна и глубокие морщины. Кабаны Зоны хорошо переносят радиацию, что позволяет им подолгу находиться на сильно загрязнённых территориях. Обычно эти животные атакуют с разбега, пытаясь клыками распороть живот жертвы или сбить её с ног.</text>
-	</string>
-
-	<string id="Crow">
-		<text>Ворона</text>
-	</string>
-	<string id="enc_mutant_crow_general">
-		<text>В Зоне выжил только один вид птиц - вороны. Другие пернатые не смогли перенести радиации и не научились избегать аномалий. Чтобы не погибнуть в лабиринте гравитационных возмущений, военные лётчики используют сложные детекторы, а вот секрет воронов скоро сведёт с ума орнитологов и биологов. Существует много теорий, объясняющих данный феномен. прочем, все они сходятся на том, что причиной чуда является развитой мозг воронов, сумевший выработать сложнейшие рефлексы.</text>
-	</string>
-
-	<string id="Flesh">
-		<text>"Плоть"</text>
-	</string>
-	<string id="enc_mutant_flesh_general">
-		<text>Оказавшиеся в Зоне домашние свиньи, как и многие другие живые организмы, подверглись сильной мутации. Поскольку были затронуты гены, контролирующие процессы метаболизма, фенотип животного резко изменился. Мутировавшая свинья, которую сталкеры называют “плотью” - один из самых наглядных примеров надругательства Зоны над природой. У этих существ сформировался чешуйчато-костный защитный покров, значительно увеличилась способность организма к регенерации, усложнилась нервная система. Как и обычная свинья, "плоть" всеядна, поэтому, будучи голодной, вполне может напасть на сталкера.</text>
-	</string>
-
-	<string id="Poltergeist">
-		<text>Полтергейст</text>
-	</string>
-	<string id="enc_mutant_poltergeist_general">
-		<text>Поистине сверхъестественные невидимые существа, встречающиеся только в глубине Зоны. Обитают, как правило, внутри полуразрушенных зданий. О происхождении ничего достоверно не известно. Бытует легенда, что это духи сталкеров, попавших под мощный выброс. Механизм проявления этих невидимок действительно соответствует легендам о полтергейсте (откуда и название) и отличается разнообразием: от периодического воя и смеха, до появляющихся из ниоткуда опасных огненных шаров. К сожалению, все сведения об этом явлении черпаются из невнятных и довольно противоречивых рассказов, правдивость которых вызывает сомнения.</text>
-	</string>
-
-	<string id="Pseudodog">
-		<text>Псевдособака</text>
-	</string>
-	<string id="enc_mutant_pseudodog_general">
-		<text>Несмотря на название, псевдособаки произошли не от собак, а от волков. Дикие животные, обитавшие в лесах Зоны на момент катастрофы, стали родоначальниками одного из самых опасных видов мутантов. Псевдособаки настолько не похожи на мутировавших собак, насколько дикие волки не похожи на дворняг. Эти существа ведут территориальный образ жизни и яростно атакуют любого, кто вторгается в их владения. Молниеносная реакция, неимоверная подвижность и острые зубы делают псевдособаку очень серьёзным противником, против которого тяжело устоять даже крупному мутанту или хорошо вооружённому сталкеру.</text>
-	</string>
-
-	<string id="Pseudogiant">
-		<text>Псевдогигант</text>
-	</string>
-	<string id="enc_mutant_pseudogiant_general">
-		<text>Огромная туша, состоящая из каплеобразного туловища и пары гипертрофированных конечностей - вот что такое псевдогигант. Руконоги используются данным существом для передвижения и хватания жертвы. Взрослая особь достигает веса в две тонны при росте около двух метров. Внешняя неуклюжесть очень обманчива - псевдогиганты стремительны в движениях, их мышцы обладают просто поразительной мощью, а кости по прочности не уступают металлу. Головной мозг защищён толстейшим - около 100 миллиметров! - черепом; кроме того, многие сложные функции выполняет спинной мозг. Поразительно также умение псевдогигантов формировать на поверхности земли локальные ударные волны, поражающие в ограниченном радиусе всё живое.</text>
-	</string>
-
-	<string id="Snork">
-		<text>Снорк</text>
-	</string>
-	<string id="enc_mutant_snork_general">
-		<text>Эти существа, судя по всему, некогда были людьми, хотя сложно представить, какие условия могут довести человека до подобного состояния. Снорки - это сумасшедшие, ведущие совершенно животный образ жизни, создания, по сути своей слабо отличающиеся от хищных монстров Зоны. Передвигаются они на четырёх конечностях, подпрыгивая над землёй и постоянно нюхая её, чтобы уловить запах жертвы. Охотятся осторожно и расчётливо, подстерегая сталкеров подобно хищным животным. Молниеносные рефлексы и гипертрофированные мышцы позволяют сноркам совершать длинные точные прыжки и за несколько секунд разрывать жертву в клочья. На некоторых особях сохранились детали армейской униформы или отдельные детали экипировки, что позволяет предположить в них пропавших без вести военных сталкеров.</text>
-	</string>
-
-	<string id="Tushkano">
-		<text>Тушкан</text>
-	</string>
-	<string id="enc_mutant_tushkano">
-		<text>На самом деле данные животные не состоят в родстве со всем известными тушканами, хотя и весьма похожи на них. Указать вид, от которого произошли тушканы Зоны, пока не представляется возможным; можно лишь утверждать, что их предки были стайными животными, скорее всего грызунами. Достигая до 40 сантиметров в холке, они значительно мобильнее, агрессивнее и прожорливее пустынного зверька. Обитают в основном в подземельях и разрушенных зданиях, питаясь всем, что попадётся - от растений до зазевавшихся сталкеров. Иногда жертвой тушканов становятся даже крупные животные и мутанты: нападая большой стаей, они легко разорвут на части любое существо, не успевшее сбежать.</text>
-	</string>
-
-	<string id="Controller">
-		<text>Контроллёр</text>
-	</string>
-	<string id="enc_mutant_controller_general">
-		<text>Редкий мутант, встречающийся ближе к центру Зоны. Внешне напоминает гуманоида с непропорционально увеличенной головой. Обладает развитым восприятием, а также способностью контролировать поведение менее развитых живых существ. Матерые особи способны брать под контроль даже людей. Это опасный противник, встречи с которым боятся даже самые опытные сталкеры.</text>
-	</string>
-	
-	<string id="Rat_weak">
-		<text>Крыса</text>
-	</string>
-	<string id="enc_mutant_rat_general">
-		<text>Расплодившиеся в больших количествах, после ухода людей, черные и коричневые крысы. Привычные места обитания: канализационные коллекторы, шахты, подвалы. Редко выходят на поверхность. Нападают, чаще всего, стаями.</text>
-	</string>
-	
-	<string id="Rat_plague">
-		<text>Чумная крыса</text>
-	</string>
-	<string id="enc_mutant_rat_plague">
-		<text>"Чумная крыса" это мутировавшие лабораторные крысы, сбежавшие из вивария, брошенного в спешке после Второго Выброса; лабораторий и, впоследствии, расселившиеся почти по всей Зоне. Одними из них были крысы из лаборатории "Х-9", где проводились опыты с образцами, вывезенных спецслужбами СССР из Великобритании, после известных событий в конце 70-х годов. В результате опытов у крыс была изменена ткань мозга, в которой выращивали мух-мутантов. Мухи - переносчики гена вызывающего мутацию головного мозга, т.е. подготавливающего место с наиболее благоприятными условиями для развития личинок, как следствие приводившее к разрушению головного мозга и псевдосмерти. Там же проводили испытания по воздействию мух на человека (зомби - носители личинок мух). Эксперимент до конца доведен не был, мозг, без дополнительной обработки комплексом излучений, отторгал яйца мух. Сами мухи на данном этапе могут нанести многочисленные ранки, которые вызывают обильное кровотечение, а так же занести любую инфекцию.</text>
-	</string>
-	
-	<string id="sceleton_weak">
-		<text>Скелет зомби</text>
-	</string>
-	<string id="enc_mutant_sceleton_weak">
-		<text>Ученые так и не поняли каким образом поддерживается "жизнь" в этих творениях Зоны. Среди сталкеров ходят слухи, что это просто материальная оболочка для призраков.</text>
-	</string>
-
-	<string id="Mutants">
-		<text>Животные и мутанты</text>
-	</string>
-	<string id="General">
-		<text>Общие сведения</text>
-	</string>
-	<string id="mutant_boar_leg">
-		<text>Копыто кабана</text>
-	</string>
-	<string id="mutant_boar_leg_description">
-		<text>Копыто кабана используется учеными для изготовления ряда лекарств, самым распространенным из которых является противорадиационная сыворотка.</text>
-	</string>
-	<string id="mutant_dog_tail">
-		<text>Хвост собаки</text>
-	</string>
-	<string id="mutant_dog_tail_description">
-		<text>Устойчивость кожи мутировавших собак к химическому и электрическому воздействию давно обратила на себя внимание ученых. Из-за отсутствия жировых отложений, хвосты собак наиболее подходят для лабораторных исследований.</text>
-	</string>
-	<string id="mutant_flesh_eye">
-		<text>Глаз "плоти"</text>
-	</string>
-	<string id="mutant_flesh_eye_description">
-		<text>После мутации увеличенный глаз "плоти" приобрел ряд свойств, самым полезным из которых является способность к регенерации хрусталика. Детали этого механизма точно неизвестны, но это открытие обещает революцию в медицине. Вы можете внести свой вклад в науку, продав глаз плоти ученым для исследований.</text>
-	</string>
-	<string id="mutant_zombie_hand">
-		<text>Рука зомби</text>
-	</string>
-	<string id="mutant_zombie_hand_description">
-		<text>Свойства руки зомби неизвестны. Вы можете внести свой вклад в науку, продав ее ученым для исследований.</text>
-	</string>
-	<string id="mutant_burer_hand">
-		<text>Рука бюрера</text>
-	</string>
-	<string id="mutant_burer_hand_description">
-		<text>Рука бюрера приобрела ряд свойств, самым полезным из которых является сильная устойчивость к радиации. Детали этого механизма доподлинно неизвестны. Вы можете внести свой вклад в науку, продав руку бюрера ученым для исследований.</text>
-	</string>
 	<string id="mutant_krovosos_jaw">
-		<text>Щупальца кровососа</text>
+		<text>Bloodsucker Tentacles</text>
 	</string>
 	<string id="mutant_krovosos_jaw_description">
-		<text>Щупальца кровососа содержат особую железу. Она выделяет фермент, растворяющий кожу жертвы и одновременно препятствующий сворачиванию крови. Если ученые смогут определить структуру фермента, то это поможет осуществить прорыв в медицине.</text>
-	</string>
-	<string id="mutant_psevdodog_tail">
-		<text>Хвост псевдособаки</text>
-	</string>
-	<string id="mutant_psevdodog_tail_description">
-		<text>Устойчивость кожи мутировавших собак к химическому и электрическому воздействию давно обратила на себя внимание ученых. Из-за отсутствия жировых отложений, хвосты собак наиболее подходят для лабораторных исследований. \n Ёб... обманули суки (ст. Сема Электрик)</text>
-	</string>
-	<string id="mutant_snork_leg">
-		<text>Стопа снорка</text>
-	</string>
-	<string id="mutant_snork_leg_description">
-		<text>Стопа снорка, в отличие от человеческой, содержит большее количество сухожилий, обладающих потрясающей эластичностью. Этим объясняется способность снорков совершать невероятные прыжки.</text>
-	</string>
-	<string id="mutant_face_tushkano">
-		<text>Голова тушкана</text>
-	</string>
-	<string id="mutant_face_tushkano_description">
-		<text>У тушканов очень сильно развит стадный интеллект. Учёные пытаются разобраться, как в крошечном мозгу, помещается большое количество информации и всего прочего. Из их мозга учёные делают сыворотки, но весь продукт вывозится из Зоны, а для чего их используют - неизвестно. \n Осеня вкусна (ст. Фу Чонг)</text>
+		<text>Bloodsucker tentacles contain a special gland which produces a chemical capable of dissolving the skin and simultaneously preventing blood from clotting. Discovering the chemical composition of this substance could be the cornerstone of a whole series of great medical advances.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
 	</string>
 
-	<string id="mutant_hand_kontroler">
-		<text>Рука контроллёра</text>
+	<string id="mutant_burer_hand">
+		<text>Burer Hand</text>
 	</string>
-	<string id="mutant_hand_kontroler_description">
-		<text>Контроллёр обладает пси-способностями. Учёные считают, что его рука является концентратором и направленным излучателем психической энергии мозга, что резко увеличивает силу его воздействия. Однако до конца рука контроллёра ещё не исследована. \n Давайте пожмем друг другу руки и станем друзьями (ст. Юрий RA2)</text>
+	<string id="mutant_burer_hand_description">
+		<text>Burer's bodily tissues have gained a number of attributes, most notable of which is their resistance to radiation damage. The nature of this effect remains unknown, although scientists have been trying to identify the mechanics behind it and hopefully apply it for the benefit of mankind.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
 	</string>
 
-	<string id="mutant_poltergeist_glas">
-		<text>Глаз полтергейста</text>
+	<string id="mutant_boar_leg">
+		<text>Boar Hoof</text>
 	</string>
-	<string id="mutant_poltergeist_glas_description">
-		<text>Никому не известно, зачем ученым глаз полтергейста, но они за него хорошо платят.</text>
+	<string id="mutant_boar_leg_description">
+		<text>Boar's hooves can be used to produce a number of drugs, including an anti-radiation serum. They are also in demand by jewelers and artisans outside the Zone for their sturdiness and pliability, allowing them to be modified into intricate shapes before being dried solid and painted over.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
 	</string>
-	
-	<string id="mutant_psevdogigant_hand">
-		<text>Рука псевдогиганта</text>
-	</string>
-	<string id="mutant_psevdogigant_hand_description">
-		<text>Кроме невероятной силы, рука псевдогиганта обладает ещё некоторыми свойствами, о которых учёные не рассказывают. Но платят за руку они хорошо. \n Рука? Вот ЭТО рука! (ст. Шварц)</text>
-	</string>
-	
+
 	<string id="mutant_tail_cat">
-		<text>Хвост кошки</text>
+		<text>Cat Tail</text>
 	</string>
 	<string id="mutant_tail_cat_description">
-		<text>В отличие от других животных Зоны, кошки не приобрели каких-либо особых способностей, кроме увеличенных размеров, крайней агрессивности и... чрезвычайно устойчивого к истиранию меха. Это его свойство пытаются изучить и использовать в производстве меховых изделий. \n Каждый в Зоне может найти из чего делать деньги (ст. Скиннер).</text>
+		<text>Unlike many other animals in the Zone, cats didn't gain any remarkable abilities except increased size, extreme aggressiveness and remarkably soft and wear-resistant fur. Aside from scientific demand for genetic research on the evolution of the Zone cat, demand is high in the outside world with fashion and clothing industries.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
 	</string>
 	
 	<string id="mutant_chimera_kogot">
-		<text>Коготь химеры</text>
+		<text>Chimera Claw</text>
 	</string>
 	<string id="mutant_chimera_kogot_description">
-		<text>У химеры коготь прочнее любого металла, поэтому им очень интересуются ученые и военные.</text>
+		<text>A Chimera's claw is harder than any known material on Earth. That is why the military and the scientists are very much interested, as the applications of developing such a material are virtually endless. Keeping a claw as a trophy is one way in which veteran stalkers display their status to others.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
 	</string>
-	
+
+	<string id="mutant_hand_kontroler">
+		<text>Controller Hand</text>
+	</string>
+	<string id="mutant_hand_kontroler_description">
+		<text>For as long as Controllers have existed in the Zone, scientists have been very interested in studying these powerful and mysterious humanoid mutants. Some hypothesize that the hand of a Controller acts as a focal point and directive radiator of psionic energy emitted from the brain, greatly boosting the efficiency of the creature's attacks.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_dog_tail">
+		<text>Dog Tail</text>
+	</string>
+	<string id="mutant_dog_tail_description">
+		<text>The resistance of mutant dogs' skin to electricity and chemical agents has long been the subject of scientific attention. Since the animal's tail is almost completely free of fat tissue, it is especially suited for lab examination.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="part_carlic_hand_name">
+		<text>Dwarf Hand</text>
+	</string>
+	<string id="part_carlic_hand">
+		<text>Not much is known about these mutant parts. Scientists may be interested in it for its unknown nature which may hold as of yet undiscovered scientific mysteries.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_flesh_eye">
+		<text>Flesh Eye</text>
+	</string>
+	<string id="mutant_flesh_eye_description">
+		<text>The mutated, swollen eye of the Flesh acquired a number of strange characteristics, the most useful of which is the ability to regenerate the lens. The specifics of the process are so far unknown, although such a discovery would most certainly revolutionize modern medicine. Scientists are always looking for more specimens to further study this phenomenon.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
 	<string id="izlom_hand">
-		<text>Рука излома</text>
+		<text>Fracture Hand</text>
 	</string>
 	<string id="izlom_hand_description">
-		<text>Аномальная сила и подвижность руки излома давно привлекают внимание ученых и военных. Особенно последних. Поэтому за руку дают хорошую цену.</text>
+		<text>The anomalous nature behind the strength and dexterity of a Fracture's elongated extremity has been attracting the attention of the military and scientists for a long time. It is entirely unknown why the military in particular has taken such a keen interest in this mutant part, but they always try to compete with scientists for the acquisition of these specimens.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_poltergeist_glas">
+		<text>Poltergeist Eye</text>
+	</string>
+	<string id="mutant_poltergeist_glas_description">
+		<text>Nobody knows what the scientists use these for, but the number of scientific theories about these mutant parts are more or less equal to the amount of wild rumors circulating about these mysterious mutants.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_psevdodog_tail">
+		<text>Pseudodog Tail</text>
+	</string>
+	<string id="mutant_psevdodog_tail_description">
+		<text>The tail of the pseudodog, much like a regular dog's tail, possesses great research potential in the areas of radiation and chemical resistance. There are also scientific theories suggesting that a Pseudodog's tail acts as an auxiliary brain of sorts with the Pseudodog able to function despite receiving a traumatic brain injury at the cost of lower cognition.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_psevdogigant_hand">
+		<text>Pseudogiant Paw</text>
+	</string>
+	<string id="mutant_psevdogigant_hand_description">
+		<text>In addition to enormous strength, the paw has other attributes which scientists are desperate to understand, one of which is the ability to produce kinetic shock-waves. Scientists are eager to analyze the DNA of these beasts to find out how they originated and where evolution may take them next.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
 	</string>
 
 	<string id="mutant_rat_corp">
-		<text>Тушка крысы</text>
+		<text>Rat Carcass</text>
 	</string>
 	<string id="mutant_rat_corp_description">
-		<text>Ни на что не годная тушка крысы, да ещё небось и заразная. Хотя сталкеры в Зоне привыкли не обращать на такие мелочи внимания.</text>
-	</string>	
+		<text>A rat carcass, which is not only less then useless, but can be infectious. Most stalkers in the Zone do not even bother picking it up.\n \n
+		%c[0,255,165,0]Ew!\n \n
+		</text>
+	</string>
+
+	<string id="mutant_face_tushkano">
+		<text>Rodent Head</text>
+	</string>
+	<string id="mutant_face_tushkano_description">
+		<text>Rodents seem to develop a higher intellect in larger herds. Numerous scientists are interested in understanding how such small brains may accommodate such complex and varied intellect and higher instinct when in close proximity to other rodent brains. Current theories suggest trace amounts of telepathic ability which combine in large quantities into a hive mind intellect capable of higher cognition.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_snork_leg">
+		<text>Snork Foot</text>
+	</string>
+	<string id="mutant_snork_leg_description">
+		<text>Snork feet contain a huge number of highly elastic tendons. This explains the beast's ability to make unbelievably long jumps. Scientists are interested in this mutant part due to potential applications for medicine, with the bio-prosthetic industry taking a particular interest in future human applications.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+	<string id="mutant_zombie_hand">
+		<text>Zombie Hand</text>
+	</string>
+	<string id="mutant_zombie_hand_description">
+		<text>Zombie hands can be useful for studying how the human cellular structure is affected by the process of zombification, including any signs of radiation resistance or alteration to the nervous system.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+		</text>
+	</string>
+
+<!--
+	BESTIARY
+-->
+
+	<string id="Blind">
+		<text>Blind Dog</text>
+	</string>
+	<string id="enc_mutant_blind_general">
+		<text>\n \nSeveral generations of the dog species have lived and died since the catastrophe. Each was more affected by the Zone than the previous. Rapid mutation lead to a vast improvement in previously peripheral abilities, frequently at the expense of primary ones. The most notable biological change was the loss of sight, paired with an uncanny development of smell. As it turned out, blind cubs survived in the Zone as well as normal ones, if not better. As a result, the common dog quickly became extinct in the Zone, giving way to a new breed. The animals instinctively identify and avoid anomalies, radiation and other invisible dangers that plague the Zone. Like their wild wolf ancestors, blind dogs hunt in packs. An encounter with a large group of these animals can be dangerous even to an experienced and well-armed stalker.\n \n
+		</text>
+	</string>
+
+	<string id="Bloodsucker">
+		<text>Bloodsucker</text>
+	</string>
+	<string id="enc_mutant_bloodsucker_general">
+		<text>\n \nExperienced stalkers describe this semi-legendary beast as a tall, hunched humanoid with a mess of tentacles where its mouth should be. According to those who saw it and lived to tell the tale, the creature uses its tentacles to cling to the victim's throat, paralyze it, and suck it dry of blood with a mummified shell is all that's left of what used to be a living human being. However, the most astounding feature of the Bloodsucker is its ability to become invisible. Countless dead or missing stalkers are said to have perished in the merciless grip of a Bloodsucker. The lucky few who have survived an encounter tell spine-chilling tales of marshes and subterranean areas haunted by the Zone's version of Count Dracula.\n \n
+		</text>
+	</string>
+
+	<string id="Boar">
+		<text>Boar</text>
+	</string>
+	<string id="enc_mutant_boar_general">
+		<text>\n \nA massive, mutated animal, reaching 1.5 meters at the shoulder. The Zone boar's aggressiveness and ability to survive by far surpass those of its relatives outside the contaminated area. Radiation and anomalies left their mark on the physical appearance of the animal as its fur is entirely gone in some places and long and bristly in others. The hooves have evolved into sturdy, sharp claws, while the pupils have became colorless with its bald head marred by pigmentation. Known to usually charge at their victims, trying to knock them over and then rip them to shreds.\n \n
+		</text>
+	</string>
+
+	<string id="Burer">
+		<text>Burer</text>
+	</string>
+	<string id="enc_mutant_burer_general">
+		<text>\n \nThese ugly yellowish pygmies are another mutant of possible human origin and an example of how the Zone is capable of altering the DNA of all living organisms, twisting them into nightmarish creations. These mutants inhabit underground tunnels and catacombs, as their sensitive eyes are too sensitive to daylight. They've been known to set up elaborate ambushes which strike any stalkers or science teams that delve into their shelter. Their usual tactic is to lie in wait as prey enters their area, after which they will quietly block all exits with large pieces of garbage, debris and concrete fractions thanks to their telekinetic abilities. Killed victims are torn to pieces by the dwarves' strong hands and then devoured. Interactions with other mutants are mostly peaceful, although blind dogs attack them without mercy. Burers posses a genuine intellect, and their vile character and nervous spite lead them to sometimes perform unexpected and savage deeds. Burers seem to telepathically sense nearby life forms and are able to determine their disposition without any visual contact. For this reason it is impossible to get in close proximity with a Burer without them already being aware of your presence. Their telekinesis allows them to distantly manipulate large objects, hurling them at their opponents at high speeds. They can also inflict powerful telekinetic blows directly on the victim and are even able to create telekinetic shields to stop bullets or pull a stalker's weapon from their hands. Burers are some of the the most dangerous mutants in the dark areas of the Zone.\n \n
+		</text>
+	</string>
+
+	<string id="Cat">
+		<text>Cat</text>
+	</string>
+	<string id="enc_mutant_cat_general">
+		<text>\n \nMuch like many of the Zone's dogs, these mutants are remnants of regular house cats which were unfortunate enough to have survived the second disaster and replicated in the Zone long enough to become terribly mutated. Unlike dogs, which attack in packs, cats for the most part remain solitary and will hunt as single individuals. They are extremely stealthy and their claws and teeth have become elongated and exceptionally sharp. They are very aggressive and will now actively hunt humans as potential prey. Unlike dogs, which directly attack stalkers in large groups, a single cat will very quietly stalk its prey and attack from behind without making a sound. For this reason, it is arguable that a single Zone cat may be more dangerous than a pack of dogs. A popular campfire rumor states that some veteran stalkers have been lured by voices of others pleading for help from within deep foliage, only to be attacked by a cat leaping out of the shrubbery. So far, any proof for these cats being able to imitate human voices remains unproven.\n \n
+		</text>
+	</string>
+
+	<string id="psy_dog">
+		<text>Chernobyl Dog</text>
+	</string>
+	<string id="enc_mutant_psydog">
+		<text>\n \nAt first glance, looking similar to an ordinary pseudodog, the Chernobyl dog is capable of creating phantoms of itself with each of them able to inflict real and terrible injuries. The nature of this incredible ability remains unknown because no scientist has had the opportunity to study one of these beasts in captivity. These mysterious dog mutants have so far only been encountered within the Brain Scorcher area, but it is entirely plausible that there are more of them in the center of the Zone. It is precisely this inaccessibility that has prevented specimens from being acquired for study purposes. Scientists theorize that Chernobyl dogs possess a unique psi-ability, which grants them some kind of intellect possibly developed by the influence of the Brain Scorcher. Observations of these beasts in action revealed terribly efficient tactics, including encirclement by decoy phantoms while the original Chernobyl dog stays back and watches the slaughter unfold...
+		</text>
+	</string>
+
+	<string id="Chimera">
+		<text>Chimera</text>
+	</string>
+	<string id="enc_mutant_chimera_general">
+		<text>\n \nThe result of horrible genetic mutation on an unidentified organism? Perhaps a victim of cruel experimentation? The origin of this beast remains unknown. Adult specimens can reach up to 1.4 meters in length. A highly intelligent, strong and swift beast whose attacks and predatory habits resemble that of a tiger. Prefers to remain in concealment and strike victims from the back without a single sound. Doubled essential organs and vital systems lead to extreme levels of endurance with the beast able to survive wounds normally fatal otherwise. This is additionally amplified by extraordinary regenerative abilities. Their only worthy natural opponents in the Zone are Chernobyl dogs and Pseudogiants.\n \n
+		</text>
+	</string>
+
+	<string id="Zombie">
+		<text>Civil Zombie</text>
+	</string>
+	<string id="enc_mutant_zombie_general">
+		<text>\n \nThe Brain Scorcher strips its victim of mind and reason, leaving only an empty shell. The brainless bodies then turn into zombies, following only the most basic instincts, wandering aimlessly around the Zone without weapons or clothing. Zombies are little more than sluggish walking corpses, caring only about food and sleep. They eat and drink just about anything they can get their claws on, thus they are virtually soaked in radiation and toxic waste. Usually they roam the Zone without any apparent purpose or just lie corpse-like in abandoned buildings. However, as soon as they sense the presence, they attack immediately and some are even capable of using firearms to a very limited ability. Experienced stalkers have learned to avoid them and preserve ammo.\n \n
+		</text>
+	</string>
+
+	<string id="Controller">
+		<text>Controller</text>
+	</string>
+	<string id="enc_mutant_controller_general">
+		<text>\n \nA rare humanoid mutant more commonly seen near the center of the Zone. Bears a superficial resemblance to a human with a disproportionately large head and diseased looking skin. Possesses a good level of intelligence and perception and has the ability to control the behavior of less developed creatures. Mature specimens are reportedly capable of taking control over the human mind. This may lead to the destruction of higher cognition, reducing the victim into a vegetative or zombified state or in more complex cases, may influence the victim to commit suicide. This is a ferocious enemy and even the most experienced stalkers are afraid of meeting it. Veterans warn that Controllers prefer to lay in wait and allow you to approach before striking though it is possible to sense the telepathic probing of a Controller if it is nearby, giving advanced warning of its presence.\n \n
+		</text>
+	</string>
+
+	<string id="Crow">
+		<text>Crow</text>
+	</string>
+	<string id="enc_mutant_crow_general">
+		<text>\n \nThe only bird species to have survived in the Zone, enduring increased radiation levels and effectively avoiding anomalies. While the army pilots need to rely on complex detectors to avoid gravitational disturbances, the crow seems to rely on its own senses; a mystery that drives ornithologists and biologists mad. Various theories attempting to explain the phenomenon exist, with all of them pointing to a highly specialized development of the brain.\n \n
+		</text>
+	</string>
+
+	<string id="electrochimera">
+		<text>Electrochimera</text>
+	</string>
+	<string id="enc_mutant_electrochimera">
+		<text>\n \nA variation of standard Chimera, these unique mutants inhabit areas with an intense accumulation of electrical anomalies from where they are able to draw additional energy. They are notably harder to kill and way more dangerous than ordinary Chimeras. This is due to their ability to accumulate and violently discharge their static electrical potential. The mystery behind the beast's origin are shrouded in mere rumors and campfire stories. Scientists can only theorize as to the evolutionary processes behind the development of such an ability. Some of the most senior veteran stalkers claim that these mutants have only started to be seen around the Zone following a massive surge two years prior. The few survivors of this event talk about a sudden underground rumble in the Brain Scorcher area, followed by an enormous electrical discharge from a concrete vent leading to an unidentified subterranean structure. This discharge annihilated every living being within a 3km radius. The only creatures to survive were a small handful of Chimeras, and it is plausible that they gained their ability due to this cataclysmic event. It unfortunately wasn't long before they scattered all around the Zone.\n \n
+		</text>
+	</string>
+
+	<string id="Flesh">
+		<text>Flesh</text>
+	</string>
+	<string id="enc_mutant_flesh_general">
+		<text>\n \nLike most other living creatures in the Zone, the domestic pig also underwent serious biological changes since the day of the catastrophe. It seems the genes responsible for metabolism were especially affected in this case. Mutant pigs, known simply as "Flesh" among the stalkers, are one of the most vivid examples of the Zone's disastrous perversion of nature. Mutant pigs developed a protective layer of scales and exoskeletal plates. Their regeneration potential increased several times, as did the complexity of their nervous system. Just like a normal pig, a Flesh is an omnivore and may attack a stalker if hungry.\n \n
+		</text>
+	</string>
+
+	<string id="Fracture">
+		<text>Fracture</text>
+	</string>
+	<string id="enc_mutant_fracture_general">
+		<text>\n \nEither a result of unknown mutations during some artificial experiment or the outcome of the Zone's influence on human survivors. Strongly marked hypertrophy of the extremities. Expresses slight psi-abilities. Humanoid outward appearance and the manner to stoop and hide its hand under a cloak give the mutant a look of a vagrant. The creature is artful at attracting stalkers by starting a conversation or asking a question. When the victim turns its back, the mutant stands up and attacks by means of its powerful extremity. Has been seen to feed on rats, blind dogs and fleshes. Rare cases have them chasing lonely stalkers, attacking them in the night.\n \n
+		</text>
+	</string>
+
+	<string id="Zombieg">
+		<text>Ghost Zombie</text>
+	</string>
+	<string id="enc_mutant_zombieg_general">
+		<text>\n \nNobody can give an explanation for the "ghost zombie" phenomenon. These strange creatures are different from common zombies because they are completely immaterial, resembling ethereal entities capable of attacking living beings. This could also explain their higher vitality when compared to normal zombies.\n \n
+		</text>
+	</string>
+
+	<string id="Rat_plague">
+		<text>Plague Rat</text>
+	</string>
+	<string id="enc_mutant_rat_plague">
+		<text>\n \n"Plague rats" are infested with a disease of mysterious origin. Some suspect they escaped from underground labs where they originally underwent bio-weapon research. In no time they managed to spread all over the Zone and multiplied, furthering the spread of the plague. Some scientists hypothesized that the rats originally emerged from lab X-18, where they had been used for testing the samples acquired by KGB agents in Great Britain after certain events during the late seventies. The experiments involved the cultivation of flies within the brain of the subject. The brain would first be primed for habitation by altering brain chemistry. This process resulted in creation of a perfect environment for the maggots, but the alteration of the brain was very soon followed by pseudo-death of the host. It is unknown whether this experimentation was ultimately intended as a bio-weapon against humans. For this reason, plague rats are best avoided at all cost with the effect of the plague on the human brain being unpredictable.\n \n
+		</text>
+	</string>
+
+	<string id="Zombie_plague">
+		<text>Plague Zombie</text>
+	</string>
+	<string id="enc_mutant_zombie_plague">
+		<text>\n \nWho said there are no dangerous insects in the Zone? It has been considered that way until recent testimony of "Fedka Pump", the only survivor from his group. They managed to come very close to the Brain Scorcher, where they encountered a strange creature, believed to be an ordinary zombie roving for food at first. As they got near, they heard a strange hum very similar to that of buzzing insects and the sounds grew louder as the mutant approached. Then, within a blink of an eye, the sky turned black and hordes of insects swarmed the stalkers, infiltrating every nook and gap between their clothing and armor. Fedka himself survived only thanks to the totally enclosed suit he had obtained from the ecologists for his good service. The scientists were the first to hear his testimony and they came to the conclusion that the so-called "Plague zombie" became an ideal "home" for a new breed of mutated insects, voraciously attracted to decomposing, radioactive flesh. These insect vermin have a habit of attacking anything that may danger their host. Within large hordes of zombies, they may spread with an alarming rate and infest others to create highly lethal walking nests for anyone without an enclosed environment suit.\n \n
+		</text>
+	</string>
+
+	<string id="Poltergeist">
+		<text>Poltergeist</text>
+	</string>
+	<string id="enc_mutant_poltergeist_general">
+		<text>\n \nSupernatural in the eyes of some, these are invisible creatures that haunt the deeper reaches of the Zone, usually old, abandoned buildings. Nothing is known about their origin, although rumors in circulation claim they are spirits of stalkers hit by a massive wave of radiation. Their mysterious appearances and disappearances seem to correspond to the poltergeist legend, hence the name. Known encounters with poltergeists are quite diverse, from mischievous laughter and blood-chilling howling, to deadly fireballs appearing out of nowhere. Unfortunately, all information about the poltergeist phenomenon originates from unclear and contradictory stories of questionable validity.\n \n
+		</text>
+	</string>
+
+	<string id="Pseudodog">
+		<text>Pseudodog</text>
+	</string>
+	<string id="enc_mutant_pseudodog_general">
+		<text>\n \nDespite the name, the Pseudodogs evolved directly from wolves. The animals inhabiting the forests at the time of the catastrophe gave rise to one of the Zone's most dangerous mutant species. Pseudodogs are about as different from mutant dogs as wild wolves differ from poodles. The creatures mark and guard their territory carefully, attacking anyone or anything stupid enough to venture onto their land. Lightning-fast reflexes, uncanny dexterity and razor-sharp teeth make the Pseudodog a formidable enemy for even large mutants and well-armed stalkers.\n \n
+		</text>
+	</string>
+
+	<string id="Pseudogiant">
+		<text>Pseudogiant</text>
+	</string>
+	<string id="enc_mutant_pseudogiant_general">
+		<text>\n \nThe Pseudogiant resembles a massive, drop-shaped abdomen with a pair of disproportionately large limbs which function as arms and legs simultaneously. The creature uses these appendages to move around and grab its victims. An adult Pseudogiant can weigh up to two tons and stand 2 meters tall. Their clumsy appearance might be deceiving, since they can move very rapidly if needed. Their muscles are exceptionally powerful and their bones are as hard as steel. The creature's brain is protected by a sturdy (up to 10 centimeters thick) skull, while many complex functions are controlled by the spinal medulla. Another astonishing feature of the beast is its ability to create local shock waves, which damage all living things in the vicinity.\n \n
+		</text>
+	</string>
+
+	<string id="psy-burer">
+		<text>Psi-burer</text>
+	</string>
+	<string id="enc_mutant_psyburer">
+		<text>\n \nAnother horrible inhabitant of the Zone's many catacombs, a powerful mutant of possible human origin, twisted terribly by the Zone's influence. This malicious mutant differs from regular Burers due to a strange psy-aura which surrounds them. Apparently the ability to telepathically scan the environment developed into the power to extract "psi-energy" from its victim. Experienced stalkers who have encountered these dwarf mutants and managed to escape, spoke of a severe headache, vision distortion and disorientation when in close proximity to the psy-field emitted by the mutants. Survivors also mentioned auditory hallucinations as a possible effect. Some say those sounds are the screams of all the stalkers who died when their psy-energy was extracted.\n \n
+		</text>
+	</string>
+
+	<string id="Rat_weak">
+		<text>Rat</text>
+	</string>
+	<string id="enc_mutant_rat_general">
+		<text>\n \nAfter people abandoned the exclusion Zone during the first incident, rats flourished in number and continue to thrive in the Zone. They are expert survivors and instinctively avoid anomalies and emissions. Their main habitats are sewage headers, tunnels and basements. These animals seldom leave the underground, and will aggressively attack in swarms if threatened. The Zone did not influence their phenotype, although they now posses an increased resistance to mutation sustained from ionizing radiation.\n \n
+		</text>
+	</string>
+
+	<string id="Snork">
+		<text>Snork</text>
+	</string>
+	<string id="enc_mutant_snork_general">
+		<text>\n \nIt seems these creatures were human at some point, though it is difficult to imagine what conditions could turn a human being into such a disgusting beast. Snorks are insane creatures leading a beast's life and differing little from other carnivorous monsters in the Zone. They move on all fours in long jumps, constantly sniffing the ground in hope of picking up the scent of prey. They hunt carefully, in a calculated manner, frequently setting up ambushes. Thanks to its uncanny reflexes and powerful muscles, the Snork can approach a victim, pin it down in one long, accurate jump and then tear it to shreds in a matter of seconds. Strips of army uniforms and other clothing are occasionally found on their bodies so it stands to reason that they are all that's left of missing military stalkers.\n \n
+		</text>
+	</string>
+
+	<string id="Tushkano">
+		<text>Tushkano</text>
+	</string>
+	<string id="enc_mutant_tushkano">
+		<text>\n \nAlthough they bear a striking resemblance to jerboas, there is actually no link between the two. Attempts at determining the exact species from which this rodent evolved have so far been unsuccessful, although its ancestor must have been a gregarious rodent. Reaching up to 40cm at the shoulder, the animal is far more dexterous, aggressive and ravenous than its desert cousin. Mutant rodents live mainly in basements of destroyed buildings, feeding on everything they can get their teeth into, from plants to careless stalkers. Occasionally a pack of rodents will attack and kill large animals and mutants, tearing them apart before they can escape.\n \n
+		</text>
+	</string>
+
+	<string id="Zombie_rusty">
+		<text>Zombie-kamikaze</text>
+	</string>
+	<string id="enc_mutant_zombie_rusty">
+		<text>\n \nNobody can tell for sure if this phenomenal creature exists or not. The reason for such uncertainty is the complete absence of material evidence or direct eyewitness accounts. Since 2010 a rumor has circulated around the Zone regarding unusually fast moving zombies. These mutants would violently explode upon contact with another living being, whether a fellow mutant or a human. Successful attacks resulted in no surviving witnesses and no traces of the original mutant. stalkers who have met Fang saw that he carried a macabre trophy ever since. A hand that emitted heat and mysteriously protected the stalker from radiation.\n \n
+		</text>
+	</string>
+	
+<!--
+	OTHER
+-->
+
+	<string id="rusty_name">
+		<text>Sakharov's Research Log</text>
+	</string>
+	<string id="rusty_zombie_research_text">
+		<text>...a stalker called "Marked One" has brought a strange object which matches another stalker's ("Ghost") unbelievable description of "the zombie-kamikaze hand".\n
+		Object ID: 75-AF - exploding zombie hand. Anomalous attributes of the specimen are directly associated with the "Burner" anomaly. Much like the artifacts spawned of this anomaly, the hand has the ability to protect against radiation. Additionally, it displays healing qualities: it withdraws toxic substances from the human body and boosts the tissue regeneration process. Based on the results of the research data it can be concluded that the zombie-kamikaze's metabolism is greatly increased. Theoretically, it may be the cause for their ability to self-detonate. The mutant's tissues are highly saturated with a variety of sulfuric gases in very volatile states. In combination with the effect of the "Burner" anomaly, the tissues become so extremely flammable that any disturbance leads to an explosive reaction. When in a stable state, the substance displays amazing regeneration abilities. In contrast with other zombie species, representatives of this one are really ALIVE, in the literal sense. These creatures are amazing indeed! An enormous amount of scientific information could have been obtained, had a specimen of this kind been captured alive! However, such an opportunity is very much impossible due to their "explosive temper". I issued the order to transfer the 75-AF sample to the central laboratory for further detailed research. - Prof. A.P. Sakharov\n \n
+		</text>
+	</string>
+
+<!--
+	UI
+-->
+
+   <string id="dead_monster_need_knife">
+      <text>Need Knife to Cut Trophy\n
+	  Drag Corpse (SHIFT+$$ACTION_USE$$)</text>
+   </string>
+   <string id="dead_monster_use">
+      <text>Cut Trophy ($$ACTION_USE$$)\n
+	  Drag Corpse (SHIFT+$$ACTION_USE$$)</text>
+   </string>
+   <string id="dead_monster_used">
+      <text>Damaged Carcass\n
+	  Drag Corpse (SHIFT+$$ACTION_USE$$)</text>
+   </string>
+   <string id="farcry_knife_needed">
+      <text>Equip a knife to cut a trophy</text>
+   </string>
+
+	<string id="Mutants">
+		<text>Animals &amp; Mutants</text>
+	</string>
+	<string id="General">
+		<text>General Information</text>
+	</string>
+
 </string_table>

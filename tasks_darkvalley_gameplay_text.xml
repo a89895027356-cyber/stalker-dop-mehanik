@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="tasks_darkvalley_0">
-  <text>Убить Фраера</text>
+  <text>Eliminate Friar</text>
   </string>
  <string id="tasks_darkvalley_1">
-  <text>Убить Фраера</text>
+  <text>Eliminate Friar</text>
   </string>
  <string id="tasks_darkvalley_2">
-  <text>Убить Фраера.</text>
+  <text>Eliminate Friar</text>
   </string>
  <string id="tasks_darkvalley_3">
-  <text>Фраер</text>
+  <text>Friar</text>
   </string>
  <string id="tasks_darkvalley_4">
-  <text>Вернуться к главарю бандитов за наградой</text>
+  <text>Return to Borov for reward</text>
   </string>
  <string id="tasks_darkvalley_5">
-  <text>Боров</text>
+  <text>Borov</text>
   </string>
  <string id="tasks_darkvalley_6">
-  <text>Найти тайник Пули</text>
+  <text>Find Skull's SVD</text>
   </string>
  <string id="tasks_darkvalley_7">
-  <text>Найти тайник Пули</text>
+  <text>Find Skull's SVD</text>
   </string>
  <string id="tasks_darkvalley_8">
-  <text>Найти тайник Пули</text>
+  <text>Find Skull's SVD</text>
   </string>
  <string id="tasks_darkvalley_9">
   <text>Find Skull's SVD</text>
@@ -34,111 +34,111 @@
   <text>Skull's SVD</text>
   </string>
  <string id="tasks_darkvalley_11">
-  <text>Убить долговца Пулю.</text>
+  <text>Kill Bullet, the Dutyer</text>
   </string>
  <string id="tasks_darkvalley_12">
-  <text>Убить долговца Пулю</text>
+  <text>Kill Bullet, the Dutyer</text>
   </string>
  <string id="tasks_darkvalley_13">
-  <text>Убить долговца Пулю.</text>
+  <text>Kill Bullet, the Dutyer</text>
   </string>
  <string id="tasks_darkvalley_14">
-  <text>Убить долговца Пулю.</text>
+  <text>Kill Bullet, the Dutyer</text>
   </string>
  <string id="tasks_darkvalley_15">
-  <text>Пуля</text>
+  <text>Bullet</text>
   </string>
  <string id="tasks_darkvalley_16">
-  <text>Принести документы Бармена главарю бандитов</text>
+  <text>Bring Barkeep's docs to Borov</text>
   </string>
  <string id="tasks_darkvalley_17">
-  <text>Найти документы в охраняемой комнате у бармена</text>
+  <text>Find the documents in the Barkeep's guarded room</text>
   </string>
  <string id="tasks_darkvalley_18">
-  <text>Найти документы в охраняемой комнате у Бармена</text>
+  <text>Find the documents in the Barkeep's guarded room</text>
   </string>
  <string id="tasks_darkvalley_19">
-  <text>Принести украденные у бармена документы главарю бандитов</text>
+  <text>Bring the stolen Barkeep's docs to Borov</text>
   </string>
  <string id="tasks_darkvalley_20">
-  <text>Пличко</text>
+  <text>Plichko</text>
   </string>
  <string id="tasks_darkvalley_21">
-  <text>Найти КПК Вована</text>
+  <text>Find Vovan's PDA</text>
   </string>
  <string id="tasks_darkvalley_22">
-  <text>Найти КПК Вована</text>
+  <text>Find Vovan's PDA</text>
   </string>
  <string id="tasks_darkvalley_23">
-  <text>Найти КПК Вована</text>
+  <text>Find Vovan's PDA</text>
   </string>
  <string id="tasks_darkvalley_24">
-  <text>КПК Вована</text>
+  <text>Vovan's PDA</text>
   </string>
  <string id="tasks_darkvalley_25">
-  <text>Принести КПК Вовану</text>
+  <text>Bring the PDA to Vovan</text>
   </string>
  <string id="tasks_darkvalley_26">
-  <text>Вован</text>
+  <text>Vovan</text>
   </string>
  <string id="tasks_darkvalley_27">
-  <text>Убить "Черного археолога"</text>
+  <text>Kill the "Dark Archaeologist"</text>
   </string>
  <string id="tasks_darkvalley_28">
-  <text>Убить "Черного археолога"</text>
+  <text>Kill the "Dark Archaeologist"</text>
   </string>
  <string id="tasks_darkvalley_29">
-  <text>Убить диггера по кличке "Черный археолог"</text>
+  <text>Kill a digger named the "Dark archaeologist"</text>
   </string>
  <string id="tasks_darkvalley_30">
   <text>Dark Archaeologist</text>
   </string>
  <string id="tasks_darkvalley_31">
-  <text>Доложить Хитрюге о выполнении заказа.</text>
+  <text>Report to Sly on the status of the assignment.</text>
   </string>
  <string id="tasks_darkvalley_32">
-  <text>Хитрюга</text>
+  <text>Sly</text>
   </string>
  <string id="tasks_darkvalley_33">
-  <text>Пойти на "стрелку" с бандитами Борова</text>
+  <text>Going on a "shooting spree" with Borov's gangsters</text>
   </string>
  <string id="tasks_darkvalley_34">
-  <text>Пойти на "стрелку" с бандитами Борова</text>
+  <text>Going on a "shooting spree" with Borov's gangsters</text>
   </string>
  <string id="tasks_darkvalley_35">
-  <text>Встретиться с людьми Борова</text>
+  <text>Meet Borov's people</text>
   </string>
  <string id="tasks_darkvalley_36">
-  <text>Калигула</text>
+  <text>Caligula</text>
   </string>
  <string id="tasks_darkvalley_37">
-  <text>Отправиться с ними на место встречи со сталкерами</text>
+  <text>Go with them to the meeting place with the stalkers</text>
   </string>
  <string id="tasks_darkvalley_38">
-  <text>Прикрыть бандитов во время стрелки</text>
+  <text>Cover the bandits during the shootout</text>
   </string>
  <string id="tasks_darkvalley_39">
-  <text>Калигула</text>
+  <text>Caligula</text>
   </string>
  <string id="tasks_darkvalley_40">
-  <text>Ликвидировать Борова</text>
+  <text>Eliminate Borov.</text>
   </string>
  <string id="tasks_darkvalley_41">
-  <text>Ликвидировать Борова</text>
+  <text>Eliminate Borov.</text>
   </string>
  <string id="tasks_darkvalley_42">
-  <text>Занять снайперскую позицию возле базы бандитов</text>
+  <text>Take a sniper position near the bandit base</text>
   </string>
  <string id="tasks_darkvalley_43">
-  <text>Снайперская позиция</text>
+  <text>Sniper position</text>
   </string>
  <string id="tasks_darkvalley_44">
-  <text>Убить Борова</text>
+  <text>Kill Borov</text>
   </string>
  <string id="tasks_darkvalley_45">
-  <text>Доложить о выполнении Мамаю</text>
+  <text>Report back to Mamai</text>
   </string>
  <string id="tasks_darkvalley_46">
-  <text>Мамай</text>
+  <text>Mamai</text>
   </string>
  </string_table>

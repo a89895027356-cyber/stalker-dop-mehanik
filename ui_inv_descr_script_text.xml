@@ -1,89 +1,87 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
 	<string id="descr_condition">
-		<text>Состояние</text>
+		<text>Condition</text>
 	</string>
 	<string id="descr_cost">
-		<text>Цена</text>
+		<text>Price</text>
 	</string>
 	<string id="descr_rub">
-		<text>рублей</text>
+		<text>rubles</text>
 	</string>
 	<string id="descr_weight">
-		<text>Вес</text>
+		<text>Weight</text>
 	</string>
 	<string id="descr_kg">
-		<text>кг</text>
+		<text>kg</text>
 	</string>
 	<string id="descr_weight_power">
-		<text>Переносимый вес</text>
+		<text>Carry weight</text>
 	</string>
 	<string id="descr_damage">
-		<text>Убойность оружия</text>
+		<text>Weapon damage</text>
 	</string>
 	<string id="descr_damage_ammo">
-		<text>Убойность патронов</text>
+		<text>Ammo damage</text>
 	</string>
 	<string id="descr_distance">
-		<text>Дальность</text>
+		<text>Range</text>
 	</string>
 	<string id="descr_knife_distance">
-		<text>Дистанция удара</text>
+		<text>Melee range</text>
 	</string>
 	<string id="descr_radius">
-		<text>Опасный радиус</text>
+		<text>Blast radius</text>
 	</string>
 	<string id="descr_meters">
-		<text>метров</text>
+		<text>m</text>
 	</string>
 	<string id="descr_rate">
-		<text>Скорострельность</text>
+		<text>Fire rate</text>
 	</string>
 	<string id="descr_speed">
-		<text>в/мин</text>
+		<text>RPM</text>
 	</string>
 	<string id="descr_mag_size">
-		<text>Вместимость</text>
+		<text>Magazine size</text>
 	</string>
 	<string id="descr_ammo">
-		<text>патронов</text>
+		<text>rounds</text>
 	</string>
 	<string id="descr_wear_per_use">
-		<text>Износ за использование</text>
+		<text>Wear per use</text>
 	</string>
 	<string id="descr_wear_per_shot">
-		<text>Износ за выстрел</text>
+		<text>Wear per shot</text>
 	</string>
 	<string id="descr_accuracy">
-		<text>Точность</text>
+		<text>Accuracy</text>
 	</string>
 
 	<string id="descr_ammo_weapon">
-		<text>Боеприпасы</text>
+		<text>Ammunition</text>
 	</string>
 	<string id="descr_scope">
-		<text>Прицел</text>
+		<text>Scope</text>
 	</string>
 	<string id="descr_scopes">
-		<text>Прицелы</text>
+		<text>Scopes</text>
 	</string>
 	<string id="descr_silencer">
-		<text>Глушитель</text>
+		<text>Suppressor</text>
 	</string>
 	<string id="descr_pg">
-		<text>Подствольный гранатомет</text>
-	</string>
-	
-	<string id="descr_time">
-		<text>Время действия</text>
-	</string>
-	<string id="descr_seconds">
-		<text>секунд</text>
-	</string>
-	
-	
-	<string id="descr_intox">
-		<text>Интоксикация</text>
+		<text>Grenade launcher</text>
 	</string>
 
-</string_table>
+	<string id="descr_time">
+		<text>Duration</text>
+	</string>
+	<string id="descr_seconds">
+		<text>sec</text>
+	</string>
+
+	<string id="descr_intox">
+		<text>Toxicity</text>
+	</string>
+ </string_table>

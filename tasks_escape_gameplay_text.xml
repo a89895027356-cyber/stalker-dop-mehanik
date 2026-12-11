@@ -1,214 +1,214 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="tasks_escape_0">
-  <text>Принести артефакт "Кровь камня"</text>
+  <text>Bring the artifact "Radioactive Stone Blood"</text>
   </string>
  <string id="tasks_escape_1">
-  <text>Принести артефакт "Кровь камня"</text>
+  <text>Bring the artifact "Radioactive Stone Blood"</text>
   </string>
  <string id="tasks_escape_2">
-  <text>Найти артефакт</text>
+  <text>Find an artifact</text>
   </string>
  <string id="tasks_escape_3">
-  <text>Принести артефакт Торговцу</text>
+  <text>Bring the artifact to the Trader</text>
   </string>
  <string id="tasks_escape_4">
-  <text>Найти выживших после обстрела</text>
+  <text>Search for the helicopter attack survivors</text>
   </string>
  <string id="tasks_escape_5">
-  <text>Найти выживших после обстрела</text>
+  <text>Search for the helicopter attack survivors</text>
   </string>
  <string id="tasks_escape_6">
-  <text>Сигнал SOS</text>
+  <text>SOS signal</text>
   </string>
  <string id="tasks_escape_7">
-  <text>Принести динамит Волку</text>
+  <text>Bring the dynamite to Wolf</text>
   </string>
  <string id="tasks_escape_8">
-  <text>Принести динамит Волку</text>
+  <text>Bring the dynamite to Wolf</text>
   </string>
  <string id="tasks_escape_9">
-  <text>Найти динамит на АТП</text>
+  <text>Find the dynamite at the factory</text>
   </string>
  <string id="tasks_escape_10">
-  <text>Отнести динамит Волку</text>
+  <text>Take the dynamite to Wolf</text>
   </string>
  <string id="tasks_escape_11">
-  <text>Отыскать пропавшего новичка</text>
+  <text>Find the missing accomplice</text>
   </string>
  <string id="tasks_escape_12">
-  <text>Найти напарника Изгоя, похитившего хабар у тогровца.</text>
+  <text>Find the partner of Outcast, who stole the loot from Sidorovich.</text>
   </string>
  <string id="tasks_escape_13">
-  <text>Найти напарника Изгоя, похитившего хабар у тогровца.</text>
+  <text>Find the partner of Outcast, who stole the loot from Sidorovich.</text>
   </string>
  <string id="tasks_escape_14">
-  <text>Осмотреть тело убитого.</text>
+  <text>Examine the body of the trespasser.</text>
   </string>
  <string id="tasks_escape_15">
-  <text>Осмотреть тело сталкера, погибшего при прорыве через блокпост.</text>
+  <text>Examine the body of the stalker who died when he broke through the roadblock.</text>
   </string>
  <string id="tasks_escape_16">
-  <text>Осмотреть тело сталкера, погибшего при прорыве через блокпост.</text>
+  <text>Examine the body of the stalker who died when he broke through the roadblock.</text>
   </string>
  <string id="tasks_escape_17">
-  <text>Найти схрон группы неизвестных</text>
+  <text>Find the cache of the unknown group</text>
   </string>
  <string id="tasks_escape_18">
-  <text>Найти схрон группы неизвестных.</text>
+  <text>Find the cache of the unknown group.</text>
   </string>
  <string id="tasks_escape_19">
-  <text>Найти схрон группы неизвестных.</text>
+  <text>Find the cache of the unknown group.</text>
   </string>
  <string id="tasks_escape_20">
-  <text>Кэш неизвестной группы</text>
+  <text>Cache of the unknown group</text>
   </string>
  <string id="tasks_escape_21">
-  <text>Найти следы группы на Агропроме.</text>
+  <text>Find traces of the group at Agroprom.</text>
   </string>
  <string id="tasks_escape_22">
-  <text>Найти следы группы на Агропроме.</text>
+  <text>Find traces of the group at Agroprom.</text>
   </string>
  <string id="tasks_escape_23">
-  <text>Найти следы группы на Агропроме.</text>
+  <text>Find traces of the group at Agroprom.</text>
   </string>
  <string id="tasks_escape_24">
-  <text>Махновец</text>
+  <text>Makhnovec</text>
   </string>
  <string id="tasks_escape_25">
-  <text>Найти хабар Сидоровича.</text>
+  <text>Find Sidorovich's merchandise.</text>
   </string>
  <string id="tasks_escape_26">
-  <text>Найти Вована, забрать у него хабар и возвратить торговцу.</text>
+  <text>Find Vovan, retrieve the merchandise and return it to the merchant.</text>
   </string>
  <string id="tasks_escape_27">
-  <text>Найти Вована в Темной долине.</text>
+  <text>Find Vovan in the Dark Valley.</text>
   </string>
  <string id="tasks_escape_28">
-  <text>Вован</text>
+  <text>Vovan</text>
   </string>
  <string id="tasks_escape_29">
-  <text>Забрать у Вована хабар и возвратить Сидоровичу.</text>
+  <text>Take the loot from Vovan and return it to Sidorovich.</text>
   </string>
  <string id="tasks_escape_30">
-  <text>Сидорович</text>
+  <text>Sidorovich</text>
   </string>
  <string id="tasks_escape_31">
-  <text>Показать блокнот Федьки Сидоровичу.</text>
+  <text>Show Fedka's notebook to Sidorovich.</text>
   </string>
  <string id="tasks_escape_32">
-  <text>Показать блокнот Федьки Сидоровичу.</text>
+  <text>Show Fedka's notebook to Sidorovich.</text>
   </string>
  <string id="tasks_escape_33">
-  <text>Показать блокнот Федьки Сидоровичу.</text>
+  <text>Show Fedka's notebook to Sidorovich.</text>
   </string>
  <string id="tasks_escape_34">
-  <text>Сидорович</text>
+  <text>Sidorovich</text>
   </string>
  <string id="tasks_escape_35">
-  <text>Поговорить с Изгоем.</text>
+  <text>Talk to Outcast.</text>
   </string>
  <string id="tasks_escape_36">
-  <text>Поговорить с Изгоем и выяснить у него подробности происшедшего.</text>
+  <text>Talk to Outcast and ask him for details of what happened.</text>
   </string>
  <string id="tasks_escape_37">
-  <text>Поговорить с Изгоем и выяснить у него подробности происшедшего.</text>
+  <text>Talk to Outcast and ask him for details of what happened.</text>
   </string>
  <string id="tasks_escape_38">
-  <text>Изгой</text>
+  <text>Outcast</text>
   </string>
  <string id="tasks_escape_39">
-  <text>Поговорить с Наставником о помощи.</text>
+  <text>Talk to Mentor and offer help.</text>
   </string>
  <string id="tasks_escape_40">
-  <text>Поговорить с Наставником и выяснить, какая помощь ему требуеться.</text>
+  <text>Talk to Mentor and find out what kind of help he needs.</text>
   </string>
  <string id="tasks_escape_41">
-  <text>Поговорить с Наставником и выяснить, какая помощь ему требуеться.</text>
+  <text>Talk to Mentor and find out what kind of help he needs.</text>
   </string>
  <string id="tasks_escape_42">
-  <text>Наставник</text>
+  <text>Mentor</text>
   </string>
  <string id="tasks_escape_43">
-  <text>Найти пропавшую экспедицию искателей.</text>
+  <text>Find the missing Seeker expedition.</text>
   </string>
  <string id="tasks_escape_44">
-  <text>Найти пропавшую экспедицию искателей</text>
+  <text>Finding the missing Seeker expedition</text>
   </string>
  <string id="tasks_escape_45">
-  <text>Найти искателя по кличке Сивый</text>
+  <text>Find the Seeker named Blue</text>
   </string>
  <string id="tasks_escape_46">
-  <text>Найти искателя по кличке Змей</text>
+  <text>Find the Seeker named Serpent</text>
   </string>
  <string id="tasks_escape_47">
-  <text>Найти искателя по кличке Ушастый</text>
+  <text>Find the Seeker named Eeyore</text>
   </string>
  <string id="tasks_escape_48">
-  <text>Найти искателя по кличке Карась</text>
+  <text>Find the Seeker named Caras</text>
   </string>
  <string id="tasks_escape_49">
-  <text>Найти искателя по кличке Пацюк</text>
+  <text>Find the Seeker named Patsyuk</text>
   </string>
  <string id="tasks_escape_50">
-  <text>Найти искателя по кличке Длинный</text>
+  <text>Find the Seeker named Long</text>
   </string>
  <string id="tasks_escape_51">
-  <text>Найти искателя по кличке Болт</text>
+  <text>Find the Seeker named Bolt</text>
   </string>
  <string id="tasks_escape_52">
-  <text>Найти искателя по кличке Козырь</text>
+  <text>Find the Seeker named Card</text>
   </string>
  <string id="tasks_escape_53">
-  <text>Найти искателя по кличке Зеленый</text>
+  <text>Find the Seeker named Green</text>
   </string>
  <string id="tasks_escape_54">
-  <text>Найти искателя по кличке Романтик</text>
+  <text>Find the Seeker named Romantic</text>
   </string>
  <string id="tasks_escape_55">
-  <text>Найти искателя по кличке Сказочник</text>
+  <text>Find the Seeker named Storyteller</text>
   </string>
  <string id="tasks_escape_56">
-  <text>Найти искателя по кличке Сухой</text>
+  <text>Find the Seeker named Dry</text>
   </string>
  <string id="tasks_escape_57">
-  <text>Найти искателя по кличке Абориген</text>
+  <text>Find the Seeker named Aborigen</text>
   </string>
  <string id="tasks_escape_58">
-  <text>Найти искателя по кличке Боцман</text>
+  <text>Find the Seeker named Botsman</text>
   </string>
  <string id="tasks_escape_59">
-  <text>Найти искателя по кличке Знахарь</text>
+  <text>Find the Seeker named Medicine Man</text>
   </string>
  <string id="tasks_escape_60">
-  <text>Найти искателя по кличке Индеец</text>
+  <text>Find the Seeker named Indian</text>
   </string>
  <string id="tasks_escape_61">
-  <text>Найти искателя по кличке Капитан</text>
+  <text>Find the Seeker named Captain</text>
   </string>
  <string id="tasks_escape_62">
-  <text>Рассказать о их местонахождении лидеру группировки Искатели.</text>
+  <text>Tell the leader of the Seekers faction about their whereabouts.</text>
   </string>
  <string id="tasks_escape_63">
-  <text>Лидер Искателей</text>
+  <text>Leader of the Seekers</text>
   </string>
  <string id="tasks_escape_64">
-  <text>Найти гитару Музыканта и принести ее Наставнику</text>
+  <text>Find the Musician's guitar and bring it to Mentor</text>
   </string>
  <string id="tasks_escape_65">
-  <text>Найти гитару Музыканта</text>
+  <text>Find the Musician's Guitar</text>
   </string>
  <string id="tasks_escape_66">
-  <text>Найти гитару Музыканта</text>
+  <text>Find the Musician's Guitar</text>
   </string>
  <string id="tasks_escape_67">
-  <text>Музыкант</text>
+  <text>Musician</text>
   </string>
  <string id="tasks_escape_68">
-  <text>Принести гитару Наставнику</text>
+  <text>Bring the guitar to Mentor</text>
   </string>
  <string id="tasks_escape_69">
-  <text>Наставник</text>
+  <text>Mentor</text>
   </string>
  <string id="tasks_escape_70">
   <text>Выручить брата Лехи Слона из плена</text>
@@ -217,15 +217,15 @@
   <text>Выручить брата Лехи Слона из плена</text>
   </string>
  <string id="tasks_escape_72">
-  <text>Договориться с командиром военного блокпоста</text>
+  <text>Negotiate with the commander of the military checkpoint</text>
   </string>
  <string id="tasks_escape_73">
-  <text>Командир блокпоста</text>
+  <text>Roadblock Commander</text>
   </string>
  <string id="tasks_escape_74">
-  <text>Освободить брата Лехи Слона</text>
+  <text>Release Lekha Elephant's brother</text>
   </string>
  <string id="tasks_escape_75">
-  <text>Брат Лехи Слона</text>
+  <text>Lekha Elephant's Brother</text>
   </string>
  </string_table>

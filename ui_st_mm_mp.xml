@@ -1,240 +1,243 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="game type">
-		<text>ТИП ИГРЫ</text>
+		<text>GAME TYPE</text>
 	</string>
 	<string id="icon">
-		<text>ЗНАЧКИ</text>
+		<text>ICONS</text>
 	</string>
 	<string id="map">
-		<text>КАРТА</text>
+		<text>MAP</text>
 	</string>
 	<string id="mm_mp_allowvoting">
-		<text>Разрешить голосование</text>
+		<text>Allow voting</text>
 	</string>
 	<string id="mm_mp_anomalytime">
-		<text>Время аномалии (мин.)</text>
+		<text>Anomaly time (min)</text>
 	</string>
 	<string id="mm_mp_artefactcapture">
-		<text>Захват артефакта</text>
+		<text>Artifact capture</text>
 	</string>
 	<string id="mm_mp_artefdelay">
-		<text>Задержка артефакта</text>
+		<text>Artifact delay (sec)</text>
 	</string>
 	<string id="mm_mp_artefnum">
-		<text>Кол-во артефактов</text>
+		<text>Number of artifacts</text>
 	</string>
 	<string id="mm_mp_artefstay">
-		<text>Время артефакта</text>
+		<text>Artifact life (min)</text>
 	</string>
 	<string id="mm_mp_autoteambalance">
-		<text>Автобаланс команд</text>
+		<text>Auto team-balancing</text>
 	</string>
 	<string id="mm_mp_autoteamswap">
-		<text>Автосмена команд</text>
+		<text>Auto team-swap</text>
 	</string>
 	<string id="mm_mp_avail_maps">
-		<text>ДОСТУПНЫЕ КАРТЫ</text>
+		<text>AVAILABLE MAPS</text>
 	</string>
 	<string id="mm_mp_cancel">
-		<text>Отмена</text>
+		<text>Cancel</text>
 	</string>
 	<string id="mm_mp_cd_key">
 		<text>CD-Key</text>
 	</string>
 	<string id="mm_mp_client">
-		<text>Клиент</text>
+		<text>Client</text>
 	</string>
 	<string id="mm_mp_create">
-		<text>Создать</text>
+		<text>Create</text>
 	</string>
 	<string id="mm_mp_damageblock">
-		<text>Неуязвимость (сек.)</text>
+		<text>Invulnerability</text>
 	</string>
 	<string id="mm_mp_damageblockindicator">
-		<text>Индикатор неуязвимости</text>
+		<text>Invulnerability indicator</text>
 	</string>
 	<string id="mm_mp_deaths">
-		<text>Смерти</text>
+		<text>Deaths</text>
 	</string>
 	<string id="mm_mp_dedicated">
-		<text>Выделенный</text>
+		<text>Dedicated</text>
 	</string>
 	<string id="mm_mp_empty">
-		<text>Пустые</text>
+		<text>Empty</text>
 	</string>
 	<string id="mm_mp_filters">
-		<text>Фильтры</text>
+		<text>Filters</text>
 	</string>
 	<string id="mm_mp_forcerespawn">
-		<text>Рождение (сек.)</text>
+		<text>Forced respawn (s)</text>
 	</string>
 	<string id="mm_mp_fraglimit">
-		<text>Лимит фрагов</text>
+		<text>Frag limit</text>
 	</string>
 	<string id="mm_mp_frags">
-		<text>Фраги</text>
+		<text>Frags</text>
 	</string>
 	<string id="mm_mp_freezetime">
-		<text>Время задержки</text>
+		<text>Freeze time</text>
 	</string>
 	<string id="mm_mp_friendlyfire">
-		<text>Огонь союзника (к.)</text>
+		<text>Friendly damage</text>
 	</string>
 	<string id="mm_mp_friendlyindicators">
-		<text>Индикаторы союзников</text>
+		<text>Friendly indicators</text>
 	</string>
 	<string id="mm_mp_friendlynames">
-		<text>Имена друзей</text>
+		<text>Friendly names</text>
 	</string>
 	<string id="mm_mp_full">
-		<text>Полные</text>
+		<text>Full</text>
 	</string>
 	<string id="mm_mp_gamemode">
-		<text>Режим</text>
+		<text>Mode</text>
 	</string>
 	<string id="mm_mp_host_port">
-		<text>IP/хост: порт</text>
+		<text>IP/host:port</text>
 	</string>
 	<string id="mm_mp_internet">
-		<text>Интернет</text>
+		<text>Internet</text>
 	</string>
 	<string id="mm_mp_join">
-		<text>Присоединиться</text>
+		<text>Join</text>
 	</string>
 	<string id="mm_mp_lan">
-		<text>Локальная сеть</text>
+		<text>LAN</text>
 	</string>
 	<string id="mm_mp_listenservers">
-		<text>Не выделенные</text>
+		<text>Listen</text>
 	</string>
 	<string id="mm_mp_mapratation">
-		<text>Список карт</text>
+		<text>Map list</text>
 	</string>
 	<string id="mm_mp_maxplayers">
-		<text>Макс. игроков</text>
+		<text>Max players</text>
 	</string>
 	<string id="mm_mp_network_connection">
-		<text>Сетевое соединение</text>
+		<text>Network connection</text>
 	</string>
 	<string id="mm_mp_noanomalies">
-		<text>Без аномалий</text>
+		<text>No anomalies</text>
 	</string>
 	<string id="mm_mp_options">
-		<text>Опции</text>
+		<text>Options</text>
 	</string>
 	<string id="mm_mp_password">
-		<text>Пароль</text>
+		<text>Password</text>
 	</string>
 	<string id="mm_mp_player_name">
-		<text>Имя игрока:</text>
+		<text>Player name:</text>
 	</string>
 	<string id="mm_mp_players">
-		<text>Игроки</text>
+		<text>Players</text>
 	</string>
 	<string id="mm_mp_publicserver">
-		<text>Интернет-сервер</text>
+		<text>Public server</text>
 	</string>
 	<string id="mm_mp_quickrefresh">
-		<text>Обновить один</text>
+		<text>Quick refresh</text>
 	</string>
 	<string id="mm_mp_rateofchange">
-		<text>Коэф. изменения</text>
+		<text>Change coefficient</text>
 	</string>
 	<string id="mm_mp_refresh">
-		<text>Обновить все</text>
+		<text>Refresh all</text>
 	</string>
 	<string id="mm_mp_reinforcement">
-		<text>Подкрепление (сек.)</text>
+		<text>Reinforcements (s)</text>
 	</string>
 	<string id="mm_mp_respawnoptions">
-		<text>Опции рождения</text>
+		<text>Respawn options</text>
 	</string>
 	<string id="mm_mp_sel_maps">
-		<text>ВЫБРАННЫЕ КАРТЫ</text>
+		<text>SELECTED MAPS</text>
 	</string>
 	<string id="mm_mp_server">
-		<text>Сервер</text>
+		<text>Server</text>
 	</string>
 	<string id="mm_mp_server_list">
-		<text>Список серверов</text>
+		<text>Server list</text>
 	</string>
 	<string id="mm_mp_server_prop">
-		<text>Свойства сервера</text>
+		<text>Server properties</text>
 	</string>
 	<string id="mm_mp_serverinfo">
-		<text>Инфо сервера</text>
+		<text>Server info</text>
 	</string>
 	<string id="mm_mp_serverlist">
-		<text>Сервер</text>
+		<text>Server</text>
 	</string>
 	<string id="mm_mp_servername">
-		<text>Имя сервера</text>
+		<text>Server name</text>
 	</string>
 	<string id="mm_mp_serversettings">
-		<text>Настройки сервера</text>
+		<text>Server settings</text>
 	</string>
 	<string id="mm_mp_spectator">
-		<text>Наблюдатель</text>
+		<text>Spectator</text>
 	</string>
 	<string id="mm_mp_spectator_firsteye">
-		<text>От первого лица</text>
+		<text>First person</text>
 	</string>
 	<string id="mm_mp_spectator_freefly">
-		<text>Свободный полёт</text>
+		<text>Free camera</text>
 	</string>
 	<string id="mm_mp_spectator_freelook">
-		<text>Свободно-привязанный</text>
+		<text>Free-locked</text>
 	</string>
 	<string id="mm_mp_spectator_lookat">
-		<text>От третьего лица</text>
+		<text>Third person</text>
 	</string>
 	<string id="mm_mp_spectator_options">
-		<text>Настройки наблюдателя</text>
+		<text>Spectator settings</text>
 	</string>
 	<string id="mm_mp_spectator_teamonly">
-		<text>Только для команды</text>
+		<text>Team only</text>
 	</string>
 	<string id="mm_mp_startweather">
-		<text>Погода</text>
+		<text>Starting weather</text>
 	</string>
 	<string id="mm_mp_timelimit">
-		<text>Лимит времени (мин.)</text>
+		<text>Time limit (min)</text>
 	</string>
 	<string id="mm_mp_warmuptime">
-		<text>Разогрев (сек.)</text>
+		<text>Warmup (sec)</text>
 	</string>
 	<string id="mm_mp_weatheroptions">
-		<text>Опции погоды</text>
+		<text>Weather options</text>
 	</string>
 	<string id="mm_mp_withoutfriendlyfire">
-		<text>Без огня союзн.</text>
+		<text>No friendly fire</text>
 	</string>
 	<string id="mm_mp_withoutpassword">
-		<text>Без пароля</text>
+		<text>No password</text>
 	</string>
 	<string id="mm_mp_withoutpunkbuster">
-		<text>Без Punk Buster</text>
+		<text>No PunkBuster</text>
 	</string>
 	<string id="mm_mp_withpassword">
-		<text>С паролем</text>
+		<text>Use password</text>
 	</string>
 	<string id="mp_vote_hint">
-		<text>Голосовать ЗА-[$$ACTION_VOTE_YES$$]\nГолосовать ПРОТИВ-[$$ACTION_VOTE_NO$$]\nРезультаты-[$$ACTION_VOTE$$]</text>
+		<text>Vote FOR-[$$ACTION_VOTE_YES$$]\nVote AGAINST-[$$ACTION_VOTE_NO$$]\nResults-[$$ACTION_VOTE$$]</text>
 	</string>
 	<string id="ping">
-		<text>ПИНГ</text>
+		<text>PING</text>
 	</string>
 	<string id="players">
-		<text>ИГРОКИ</text>
+		<text>PLAYERS</text>
 	</string>
 	<string id="server name">
-		<text>ИМЯ СЕРВЕРА</text>
+		<text>SERVER NAME</text>
 	</string>
 	<string id="version">
-		<text>Версия</text>
+		<text>Version</text>
 	</string>
 	<string id="st_mp_gsfilter">
-		<text>Фильтр:</text>
+		<text>Filter:</text>
+	</string>
+	<string id="mm_mp_max_ping">
+		<text>Max ping</text>
 	</string>
 </string_table>

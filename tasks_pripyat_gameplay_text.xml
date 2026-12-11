@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="tasks_pripyat_0">
-  <text>Найти пропавшего снайпера</text>
+  <text>Find the missing sniper</text>
   </string>
  <string id="tasks_pripyat_1">
-  <text>Найти пропавшего снайпера</text>
+  <text>Find the missing sniper</text>
   </string>
  <string id="tasks_pripyat_2">
-  <text>Найти снайпера иностранных наемников</text>
+  <text>Find a foreign mercenary sniper</text>
   </string>
  <string id="tasks_pripyat_3">
-  <text>Снайпер</text>
+  <text>Sniper</text>
   </string>
  <string id="tasks_pripyat_4">
-  <text>Доложить о его местонахождении лидеру наемников</text>
+  <text>Report his whereabouts to the mercenary leader</text>
   </string>
  <string id="tasks_pripyat_5">
-  <text>Стив Денар</text>
+  <text>Steve Denard</text>
   </string>
  </string_table>

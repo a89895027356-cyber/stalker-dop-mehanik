@@ -1,22 +1,21 @@
-<?xml version='1.0' encoding="windows-1251"?>
-<!-- таблица строк-подсказок -->
+<?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
-	<string id="inventory_item_use">
-		<text>Pickup item (default E)</text>
-		<text ln="rus">Поднять предмет (по-умолчанию 'E')</text>
+
+	<string id="car_use">
+		<text>Open door ($$ACTION_USE$$)</text>
 	</string>
 	<string id="character_use">
-		<text>Talk with the person (default E)</text>
-		<text ln="rus">Говорить (по-умолчанию 'E')</text>
+		<text>Talk ($$ACTION_USE$$)</text>
 	</string>
 	<string id="dead_character_use">
-		<text>Search corpse (default E)</text>
+		<text>Search body ($$ACTION_USE$$)</text>
 	</string>
-	<string id="car_use">
-		<text>Open door (default E)</text>
+	<string id="inventory_item_use">
+		<text>Pick up ($$ACTION_USE$$)</text>
 	</string>
 	<string id="physic_shell_use">
-		<text>Move object (default shift+E)</text>
+		<text>Move object ()</text>
 	</string>
+	
 </string_table>
-

@@ -1,332 +1,376 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
 	<string id="completed_task_autosave">
-		<text>Выполнено</text>
+		<text>Completed</text>
 	</string>
 	<string id="updated_task_autosave">
-		<text>Обновлено</text>
+		<text>Updated</text>
 	</string>
 	<string id="sleep_place_spot">
-		<text>Кровать</text>
+		<text>Bed</text>
 	</string>
 	<string id="repairman_spot">
-		<text>Техник</text>
+		<text>Technician</text>
 	</string>
 	<string id="trade_trader_spot">
-		<text>Торговец</text>
+		<text>Trader</text>
 	</string>
 	<string id="questman_spot">
-		<text>Важный персонаж</text>
+		<text>Important character</text>
 	</string>
 	<string id="medic_spot">
-		<text>Медик</text>
+		<text>Medic</text>
 	</string>
 	<string id="hunter_spot">
-		<text>Охотник</text>
+		<text>Hunter</text>
 	</string>
 	<string id="stash_manager_string">
-		<text>Содержимое:</text>
+		<text>Content Description:</text>
 	</string>
-
-	<string id="st_body_kick">
-		<text>Кик ($$ACTION_USE$$).</text>
-	</string>
-	<string id="harvest_need_stronger_knife">
-		<text>Нож непригоден для разделки этого мутанта.</text>
+	<string id="it_is_your_companion_text">
+		<text>Your companion</text>
 	</string>
 	<string id="companion_messages">
-		<text>Ваш напарник </text>
+		<text>Your companion </text>
 	</string>
 	<string id="companion_died">
-		<text> погиб!</text>
+		<text> is dead!</text>
 	</string>
 	<string id="companion_died_bad">
-		<text> погиб в очередной раз! Вы приобрели дурную славу среди сталкеров!</text>
+		<text> is dead! You've gained bad fame among the stalker community!</text>
 	</string>
 	<string id="companion_signal1">
-		<text>Обнаружен сигнал КПК вашего напарника. </text>
-	</string>
-	<string id="companion_became_your_enemy_string">
-		<text> стал вашим врагом!</text>
-	</string>
-	<string id="effector_nightvision_bad">
-		<text>1-е поколение</text>
-	</string>
-	<string id="effector_nightvision_good">
-		<text>2-е поколение</text>
-	</string>
-	<string id="effector_nightvision_grey">
-		<text>3-е поколение</text>
-	</string>
-	<string id="effector_nightvision_elite">
-		<text>4-е поколение</text>
+		<text>Companion's PDA signal located, </text>
 	</string>
 	<string id="companion_signal2">
-		<text> находится поблизости!</text>
+		<text> is nearby!</text>
+	</string>
+	<string id="companion_became_your_enemy_string">
+		<text> became your enemy!</text>
+	</string>
+	<string id="st_body_kick">
+		<text>Kick ($$ACTION_USE$$).</text>
+	</string>
+	<string id="harvest_need_stronger_knife">
+		<text>Knife is unsuitable for field dressing this mutant.</text>
+	</string>
+	<string id="effector_nightvision_bad">
+		<text>1st Gen.</text>
+	</string>
+	<string id="effector_nightvision_good">
+		<text>2nd Gen.</text>
+	</string>
+	<string id="effector_nightvision_grey">
+		<text>3rd Gen.</text>
+	</string>
+	<string id="effector_nightvision_elite">
+		<text>4th Gen.</text>
+	</string>
+	<string id="ui_remkit_out_of_item">
+		<text>SPARES DISMANTLE - NO SUITABLE ITEMS</text>
+	</string>
+	<string id="ui_remkit_select_item">
+		<text>CHOOSE AN ITEM TO BE USED AS SPARES</text>
+	</string>
+	<string id="ui_remkit_invalid_item">
+		<text>ITEM RUINED - CHOOSE ONE IN BETTER CONDITION</text>
+	</string>
+	<string id="ui_remkit_item_not_repaireble">
+		<text>ITEM COULD OR MAY NOT BE REPAIRED ANYMORE</text>
+	</string>
+	<string id="ui_remkit_item_not_wanted">
+		<text>NO REPAIRS NEEDED</text>
+	</string>
+	<string id="ui_remkit_repair_success">
+		<text>REPAIR SUCCESS - ITEM CONDITION INCREASED</text>
+	</string>
+	<string id="ui_remkit_repair_without_changes">
+		<text>ITEM CONDITION UNCHANGED</text>
+	</string>
+	<string id="ui_remkit_repair_failure">
+		<text>REPAIR FAILURE - ITEM CONDITION DECREASED</text>
+	</string>
+	<string id="ui_repair_success">
+		<text>ITEM SUCCESSFULLY REPAIRED</text>
+	</string>	
+	<string id="ui_remkit_repair_nomoney">
+		<text>NOT ENOUGH MONEY</text>
+	</string>
+	<string id="ui_cartrade_nomoney">
+		<text>NOT ENOUGH MONEY</text>
+	</string>	
+	<string id="ui_trunk_select_item">
+		<text>CHOOSE ITEM TO BE TRANSFERRED</text>
+	</string>
+	<string id="ui_trunk_overweight">
+		<text>TRUNK FULL</text>
 	</string>
 	<string id="id_mp_money">
-		<text>Деньги</text>
+		<text>Money</text>
 	</string>
 	<string id="mm_mp_pda_hunt">
-		<text>Бонус за КПК</text>
+		<text>PDA Bonus</text>
 	</string>
 	<string id="st_drink">
-		<text>выпить</text>
+		<text>Drink</text>
 	</string>
 	<string id="st_mp_direct_ip">
-		<text>Прямой IP</text>
+		<text>Direct IP</text>
 	</string>
 	<string id="ui_mm_render_2">
-		<text>Рендер-2</text>
+		<text>Renderer 2</text>
 	</string>
 	<string id="ui_pda_details">
-		<text># /детали</text>
+		<text># /details</text>
 	</string>
 	<string id="ui_st_btn_cancel">
-		<text>Отмена</text>
+		<text>Cancel</text>
 	</string>
 	<string id="ui_st_btn_no">
-		<text>Нет</text>
+		<text>No</text>
 	</string>
 	<string id="ui_st_btn_ok">
-		<text>ОК</text>
+		<text>OK</text>
 	</string>
 	<string id="ui_st_btn_yes">
-		<text>Да</text>
+		<text>Yes</text>
 	</string>
 	<string id="ui_st_cant_run_r2">
-		<text>Вы не можете запустить второй рендер на вашем компьютере</text>
+		<text>You cannot run Renderer 2 on your PC</text>
 	</string>
 	<string id="ui_st_conn_invalid_host">
-		<text>Ошибка соединения: неверный хост</text>
+		<text>CONNECTION ERROR: Invalid host</text>
 	</string>
 	<string id="ui_st_conn_invalid_pass">
-		<text>Ошибка соединения: неверный пароль</text>
+		<text>CONNECTION ERROR: Invalid password</text>
 	</string>
 	<string id="ui_st_conn_rejected_server">
-		<text>Ошибка соединения: соединение прервано сервером</text>
+		<text>CONNECTION ERROR: Connection rejected by server</text>
 	</string>
 	<string id="ui_st_conn_sess_full">
-		<text>Ошибка соединения: сервер заполнен</text>
+		<text>CONNECTION ERROR: Session full</text>
 	</string>
 	<string id="ui_st_days">
-		<text>дн.</text>
+		<text>Days</text>
 	</string>
 	<string id="ui_st_error">
-		<text>Ошибка</text>
+		<text>Error</text>
 	</string>
 	<string id="ui_st_hours">
-		<text>час.</text>
+		<text>hr.</text>
 	</string>
 	<string id="ui_st_leave">
-		<text>Уйти</text>
+		<text>Leave</text>
 	</string>
 	<string id="ui_st_mins">
-		<text>мин.</text>
+		<text>mins</text>
 	</string>
 	<string id="ui_st_months">
-		<text>мес.</text>
+		<text>months</text>
 	</string>
 	<string id="ui_st_params">
-		<text>Параметры</text>
+		<text>Parameters</text>
 	</string>
 	<string id="ui_st_secs">
-		<text>сек.</text>
+		<text>sec.</text>
 	</string>
 	<string id="ui_st_select_one_map">
-		<text>Пожалуйста, выберите хотя бы одну карту</text>
+		<text>Select at least one map</text>
 	</string>
 	<string id="ui_st_take_all">
-		<text>Взять все</text>
+		<text>Take All</text>
 	</string>
 	<string id="ui_st_time_remains">
-		<text>Осталось</text>
+		<text>Remaining</text>
 	</string>
 	<string id="ui_st_trade">
-		<text>Торговать</text>
+		<text>Trade</text>
 	</string>
 	<string id="ui_st_voting_disabled">
-		<text>Голосование отключено</text>
+		<text>Voting Disabled</text>
 	</string>
 	<string id="ui_st_your_items">
-		<text>Вещи Меченого</text>
+		<text>Your Items</text>
 	</string>
 	<string id="st_level">
-		<text>Уровень</text>
+		<text>Level</text>
 	</string>
 	<string id="st_opening_stream">
-		<text>Открытие потока</text>
+		<text>OPENING STREAM</text>
 	</string>
 	<string id="st_loading_cform">
-		<text>Загрузка формы объектов</text>
+		<text>LOADING CFORM</text>
 	</string>
 	<string id="st_prefetching_objects">
-		<text>Кэширование объектов</text>
+		<text>PREFETCHING OBJECTS</text>
 	</string>
 	<string id="st_creating_new_game">
-		<text>Создание новой игры</text>
+		<text>CREATING NEW GAME</text>
 	</string>
 	<string id="st_loading_alife_simulator">
-		<text>Сервер: Загрузка симуляции жизни</text>
+		<text>SERVER: LOADING ALIFE SIMULATOR</text>
 	</string>
 	<string id="st_server_connecting">
-		<text>Сервер: Соединяемся</text>
+		<text>SERVER: CONNECTING</text>
 	</string>
 	<string id="st_loading_saved_game">
-		<text>Загрузка игры</text>
+		<text>LOADING SAVED GAME</text>
 	</string>
 	<string id="st_validating_cdkey">
-		<text>Проверка ключа</text>
+		<text>Validating CD Key</text>
 	</string>
 	<string id="st_loading_ai_objects">
-		<text>Загрузка ИИ объектов</text>
+		<text>LOADING AI OBJECTS</text>
 	</string>
 	<string id="st_client_connecting_to">
-		<text>Клиент: Соединение с</text>
+		<text>CLIENT: CONNECTING TO</text>
 	</string>
 	<string id="st_client_spawning">
-		<text>Клиент: Создание</text>
+		<text>CLIENT: SPAWNING</text>
 	</string>
 	<string id="st_loading_textures">
-		<text>Загрузка текстур</text>
+		<text>LOADING TEXTURES</text>
 	</string>
 	<string id="st_client_synchronising">
-		<text>Клиент: Синхронизация</text>
+		<text>CLIENT: SYNCHRONIZING</text>
 	</string>
 	<string id="st_server_starting">
-		<text>Сервер: Старт</text>
+		<text>SERVER: STARTING</text>
 	</string>
 	<string id="st_loading_shaders">
-		<text>Загрузка шейдеров</text>
+		<text>LOADING SHADERS</text>
 	</string>
 	<string id="st_loading_geometry">
-		<text>Загрузка геометрии</text>
+		<text>LOADING GEOMETRY</text>
 	</string>
 	<string id="st_loading_spatial_db">
-		<text>Загрузка базы пространств</text>
+		<text>LOADING SPATIAL-DB</text>
 	</string>
 	<string id="st_loading_details">
-		<text>Загрузка детальных объектов</text>
+		<text>LOADING DETAILS</text>
 	</string>
 	<string id="st_loading_sectors_portals">
-		<text>Загрузка секторов и порталов</text>
+		<text>LOADING SECTORS &amp; PORTALS</text>
 	</string>
 	<string id="ui_st_conn_version_differs">
-		<text>Ошибка соединения: Отличаются версии.</text>
+		<text>CONNECTION ERROR: Different version</text>
 	</string>
 	<string id="ui_st_conn_cdkey_invalid">
-		<text>Ошибка соединения: Неверный CD-Key.</text>
+		<text>CONNECTION ERROR: Invalid CD-Key</text>
 	</string>
 	<string id="ui_st_conn_cdkey_in_use">
-		<text>Ошибка соединения: Такой CD-Key уже используется.</text>
+		<text>CONNECTION ERROR: CD-Key already in use</text>
 	</string>
 	<string id="ui_st_conn_cdkey_disabled">
-		<text>Ошибка соединения: Ваш CD-Key заблокирован. Свяжитесь со службой поддержки.</text>
+		<text>CONNECTION ERROR: Your CD-Key is disabled. Contact customer's service.</text>
 	</string>
 	<string id="ui_st_conn_new_patch">
-		<text>Доступен новый патч. \n Версия: %s\n %s\n Хотите загрузить его сейчас?</text>
+		<text>NEW PATCH AVAILABLE\n
+		VERSION: %s\n
+		LOCATION: %s\n
+		Download it now?</text>
 	</string>
 	<string id="ui_st_conn_no_new_patch">
-		<text>Нет новых патчей</text>
+		<text>NO NEW PATCHES AVAILABLE</text>
 	</string>
 	<string id="st_game_paused">
-		<text>Пауза</text>
+		<text>Pause</text>
 	</string>
 	<string id="st_bolt">
-		<text>Болт</text>
+		<text>Bolt</text>
 	</string>
 	<string id="st_items">
-		<text>Предметы</text>
+		<text>Items</text>
 	</string>
 	<string id="st_video">
-		<text>Видео</text>
+		<text>Video</text>
 	</string>
 	<string id="st_audio">
-		<text>Звук</text>
+		<text>Sound</text>
 	</string>
 	<string id="st_game">
-		<text>Игра</text>
+		<text>Game</text>
 	</string>
 	<string id="st_controll">
-		<text>Управление</text>
+		<text>Controls</text>
 	</string>
 	<string id="ui_st_connecting_to_masterserver">
-		<text>Присоединение к мастер-серверу</text>
+		<text>CONNECTING TO MASTER SERVER</text>
 	</string>
 	<string id="mp_only_one_voting">
-		<text>Разрешено только одно активное голосование</text>
+		<text>ONLY ONE ACTIVE VOTING SESSION ALLOWED</text>
 	</string>
 	<string id="ui_st_patch_download_success">
-		<text>Патч успешно скачан. Установить?</text>
+		<text>PATCH SUCCESSFULLY DOWNLOADED. INSTALL?</text>
 	</string>
 	<string id="ui_st_patch_download_error">
-		<text>Невозможно скачать патч.</text>
+		<text>UNABLE TO DOWNLOAD PATCH</text>
 	</string>
 
 	<string id="st_pda_change_spot_hint">
-		<text>Изменить текст метки</text>
+		<text>Edit Marker Text</text>
 	</string>
 	<string id="st_pda_delete_spot">
-		<text>Удалить метку</text>
+		<text>Delete Marker</text>
 	</string>
 
 	<string id="st_move">
-		<text>перенести</text>
+		<text>Move</text>
 	</string>
-	
-		<string id="st_move_to_slot_0">
-		<text>перенести в нулевой слот</text>
-	</string>
-	
 	<string id="st_move_all">
-		<text>перенести все</text>
+		<text>Move All</text>
 	</string>
 
+	<string id="st_move_to_slot_0">
+		<text>Move to Knife slot</text>
+	</string>
 	<string id="st_move_to_slot_1">
-		<text>переместить в первый слот</text>
+		<text>Move to Secondary slot</text>
 	</string>
 	<string id="st_move_to_slot_2">
-		<text>переместить во второй слот</text>
-	</string>
-	<string id="st_attach_addon_to_wpn_in_slot_1">
-		<text>прикрепить %s к %s в первом слоте</text>
-	</string>
-	<string id="st_attach_addon_to_wpn_in_slot_2">
-		<text>прикрепить %s к %s во втором слоте</text>
+		<text>Move to Primary slot</text>
 	</string>
 	<string id="st_move_to_slot_13">
-		<text>Переместить в слот пистолета</text>
+		<text>Move to Pistol slot</text>
+	</string>
+	<string id="st_attach_addon_to_wpn_in_slot_1">
+		<text>Attach %s to %s in Primary slot</text>
+	</string>
+	<string id="st_attach_addon_to_wpn_in_slot_2">
+		<text>Attach %s to %s in Secondary slot</text>
 	</string>
 	<string id="st_attach_addon_to_wpn_in_slot_13">
-		<text>Прикрепить %s к %s в слоте пистолета</text>
+		<text>Attach %s to %s in Pistol slot</text>
 	</string>
 	
 	<string id="kb_cam_1">
-		<text>Вид от первого лица</text>
+		<text>First Person View</text>
 	</string>
 	<string id="kb_cam_2">
-		<text>Вид от третьего лица</text>
+		<text>Third Person View</text>
 	</string>
 	<string id="kb_cam_3">
-		<text>Вид от третьего лица (freelook)</text>
+		<text>Third Person View (Freelook)</text>
 	</string>
 
 	<string id="kb_hide_hud">
-		<text>Скрыть HUD</text>
+		<text>Hide HUD</text>
 	</string>
 	<string id="kb_show_hud">
-		<text>Показать HUD</text>
+		<text>Show HUD</text>
 	</string>
 
 	<string id="inventory_item_use_or_drag">
-		<text>Поднять предмет ($$ACTION_USE$$) \n Перетащить предмет (SHIFT+$$ACTION_USE$$)</text>
+		<text>Pick Up ($$ACTION_USE$$)\n
+		Drag Item (SHIFT+$$ACTION_USE$$)</text>
 	</string>
 	<string id="game_object_drag">
-		<text>Перетащить предмет (SHIFT+$$ACTION_USE$$)</text>
+		<text>Drag Item (SHIFT+$$ACTION_USE$$)</text>
 	</string>
 
 	<string id="st_press_any_key">
-		<text>Нажмите любую клавишу для перехода к игре</text>
+		<text>PRESS ANY KEY TO PLAY</text>
 	</string>
 
 	<string id="ui_st_money_descr">
@@ -334,20 +378,20 @@
 	</string>
 
 	<string id="discord_status_mm">
-		<text>В главном меню</text>
+		<text>Main Menu</text>
 	</string>
 
 	<string id="ui_mm_outfit_anim">
-		<text>Анимация надевания костюма</text>
+		<text>Outfit Equip Animation</text>
 	</string>
 	<string id="ui_mm_hint_outfit_anim">
-		<text>Проигрывать анимацию при надевании и снятии костюма. Выключите, чтобы надевать мгновенно.</text>
+		<text>Play the animation when putting on or taking off an outfit. Turn off to equip instantly.</text>
 	</string>
 	<string id="ui_mm_headgear_anim">
-		<text>Анимация надевания шлема</text>
+		<text>Headgear Equip Animation</text>
 	</string>
 	<string id="ui_mm_hint_headgear_anim">
-		<text>Проигрывать анимацию при надевании и снятии шлема или маски. Выключите, чтобы надевать мгновенно.</text>
+		<text>Play the animation when putting on or taking off a helmet or mask. Turn off to equip instantly.</text>
 	</string>
 
 </string_table>

@@ -1,84 +1,84 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="tasks_yantar_0">
-  <text>Принести Сахарову артефакт "Золотая рыбка"</text>
+  <text>Bring the "Goldfish" artifact to Sakharov</text>
   </string>
  <string id="tasks_yantar_1">
-  <text>Найти артефакт "Золотая рыбка". Возможно, что зомбированный учёный Томпсон, возможно живущий на Янтаре, владеет редкими артефактами.</text>
+  <text>Acquire the artifact "Goldfish". Maybe the zombified scientist Thompson at the Yantar has got some rare artifacts.</text>
   </string>
  <string id="tasks_yantar_2">
-  <text>Найти артефакт "Золотая рыбка".</text>
+  <text>Acquire a "Goldfish" artifact</text>
   </string>
  <string id="tasks_yantar_3">
-  <text>Принести Сахарову артефакт "Золотая рыбка".</text>
+  <text>Bring the "Goldfish" artifact to Sakharov</text>
   </string>
  <string id="tasks_yantar_4">
-  <text>Найти артефакт "Рыбий глаз" на Янтаре.</text>
+  <text>Find the artifact Fisheye</text>
   </string>
  <string id="tasks_yantar_5">
-  <text>Найти артефакт "Рыбий глаз" на Янтаре.</text>
+  <text>Find the artifact Fisheye</text>
   </string>
  <string id="tasks_yantar_6">
-  <text>Выйти на след группы.</text>
+  <text>Get on the trail of the group.</text>
   </string>
  <string id="tasks_yantar_7">
-  <text>Выйти на след группы.</text>
+  <text>Get on the trail of the group.</text>
   </string>
  <string id="tasks_yantar_8">
-  <text>Распросить сталкеров на Армейских складах о группе незнакомцев.</text>
+  <text>Ask the stalkers at the Army Warehouses about the unknown group.</text>
   </string>
  <string id="tasks_yantar_9">
-  <text>Найти лагерь неизвестных.</text>
+  <text>Find the camp of John Doe.</text>
   </string>
  <string id="tasks_yantar_10">
-  <text>Показать медальйон со странным символом Юрию.</text>
+  <text>Show the medallion with a strange symbol to Yuri.</text>
   </string>
  <string id="tasks_yantar_11">
-  <text>Показать медальйон со странным символом Юрию.</text>
+  <text>Show the medallion with a strange symbol to Yuri.</text>
   </string>
  <string id="tasks_yantar_12">
-  <text>Лидер Искателей</text>
+  <text>Leader of the Seekers</text>
   </string>
  <string id="tasks_yantar_13">
-  <text>Помочь группе Петрова</text>
+  <text>Help Petrov's group</text>
   </string>
  <string id="tasks_yantar_14">
-  <text>Помочь группе Петрова</text>
+  <text>Help Petrov's group</text>
   </string>
  <string id="tasks_yantar_15">
-  <text>Выяснить, что случилось с научной группой доктора Петрова</text>
+  <text>Find out what happened to Dr. Petrov's research group</text>
   </string>
  <string id="tasks_yantar_16">
-  <text>Доктор Петров</text>
+  <text>Dr. Petrov</text>
   </string>
  <string id="tasks_yantar_17">
-  <text>Рассказать о результатах профессору Сахарову</text>
+  <text>Explain the situation to Professor Sakharov</text>
   </string>
  <string id="tasks_yantar_18">
-  <text>Найти солдат из отряда майора Бачинского</text>
+  <text>Find soldiers from Major Bachinsky's detachment</text>
   </string>
  <string id="tasks_yantar_19">
-  <text>Найти солдат из отряда майора Бачинского</text>
+  <text>Find soldiers from Major Bachinsky's detachment</text>
   </string>
  <string id="tasks_yantar_20">
-  <text>Солдаты из охраны</text>
+  <text>Soldiers from the guard</text>
   </string>
  <string id="tasks_yantar_21">
-  <text>Вернуть ценный артефакт</text>
+  <text>Return a valuable artifact</text>
   </string>
  <string id="tasks_yantar_22">
-  <text>Вернуть ценный артефакт</text>
+  <text>Return a valuable artifact</text>
   </string>
  <string id="tasks_yantar_23">
-  <text>Найти сталкера, укравшего артефакт</text>
+  <text>Find the stalker who stole the artifact</text>
   </string>
  <string id="tasks_yantar_24">
-  <text>Забрать у сталкера артефакт "Прыгун"</text>
+  <text>Take the artifact Jumper from the stalker</text>
   </string>
  <string id="tasks_yantar_25">
-  <text>Вернуть артефакт доктору Петрову</text>
+  <text>Return the artifact to Dr. Petrov</text>
   </string>
  <string id="tasks_yantar_26">
-  <text>Доктор Петров</text>
+  <text>Dr. Petrov</text>
   </string>
  </string_table>

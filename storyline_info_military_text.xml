@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="mil_crazy_flash_info_name">
+    <text>Crazy stalker flash</text>
+  </string>
+  <string id="mil_flash_ugrumy_name">
+    <text>Ugrumy flash</text>
+  </string>
+  <string id="mil_courier_doc_name">
+    <text>Courier document</text>
+  </string>
+  <string id="mil_flash_bandit_name">
+    <text>Bandit flash</text>
+  </string>
+  <string id="mil_flash_max_name">
+    <text>Max flash</text>
+  </string>
+  <string id="znahar_infa_name">
+    <text>The Medicine Man's journal. Be on the lookout.</text>
+  </string>
+  <string id="indian_infa_name">
+    <text>The Indian's notebook. Lights.</text>
+  </string>
+  <string id="kapitan_infa_name">
+    <text>The Captain's diary. The beginning and the end.</text>
+  </string>
+  <string id="mikluha_infa_name">
+    <text>Data from Miklukho's PDA</text>
+  </string>
+  <string id="cherep_shron_name">
+    <text>Skull's SVD</text>
+  </string>
+  <string id="voron_infa_name">
+    <text>Notes of a madman</text>
+  </string>
+  <string id="voron_notebook_info_name">
+    <text>Raven's laptop. Golden ball, info 1</text>
+  </string>
+  <string id="voron_notebook_info2_name">
+    <text>Raven's laptop. Golden ball, info 2</text>
+  </string>
+  <string id="voron_notebook_info3_name">
+    <text>Raven's laptop. A message to the Master.</text>
+  </string>
+  <string id="kapitan_map_name">
+    <text>Raven's laptop. The legend.</text>
+  </string>
+  <string id="ahill_zadanie_arsenal_name">
+    <text>Collection Of Achilles</text>
+  </string>
+</string_table>

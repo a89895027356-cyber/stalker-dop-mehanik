@@ -1,73 +1,113 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
-	
-<string id="Transmut">
-	<text>Трансмуты</text>
-</string>
 
-<string id="af-transmut_1">
-	<text>«Небо»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_1">
-	<text>Внешне артефакт похож на «Медузу». Существует мнение, что это и есть «Медуза», подвергшаяся воздействию мощного электрического поля. Благодаря своим новым качествам, артефакт способен увеличивать мышечный тонус носителя, повышая сопротивляемость ударам и разрывам тканей. Высокорадиоактивен.\n\n
-Для изготовления необходимы: Ночная звезда, Лунный Свет, Батарейка.</text>
-</string>
+<!--
+	UI
+-->
 
-<string id="af-transmut_2">
-	<text>«ТдВ»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_2">
-	<text>TdW - Triumph des Willens. Повышает иммунитет к пси-воздействию. Ввиду высокой эффективности пользуется огромным спросом.\n\n
-Для изготовления необходимы: Лунный свет, Глаз плоти.</text>
-</string>
+	<string id="Transmut">
+		<text>Transmutes</text>
+	</string>
 
-<string id="af-transmut_3">
-	<text>«Козий рог»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_3">
-	<text>Артефакт причудливой формы, иногда возникающий в местах повышенной гравитационной активности. Эффект заключается в слабом искривленнии гравитационного поля вокруг живого организма, с которым должен находится в непосредственном контакте. Воздействует на любые высокоскоростные частицы любого размера, слегка замедляя их скорость, что может обеспечить некоторую защиту от пуль и взрывной волны.\n\n
-Для изготовления необходимы: Ночная звезда, Мамины бусы, Грави, Капли.</text>
-</string>
+<!--
+	ARTEFACTS
+-->
 
-<string id="af-transmut_4">
-	<text>«Гермес (Живоглот)»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_4">
-	<text>Одни его называют «Гермес» - в честь быстроного бога, другие «Живоглот» - из-за его побочных свойств. Артефакт сильно ускоряет метаболизм организма, что позволяет долго двигаться без усталости, но одновременно с этим артефакт сжигает ткани своего носителя.\n\n
-Для изготовления необходимы: Лунный Свет, Кактус, Слизь.</text>
-</string>
+	<string id="af-transmut_3">
+		<text>"Capricorn Horn"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_3">
+		<text>\n \nThis fancifully shaped transmute creates a gravitational field around the user that affects all high-velocity particles, acting as an excellent source of protection from firearms and shrapnel.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Night Star", "Mama's Beads", "Gravi", "Droplets"\n \n
+		</text>
+	</string>
 
-<string id="af-transmut_5">
-	<text>«Губка»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_5">
-	<text>Представляет собой пористую структуру, поглощающую радиоактивное и тепловое излучение. В равной степени успешно защищает своего носителя, как от внешнего облучения, так и от облучения, вызванного попавшими в организм радиоактивными частицами, а также от высокой температуры.\n\n
-Для изготовления необходимы: Слюда, Пустышка, Огненый Шар.</text>
-</string>
+	<string id="af-transmut_8">
+		<text>"Eye"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_8">
+		<text>\n \nThis transmute is capable of noticeably boosting an organism's metabolic rate, thus promoting faster wound healing as well as an increase in the wearer's endurance.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Goldfish", "Mica", Controller Hand\n \n
+		</text>
+	</string>
 
-<string id="af-transmut_6">
-	<text>«Пчелиные соты»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_6">
-	<text>Представляет из себя несколько объединенных полых образований органической природы. Выделяет газообразное вещество, способное нейтрализовать воздействие многих токсинов на организм человека.\n\n
-Для изготовления необходимы: Пленка, Выверт.</text>
-</string>
+	<string id="af-transmut_4">
+		<text>"Hermes"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_4">
+		<text>\n \nNamed in honor of the swift messenger of the gods, this transmute boosts the wearer's metabolism, allowing for massively reduces fatigue.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Moonlight", "Plasma Cactus", "Slime"\n \n
+		</text>
+	</string>
 
-<string id="af-transmut_7">
-	<text>«Красная Звезда»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_7">
-	<text>Благодаря уникальному сочетанию артефактов и органов кровососа (существа, отличающегося быстрой регенерацией тканей), артефакт способствует быстрому восстановлению здоровья и заживлению ран.\n\n
-Для изготовления необходимы: Душа, Слюда, образцы тканей кровососа.</text>
-</string>
+	<string id="af-transmut_6">
+		<text>"Honeycomb"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_6">
+		<text>\n \nComprised of several combined hollow organic formations, it emits a gaseous substance able to neutralize numerous toxins.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Pellicle", "Wrenched"\n \n
+		</text>
+	</string>
 
-<string id="af-transmut_8">
-	<text>«Око»</text>
-</string>
-<string id="enc_zone_artifact_af-transmut_8">
-	<text>Артефакт, возникающий при сильном пси-воздействии на органику, поэтому его не находили нигде, кроме Янтаря. Заметно ускоряет метаболические процессы в организме, что способствует скорому заживлению ран и повышает выносливость. Обладает слабым специфическим пси-излучением. Это излучение приводит к подавлению агрессивности снорков и бюреров по отношению к тому, кто носит этот артефакт.
-Длительное воздействие может привести к психическим срывам и приступам эпилепсии. Продолжительное ношение не рекомендуется.\n\n
-Для изготовления необходимы: Золотая рыбка, Слюда, рука контролера.</text>
-</string>
+	<string id="af-transmut_7">
+		<text>"Red Star"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_7">
+		<text>\n \nDue to a unique combination between artifacts and a specimen of bloodsucker tissue (which displays impressive regeneration abilities), this transmute promotes wound healing at a greatly accelerated rate.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]""Soul", "Mica", Bloodsucker Tentacles"\n \n
+		</text>
+	</string>
+
+	<string id="af-transmut_1">
+		<text>"Sky"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_1">
+		<text>\n \nResembling a "Jellyfish" artifact, this transmute greatly increases muscle durability of the wearer, boosting tear, rupture and kinetic resistance.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Night Star", "Moonlight", "Battery"\n \n
+		</text>
+	</string>
+
+	<string id="af-transmut_5">
+		<text>"Sponge"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_5">
+		<text>\n \nMade up of a porous structure which actively absorbs heat and radioactive particles from it's surroundings.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Mica", "Shell", "Fireball"\n \n
+		</text>
+	</string>
+
+	<string id="af-transmut_2">
+		<text>"TdW"</text>
+	</string>
+	<string id="enc_zone_artifact_af-transmut_2">
+		<text>\n \nAlso known as "Triumph des Willens", this transmute heightens immunity to psi-emissions. Due to its great effectiveness, this artefact is often in high demand.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Transmute Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]NECCESSARY INGREDIENTS: %c[0,170,170,170]"Night Star", "Moonlight", "Flesh Eye"\n \n
+		</text>
+	</string>
 
 </string_table>

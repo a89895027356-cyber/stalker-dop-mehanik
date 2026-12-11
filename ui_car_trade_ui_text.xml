@@ -4,21 +4,21 @@
   <text>Buy the transport</text>
   </string>
  <string id="ui_car_trade_1">
-  <text>Цены</text>
+  <text>Rates</text>
   </string>
  <string id="ui_car_trade_2">
-  <text>Купить</text>
+  <text>Buy</text>
   </string>
  <string id="ui_car_trade_3">
-  <text>Выбери транспорт который хочешь купить</text>
+  <text>Choose a transport you want to buy</text>
   </string>
  <string id="ui_car_trade_4">
-  <text>Кол-во денег:</text>
+  <text>Money you have:</text>
   </string>
  <string id="ui_car_trade_5">
-  <text>Цена транспорта:</text>
+  <text>Cost of transport:</text>
   </string>
  <string id="ui_car_trade_6">
-  <text>Купить транспорт</text>
+  <text>Buy the trasport</text>
   </string>
  </string_table>

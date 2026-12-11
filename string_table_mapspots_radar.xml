@@ -1,6 +1,9 @@
 	<string id="rad_antenna_location">
-		<text>Антенны</text>
+		<text>Antennae</text>
 	</string>
              <string id="entrance_to_bunker">
-		<text>Вход в бункер управления</text>
+		<text>Control Bunker Entrance</text>
+	</string>
+             <string id="yan_tree_teleport">
+		<text>Miklukha's PDA Signal</text>
 	</string>

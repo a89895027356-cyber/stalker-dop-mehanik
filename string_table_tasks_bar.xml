@@ -1,161 +1,174 @@
-	<string id="bar_dolg_propusk_task">
-		<text>Принести гранатомет M79 Пличко</text>
-	</string>	
-	<string id="bar_dolg_propusk_task_descr">
-		<text>Найти M79 на базе Свободы</text>
-	</string>	
-	<string id="bar_dolg_propusk_task_descr1">
-		<text>Найти M79 на складе Свободовцев</text>
-	</string>	
-	<string id="bar_dolg_propusk_task_descr2">
-		<text>Отнести M79 к Пличко</text>
-	</string>			
-
+    <string id="bar_bar_drunk_dolg_quest_finish_0">
+        <text>I got the sniper, here's his PDA.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_finish_1">
+        <text>Jeez, what can I say. I owe you man. Here, take this modified PSZ-9d, hold on to it man. Live long and prosper.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_finish_11">
+        <text>Thank you.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_start_0">
+        <text>Need something done?</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_start_1">
+        <text>Done? Yes! There's this sniper who I've only seen at night, fucking magical bastard. He can sense when someone is following him, he simply dissapears, taking some secret path. He appears near the water tower, I'll mark it on your PDA map.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_start_11">
+        <text>I'll try.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_start_111">
+        <text>Thanks man. Bring me his PDA and I'll give you a suit for your hassle.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_start_12">
+        <text>No, I can't do it now.</text>
+    </string>
+    <string id="bar_bar_drunk_dolg_quest_start_121">
+        <text>Oh, damn.</text>
+    </string>
 	<string id="bar_bring_hunter_rifle">
-		<text>Вернуть охотнику фамильное ружьё</text>
+		<text>Return the hunter's family rifle</text>
 	</string>
 	<string id="bar_bring_PDA_lucky">
-		<text>Принести КПК лидера бармену</text>
+		<text>Bring the leader's PDA to the Barkeep</text>
 	</string>
 	<string id="bar_crazy_veterans_quest">
-		<text>Уничтожить безумных ветеранов</text>
+		<text>Kill the mad veterans</text>
 	</string>
 	<string id="bar_dolg_base_rules">
-		<text>Отметиться у начальника охраны «Долга»</text>
+		<text>Register at the Duty guard commander</text>
 	</string>
 	<string id="bar_dolg_base_rules_fin">
-		<text>Вернуться к бармену</text>
+		<text>Return to the Barkeep</text>
 	</string>
 	<string id="bar_dolg_base_rules_talk">
-		<text>Найти начальника охраны «Долга» и отметиться у него</text>
+		<text>Find the Duty guard commander and register yourself</text>
 	</string>
 	<string id="bar_dolg_bring_rg6">
-		<text>Добыть РГ-6 для генерала Воронина</text>
+		<text>Get a grenade launcher for General Voronin</text>
 	</string>
 	<string id="bar_dolg_community_quest">
-		<text>Вступление в группировку «Долг»</text>
+		<text>Join the Duty faction</text>
 	</string>
 	<string id="bar_dolg_community_quest_prisyaga">
-		<text>Принять присягу</text>
+		<text>Swear the oath</text>
 	</string>
 	<string id="bar_dolg_community_quest_recomendation">
-		<text>Получить рекомендацию капитана Иванцова</text>
+		<text>Get a reference from Captain Ivantsov</text>
 	</string>
 	<string id="bar_dolg_community_quest_vernost">
-		<text>Доказать свою верность «Долгу»</text>
+		<text>Prove your loyalty to the Duty</text>
 	</string>
 	<string id="bar_dolg_find_cook">
-		<text>Втереться в доверие к повару «Свободы» и узнать, где хранится РГ-6</text>
+		<text>Earn the Freedom cook's trust and find out where the grenade launcher is stored</text>
 	</string>
 	<string id="bar_dolg_find_rg6">
-		<text>Проникнуть на территорию группировки «Свобода», найти и выкрасть РГ-6</text>
+		<text>Infiltrate the Freedom base, find and steal a grenade launcher</text>
 	</string>
 	<string id="bar_dolg_info_gain">
-		<text>Найти перехваченную информацию о лаборатории X-18</text>
+		<text>Find the intercepted information about Lab X-18</text>
 	</string>
 	<string id="bar_dolg_kill_tiran">
-		<text>Убить Тирана - предводителя отряда</text>
+		<text>Kill Tyran, the leader of the squad</text>
 	</string>
 	<string id="bar_dolg_return_info">
-		<text>Вернуть информацию о лаборатории X-18 генералу Воронину</text>
+		<text>Return information about Lab X-18 to General Voronin</text>
 	</string>
 	<string id="bar_dolg_return_rg6">
-		<text>Принести РГ-6 генералу Воронину</text>
+		<text>Bring the grenade launcher to General Voronin</text>
 	</string>
 	<string id="bar_dolg_rg6_quest">
-		<text>Задание для вступления в «Долг»</text>
+		<text>Mission required to join the Duty</text>
 	</string>
 	<string id="bar_dolg_svoboda_ambush_quest">
-		<text>Уничтожить наёмников</text>
+		<text>Eliminate the Mercs</text>
 	</string>
 	<string id="bar_dolg_svoboda_ambush_return">
-		<text>Отдать нашивки генералу Воронину</text>
+		<text>Give the stripes to General Voronin</text>
 	</string>
 	<string id="bar_dolg_tiran_PDA">
-		<text>Взять КПК Тирана</text>
+		<text>Take Tyran's PDA</text>
 	</string>
 	<string id="bar_hunter_find_rifle">
-		<text>Найти фамильное ружьё</text>
+		<text>Find the family rifle</text>
 	</string>
 	<string id="bar_hunter_return_rifle">
-		<text>Вернуть ружьё охотнику в баре</text>
+		<text>Return the rifle to the hunter at the Bar</text>
 	</string>
 	<string id="bar_hunter_rifle">
-		<text>Найти фамильное ружьё</text>
+		<text>Find the family rifle</text>
 	</string>
 	<string id="bar_kill_crazy_veterans">
-		<text>Убить лидера ветеранов</text>
+		<text>Kill the leader of the veterans</text>
 	</string>
 	<string id="bar_kill_crazy_veterans_PDA">
-		<text>Взять КПК их лидера</text>
+		<text>Take their leader's PDA</text>
 	</string>
 	<string id="bar_kill_veterans">
-		<text>Уничтожить лагерь сумасшедших ветеранов</text>
+		<text>Destroy the mad veterans' camp</text>
 	</string>
 	<string id="bar_radar_deactivate">
-		<text>Отключить Выжигатель Мозгов</text>
+		<text>Turn off the Brain Scorcher</text>
 	</string>
 	<string id="bar_resque_information">
-		<text>Встретиться с Кругловым</text>
+		<text>Meet Kruglov</text>
 	</string>
 	<string id="bar_resque_information_2">
-		<text>Вывести Круглова на Янтарь</text>
+		<text>Lead Kruglov to Yantar</text>
 	</string>
 	<string id="bar_resque_scientific_follow">
-		<text>Вывести Круглова к выходу на Янтарь</text>
+		<text>Lead Kruglov to the exit to Yantar</text>
 	</string>
 	<string id="bar_resque_scientific_information">
 		<text>...</text>
 	</string>
 	<string id="bar_resque_scientific_information_bring">
-		<text>Поговорить с Кругловым</text>
+		<text>Talk to Kruglov</text>
 	</string>
 	<string id="bar_resque_scientific_information_get">
-		<text>Пробиться к Круглову</text>
+		<text>Get through to Kruglov</text>
 	</string>
 	<string id="bar_resque_scientific_information_get_2">
-		<text>Поговорить с профессором Кругловым</text>
+		<text>Talk to professor Kruglov</text>
 	</string>
 	<string id="bar_x16_documents">
-		<text>Найти документы в лаборатории X-16</text>
+		<text>Find the documents in X-16 lab</text>
 	</string>
 	<string id="bring_x16_documents">
-		<text>Принести документы бармену</text>
+		<text>Bring the documents to the Barkeep</text>
 	</string>
 	<string id="deactivate_radar_now">
-		<text>Отключить установку</text>
+		<text>Deactivate the machine</text>
 	</string>
 	<string id="find_and_deactivate_radar">
-		<text>Найти вход в бункер управления</text>
+		<text>Find the entrance to the control bunker</text>
 	</string>
 	<string id="get_to_antennas">
-		<text>Добраться до антенн</text>
+		<text>Reach the antennae</text>
 	</string>
 	<string id="Kruglov_research">
-		<text>Исследования Круглова</text>
+		<text>Kruglov's research</text>
 	</string>
 	<string id="look_for_x16_lab">
-		<text>Найти документы из Х-16</text>
+		<text>Find the X-16 documents</text>
 	</string>
 	<string id="wpn-winchester_m1">
-		<text>Боевой винчестер</text>
+		<text>Combat Chaser</text>
 	</string>
 	<string id="x16_yantar">
-		<text>Поговорить с учёными</text>
+		<text>Talk to the scientists</text>
 	</string>
-	
 	<string id="bar_night_sniper_quest">
-		<text>Таинственный снайпер.</text>
+		<text>Eliminate the Mysterious Sniper.</text>
 	</string>
 	<string id="bar_night_sniper_quest_0">
-		<text>Помочь долговцу выполнить задание.</text>
+		<text>Help Duty carry out the task.</text>
 	</string>
 	<string id="bar_night_sniper_quest_1">
-		<text>Убить снайпера на башне.</text>
+		<text>Kill the sniper in the tower.</text>
 	</string>
 	<string id="bar_night_sniper_quest_2">
-		<text>Забрать КПК снайпера.</text>
+		<text>Take the sniper's PDA.</text>
 	</string>
 	<string id="bar_night_sniper_quest_3">
-		<text>Отнести КПК долговцу.</text>
+		<text>Give the PDA to Duty.</text>
 	</string>

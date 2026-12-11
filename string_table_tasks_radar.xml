@@ -1,21 +1,21 @@
 	<string id="pripyat_task_objective_1">
-		<text>Следовать за группой сталкеров</text>
+		<text>Follow the group of stalkers</text>
 	</string>
 	<string id="pripyat_task_objective_2">
-		<text>Найти выход на ЧАЭС</text>
+		<text>Find the path to the Chernobyl NPP</text>
 	</string>
 	<string id="pripyat_task_title">
-		<text>Встретиться с группой сталкеров</text>
+		<text>Meet the group of stalkers</text>
 	</string>
 	<string id="rad_antenna">
-		<text>Антенны</text>
+		<text>Antennae</text>
 	</string>
 	<string id="rad_get_to_aes">
-		<text>Найти вход в Саркофаг на ЧАЭС</text>
+		<text>Reach the power plant</text>
 	</string>
 	<string id="rad_get_to_aes_0">
-		<text>Пройти на территорию станции</text>
+		<text>Enter the power plant</text>
 	</string>
 	<string id="rad_get_to_aes_1">
-		<text>Найти вход в Саркофаг</text>
+		<text>Find the entrance to the sarcophagus</text>
 	</string>

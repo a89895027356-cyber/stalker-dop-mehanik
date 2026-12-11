@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="ui_handradio_0">
-  <text>Рация</text>
+  <text>Walkie-talkie</text>
   </string>
  <string id="ui_handradio_1">
-  <text>Ваше действие:</text>
+  <text>Your action:</text>
   </string>
  <string id="ui_handradio_2">
-  <text>Проверить общий канал</text>
+  <text>Check general channel</text>
   </string>
  <string id="ui_handradio_3">
-  <text>Позвать напарника</text>
+  <text>Call the companion</text>
   </string>
  <string id="ui_handradio_4">
-  <text>Приказать напарнику держать позицию</text>
+  <text>Order the companion to hold ground</text>
   </string>
  <string id="ui_handradio_5">
-  <text>Приказать напарнику спрятаться</text>
+  <text>Order the companion to hide</text>
   </string>
  </string_table>

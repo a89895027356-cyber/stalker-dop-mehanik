@@ -1,72 +1,72 @@
 	<string id="yan_find_ghost">
-		<text>Взять документы у Призрака</text>
+		<text>Take the documents from Ghost</text>
 	</string>
 	<string id="yan_find_ghost_task">
-		<text>Взять документы</text>
+		<text>Take the documents</text>
 	</string>
 	<string id="yan_find_vasilyev_task">
-		<text>Проникнуть в лабораторию</text>
+		<text>Get inside the lab</text>
 	</string>
 	<string id="yan_find_labX16">
-		<text>Проникнуть в лабораторию X-16</text>
+		<text>Get inside Lab X16</text>
 	</string>
 	<string id="yan_find_scientist">
-		<text>Сделать замеры излучения</text>
+		<text>Take radiation measurements</text>
 	</string>
 	<string id="yan_find_vasilyev">
-		<text>Обыскать труп Васильева</text>
+		<text>Search Vasiliev's corpse</text>
 	</string>
 	<string id="yan_kill_brain">
-		<text>Отключить пси-излучение</text>
+		<text>Turn off psi-emission</text>
 	</string>
 	<string id="yan_kill_brain_task">
-		<text>Отключить питание установки</text>
+		<text>Unplug the mechanism</text>
 	</string>
 	<string id="yan_kill_brain_task_2">
-		<text>Выбраться из лаборатории</text>
+		<text>Get out of the lab</text>
 	</string>
 	<string id="yan_provodnik_about_doctor">
-		<text>Поговорить с Проводником</text>
+		<text>Talk to Guide</text>
 	</string>
 	<string id="yan_provodnik_task">
-		<text>Встретиться с Проводником</text>
+		<text>Meet the Guide</text>
 	</string>
 	<string id="yan_psi_zone_find">
-		<text>Сопроводить Круглова к месту замера</text>
+		<text>Escort Kruglov to the measurement site</text>
 	</string>
 	<string id="yan_psi_zone_find_semenov">
-		<text>Сопроводить Семёнова к месту замера</text>
+		<text>Escort Semenov to the measurement site</text>
 	</string>
 	<string id="yan_return_to_bunker">
-		<text>Принести результаты Сахарову</text>
+		<text>Bring the results to Sakharov</text>
 	</string>
 	<string id="yan_scientist_return">
-		<text>Поговорить с Сахаровым</text>
+		<text>Talk to Sakharov</text>
 	</string>
 	<string id="yan_scientist_return_task">
-		<text>Поговорить с Сахаровым</text>
+		<text>Talk to Sakharov</text>
 	</string>
 	<string id="yan_secret_tonnel">
-		<text>Выбраться через секретный тоннель</text>
+		<text>Get out via the secret tunnel</text>
 	</string>
 	<string id="yan_switcher_off_1">
-		<text>Отключить 1-ый блок управления</text>
+		<text>Turn off the 1st control module</text>
 	</string>
 	<string id="yan_switcher_off_2">
-		<text>Отключить 2-ой блок управления</text>
+		<text>Turn off the 2nd control module</text>
 	</string>
 	<string id="yan_switcher_off_3">
-		<text>Отключить 3-ий блок управления</text>
+		<text>Turn off the 3rd control module</text>
 	</string>
 	<string id="yan_talk_to_kruglov">
-		<text>Поговорить с Кругловым</text>
+		<text>Talk to Kruglov</text>
 	</string>
 	<string id="yan_talk_to_semenov">
-		<text>Поговорить с Семёновым</text>
+		<text>Talk to Semenov</text>
 	</string>
 	<string id="yan_vasilyev_pda">
-		<text>КПК Васильева</text>
+		<text>Vasiliev's PDA</text>
 	</string>
 	<string id="yan_zombie_zone">
-		<text>Предположительное местонахождение лаборатории X-16</text>
+		<text>Estimated location of Lab X16</text>
 	</string>

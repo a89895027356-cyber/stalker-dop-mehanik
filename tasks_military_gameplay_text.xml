@@ -1,177 +1,177 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="tasks_military_0">
-  <text>Найти свободовца Миклуху.</text>
+  <text>Find the Freedom fighter Miklukha.</text>
   </string>
  <string id="tasks_military_1">
-  <text>Найти свободовца Миклуху.</text>
+  <text>Find the Freedom fighter Miklukha.</text>
   </string>
  <string id="tasks_military_2">
-  <text>Найти свободовца Миклуху на Радаре.</text>
+  <text>Find the Freedom fighter Miklukha at the Brain Scorcher.</text>
   </string>
  <string id="tasks_military_3">
-  <text>Сообщить о его местонахождении Скряге.</text>
+  <text>Report his whereabouts to Skinflint.</text>
   </string>
  <string id="tasks_military_4">
-  <text>Скряг</text>
+  <text>Skinflint</text>
   </string>
  <string id="tasks_military_5">
-  <text>Встретиться со сталкером по кличке Алан на Радаре.</text>
+  <text>Meet a stalker named Alan at the Scorcher.</text>
   </string>
  <string id="tasks_military_6">
-  <text>Встретиться со сталкером по кличке Алан на Радаре.</text>
+  <text>Meet a stalker named Alan at the Scorcher.</text>
   </string>
  <string id="tasks_military_7">
-  <text>Встретиться со сталкером по кличке Алан на Радаре.</text>
+  <text>Meet a stalker named Alan at the Scorcher.</text>
   </string>
  <string id="tasks_military_8">
-  <text>Алан</text>
+  <text>Alan</text>
   </string>
  <string id="tasks_military_9">
-  <text>Пробраться с Аланом в Припять.</text>
+  <text>Sneak with Alan to Pripyat.</text>
   </string>
  <string id="tasks_military_10">
-  <text>Пробраться с Аланом в Припять.</text>
+  <text>Sneak with Alan to Pripyat.</text>
   </string>
  <string id="tasks_military_11">
-  <text>Пробраться с Аланом в Припять.</text>
+  <text>Sneak with Alan to Pripyat.</text>
   </string>
  <string id="tasks_military_12">
-  <text>Алан</text>
+  <text>Alan</text>
   </string>
  <string id="tasks_military_13">
-  <text>Поговорить с Аланом.</text>
+  <text>Talk to Alan.</text>
   </string>
  <string id="tasks_military_14">
-  <text>Поговорить с Аланом.</text>
+  <text>Talk to Alan.</text>
   </string>
  <string id="tasks_military_15">
-  <text>Поговорить с Аланом.</text>
+  <text>Talk to Alan.</text>
   </string>
  <string id="tasks_military_16">
-  <text>Алан</text>
+  <text>Alan</text>
   </string>
  <string id="tasks_military_17">
-  <text>Найти ПДА Счастливчика</text>
+  <text>Find Lucky's PDA</text>
   </string>
  <string id="tasks_military_18">
-  <text>Найти ПДА Счастливчика</text>
+  <text>Find Lucky's PDA</text>
   </string>
  <string id="tasks_military_19">
-  <text>Найти ПДА Счастливчика</text>
+  <text>Find Lucky's PDA</text>
   </string>
  <string id="tasks_military_20">
-  <text>Сигнал ПДА Счастливчика</text>
+  <text>Lucky's PDA signal</text>
   </string>
  <string id="tasks_military_21">
-  <text>Возвратить ПДА владельцу</text>
+  <text>Return the PDA to its owner</text>
   </string>
  <string id="tasks_military_22">
-  <text>Счастливчик</text>
+  <text>Lucky</text>
   </string>
  <string id="tasks_military_23">
-  <text>Показать Юрию данные из ноутбука Ворона.</text>
+  <text>Show Yuri the data from Raven's laptop.</text>
   </string>
  <string id="tasks_military_24">
-  <text>Показать Юрию данные из ноутбука.</text>
+  <text>Show Yuri the data from the laptop.</text>
   </string>
  <string id="tasks_military_25">
-  <text>Показать Юрию данные из ноутбука.</text>
+  <text>Show Yuri the data from the laptop.</text>
   </string>
  <string id="tasks_military_26">
-  <text>Лидер Искателей</text>
+  <text>Leader of the Seekers</text>
   </string>
  <string id="tasks_military_27">
-  <text>Освободить Ворона из плена</text>
+  <text>Release Raven from Captivity</text>
   </string>
  <string id="tasks_military_28">
-  <text>Освободить Ворона из плена</text>
+  <text>Release Raven from Captivity</text>
   </string>
  <string id="tasks_military_29">
-  <text>Уничтожить отряд "Сила Монолита"</text>
+  <text>Destroy the Monolith Force</text>
   </string>
  <string id="tasks_military_30">
-  <text>Лидер отряда</text>
+  <text>Squad Leader</text>
   </string>
  <string id="tasks_military_31">
-  <text>Поговорить с Вороном</text>
+  <text>Talk to the Raven</text>
   </string>
  <string id="tasks_military_32">
-  <text>Ворон</text>
+  <text>Raven</text>
   </string>
  <string id="tasks_military_33">
-  <text>Казнить Ворона</text>
+  <text>Execute Raven</text>
   </string>
  <string id="tasks_military_34">
-  <text>Казнить Ворона</text>
+  <text>Execute Raven</text>
   </string>
  <string id="tasks_military_35">
-  <text>Казнить Ворона</text>
+  <text>Execute Raven</text>
   </string>
  <string id="tasks_military_36">
-  <text>Ворон</text>
+  <text>Raven</text>
   </string>
  <string id="tasks_military_37">
-  <text>Доложить Ахиллу о выполнении</text>
+  <text>Report to Achilles</text>
   </string>
  <string id="tasks_military_38">
-  <text>Ахилл</text>
+  <text>Achilles</text>
   </string>
  <string id="tasks_military_39">
-  <text>Найти второй сегмент "Золотого Шара"</text>
+  <text>Find the second segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_40">
-  <text>Найти второй сегмент "Золотого Шара"</text>
+  <text>Find the second segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_41">
-  <text>Найти второй сегмент "Золотого Шара"</text>
+  <text>Find the second segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_42">
-  <text>Ахиллес</text>
+  <text>Achilles</text>
   </string>
  <string id="tasks_military_43">
-  <text>Добыть информацию о третьем сегменте "Золотого Шара"</text>
+  <text>Obtain information about the third segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_44">
-  <text>Добыть информацию о третьем сегменте "Золотого Шара"</text>
+  <text>Obtain information about the third segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_45">
-  <text>Тайник Ахиллеса</text>
+  <text>Achilles' stash</text>
   </string>
  <string id="tasks_military_46">
-  <text>Добыть информацию о местонахождении третьего сегмента</text>
+  <text>Obtain information about the location of the third segment</text>
   </string>
  <string id="tasks_military_47">
-  <text>Основание монолита</text>
+  <text>Monolith base</text>
   </string>
  <string id="tasks_military_48">
-  <text>Найти третий сегмент "Золотого Шара"</text>
+  <text>Find the third segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_49">
-  <text>Найти третий сегмент "Золотого Шара"</text>
+  <text>Find the third segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_50">
-  <text>Получить третий сегмент "Золотого Шара"</text>
+  <text>Get the third segment of the Golden Sphere</text>
   </string>
  <string id="tasks_military_51">
-  <text>Третья часть Золотого шара</text>
+  <text>The third part of the Golden Sphere</text>
   </string>
  <string id="tasks_military_52">
-  <text>Помочь отряду "Сила"</text>
+  <text>Help the "Power" squad</text>
   </string>
  <string id="tasks_military_53">
-  <text>Помочь отряду "Сила"</text>
+  <text>Help the "Power" squad</text>
   </string>
  <string id="tasks_military_54">
-  <text>Взять из арсенала "Монолита" пять Гаусс-винтовок и боеприпасы к ним</text>
+  <text>Take five Gauss rifles and ammunition from the Monolith arsenal</text>
   </string>
  <string id="tasks_military_55">
-  <text>База Монолита</text>
+  <text>Monolith Base</text>
   </string>
  <string id="tasks_military_56">
-  <text>Отдать оружие и боеприасы Ахиллу</text>
+  <text>Give the weapons and ammunition to Achilles</text>
   </string>
  <string id="tasks_military_57">
-  <text>Ахилл</text>
+  <text>Achilles</text>
   </string>
  </string_table>

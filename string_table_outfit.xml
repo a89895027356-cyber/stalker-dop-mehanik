@@ -1,367 +1,504 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
 
-<!-- Stalkeri -->
-	<string id="outfit_novice_name">
-		<text>Одежда новичка</text>
-	</string>
-	<string id="outfit_novice_description">
-		<text> Аномальная защита - низкая\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен\n \n Обычная куртка из плотной ткани с капюшоном, джинсы каких много, ботинки с высоким берцем. Даёт некоторую противопулевую и противоосколочную защиту. Неэффективна против аномальных и других вредных воздействий.</text>
-	</string>	
-	<string id="novice_outfit_name_m">
-		<text>Аномальная кожанка</text>
-	</string>	
-	<string id="novice_outfit_description_m">
-		<text> Аномальная защита - низкая\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Эту куртку сняли с трупа одного из сталкеров, умерших в аномалии "кисель". Пролежав долгое время в аномалии, куртка обрела свойство ускорять метаболизм.</text>
-	</string>
-	<string id="stalker_outfit_name">
-		<text>Комбинезон сталкера</text>
-	</string>
-	<string id="stalker_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Производимый «народными умельцами» комбинезон сталкера представляет собой эффективное сочетание лёгкого армейского бронежилета и комбинезона из прорезиненной ткани. Усилен за счёт встроенных кевларовых пластин. Неплохо защищает от слабого стрелкового оружия. В целом, крайне недостаточен для глубоких рейдов и серьёзных операций в узлах Зоны.</text>
-	</string>
-	<string id="stalker_outfit_name_m1">
-		<text>Комбинезон Призрака</text>
-	</string>
-	<string id="stalker_outfit_description_m1">
-		<text>Аномальная защита - средняя\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Ходят легенды о том, что Призрачный Сталкер никогда не носит с собой аптечки. Всё на нём заживает как на собаке. Говорят, что у него необычный комбинезон, и, что он его из аномалии достал.</text>
-	</string>
-	<string id="stalker_outfit_name_m2">
-		<text>Комбинезон Туриста</text>
-	</string>
-	<string id="stalker_outfit_description_m2">
-		<text>Аномальная защита - средняя\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - от 15 до 20 кг \n \n Бывший хозяин этой вещи был настоящим туристом и, видимо, не раз хаживал в тяжёлые, на грани человеческих возможностей, походы. Он знал, как правильно распределить вес, который нёс, и каким вещам отдать предпочтение. Карманы на куртке и грамотно подобранный рюкзак позволяют нести больший вес.</text>
-	</string>
-	<string id="scientific_outfit_name">
-		<text>Комбинезон «СЕВА»</text>
-	</string>
-	<string id="scientific_outfit_description">
-		<text>Аномальная защита - высокая\nБоевая защита - низкая\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Производимый одним из оборонных киевских НИИ данный комбинезон представляет отличную альтернативу другим сталкеровским комбинезонам, изготовленным в кустарных условиях. Представляет из себя отличное сочетание бронированного комбинезона, системы дыхания с замкнутым циклом, а также встроенной системы подавления действия аномальных полей. За счёт удачного подбора материалов - является хорошим выбором. Единственный недостаток - его цена.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="neytral_exo_antigas_outfit_name">
-		<text>Экзоскелет Mk.1</text>
-	</string>
-	<string id="neytral_exo_antigas_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - 15 кг \n \n Первый опытный прототип экзоскелета. Адаптирован специально для Зоны, но противогаз еще старого советского образца. Грузоподъемность невысока, остальные характеристики средние.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="exo_outfit_name">
-		<text>Экзоскелет</text>
-	</string>
-	<string id="exo_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - 30 кг \n \n Экспериментальный образец военного экзоскелета. В серийное производство так и не попал, ввиду чрезвычайной дороговизны и некоторых ошибок в проектировании. Несмотря на это, выпускается малыми партиями на подпольных предприятиях за пределами Украины. Данный экзоскелет относится к третьему поколению. В нем устранены конструктивные недостатки, кардинально снижавшие подвижность, а также усилена броня. Предоставляет великолепную защиту от пулевого и осколочного попадания, но не гарантирует стойкости к аномалиям.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="broken_exoskeleton_name">
-		<text>Зкзоскелет Б/У</text>
-	</string>
-	<string id="broken_exoskeleton_description">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - 10 кг \n \n Долго бывший в употреблении, но еще способный послужить экзоскелет. Некоторые характеристики сильно упали и судя по дырке в противогазе, бывшего хозяина застрелили из крупнокалиберной пушки в левый глаз! Сталкер, притащивщий его Сидоровичу, рассказывает, что когда нашел этот костюм - внутри никого небыло. Так что, кто был его хозяином и куда он исчез - неизвестно.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="exo_outfit_name_m1">
-		<text>Экзоскелет ПНБ-4УЗ</text>
-	</string>
-	<string id="exo_outfit_description_m1">
-		<text>Аномальная защита - высокая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - 30 кг \n \n Модифицированный образец. Отличается повышенной защитой от радиации и высоких температур. Странная конструкция из проволочек на шлеме, по слухам, дает некоторую защиту от псионического воздействия.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
+<!--
+	HELMETS
+-->
 
-<!-- banditi -->
-	<string id="bandit_outfit_name">
-		<text>Костюм бандита</text>
-	</string>
-	<string id="bandit_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Традиционная одежда бандита - кожаная куртка со вшитыми броневыми элементами, тренировочные штаны, кроссовки. Даёт защиту, но крайне недостаточную в жёстких условиях Зоны.</text>
-	</string>
-	<string id="bandit_outfit_name_m">
-		<text>Кольчужная куртка</text>
-	</string>
-	<string id="bandit_outfit_description_m">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Кожаная куртка, которую так любят носить бандиты, но в подкладку вшито кольчужное полотно. Сделать такое под силу почти каждому, а вот терпения хватит далеко не всем.</text>
-	</string>
-	<string id="bandit_master_outfit_name">
-		<text>Прикид авторитета</text>
-	</string>	
-	<string id="bandit_master_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Состоит из открытого сталкерского комбеза и плаща. Сначала такие плащи носили Греховцы. Потом это стало отличительной чертой ОПГ Стрелка. Теперь в них ходят бригадиры криминала. Стоит бешеных бабок! Зато какой имидж! При изготовлении прикида упор был сделан на пулестойкость.</text>
-	</string>
-	<string id="bandit_veteran_outfit_name">
-		<text>Костюм ветерана</text>
-	</string>
-	<string id="bandit_veteran_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Одежда "темных" ветеранов. Открытый комбез сталкера и плащ из натуральная кожи. Повышенная защита обеспечивается вшитыми вставками из кевларового волокна и специальной пропиткой кожи плаща.</text>
-	</string>
-	<string id="exo_bandit_outfit_name">
-		<text>Бандитский экзоскелет</text>
-	</string>
-		<string id="exo_bandit_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - высокая\nПрочность - низкая\nДополнительный вес - 25 кг \n \n Экзоскелет, производимый умельцами из группировки Борова, под руководством Фраера. В них ходят только "группа разбора" и личная охрана Борова. Отличается высокой надёжностью. Специальные отряды Борова в экзоскелетах считаются практически непобедимыми. Однако, минус таких костюмов - крайне невысокая защита от аномальных факторов Зоны. Хотя, кто видел, чтобы бандиты сами за артефактами лезли в аномалии?\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>	
-	
-<!-- Dolg -->	
-	<string id="dolg_outfit_name">
-		<text>ПСЗ-9д «Броня Долга»</text>
-	</string>	
-	<string id="dolg_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Производится одним из оборонных киевских НИИ по заказу группировки «Долг». Простота и надёжность базовой модели ПСЗ-9, в сочетании с новыми материалами, обеспечивает хорошую защиту от различных вредных воздействий, включая огнестрельные повреждения. Из-за отсутствия системы защиты дыхания, костюм требует доработки.</text>
-	</string>
-	<string id="dolg_outfit_name_m1">
-		<text>Охотничий ПСЗ-9д</text>
-	</string>
-	<string id="dolg_outfit_description_m1">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - высокая\nДополнительный вес - не предусмотрен \n \n Долговский бронекостюм с улучшенной защитой от укусов и порезов.</text>
-	</string>
-	<string id="dolg_scientific_outfit_name">
-		<text>ПСЗ-9Мд "УЗ"</text>
-	</string>
-	<string id="dolg_scientific_outfit_description">
-		<text>Аномальная защита - высокая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n ПСЗ-9Мд «Универсальная Защита». Отличный защитный костюм для Зоны. Сталкеры ценят его за сочетание отличных противоаномальных качеств и противопулевой защиты. В составе: комбинезон ПСЗ-9д, система дыхания с замкнутым циклом, встроенная система подавления действия аномальных полей. Предоставляет качественную защиту от мутантов Зоны.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="dolg_black_exoskeleton_name">
-		<text>Экзоскелет Долга</text>
-	</string>
-	<string id="dolg_black_exoskeleton_description">
-		<text>Аномальная защита - средняя\nБоевая защита - высокая\nПрочность - высокая\nДополнительный вес - 45 кг \n \n Разработка одного из отечественных НИИ специально для группировки Долг. Боевые функции преобладают, большая грузоподъемность. Несмотря на большой вес, костюм позволяет передвигаться бегом.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	
-<!-- Svododa -->
-	<string id="svoboda_light_outfit_name">
-		<text>Комбинезон «Ветер свободы»</text>
-	</string>
-	<string id="svoboda_light_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Облегчённый комбинезон сталкера, производимый ремесленниками группировки «Свобода». Лёгкий армейский бронежилет, плюс накладные усиливающие кевларовые пластины. Способен защитить от слабого оружия. Ткань комбинезона обработана специальным составом, повышающим сопротивление аномальной активности.</text>
-	</string>
-	<string id="svoboda_outfit_name_m1">
-		<text>Улучшенный комбез «Свободы»</text>
-	</string>
-	<string id="svoboda_outfit_description_m1">
-		<text>Аномальная защита - средняя\nБоевая защита - низкая\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Производство группировки «Свобода». Предназначен для действий там, где присутствует, или высока вероятность появления аномалии "Электра", поэтому имеет повышенную электрическую изоляцию всех систем и механизмов. Также, за счет использования плотных диэлектрических материалов, более устойчив к разрывам.</text>
-	</string>
-	<string id="svoboda_heavy_outfit_name">
-		<text>Комбинезон «Страж свободы»</text>
-	</string>
-	<string id="svoboda_heavy_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Усиленный комбинезон сталкера, производимый ремесленниками группировки «Свобода». Средний армейский бронежилет, плюс накладные усиливающие циркониевые элементы дают хорошую защиту от автоматных пуль и осколков на различных дистанциях. Материал костюма состоит из двух слоёв: специально обработанной кожи и ткани с асбестовой нитью. Даёт неплохую защиту от различных аномальных воздействий и радиации.</text>
-	</string>
-	<string id="freedom_scientific_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - низкая\nПрочность - высокая\nДополнительный вес - не предусмотрен \n \n Производство группировки Свобода, для научных исследований в зоне. Система защиты с замкнутым циклом, встроенная система подавления действия аномальных полей. Высокая защита от радиации. Пулевая защита все-таки недостаточна для активных боевых действий.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="freedom_scientific_outfit_name">
-		<text>Научный костюм Свободы</text>
-	</string>
-	<string id="svoboda_exoskeleton_name">
-		<text>Экзоскелет Свободы</text>
-	</string>
-	<string id="svoboda_exoskeleton_description">
-		<text>Аномальная защита - средняя\nБоевая защита - высокая\nПрочность - низкая\nДополнительный вес - 20 кг \n \n Продукт кустарей из Свободы. Экспериментируя с разными модификациями, после многочисленных попыток, им удалось создать действительно удачную конструкцию. По характеристиками сопоставим с костюмом Долга. Работы по его совершенствованию продолжаются.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-
-<!-- Naemniki -->
-	<string id="killer_outfit_name">
-		<text>Комбинезон наёмника</text>
-	</string>
-	<string id="killer_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Комбинезон сталкера из группировки «Наёмники». За основу взяты образцы экипировки спецназа западных армий. За счёт специальной обработки ткани усилена устойчивость брони при физическом смещении пластин. По защитным характеристикам превосходит армейские бронежилеты.</text>
-	</string>
-	<string id="killer_outfit_name_m1">
-		<text>Комбинезон "Охотник"</text>
-	</string>
-	<string id="killer_outfit_description_m1">
-		<text>Аномальная защита - низкая\nБоевая защита - высокая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n В подкладку куртки вшита кольчужная сетка, повышающая защиту от огнестрельного оружия и укусов животных.</text>
-	</string>
-	<string id="merc_scientific_outfit_name">
-		<text>Научный костюм наемников</text>
-	</string>
-	<string id="merc_scientific_outfit_description">
-		<text>Аномальная защита - высокая\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Костюм наемников, промышляющих в аномальных зонах. Система защиты с замкнутым циклом, встроенная система подавления действия аномальных полей. Предоставляет неплохую защиту от пулевого и осколочного попадания, но явно недостаточную для масштабных боевых действий.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="killer_blue_exoskeleton_name">
-		<text>Экзоскелет наемников</text>
-	</string>
-	<string id="killer_blue_exoskeleton_description">
-		<text>Аномальная защита - низкая\nБоевая защита - высокая\nПрочность - низкая\nДополнительный вес - 25 кг \n \n Экспериментальный образец военного экзоскелета западного производства. Данный экзоскелет относится к третьему поколению. Используется наемниками. Упор сделан на боевое применение. Режим бега активирован.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-
-<!-- Ecologi -->
-	<string id="ecolog_outfit_name">
-		<text>ССП-99 «Эколог»</text>
-	</string>
-	<string id="ecolog_outfit_description">
-		<text>Аномальная защита - высокая\nБоевая защита - низкая\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Созданный для работы в условиях Зоны, костюм химической защиты ССП-99. Используется экспедициями учёных и сотрудничающих с ними сталкеров-экологов. Встроенная система фильтрации воздуха и кондиционирования. Не рассчитан на ведение боевых действий.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="protection_outfit_name">
-		<text>Комбинезон ССП-99М</text>
-	</string>
-	<string id="protection_outfit_description">
-		<text>Аномальная защита - высокая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Высококачественный модифицированный комбинезон ССП-99. Добавлена защита торса от пулевого и осколочного повреждения. Предназначен для экипировки охраны научных экспедиций. Эффективная защита от радиации и биологических аномалий. Стоек к химически-агрессивным средам и другим вредным для организма воздействиям.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="serafim_outfit_name">
-		<text>Комбинезон «Серафим»</text>
-	</string>
-	<string id="serafim_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - высокая\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Штучное производство полевой лаборатории Сахарова. Данный комбинезон является непосредственной модернизацией комбинезона "СЕВА", проведенной с упором на результаты исследований аномальных полей и свойств артефактов. Добавлена защита от пси-излучения. Замена бронепластин на более лёгкие снизила вес комбинезона. Обладает рядом других полезных качеств. Технология применения артефактов для повышения защитных свойств комбинезона остаётся ноу-хау лаборатории.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="scientific_exoskeleton_name">
-		<text>Экзоскелет "ЦИСТА"</text>
-	</string>
-	<string id="scientific_exoskeleton_description">
-		<text>Аномальная защита - высокая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - 65 кг \n \n Экзоскелет ученых "ЦИСТА", используется учеными для разбора завалов, переноски особотяжелых материалов и оборудования, тел крупных животных. Как и любой костюм ученых - обладает максимальной защитой от радиации, высокоактивных химических и биологических агентов, высоких и низких температур. n В шлем встроен подавитель психотронного излучения.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	
-<!-- Voennie -->	
-	<string id="outfit_soldier_m1_name">
-		<text>Армейский бронежилет</text>
-	</string>
-	<string id="outfit_soldier_m1_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Стандартный комплект снаряжения солдата - легкий армейский бронежилет. Достаточно эффективно защищает от пистолетных пуль и осколков. Неэффективен против аномальных и других воздействий.</text>
-	</string>
-	<string id="oficer_outfit_name">
-		<text>Бронекостюм офицера</text>
-	</string>
-	<string id="oficer_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Усиленный комплект военного снаряжения для армейского командования. За основу взят комплект "Пермячка". Эффективно защищает от пуль и осколков. Дает относительно неплохую защиту против аномальных воздействий.</text>
-	</string>
-	<string id="specops_outfit_name">
-		<text>Бронекостюм "Берилл-5М"</text>
-	</string>
-	<string id="specops_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Модифицированная, для работы в условиях Зоны, экипировка армейского спецназа - Берилл-5М. В составе: армейский бронежилет серии ПСЗ-9а с бериллиевым напылением, шлем Сфера-08. Предназначен для штурмовых операций в областях с повышенным радиационным фоном. Слабоэффективен в условиях высокой аномальной активности.</text>
-	</string>
-	<string id="specnaz_outfit_name_m1">
-		<text>Лечебный "Берилл"</text>
-	</string>	
-	<string id="specnaz_outfit_description_m1">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Ткань нательного слоя костюма пропитана антисептическим и коагулирующим составом, ускоряющим заживление ран.</text>
-	</string>
-	<string id="military_outfit1_name">
-		<text>Бронекостюм СКАТ-9А</text>
-	</string>
-	<string id="military_outfit1_description">
-		<text>Аномальная защита - средняя\nБоевая защита - высокая\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Армейский бронекостюм СКАТ-9А создан специально для военных сталкеров. В составе: тяжелый армейский бронекостюм серии ПСЗ-12п, встроенный компенсационный костюм, шлем Сфера-12М. Предоставляет великолепную защиту от пулевого и осколочного попадания, при этом не снижает подвижности солдата. В наличии сбалансированная система защиты от аномального воздействия. Защита против телепатического воздействия.</text>
-	</string>
-	<string id="military_outfit_m1_name"> <!-- ne ispolsuetsa -->
-		<text>Бронекостюм СКАТ-9М</text>
-	</string>
-	<string id="military_outfit_m1_description"> <!-- ne ispolsuetsa -->
-		<text>Аномальная защита - средняя\nБоевая защита - высокая\nПрочность - высокая\nДополнительный вес - не предусмотрен \n \n Армейский бронекостюм СКАТ-9М создан на базе хорошо зарекомендовавшего себя в услових зоны СКАТ-9А, специально для командиров военных сталкеров и для проведения спецопераций в зонах активности аномалий. В составе: тяжёлый армейский бронекостюм серии ПСЗ-12СА, встроенный компенсационный костюм, усовершенствованный шлем Сфера-12ФЕ. Предоставляет великолепную защиту от пулевого и осколочного попадания, при этом не снижает подвижности солдата. В наличии сбалансированная система защиты от аномального воздействия и защита против телепатического воздействия..</text>
-	</string>
-	<string id="military_outfit2_name">
-		<text>КЗС "Витязь"</text>
-	</string>
-	<string id="military_outfit2_description">
-		<text>Аномальная защита - высокая\nБоевая защита - высокая\nПрочность - высокая\nДополнительный вес - не предусмотрен \n \n Костюм Защитный Специальный "Витязь", создавался в Уральском НИИ с использованием технологии "жидкая броня", состоящей из кевлара, пропитанного специальным гелем, содержащим сверхтвердые металлические наночастицы, которые при резком ударе мгновенно связываются в твердый композит, образуя непробиваемую "броню". Фазовый переход происходит менее чем за миллисекунду, что обеспечивает защиту от быстролетящих объектов (пуль, осколков). Использование подобной технологии позволяет сочетать хорошую подвижность, невысокий вес брони и высокую защиту. Однако, молекулярная структура такого материала крайне сильно подвержена воздействию сильного радиационного излучения, высокоактивных химических веществ и нагреву, что вызывает её разрушение и утерю защитных свойств.
- \n В шлем встроена экспериментальная модель подавителя психотронного излучения техногенной природы.
-\n Примечание. Как и зачем в Зону попал данный образец - непонятно, учитывая его высокую подверженность разрушающим факторам, существующим в Зоне. Также загадка, при каких обстоятельствах он был утерян.</text>
-	</string>	
-	
-<!-- Monolit -->
-	<string id="monolit_outfit_name">
-		<text>Комбинезон «Монолита»</text>
-	</string>	
-	<string id="monolit_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Комбинезон сталкера группировки «Монолит», производитель неизвестен. По защитным характеристикам немного уступает армейскому бронежилету серии ПСЗ-9а. По структуре напоминает широко распространённые среди нейтральных сталкеров комбинезоны, в которых бронежилет соединяется с костюмом противорадиационной защиты. Неплохо защищает от стрелкового оружия. Уровень защиты от аномальной активности оставляет желать лучшего из-за отсутствия системы фильтрации воздуха. В области головы и спины вшита странная конструкция.</text>
-	</string>
-	<string id="monolit_scientific_outfit_name">
-		<text>Научный костюм Монолита</text>
-	</string>
-	<string id="monolit_scientific_outfit_description">
-		<text>Аномальная защита - высокая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Как и у большинства творений Монолита, технология изготовления неизвестна. Установлено, что в состав входят внеземные материалы. Они более легкие, чем их земные аналоги и очень хорошо защищают от радиации. В остальном характеристики схожи. В области головы и спины вшита странная конструкция.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="monolit_exoskeleton_name">
-		<text>Экзоскелет Монолита</text>
-	</string>
-	<string id="monolit_exoskeleton_description">
-		<text>Аномальная защита - высокая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - 15 кг \n \n Технология создания неизвестна. В составе материала обнаружены вкрапления неизвестного металла, природа происхождения неизвестна. Удивительно малый вес и высокие ровные показатели по многим пунктам. Максимальная защита от радиации. Грузоподъемность увеличивает мало. Функция бега включена. В области головы и спины вшита странная конструкция.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	
-<!-- Chistoe Nebo -->
-	<string id="csky_light_outfit_name">
-		<text>Бронежилет ЧН-1</text>
-	</string>
-	<string id="csky_light_outfit_description">
-		<text>Аномальная защита - низкая\nБоевая защита - средняя\nПрочность - низкая\nДополнительный вес - не предусмотрен \n \n Данный бронежилет разрабатывался для проведения поисковых операций в областях с низкой аномальной активностью. Использование довольно качественных материалов повысило устойчивость к износу.</text>
-	</string>
-	<string id="csky_heavy_outfit_name">
-		<text>Бронежилет ЧН-3а</text>
-	</string>
-	<string id="csky_heavy_outfit_description">
-		<text>Аномальная защита - средняя\nБоевая защита - средняя\nПрочность - средняя\nДополнительный вес - не предусмотрен \n \n Штатная экипировка штурмовых отрядов «Чистого неба». Бронежилет способен остановить пистолетную пулю, а встроенный противогаз и брезентовый комбинезон с особой пропиткой обеспечивают хорошую защиту от аномальных воздействий.</text>
-	</string>
-
-<!-- Multiplayer -->
-	<string id="mp_exo_outfit_description">
-		<text>Экзоскелет превосходно защищает от пулевого и осколочного поражения, однако снижает подвижность. Уязвим для бронебойных патронов.</text>
-	</string>
-	<string id="mp_exo_outfit_name">
-		<text>Экзоскелет</text>
-	</string>
-	<string id="mp_military_outfit_description">
-		<text>Армейский бронекостюм создан для проведения штурмовых операций. Предоставляет великолепную защиту от пулевого и осколочного попадания, при этом не снижает подвижности солдата. Уязвим для бронебойных патронов.</text>
-	</string>
-	<string id="mp_military_outfit_name">
-		<text>Армейский бронекостюм</text>
-	</string>
-	<string id="mp_scientific_outfit_description">
-		<text>Данный комбинезон предназначен для исследовательской деятельности в Зоне. Снабжён системой дыхания с замкнутым циклом, а также встроенной системой подавления действия аномальных полей, благодаря чему великолепно защищает от аномалий. Из-за слабой защиты очень уязвим. Обладает встроенным контейнером для переноса артефактов.</text>
-	</string>
-	<string id="mp_scientific_outfit_name">
-		<text>Научный комбинезон</text>
-	</string>	
-	<string id="vatnik_outfit_name">
-		<text>Ватник</text>
-	</string>	
-	<string id="vatnik_outfit_description">
-		<text> Аномальная защита - низкая\n Боевая защита - низкая \n Прочность - низкая \n Дополнительный вес - не предусмотрен \n \n Стеганная ватная куртка или ватник. Неплохо согревает, имеет способность защищать носителя от клыков, когтей или ударов за счет толстого слоя ваты, из которой изготовлен. Быстро приходит в негодность в условиях Зоны.</text>
-	</string>	
-	
-	<string id="st_helm_battle">
-		<text>Шлем "Сфера М12"</text>
-	</string>
-	<string id="st_helm_battle_descr">
-		<text>Отделанный тканью алюминиево-титановый шлем с карманами для стальных бронеэлементов и бронемаской. Обычно поставляется в комплекте с бронежилетами класса ПС3 для спецназа. Достаточно популярен в Зоне благодаря респиратору и встроенному прибору ночного видения, а также хорошей защите головы. Предусмотрена возможность установки электроники.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="st_helm_hardhat">
-		<text>Стальной шлем</text>
-	</string>
-	<string id="st_helm_hardhat_descr">
-		<text>Стандартный армейский стальной шлем. Не обеспечивает защиту от аномалий или радиации, но способен отклонить прилетевшую по касательной пулю. Спросом в Зоне пользовался только в период первых столкновений между группировками.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
-	<string id="st_helm_protective">
-		<text>Шлем "Заслон"</text>
-	</string>
-	<string id="st_helm_protective_descr">
-		<text>Лёгкий шлем с герметичным забралом, предназначенный для защиты лица от некоторых аномальных воздействий. Судя по технологии, разработан тем же оборонным НИИ, что и комбинезон «СЕВА» — предположительно, для применения в комплекте с армейскими защитными костюмами.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
-	</string>
 	<string id="st_helm_respirator">
-		<text>Противогаз</text>
+		<text>Gas Mask</text>
 	</string>
 	<string id="st_helm_respirator_descr">
-		<text>Стандартный противогаз, предназначенный для фильтрации из воздуха радиоактивной пыли и отравляющих веществ. Широко используется как новичками, так и ветеранами всех группировок ввиду своей функциональной незаменимости. Не оснащён защитой от пуль, осколков и механических воздействий.</text>
+		<text>\n \nA regular plastic and rubber gas mask, used for filtering air from radioactive particles and poisonous substances. Widely used by rookies and veterans of all factions due to its universal functionality. Does not provide any physical protection.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		</text>
 	</string>
+
+	<string id="st_helm_protective">
+		<text>Screen Helmet</text>
+	</string>
+	<string id="st_helm_protective_descr">
+		<text>A light helmet with an airtight visor intended for protection from anomalies. Judging by the design, the helmet is made by the same Defense Research Institutes as the SEVA bodysuit. Its intended use may very well be in combination with military suits for operations in highly anomalous areas.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_battle">
+		<text>Sphere M12 Helmet</text>
+	</string>
+	<string id="st_helm_battle_descr">
+		<text>An aluminum/titanium helmet with a cloth exterior that comes with pockets for additional steel armor pieces and an armor face mask. Normally used as part of a combination that includes PSZ series Spetsnaz body armor.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_hardhat">
+		<text>Steel Helmet</text>
+	</string>
+	<string id="st_helm_hardhat_descr">
+		<text>A desperately outdated steel army helmet without any additions. Provides no protection against anomalies or radiation, but can deflect bullets. This helmet was never particularly popular in the Zone, except for use in brief armed conflicts between factions.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
 	<string id="st_helm_tactic">
-		<text>Тактический шлем</text>
+		<text>Tactical Helmet</text>
 	</string>
 	<string id="st_helm_tactic_descr">
-		<text>Западный образец тактического шлема, лишённый какой-либо маркировки. Предназначен для обеспечения командира подразделения максимальным количеством тактической информации при установке соответствующей электронной «начинки». Отличается усиленной конструкцией; кроме того, оснащён многослойной кевларовой защитой, респиратором и прибором ночного видения.\n \n
-		%c[0,255,165,0]SHIFT + колесо прокрутки — регулировать яркость НВГ\n \n</text>
+		<text>A western model tactical helmet that lacks camouflage. Comes with multi-layered Kevlar protection and a respirator.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>	
+
+<!--
+	QUEST
+-->
+
+	<string id="vatnik_outfit_name">
+		<text>Quilted Wool Jacket</text>
+	</string>	
+	<string id="vatnik_outfit_description">
+		<text>Quilted wool/wadding jacket. Not bad for warmth and has the ability to protect the wearer from fangs, claws or soft blows due to its thick layer of wool.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!--
+	STALKER
+-->
+
+	<string id="exo_outfit_name">
+		<text>Exoskeleton Mk.3</text>
+	</string>
+	<string id="exo_outfit_description">
+		<text>A military exoskeleton prototype that never went into serial production due to extreme cost and design flaws. It is however produced in small batches at small illegal factories outside of Ukraine. This is a third generation exoskeleton with improved mobility and reinforced armor over its predecessors. Provides excellent bullet and rupture protection with a low level of anomaly protection.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="exo_outfit_name_m1">
+		<text>Exoskeleton PNB-4UZ</text>
+	</string>
+	<string id="exo_outfit_description_m1">
+		<text>A modified exo, notable for its increased radiation and high temperature resistances. The strange wire construction on the helmet is said to grant additional endurance against psionic impact.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="stalker_outfit_name_m1">
+		<text>Ghost's Suit</text>
+	</string>
+	<string id="stalker_outfit_description_m1">
+		<text>Rumor has it that the stalker named "Ghost" never carried a first aid kit with him. All of his wounds would heal before his very eyes. They also say that this unusual suit was pulled out of the depths of an anomaly.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		</text>
+	</string>
+
+	<string id="outfit_novice_name">
+		<text>Newbie's Outfit</text>
+	</string>
+	<string id="outfit_novice_description">
+		<text>An ordinary thick hooded cloth jacket with ordinary jeans and sneakers. Grants minimal bullet and rupture protection but is ineffective against radiation and anomalies.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		</text>
+	</string>
+
+	<string id="scientific_outfit_name">
+		<text>SEVA Suit</text>
+	</string>
+	<string id="scientific_outfit_description">
+		<text>This suit was produced by one of Kiev's defense research institutes and represents an excellent alternative to stalker hand-made suits. It is a combination of a bulletproof vest, a closed-cycle breathing system and an integrated system of anomalous field suppression. Due to the perfect selection of materials, it is a definitive choice for excursions into high intensity radiation fields and dangerous anomalous areas.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="novice_outfit_name_m">
+		<text>Skinner Anomaly</text>
+	</string>	
+	<string id="novice_outfit_description_m">
+		<text>This coat was taken off of a stalker who died in the "Fruit Punch" anomaly. During this time, the coat obtained the ability to bestow its wearer with rejuvenating and revitalizing properties.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		%c[0,255,140,0]UNIQUE: %c[0,170,170,170]Very small passive health, bleeding, energy and hunger regen.\n \n
+		</text>
+	</string>
+
+	<string id="stalker_outfit_name">
+		<text>Stalker Suit</text>
+	</string>
+	<string id="stalker_outfit_description">
+		<text>Manufactured by craftsmen within the Zone, it is an effective combination of a light military bulletproof vest and a rubberized fabric suit reinforced with inserted kevlar plates. Provides good protection from weak gunfire though it is highly inefficient for carrying out raids and serious operations in the deeper parts of the Zone.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		</text>
+	</string>
+
+	<string id="stalker_outfit_name_m2">
+		<text>Tourist Suit</text>
+	</string>
+	<string id="stalker_outfit_description_m2">
+		<text>The former owner of this outfit was a tourist who would often embark on long hikes into dangerous areas of the Zone. The suit has been specially tailored to effectively distribute equipment weight. The ample supply of coat pockets and the use of a weight distributing backpack allows its owner to carry around a large amount of gear.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]None\n \n
+		</text>
+	</string>
+
+<!--
+	BANDIT
+-->
+	<string id="exo_bandit_outfit_name">
+		<text>Bandit Exoskeleton</text>
+	</string>
+	<string id="exo_bandit_outfit_description">
+		<text>Exoskeletons of this kind have been custom modified by Borov's craftsmen lead, "Friar" for only Borov's personal security. Noted for great reliability but an insufficient resistance to anomalous factors found within the Zone. However, this does not bother bandits as delving into anomalies is best left to the loners, after which they can be shaken down.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Bandit\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="bandit_outfit_name">
+		<text>Bandit Jacket</text>
+	</string>
+	<string id="bandit_outfit_description">
+		<text>Traditional outfit of a bandit featuring a leather jacket with Kevlar sheets sewn into the interior, a hood and tracksuit trousers. Provides insufficient protection from the Zone's severe conditions.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Bandit\n \n
+		</text>
+	</string>
+
+	<string id="bandit_outfit_name_m">
+		<text>Mail Jacket</text>
+	</string>
+	<string id="bandit_outfit_description_m">
+		<text>A commonly made bandit body armor with improvised metallic chain mail sewn in its backing. Almost everyone can do it, but not everyone will have enough patience to bother.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Bandit\n \n
+		%c[0,255,255,255][[%c[0,0,0,255]UNIQUE%c[0,255,255,255]]]\n \n
+		</text>
+	</string>
+
+	<string id="bandit_master_outfit_name">
+		<text>Underworld Leader's Threads</text>
+	</string>	
+	<string id="bandit_master_outfit_description">
+		<text>A stalker suit and raincoat with modifications applied for more affective projectile protection. At first, such cloaks were common among those from the "Sin" faction but later became characteristic for Strelok's guys. At present, they are favored by bandit bosses.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Bandit\n \n
+		</text>
+	</string>
+
+	<string id="bandit_veteran_outfit_name">
+		<text>Veteran's Outfit</text>
+	</string>
+	<string id="bandit_veteran_outfit_description">
+		<text>"Dark" veterans' garments featuring an open-type stalker suit with a genuine leather cloak. Additional resistance is provided by aramid weave fiber inserts sewn onto the underside and the corrosion-resistant solution soaked into the cloth.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Bandit\n \n
+		</text>
+	</string>
+	
+<!--
+	DUTY
+-->
+
+	<string id="dolg_black_exoskeleton_name">
+		<text>Duty Exoskeleton</text>
+	</string>
+	<string id="dolg_black_exoskeleton_description">
+		<text>This exo has been developed by one of the native Research Institutes especially for the Duty faction. Combat functions are prevalent with greater weight-load implementation. In spite of its heavy weight, the suit allows the owner to run.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Duty\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="dolg_outfit_name">
+		<text>PSZ-9d</text>
+	</string>	
+	<string id="dolg_outfit_description">
+		<text>Produced by one of Kiev's defense research institutes and commissioned by the Duty faction. It is as simple and reliable as the standard PSZ-9 model but provides better protection, though it features no airtight environment protection system.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Duty\n \n
+		</text>
+	</string>
+
+	<string id="dolg_outfit_name_m1">
+		<text>PSZ-9d "Hunter"</text>
+	</string>
+	<string id="dolg_outfit_description_m1">
+		<text>Produced by one of Kiev's defense research institutes and commissioned by the Duty faction. It is as simple and reliable as the standard PSZ-9 model but provides better protection, though it features no airtight environment protection system. This model features enhanced protection against bites and cuts.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Duty\n \n
+		</text>
+	</string>
+
+	<string id="dolg_scientific_outfit_name">
+		<text>PSZ-9Md UP</text>
+	</string>
+	<string id="dolg_scientific_outfit_description">
+		<text>The universal protection suit is a wonderful protective suit made especially for conditions in the Zone. Stalkers appreciate it because it combines excellent anomaly-proof and bullet-proof qualities. It includes the PSZ-9d suit, a closed cycle breathing system and an integrated anomalous field suppression system while providing quality bullet and splinter protection and offering strong defense against mutants.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Duty\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+	
+<!--
+	FREEDOM
+-->
+
+
+	<string id="svoboda_exoskeleton_name">
+		<text>Freedom Exoskeleton</text>
+	</string>
+	<string id="svoboda_exoskeleton_description">
+		<text>Final product of Freedom's handy craftsmen. After having experimented with various models and types, through many attempts and failures, a suit comparable with the Duty exo was created. Though the construction of the suit is brilliantly done, development is still underway.
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Freedom\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="freedom_scientific_outfit_name">
+		<text>Freedom Scientific Outfit</text>
+	</string>
+	<string id="freedom_scientific_outfit_description">
+		<text>Product of the Freedom faction for scientific work in the Zone. A closed-cycle breathing system, integrated anomalous field suppression system, high radiation protection and a high quality night-vision device are included. Insufficient bulletproof protection makes it unsuitable for aggressive combat activities.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Freedom\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_heavy_outfit_name">
+		<text>"Guardian of Freedom" Suit</text>
+	</string>
+	<string id="svoboda_heavy_outfit_description">
+		<text>Reinforced stalker suit produced by the gunsmiths of the Freedom faction. Made up of a medium military bulletproof vest plated with reinforcing zirconium elements providing good protection from rifle bullets and splinters from medium to long range. The material of the suit consists of a specially treated leather and fabric with asbestos yarn. Provides good protection from radiation and various weak anomalies.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Freedom\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_outfit_name_m1">
+		<text>Modified Freedom Suit</text>
+	</string>
+	<string id="svoboda_outfit_description_m1">
+		<text>Intended for use in areas with high "Electro" anomaly activity. Provides increased electrical insulation and due to the use of dense dielectric materials, is resistant to ruptures. A high quality night-vision device is included.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Freedom\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_light_outfit_name">
+		<text>"Wind of Freedom" Suit</text>
+	</string>
+	<string id="svoboda_light_outfit_description">
+		<text>Light stalker suit produced by the gunsmiths of the Freedom faction consisting of a light military bulletproof vest with reinforcing Kevlar plates. The fabric of the suit is treated with a special mixture which increases it's resistance to anomalous activity.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Freedom\n \n
+		</text>
+	</string>
+
+<!--
+	MERC
+-->
+
+	<string id="killer_blue_exoskeleton_name">
+		<text>Merc Exoskeleton</text>
+	</string>
+	<string id="killer_blue_exoskeleton_description">
+		<text>A foreign experimental specimen of the 3rd generation of exos. Mostly used by mercs, it is primarily used for combat but features poor anomaly protection. Allows the user to run while the suit is equipped.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Mercenaries\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="merc_scientific_outfit_name">
+		<text>Merc Scientific Outfit</text>
+	</string>
+	<string id="merc_scientific_outfit_description">
+		<text>Such suits are usually worn by mercs in areas of high anomalous activity. Features a closed-cycle breathing system with an integrated anomalous field suppression system. The suit's resistance to bullet and shrapnel impact is good but still insufficient for serious combat. Supplied together with a high quality night-vision device.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Mercenaries\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="killer_outfit_name">
+		<text>Merc Suit</text>
+	</string>
+	<string id="killer_outfit_description">
+		<text>Based on the suit used by the special forces of some western armies, due to special treatment of the fabric, the armor has a strengthened stability during the physical movement of its plates and its protective properties are slightly better then those of the military bulletproof suits.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Mercenaries\n \n
+		</text>
+	</string>
+
+	<string id="killer_outfit_name_m1">
+		<text>Reinforced "Hunter" Suit</text>
+	</string>
+	<string id="killer_outfit_description_m1">
+		<text>A suit featuring a chain mail weave sewn into the lining of the coat raising protection against monster scratches and bites, as well as smaller bullet calibers. A night-vision device is also included.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Mercenaries\n \n
+		</text>
+	</string>
+
+<!--
+	ECOLOGIST
+-->
+
+	<string id="scientific_exoskeleton_name">
+		<text>"CYSTA" Exoskeleton</text>
+	</string>
+	<string id="scientific_exoskeleton_description">
+		<text>Scientific exoskeleton used by scientists to demolish obstructions, carry heavy materials and equipment, manipulate huge animal bodies during research, etc. Like any other suit used by scientists, "CYSTA" provides excellent resistance to radioactivity, biochemical hazards and extreme temperatures. Also features medium bullet, splinter and explosion protection with a helmet featuring a psi-emission suppressor.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Ecologist\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="serafim_outfit_name">
+		<text>"Serafim" Outfit</text>
+	</string>
+	<string id="serafim_outfit_description">
+		<text>A fine piece of work from Sakharov's laboratory, this unique suit is a further modification of the "SEVA" outfit. The upgrade has been achieved with special account taken for the research of anomalous fields and artifacts. Psi-resistance has been implemented and regular armor plates have been replaced with lighter variants to reduce weight.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Ecologist\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="ecolog_outfit_name">
+		<text>SSP-99 Suit</text>
+	</string>
+	<string id="ecolog_outfit_description">
+		<text>A chemical protection suit specially designed to meet the requirements of the Zone's environment. Used by scientific expeditions and eco-stalkers who cooperate with them, the suit features an integrated air-filtering and air-conditioning system. It is heat and electricity resistant, provides good protection from radiation and biological anomalies and is highly resistant to chemically aggressive substances. Though, it is not suitable for combat, as it provides neither bullet or splinter protection.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Ecologist\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="protection_outfit_name">
+		<text>SSP-99M Suit</text>
+	</string>
+	<string id="protection_outfit_description">
+		<text>High quality modified SSP-99 suit. Designed for the guards working with scientific expeditions, it provides increased body protection from bullet and splinter damage and good protection from radiation and biological anomalies while also being resistant to chemically aggressive environments and other effects dangerous to the body.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Ecologist\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+	
+<!--
+	MILITARY
+-->
+
+	<string id="outfit_soldier_m1_name">
+		<text>Army Flak Jacket</text>
+	</string>
+	<string id="outfit_soldier_m1_description">
+		<text>Standard issue military field uniform of the Ukrainian Armed Forces. Includes a light bullet-proof vest and is quite effective against pistol shots, ricochets and shrapnel though is useless against anomalous hazards and radioactivity.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
+	</string>
+
+	<string id="specops_outfit_name">
+		<text>Berill-5M Armored Suit</text>
+	</string>
+	<string id="specops_outfit_description">
+		<text>A Berill-5M special forces suit modified for the Zone's environment. Includes a PSZ-9a military bulletproof vest with beryllium coating and a Sphere-08 helmet. Is designed for assault operations in areas with high background radiation though its anomaly protection is low.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
+	</string>
+
+	<string id="specnaz_outfit_name_m1">
+		<text>Berill-5M Regen</text>
+	</string>	
+	<string id="specnaz_outfit_description_m1">
+		<text>A Berill-5M special forces suit modified for the Zone's environment. Is designed for assault operations in areas with high background radiation though its anomaly protection is low. The fabric of this suit has been saturated with a streptozoidal lotion, which speeds up the healing of wounds.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
+	</string>
+
+	<string id="oficer_outfit_name">
+		<text>Officer's Flak Jacket</text>
+	</string>
+	<string id="oficer_outfit_description">
+		<text>Reinforced bullet-proof vest for officers, based on the "Permyachka" army kit. Is highly effective against bullets, ricochets and shrapnel. Also provides a rather efficient resistance against anomalies. Night-vision device included.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
+	</string>
+
+	<string id="military_outfit1_name">
+		<text>SKAT-9A Armored Suit</text>
+	</string>
+	<string id="military_outfit1_description">
+		<text>This type of protective outfit has been developed especially for military stalkers. Includes a PSZ-12p heavy army flak jacket, integrated compensating suit and Sphere-12M helmet. Provides excellent bullet and splinter protection without reducing mobility and features a balanced anti-anomalous system and psionic shield.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
+	</string>
+
+	<string id="military_outfit_m1_name">
+		<text>SKAT-9M Armored Suit</text>
+	</string>
+	<string id="military_outfit_m1_description">
+		<text>A further upgrade of the well known and appreciated SKAT-9A suit, manufactured for the army stalkers' officers operating deep within the Zone. Includes a PSZ-12SA heavy army flak jacket, integrated compensating suit and upgraded Sphere-12FE helmet. Provides excellent bullet and splinter protection without reducing mobility and features a balanced anti-anomalous system and psionic shield.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
+	</string>
+
+	<string id="military_outfit2_name">
+		<text>SPS "Vityaz"</text>
+	</string>
+	<string id="military_outfit2_description">
+		<text>The Special Protective Suit "Vityaz" was developed in the Uralsky Research Institute in which the brand new "Liquid Armor" technology was used. The essence of the technology is the soaking of aramid fiber in a polymer gel containing super-hard metallic nano-particles that locally polymerize into an extremely hard substance under the influence of an abrupt hit. Phase transfer takes less than a millisecond, thus creating effective protection against penetration from high velocity objects, such as bullets and shrapnel. Features good mobility, low weight and high levels of protection. However, the material's molecular structure is extremely susceptible to intense radioactivity, active chemical agents and high temperatures which may damage and negatively impact the defensive characteristics. Comes with the latest generation of night-vision and an upgraded helmet featuring a psi-emissions suppressor.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Army\n \n
+		</text>
 	</string>	
 	
+<!--
+	MONOLITH
+-->
+
+	<string id="monolit_exoskeleton_name">
+		<text>Monolith Exoskeleton</text>
+	</string>
+	<string id="monolit_exoskeleton_description">
+		<text>Producer unknown. Inclusions of unknown nature have been detected in the material. The suit is remarkably light and effective against many damaging factors and provides maximum radiation protection. Calibrated to allow the user to run though for some reason the night-vision device is missing.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Monolith\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="monolit_scientific_outfit_name">
+		<text>Monolith Scientific Outfit</text>
+	</string>
+	<string id="monolit_scientific_outfit_description">
+		<text>Producer unknown. Foreign materials were determined to have been used for its production as they are lighter and protect against radiation much better than commonly known analogues though other characteristics are similar. For some reason, the night-vision device is missing and a strange construction is integrated into the helmet and back of the suit.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Monolith\n \n
+		%c[0,255,165,0]SHIFT + SCROLL to configure NVG brightness\n \n
+		</text>
+	</string>
+
+	<string id="monolit_outfit_name">
+		<text>Monolith Suit</text>
+	</string>	
+	<string id="monolit_outfit_description">
+		<text>Producer unknown. Protective properties are slightly worse then those of the PSZ-9a military bulletproof vest. Its structure is similar to the suit popular with neutral stalkers which combines a bulletproof vest and a radiation protection suit. Provides good protection from gunfire though its anomaly protection is low due to the absence of an air filtering system. A strange construction is integrated into the helmet and back of the suit.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Monolith\n \n
+		</text>
+	</string>
+	
+<!--
+	CLEAR SKY
+--> 
+
+	<string id="csky_light_outfit_name">
+		<text>CS-1 Armor Jacket</text>
+	</string>
+	<string id="csky_light_outfit_description">
+		<text>Designed for use in areas with low anomalous activity, the use of high-technology materials significantly increases the suit's overall endurance.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Clear Sky\n \n
+		</text>
+	</string>
+
+	<string id="csky_heavy_outfit_name">
+		<text>CS-3a Armor Jacket</text>
+	</string>
+	<string id="csky_heavy_outfit_description">
+		<text>Regular equipment of the Clear Sky assault squads. The jacket has been soaked in a special substance to provide better overall protection against anomalous impacts with the armor plates can stop a pistol shot. Comes with an integrated gas mask.\n \n
+		%c[0,255,255,255]FACTION ALIGNMENT: %c[0,170,170,170]Clear Sky\n \n
+		</text>
+	</string>
+
 </string_table>

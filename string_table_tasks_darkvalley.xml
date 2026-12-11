@@ -1,72 +1,72 @@
 	<string id="bar_darklab_documents">
-		<text>Проникнуть в подземную лабораторию</text>
+		<text>Make your way into the underground lab</text>
 	</string>
 	<string id="bar_darklab_documents_1">
-		<text>Забрать у Борова ключ от лаборатории</text>
+		<text>Take the key to the lab from Borov</text>
 	</string>
 	<string id="bar_darklab_documents_2">
-		<text>Выбраться с базы бандитов</text>
+		<text>Get out of the bandit base</text>
 	</string>
 	<string id="bar_darklab_documents_3">
-		<text>Найти вход в лабораторию</text>
+		<text>Find the entrance to the lab</text>
 	</string>
 	<string id="bar_darklab_documents_4">
-		<text>Пробраться на базу</text>
+		<text>Sneak into the base</text>
 	</string>
 	<string id="bar_darklab_documents2">
-		<text>Найти документы в Х-18</text>
+		<text>Find the 5 documents in X-18</text>
 	</string>
 	<string id="bar_darklab_documents2_1">
-		<text>Найти документы</text>
+		<text>Find the 5 documents</text>
 	</string>
 	<string id="bar_darklab_documents2_2">
-		<text>Принести документы бармену</text>
+		<text>Bring the documents to the Barkeep</text>
 	</string>
 	<string id="dar_codedoor_1">
-		<text>Открыть кодовую дверь</text>
+		<text>Open the codelocked door</text>
 	</string>
 	<string id="dar_codedoor_1_1">
-		<text>Найти код к двери</text>
+		<text>Discover the code that opens the door</text>
 	</string>
 	<string id="dar_codedoor_1_2">
-		<text>Открыть дверь с помощью кода</text>
+		<text>Open the door using the code</text>
 	</string>
 	<string id="dar_codedoor_2">
-		<text>Открыть дверь в командный центр</text>
+		<text>Open the door to the control center</text>
 	</string>
 	<string id="dar_codedoor_2_1">
-		<text>Найти код к двери</text>
+		<text>Discover the code that opens the door</text>
 	</string>
 	<string id="dar_codedoor_2_2">
-		<text>Открыть дверь с помощью кода</text>
+		<text>Open the door using the code</text>
 	</string>
 	<string id="val_captive_help">
-		<text>Отбить долговца</text>
+		<text>Free the Dutyer</text>
 	</string>
 	<string id="val_captive_help_1">
-		<text>Следовать за Пулей к месту засады</text>
+		<text>Follow Bullet to the ambush location</text>
 	</string>
 	<string id="val_captive_help_2">
-		<text>Уничтожить бандитов и спасти долговца</text>
+		<text>Kill the bandits and rescue the Dutyer</text>
 	</string>
 	<string id="val_come_to_trader">
-		<text>Выбраться через южные ворота</text>
+		<text>Get out via the southern gate</text>
 	</string>
 	<string id="val_come_to_trader_0">
-		<text>Вернуться к торговцу</text>
+		<text>Return to the trader</text>
 	</string>
 	<string id="val_come_to_trader_1">
-		<text>Выбраться из Тёмной Долины</text>
+		<text>Get out of the Dark Valley</text>
 	</string>
 	<string id="val_come_to_trader_2">
-		<text>Показать документы торговцу</text>
+		<text>Show documents to the trader</text>
 	</string>
 	<string id="val_prisoner_help">
-		<text>Спасти долговца</text>
+		<text>Free the captured Duty soldier</text>
 	</string>
 	<string id="val_prisoner_help_0">
-		<text>Вытащить долговца из плена бандитов</text>
+		<text>Pull the Duty soldier out of bandit captivity</text>
 	</string>
 	<string id="val_prisoner_help_main">
-		<text>Освободить долговца из тюрьмы бандитов</text>
+		<text>Free the Duty member from the bandit captivity</text>
 	</string>

@@ -1,30 +1,30 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="ui_repair_0">
-  <text>Ремонт предметов</text>
+  <text>Item repair</text>
   </string>
  <string id="ui_repair_1">
-  <text>Цена</text>
+  <text>Rates</text>
   </string>
  <string id="ui_repair_2">
-  <text>Починить</text>
+  <text>Repair</text>
   </string>
  <string id="ui_repair_3">
-  <text>Выбери предмет для ремонта</text>
+  <text>Choose item to be repaired</text>
   </string>
  <string id="ui_repair_4">
-  <text>Кол-во денег:</text>
+  <text>Money you have:</text>
   </string>
  <string id="ui_repair_5">
-  <text>Частичный ремонт:</text>
+  <text>Partial repair:</text>
   </string>
  <string id="ui_repair_6">
-  <text>Полный ремонт:</text>
+  <text>Full repair:</text>
   </string>
  <string id="ui_repair_7">
-  <text>Частичный ремонт</text>
+  <text>Partial repair</text>
   </string>
  <string id="ui_repair_8">
-  <text>Полный ремонт</text>
+  <text>Full repair</text>
   </string>
  </string_table>

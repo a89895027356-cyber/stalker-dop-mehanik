@@ -1,24 +1,24 @@
 	<string id="bar_arena_locator">
-		<text>Арена</text>
+		<text>Arena</text>
 	</string>
 	<string id="bar_bar_locator">
-		<text>Бар «100 Рентген»</text>
+		<text>"100 Rads" Bar</text>
 	</string>
 	<string id="bar_dolg_locator">
-		<text>База группировки «Долг»</text>
+		<text>Duty Faction Base</text>
 	</string>
 	<string id="rostok_banda_volkodava">
-		<text>Волкодав с головорезами возле вертолёта</text>
+		<text>Wolfhound and his cutthroats by the chopper</text>
 	</string>
 	<string id="rostok_kruglov">
-		<text>Круглов</text>
+		<text>Professor Kruglov</text>
 	</string>
 	<string id="rostok_tainyi_hod">
-		<text>Засада возле завода</text>
+		<text>Ambush by the factory</text>
 	</string>
 	<string id="rostok_volkodav">
-		<text>Волкодав</text>
+		<text>Wolfhound</text>
 	</string>
-	<string id="plichko_task">
-		<text>Пличко</text>
-	</string>	
+	<string id="bar_water_tower_zone">
+		<text>Water Tower</text>
+	</string>

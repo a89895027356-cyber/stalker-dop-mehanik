@@ -1,54 +1,54 @@
 	<string id="bar_darklab_documents_1_hint">
-		<text>Боров</text>
+		<text>Borov</text>
 	</string>
 	<string id="bar_darklab_documents_2_hint">
-		<text>Туннель</text>
+		<text>Tunnel</text>
 	</string>
 	<string id="bar_darklab_documents_3_hint">
-		<text>Вход в лабораторию</text>
+		<text>Lab Entrance</text>
 	</string>
 	<string id="bar_darklab_documents_4_hint">
-		<text>Труба</text>
+		<text>Pipe</text>
 	</string>
 	<string id="bar_darklab_documents2_1_hint">
-		<text>Документы из лаборатории</text>
+		<text>Documents from the Lab</text>
 	</string>
 	<string id="bar_darklab_documents2_2_hint">
-		<text>Бармен</text>
+		<text>Barkeep</text>
 	</string>
 	<string id="val_captive_help_1_hint">
-		<text>Пуля</text>
+		<text>Bullet</text>
 	</string>
 	<string id="val_captive_help_2_hint">
-		<text>Пленный</text>
+		<text>Prisoner</text>
 	</string>
 	<string id="val_come_to_trader_1_hint">
-		<text>Южные ворота</text>
+		<text>South Gate</text>
 	</string>
 	<string id="val_come_to_trader_2_hint">
-		<text>Торговец</text>
+		<text>Trader</text>
 	</string>
 	<string id="val_prisoner_help_main_hint">
-		<text>Пленный долговец</text>
+		<text>Captive Duty member</text>
 	</string>
 	<string id="val_sos_help_main_hint">
-		<text>Раненый сталкер</text>
+		<text>Wounded stalker</text>
 	</string>
 	<string id="val_zone_bandits_hint">
-		<text>Лагерь бандитов</text>
+		<text>Bandit Camp</text>
 	</string>
 	<string id="val_zone_farm_hint">
-		<text>Ферма. Купить Гаусс.</text>
+		<text>Farm. Buy Gauss.</text>
 	</string>
 	<string id="val_zone_monolith_hint">
-		<text>Старая фабрика</text>
+		<text>Old Factory</text>
 	</string>
 	<string id="val_zone_pipe_hint">
-		<text>Канализационная труба</text>
+		<text>Sewer pipe</text>
 	</string>
 	<string id="val_zone_robbers_hint">
-		<text>Заброшенная свиноферма</text>
+		<text>Abandoned Pig Farm</text>
 	</string>
 	<string id="val_zone_south_gate_hint">
-		<text>Ворота</text>
+		<text>Gates</text>
 	</string>

@@ -1,177 +1,185 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
-<!--Transport-->
+
+<!--
+	UI
+-->
+
 	<string id="Vehicles">
-		<text>Транспорт</text>
+		<text>Transport</text>
 	</string>
 
-<!--Niva-->	
-	<string id="Niva">
-		<text>Нива 2121</text>
-	</string>
-	<string id="enc_vehicles_niva">
-		<text>Легковой автомобиль повышенной проходимости.\n
-Цена:  завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: четыре человека.\n
-Грузоподъемность: средняя.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
+<!--
+	VEHICLES
+-->
 
-<!--btr-70-->
-	<string id="btr-70">
-		<text>БТР-70М(з)</text>
-	</string>
-	<string id="enc_vehicles_btr-70">
-		<text>Патрульный бронетранспортер военных, охраняющих Зону. С исходным вариантом, из которого переделан не имеет уже практически ничего общего. Усилено бронирование, установлена система теплового наведения и распознавания образов, электронные системы прицеливания и стабилизации орудия. Корпус герметизирован, всё аналоговое управление переделано на основе сервоприводов. Полноценно управляем всего одним человеком, позволяет вести прицельный огонь из встроенного орудия, при этом, в нём ещё осталось место для десанта. \n
-Цена: не продаётся.\n
-Вместительность: шестнадцать солдатиков на броне.\n
-Грузоподъемность: наверно много.\n
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-
-<!--mi-24-->
-	<string id="mi-24">
-		<text>Вертолет МИ-24</text>
-	</string>
-	<string id="enc_vehicles_mi-24">
-		<text>Армейский штурмовой вертолет.\n
-Цена: не продаётся.\n
-Вместительность: восемь человек десанта плюс четыре носилки.\n
-Грузоподъемность: плюс оружие, боеприпасы, снаряжение.\n
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-
-<!--Kamaz-->
-	<string id="Kamaz">
-		<text>Грузовик КАМАЗ</text>
-	</string>
-	<string id="enc_vehicles_kamaz">
-		<text>Большой и надежный грузовик.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: водитель и заплечная.\n
-Грузоподъемность: офигенно много.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-
-<!--Traktor-->
 	<string id="traktor">
-		<text>Трактор</text>
+		<text>Belarus Tractor</text>
 	</string>
 	<string id="enc_vehicles_traktor">
-		<text>Брошенная техника нашла свое применение в Зоне. Трактор обладает неплохой проходимостью, но фыркает сильно.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n 
-Вместительность: один человек.\n 
-Грузоподъемность: ну там плуг, ковш.\n
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
+		<text>\n \nAbandoned machinery such as this found its use in the Zone as they features moderate rough-terrain performance.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]Minsk Tractor Works\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1950 to Present
+		</text>
 	</string>
 
-<!--Moskvich-->
-	<string id="Moskvich">
-		<text>Москвич 2141</text>
+	<string id="btr-70">
+		<text>BTR-70</text>
 	</string>
-	<string id="enc_vehicles_moskvich">
-		<text>Легковой автомобиль. Несмотря на недостатки, был довольно популярен у дачников. Часто на нём ездила и милиция.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: четыре человека.\n
-Грузоподъемность: 300кг.\n
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-
-<!--Zaporozhets Gorbatiy-->
-
-	<string id="Zaporozh_gorb">
-		<text>ЗАЗ 965 (горбатый)</text>
-	</string>
-	<string id="enc_vehicles_zaporozh_gorb">
-		<text>Всеми любимый и воспетый во всех анекдотах вид транспорта. Отличается хорошей проходимостью и надежной сигнализацией "Бррр, буду я еще такую угонять".\n 
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: три с половиной человека.\n 
-Грузоподъемность: три с половиной человека.\n
-Для работы необходимы: тяжелый аккумулятор, запас топлива, сильные руки, толкающие вперед.</text>
-	</string>
-	
-<!--Zaporozhets Ushastiy-->
-	<string id="Zaporozh_ush">
-		<text>ЗАЗ 968 (ушастый)</text>
-	</string>
-	<string id="enc_vehicles_zaporozh_ush">
-		<text>Не менее популярный в анекдотах потомок горбатого.\n 
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: один инвалид.\n
-Грузоподъемность: один или два инвалида.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива, руки или ноги. Зависит от степени инвалидности.</text>
+	<string id="enc_vehicles_btr-70">
+		<text>\n \nAn armored personnel carrier used by army detachments in the Zone for patrols in high risk areas. Features strengthened armor, thermal optic sights with an image identification module, electronic aiming and barrel stabilization systems. The hull has been made airtight for operations in hazardous environments with all analogue controls being replaced with actuator systems. The APC is fully operable by a single person and allows precise fire to be carried on by means of an integrated gun. In the back is ample room for transport of a large squad of troops.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]Soviet Union/Russia\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1972 to Present
+		</text>
 	</string>
 
-<!--UAZ-->	
-	<string id="Uaz">
-		<text>Уаз 469 (козлик)</text>
-	</string>
-	<string id="enc_vehicles_uaz">
-		<text>Уаз. Надежный козлик. Хорошо себя зарекомендовал в армии.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: пять человек.\n 
-Грузоподъемность: хорошая.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-	
-<!--UAZ Buhanka-->
-	<string id="Uaz_buh">
-		<text>Уаз 3962 (буханка)</text>
-	</string>
-	<string id="enc_vehicles_uaz_buhanka">
-		<text>УАЗ Буханка. Надежный выскопроходимый микроавтобус.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: много человек.\n 
-Грузоподъемность: очень хорошая, да и места для груза много.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-	
-<!--Baggi-->
 	<string id="Baggi">
-		<text>Багги</text>
+		<text>Buggy</text>
 	</string>
 	<string id="enc_vehicles_baggi">
-		<text>Багги из мусора. Самодельный быстрый автомобильчик минимальной себестоимости производства с возможностью кругового обстрела из-за отсутвия защиты.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: много человек.\n
-Грузоподъемность: невыскока, но компенсируется скоростью доставки.\n
-Для работы необходимы: аккумулятор, запас топлива, если получится достать, то и закись азота.</text>
+		<text>\n \nHandmade from an abundance of scrap metal. It's fast, cheap and allows all-round fire but provides little in the matter of armor.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]The Zone\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]Stalker-produced\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]???
+		</text>
 	</string>
-	
-<!--ZIL MMZ-->
-	<string id="Zil_MMZ">
-		<text>ЗИЛ ММЗ</text>
-	</string>
-	<string id="enc_vehicles_zil_mmz">
-		<text>Грузовик у которого в Зоне дурная слава. Сталкеры называют их "Грузовики смерти".\n
-Цена: не продаётся.\n
-Вместительность: лучше не знать.\n
-Грузоподъемность: лучше не знать.\n
-Для работы необходимы: аккумулятор, запас топлива.</text>
-	</string>
-	
-<!--GAZ66-->
-	<string id="GAZ66">
-		<text>Грузовик ГАЗ 66 (шишига)</text>
-	</string>
-	<string id="enc_vehicles_gaz66">
-		<text>Надежный грузовик повышеной проходимости.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: почти домик на колесах.\n
-Грузоподъемность: большая.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
-	</string>
-	
-<!--GAZ53-->
+
 	<string id="GAZ53">
-		<text>Автобус ГАЗ 53</text>
+		<text>GAZ 53 (Bus)</text>
 	</string>
 	<string id="enc_vehicles_gaz53">
-		<text>Автобус на базе грузовика ГАЗ-53.\n
-Цена: завист от жадности или альтруизма продавца, его настроения и положения звезд на небе.\n
-Вместительность: большая.\n
-Грузоподъемность: большая.\n 
-Для работы необходимы: тяжелый аккумулятор, запас топлива.</text>
+		<text>\n \nA 3.5 tonne 4x2 truck equipped with a 4.3L ZMZ-53 V8 engine producing 120 hp at 3200 rpm, providing a top speed of 90 km/h (56 mph). Over 4 million GAZ-53 were built, making it the highest production truck of the Soviet Union. This model has been modified into a bus.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]GAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1961 to 1975
+		</text>
 	</string>
-</string_table>
 
+	<string id="GAZ66">
+		<text>GAZ 66</text>
+	</string>
+	<string id="enc_vehicles_gaz66">
+		<text>\n \nA 4x4 all-road military truck used as one of the main cargo vehicles for motorized infantry of the Soviet Army. The GAZ-66 has gained legendary status in many countries around the world due to its reliability, simplicity and off-road capability. Almost one million vehicles were built for both military and civil use.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]GAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1964 to 1998
+		</text>
+	</string>
+
+	<string id="Kamaz">
+		<text>KAMAZ Truck</text>
+	</string>
+	<string id="enc_vehicles_kamaz">
+		<text>\n \nA heavy-duty truck capable of carrying loads up to 20 tons and towing trailers up to 75 tons. Powered by a 12-cylinder diesel engine that produces 740 horsepower and 2,800 Nm of torque it has a top speed of 90 km/h (56 mph). Designed to operate in harsh environments and extreme temperatures (-50°C to +50°C), the truck is widely used for military, industrial and agricultural purposes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]KAMAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1969 to Present
+		</text>
+	</string>
+
+	<string id="Niva">
+		<text>Lada Nina</text>
+	</string>
+	<string id="enc_vehicles_niva">
+		<text>\n \nA four-wheel drive, small passenger car initially aimed at the rural market but later targeted towards urban users. Features increased off-road performance.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]AvtoVAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1977 to Present
+		</text>
+	</string>
+
+	<string id="mi-24">
+		<text>Mi-24 Helicopter</text>
+	</string>
+	<string id="enc_vehicles_mi-24">
+		<text>\n \nA large helicopter gunship, attack helicopter and low-capacity troop transport with room for eight passengers produced by Mil Moscow Helicopter Plant and introduced by the Soviet Air Force in 1972. The helicopter is currently in use by 58 countries.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]Soviet Union/Russia\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1969 to Present
+		</text>
+	</string>
+
+	<string id="Moskvich">
+		<text>Moskvitch-2141</text>
+	</string>
+	<string id="enc_vehicles_moskvich">
+		<text>\n \nAlso known as the "Aleko", the 2141 was a front-wheel drive hatchback with improved features compared to previous Moskvitch models, developed with the help of French engineers and intended to compete with European and Japanese cars in the Soviet market. However, due to various economic and political problems, the Moskvitch-2141 suffered from low quality, reliability and availability issues and was later replaced by the 2141-02 Svyatogor and the M-2142 sedan in the late 1990s.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]Moskvitch Stock Company\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1998 to 2003
+		</text>
+	</string>
+
+	<string id="Uaz">
+		<text>UAZ 469</text>
+	</string>
+	<string id="enc_vehicles_uaz">
+		<text>\n \nA 4x4 off-road vehicle developed as a replacement for the GAZ-69, the UAZ 469 is powered by a 2.5-liter inline-four petrol engine that produces 75 horsepower and 167 Nm of torque with a top speed of 100 km/h (62 mph). The UAZ 469 is known for its ruggedness, simplicity, and reliability and can traverse almost any terrain. The vehicle is widely used by the military, police and emergency services, as well as by civilians and off-road enthusiasts.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]UAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1971 to Present
+		</text>
+	</string>
+
+	<string id="Uaz_buh">
+		<text>UAZ 3962</text>
+	</string>
+	<string id="enc_vehicles_uaz_buhanka">
+		<text>\n \nA 4x4 minivan vehicle based on the UAZ 452, a van that has been in production since 1965. The UAZ 3962 is powered by a 2.7-liter inline-four petrol engine that produces 112 horsepower and 198 Nm of torque with a top speed of 110 km/h (68 mph). The UAZ 3962 has also been exported to many countries around the world, and has been modified and adapted for various purposes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]UAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1985 to Present
+		</text>
+	</string>
+
+	<string id="Zaporozh_gorb">
+		<text>ZAZ 965</text>
+	</string>
+	<string id="enc_vehicles_zaporozh_gorb">
+		<text>\n \nA small city car based on the Fiat 600, the ZAZ 965 is powered by a 0.7-liter V4 air-cooled engine that produces 23 horsepower and 39 Nm of torque with a top speed of 90 km/h (56 mph). The ZAZ 965 is known for its distinctive appearance and was nicknamed “Zaporozhets” by the Soviet people, meaning “a person from Zaporizhia”, the city where the ZAZ factory is located. The ZAZ 965 was popular among the Soviet working class, as it was affordable, easy to maintain and suitable for urban driving.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]ZAZ\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1960 to 1969
+		</text>
+	</string>
+
+	<string id="Zaporozh_ush">
+		<text>ZAZ 968</text>
+	</string>
+	<string id="enc_vehicles_zaporozh_ush">
+		<text>\n \nA small city car produced as an improved version of the ZAZ 965, powered by a 1.2-liter V4 air-cooled engine that produces 40 horsepower and 74 Nm of torque with a top speed of 120 km/h (75 mph). The ZAZ 968 is known for its distinctive appearance, with a large front grille and round headlights. The vehicle was nicknamed “Zaporozhets” by the Soviet people, meaning “a person from Zaporizhia”, the city where the ZAZ factory is located. The ZAZ 968 was popular among the Soviet working class, as it was affordable, easy to maintain, and suitable for urban driving.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]ZIL\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1966 to 1994
+		</text>
+	</string>
+
+	<string id="Zil_MMZ">
+		<text>ZIL MMZ Truck</text>
+	</string>
+	<string id="enc_vehicles_zil_mmz">
+		<text>\n \nA heavy-duty truck also known as the ZIL 130, powered by a 6-liter V8 petrol engine that produces 150 horsepower and 353 Nm of torque with a top speed of 90 km/h (56 mph). The ZIL MMZ is designed to transport cargo and passengers on various types of roads and terrain. The vehicle can carry up to 5 tons of load and is widely used by the military, industrial, and agricultural sectors as well as fire brigades and civil defense.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,0,255,255] • %c[0,255,255,255]Origin: %c[0,170,170,170]Soviet Union\n
+		%c[0,0,255,255] • %c[0,255,255,255]Manufacturer: %c[0,170,170,170]ZIL\n
+		%c[0,0,255,255] • %c[0,255,255,255]Production: %c[0,170,170,170]1964 to 1994
+		</text>
+	</string>
+	
+</string_table>

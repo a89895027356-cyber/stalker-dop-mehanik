@@ -1,49 +1,49 @@
 	<string id="sar_monolith">
-		<text>Исполнитель желаний</text>
+		<text>Wish Granter</text>
 	</string>
 	<string id="sar_monolith_0">
-		<text>Прийти к Монолиту</text>
+		<text>Get to Monolith</text>
 	</string>
 	<string id="sar_monolith_1">
-		<text>Проникнуть в Саркофаг</text>
+		<text>Sneak in to the sarcophagus</text>
 	</string>
 	<string id="sar_monolith_2">
-		<text>Найти Исполнитель желаний</text>
+		<text>Find the Wish Granter</text>
 	</string>
 	<string id="sar_monolith_destroy">
-		<text>Загадка Монолита</text>
+		<text>The Monolith's secret.</text>
 	</string>
 	<string id="sar_monolith_destroy_0">
-		<text>Проникнуть в секретную лабораторию</text>
+		<text>Infiltrate the secret lab.</text>
 	</string>
 	<string id="sar_monolith_destroy_1">
-		<text>Разгадать загадку Монолита</text>
+		<text>Solve the Monolith's secret.</text>
 	</string>
 	<string id="sar_monolith_destroy_2">
-		<text>Уничтожить генераторы питания Монолита</text>
+		<text>Destroy the Monolith's power generators.</text>
 	</string>
 	<string id="sar_perception">
-		<text>Загадка Зоны</text>
+		<text>The Zone's secret.</text>
 	</string>
 <!--	<string id="sar_perception_1">
-		<text>Встретиться с теми, кто стоял за Монолитом</text>
+		<text>Meet whoever is behind the Monolith</text>
 	</string>  
 		<string id="sar_perception_1"> -->
 	<string id="sar_perception_1">
-		<text>Найти секретную лабораторию и встретить «кукловодов»</text>
+		<text>Find the secret lab and meet the "puppeteers".</text>
 	</string>
 	<string id="sar_secret_lab">
-		<text>Секретная лаборатория</text>
+		<text>Secret Lab</text>
 	</string>
 	<string id="sar_secret_lab_0">
-		<text>Попасть в секретный бункер</text>
+		<text>Enter the secret bunker.</text>
 	</string>
 	<string id="sar_secret_lab_1">
-		<text>Найти тайную дверь</text>
+		<text>Find the hidden door.</text>
 	</string>
 	<string id="sar_secret_lab_2">
-		<text>Открыть её с помощью декодера</text>
+		<text>Open it using the decoder.</text>
 	</string>
 	<string id="sar_secret_lab_3">
-		<text>Разведать, что находится за дверью</text>
+		<text>Find out what is behind the door.</text>
 	</string>

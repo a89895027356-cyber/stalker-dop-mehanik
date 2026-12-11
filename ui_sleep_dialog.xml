@@ -1,49 +1,51 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
+
 	<string id="sleep_title_1">
-		<text>Спать до...</text>
+		<text>Sleep until...</text>
 	</string>
 	<string id="sleep_warning_radiation">
-		<text>Вы не можете спать, когда у вас облучение.</text>
+		<text>Cannot sleep when irradiated.</text>
 	</string>
 	<string id="sleep_warning_surge">
-		<text>Ты не можешь спать во время выброса.</text>
+		<text>Cannot sleep during a blowout.</text>
 	</string>
 	<string id="sleep_warning_enemy">
-		<text>Ты не можешь спать, когда вокруг враги.</text>
+		<text>Cannot sleep with enemies around.</text>
 	</string>
 	<string id="sleep_warning_satiety_or_bleeding">
-		<text>Ты не можешь спать, когда умираешь от голода или сильно истекаешь кровью.</text>
+		<text>Cannot sleep when famished or bleeding heavily.</text>
 	</string>
 	<string id="st_sleep_hours">
-		<text>ч</text>
+		<text>h</text>
 	</string>
 	<string id="barman_sleep_dialog_1">
-		<text>У тебя найдется свободная кровать для меня?</text>
+		<text>Do you have a bed to spare for me?</text>
 	</string>
 	<string id="barman_sleep_dialog_2">
-		<text>Ну, в задней части есть место для сна, скажи охраннику, что я дал тебе разрешение. Вы можете использовать его в любое время, когда захотите.</text>
+		<text>Well, there's a place to sleep in the back. Tell the guard that I gave you permission. You can use it anytime you want.</text>
 	</string>
 	<string id="barman_sleep_dialog_3">
-		<text>Спасибо.</text>
+		<text>Thanks.</text>
 	</string>
 	<string id="guard_sleep_dialog_1_1">
-		<text>Здравствуйте, бармен разрешил мне войти.</text>
+		<text>Hello, Barkeep gave me permission to enter.</text>
 	</string>
 	<string id="guard_sleep_dialog_1_2">
-		<text>Мне все равно. Никто туда не войдет. Конец разговора.</text>
+		<text>I don't care. No one is going to get in there. End of discussion.</text>
 	</string>
 	<string id="guard_sleep_dialog_1_3">
-		<text>Ты ведь шутишь, да?</text>
+		<text>You're kidding, right?</text>
 	</string>
 	<string id="guard_sleep_dialog_2_1">
-		<text>Впусти меня.</text>
+		<text>Let me in.</text>
 	</string>
 	<string id="guard_sleep_dialog_2_2">
-		<text>Опять ты?</text>
+		<text>You again?</text>
 	</string>
 	<string id="guard_sleep_dialog_2_3">
-		<text>Ага...</text>
+		<text>Yup...</text>
 	</string>
 	
 </string_table>
