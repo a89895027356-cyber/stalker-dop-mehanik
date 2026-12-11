@@ -1,21 +1,21 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
  <string id="ui_handradio_0">
-  <text>Р Р°С†РёСЏ</text>
+  <text>Рация</text>
   </string>
  <string id="ui_handradio_1">
-  <text>Р’Р°С€Рµ РґРµР№СЃС‚РІРёРµ:</text>
+  <text>Ваше действие:</text>
   </string>
  <string id="ui_handradio_2">
-  <text>РџСЂРѕРІРµСЂРёС‚СЊ РѕР±С‰РёР№ РєР°РЅР°Р»</text>
+  <text>Проверить общий канал</text>
   </string>
  <string id="ui_handradio_3">
-  <text>РџРѕР·РІР°С‚СЊ РЅР°РїР°СЂРЅРёРєР°</text>
+  <text>Позвать напарника</text>
   </string>
  <string id="ui_handradio_4">
-  <text>РџСЂРёРєР°Р·Р°С‚СЊ РЅР°РїР°СЂРЅРёРєСѓ РґРµСЂР¶Р°С‚СЊ РїРѕР·РёС†РёСЋ</text>
+  <text>Приказать напарнику держать позицию</text>
   </string>
  <string id="ui_handradio_5">
-  <text>РџСЂРёРєР°Р·Р°С‚СЊ РЅР°РїР°СЂРЅРёРєСѓ СЃРїСЂСЏС‚Р°С‚СЊСЃСЏ</text>
+  <text>Приказать напарнику спрятаться</text>
   </string>
  </string_table>
