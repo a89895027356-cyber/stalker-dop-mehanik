@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 
 	<string id="st_wpn_garand">
@@ -20,9 +20,9 @@
 	<string id="st_addon_scope_garand_scope_descr">
 		<text>M84 Scope for the M1 Garand rifle.\n \n
 		%c[0,255,255,255]PROPERTIES:\n
-		%c[d_cyan] â€¢ %c[0,255,255,255] Origin: %c[ui_gray_2]United States\n
-		%c[d_cyan] â€¢ %c[0,255,255,255] Manufacturer: %c[ui_gray_2]Libby-Owens-Ford\n
-		%c[d_cyan] â€¢ %c[0,255,255,255] Magnification: %c[ui_gray_2]2.2x\n \n
+		%c[d_cyan] • %c[0,255,255,255] Origin: %c[ui_gray_2]United States\n
+		%c[d_cyan] • %c[0,255,255,255] Manufacturer: %c[ui_gray_2]Libby-Owens-Ford\n
+		%c[d_cyan] • %c[0,255,255,255] Magnification: %c[ui_gray_2]2.2x\n \n
 		</text>
 	</string>
 
@@ -32,9 +32,9 @@
 	<string id="st_addon_scope_garand_proto_descr">
 		<text>Prototype Optic for the M1 Garand rifle.\n \n
 		%c[0,255,255,255]PROPERTIES:\n
-		%c[d_cyan] â€¢ %c[0,255,255,255] Origin: %c[ui_gray_2]United States\n
-		%c[d_cyan] â€¢ %c[0,255,255,255] Manufacturer: %c[ui_gray_2]U.S. Military\n
-		%c[d_cyan] â€¢ %c[0,255,255,255] Magnification: %c[ui_gray_2]1x\n \n
+		%c[d_cyan] • %c[0,255,255,255] Origin: %c[ui_gray_2]United States\n
+		%c[d_cyan] • %c[0,255,255,255] Manufacturer: %c[ui_gray_2]U.S. Military\n
+		%c[d_cyan] • %c[0,255,255,255] Magnification: %c[ui_gray_2]1x\n \n
 		</text>
 	</string>
 
