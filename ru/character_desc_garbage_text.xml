@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="arheolog_name">
-    <text>Черный археолог</text>
+    <text>Р§РµСЂРЅС‹Р№ Р°СЂС…РµРѕР»РѕРі</text>
   </string>
   <string id="troll_name">
-    <text>Тролль</text>
+    <text>РўСЂРѕР»Р»СЊ</text>
   </string>
   <string id="iskatel_3_name">
-    <text>Ушастый</text>
+    <text>РЈС€Р°СЃС‚С‹Р№</text>
   </string>
   <string id="iskatel_4_name">
-    <text>Карась</text>
+    <text>РљР°СЂР°СЃСЊ</text>
   </string>
 </string_table>
