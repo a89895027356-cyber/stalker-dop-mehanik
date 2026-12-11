@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="dialogs_radar_0">
-  <text>Что мне делать?</text>
+  <text>Р§С‚Рѕ РјРЅРµ РґРµР»Р°С‚СЊ?</text>
   </string>
  <string id="dialogs_radar_1">
-  <text>Не знаю. Ты выбрал свою судьбу.</text>
+  <text>РќРµ Р·РЅР°СЋ. РўС‹ РІС‹Р±СЂР°Р» СЃРІРѕСЋ СЃСѓРґСЊР±Сѓ.</text>
   </string>
  </string_table>
