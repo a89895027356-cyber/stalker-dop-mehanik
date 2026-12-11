@@ -1,204 +1,204 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="actor_btn_hint">
-		<text>Р¦РµРЅС‚СЂ РЅР° РњРµС‡РµРЅРѕРј</text>
+		<text>Центр на Меченом</text>
 	</string>
 	<string id="add_spot_btn_hint">
-		<text>Р”РѕР±Р°РІРёС‚СЊ РЅРѕРІСѓСЋ РѕС‚РјРµС‚РєСѓ</text>
+		<text>Добавить новую отметку</text>
 	</string>
 	<string id="Contacts">
-		<text>РљРѕРЅС‚Р°РєС‚С‹</text>
+		<text>Контакты</text>
 	</string>
 	<string id="Encyclopedia">
-		<text>РЎРїСЂР°РІРєР°</text>
+		<text>Справка</text>
 	</string>
 	<string id="global_map_btn_hint">
-		<text>РќР° РєР°СЂС‚Сѓ Р—РѕРЅС‹</text>
+		<text>На карту Зоны</text>
 	</string>
 	<string id="level_changer_invitation">
-		<text>РџРµСЂРµР№С‚Рё РЅР° РґСЂСѓРіСѓСЋ Р»РѕРєР°С†РёСЋ?</text>
+		<text>Перейти на другую локацию?</text>
 	</string>
 	<string id="Name">
-		<text>РРјСЏ</text>
+		<text>Имя</text>
 	</string>
 	<string id="pda_btn_accomplished">
-		<text>Р’С‹РїРѕР»РЅРµРЅРЅС‹Рµ</text>
+		<text>Выполненные</text>
 	</string>
 	<string id="pda_btn_accomplished_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ РІС‹РїРѕР»РЅРµРЅРЅС‹Рµ Р·Р°РґР°РЅРёСЏ</text>
+		<text>Показать выполненные задания</text>
 	</string>
 	<string id="pda_btn_active">
-		<text>РђРєС‚РёРІРЅС‹Рµ</text>
+		<text>Активные</text>
 	</string>
 	<string id="pda_btn_active_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ Р°РєС‚РёРІРЅС‹Рµ Р·Р°РґР°РЅРёСЏ</text>
+		<text>Показать активные задания</text>
 	</string>
 	<string id="pda_btn_contacts">
-		<text>РљРѕРЅС‚Р°РєС‚С‹</text>
+		<text>Контакты</text>
 	</string>
 	<string id="pda_btn_contacts_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ СЃРїРёСЃРѕРє РєРѕРЅС‚Р°РєС‚РѕРІ СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Показать список контактов сталкеров</text>
 	</string>
 	<string id="pda_btn_diary">
-		<text>Р”РЅРµРІРЅРёРє</text>
+		<text>Дневник</text>
 	</string>
 	<string id="pda_btn_diary_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ РґРЅРµРІРЅРёРє РёРіСЂРѕРєР°</text>
+		<text>Показать дневник игрока</text>
 	</string>
 	<string id="pda_btn_encyclopedia">
-		<text>РЎРїСЂР°РІРєР°</text>
+		<text>Справка</text>
 	</string>
 	<string id="pda_btn_encyclopedia_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ СЌРЅС†РёРєР»РѕРїРµРґРёСЋ РїРѕ Р—РѕРЅРµ</text>
+		<text>Показать энциклопедию по Зоне</text>
 	</string>
 	<string id="pda_btn_failed">
-		<text>РџСЂРѕРІР°Р»РµРЅРЅС‹Рµ</text>
+		<text>Проваленные</text>
 	</string>
 	<string id="pda_btn_failed_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ РїСЂРѕРІР°Р»РµРЅРЅС‹Рµ Р·Р°РґР°РЅРёСЏ</text>
+		<text>Показать проваленные задания</text>
 	</string>
 	<string id="pda_btn_info">
-		<text>РРЅС„РѕСЂРјР°С†РёСЏ</text>
+		<text>Информация</text>
 	</string>
 	<string id="pda_btn_journal">
-		<text>Р”РЅРµРІРЅРёРє</text>
+		<text>Дневник</text>
 	</string>
 	<string id="pda_btn_journal_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ Р·Р°РїРёСЃРё РёРіСЂРѕРєР°</text>
+		<text>Показать записи игрока</text>
 	</string>
 	<string id="pda_btn_map">
-		<text>РљР°СЂС‚Р°</text>
+		<text>Карта</text>
 	</string>
 	<string id="pda_btn_map_hint">
-		<text>РљР°СЂС‚Р° Р·РѕРЅС‹</text>
+		<text>Карта зоны</text>
 	</string>
 	<string id="pda_btn_news">
-		<text>РСЃС‚РѕСЂРёСЏ</text>
+		<text>История</text>
 	</string>
 	<string id="pda_btn_news_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ РёСЃС‚РѕСЂРёСЋ СЃРѕРѕР±С‰РµРЅРёР№</text>
+		<text>Показать историю сообщений</text>
 	</string>
 	<string id="pda_btn_off_hint">
-		<text>Р’С‹РєР»СЋС‡РёС‚СЊ</text>
+		<text>Выключить</text>
 	</string>
 	<string id="pda_btn_own">
-		<text>РЎРІРѕРё</text>
+		<text>Свои</text>
 	</string>
 	<string id="pda_btn_own_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ СЃРІРѕРё РѕС‚РјРµС‚РєРё РЅР° РєР°СЂС‚Рµ</text>
+		<text>Показать свои отметки на карте</text>
 	</string>
 	<string id="pda_btn_quests">
-		<text>Р—Р°РґР°С‡Рё</text>
+		<text>Задачи</text>
 	</string>
 	<string id="pda_btn_quests_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ РёРЅС„РѕСЂРјР°С†РёСЋ РїРѕ РєРІРµСЃС‚Р°Рј</text>
+		<text>Показать информацию по квестам</text>
 	</string>
 	<string id="pda_btn_ranking">
-		<text>Р РµР№С‚РёРЅРі</text>
+		<text>Рейтинг</text>
 	</string>
 	<string id="pda_btn_ranking_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ СЂРµР№С‚РёРЅРі Р»СѓС‡С€РёС… СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Показать рейтинг лучших сталкеров</text>
 	</string>
 	<string id="pda_btn_reputation">
-		<text>Р РµРїСѓС‚Р°С†РёСЏ</text>
+		<text>Репутация</text>
 	</string>
 	<string id="pda_btn_statistics">
-		<text>Р”Р°РЅРЅС‹Рµ</text>
+		<text>Данные</text>
 	</string>
 	<string id="pda_btn_statistics_hint">
-		<text>РџРѕРєР°Р·Р°С‚СЊ СЃС‚Р°С‚РёСЃС‚РёРєСѓ РїРѕ РїСЂРѕС…РѕР¶РґРµРЅРёСЋ</text>
+		<text>Показать статистику по прохождению</text>
 	</string>
 	<string id="pda_edit_user_task_btn_hint">
-		<text>Р РµРґР°РєС‚РёСЂРѕРІР°С‚СЊ РѕРїРёСЃР°РЅРёРµ</text>
+		<text>Редактировать описание</text>
 	</string>
 	<string id="pda_remove_btn_hint">
-		<text>РЈРґР°Р»РёС‚СЊ РѕС‚РјРµС‚РєСѓ</text>
+		<text>Удалить отметку</text>
 	</string>
 	<string id="pda_show_descr_btn_hint">
-		<text>РџРµСЂРµР№С‚Рё</text>
+		<text>Перейти</text>
 	</string>
 	<string id="pda_show_location_btn_hint">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РѕС‚РјРµС‚РєРё РЅР° РєР°СЂС‚Рµ</text>
+		<text>Показывать отметки на карте</text>
 	</string>
 	<string id="pda_show_pointer_btn_hint">
-		<text>РЎРґРµР»Р°С‚СЊ РѕС‚РјРµС‚РєСѓ Р°РєС‚РёРІРЅРѕР№</text>
+		<text>Сделать отметку активной</text>
 	</string>
 	<string id="pda_switch_description_btn_hint">
-		<text>РџРµСЂРµРєР»СЋС‡РёС‚СЊ РєР°СЂС‚Р°/С‚РµРєСЃС‚</text>
+		<text>Переключить карта/текст</text>
 	</string>
 	<string id="Rank">
-		<text>Р Р°РЅРі</text>
+		<text>Ранг</text>
 	</string>
 	<string id="remove_spot_btn_hint">
-		<text>РЈРґР°Р»РёС‚СЊ РѕС‚РјРµС‚РєСѓ</text>
+		<text>Удалить отметку</text>
 	</string>
 	<string id="st_detail_list_for_artefacts">
-		<text>Р”РѕР±С‹С‚С‹Рµ Р°СЂС‚РµС„Р°РєС‚С‹</text>
+		<text>Добытые артефакты</text>
 	</string>
 	<string id="st_detail_list_for_community_relations">
-		<text>РћС‚РЅРѕС€РµРЅРёСЏ СЃ РіСЂСѓРїРїРёСЂРѕРІРєР°РјРё</text>
+		<text>Отношения с группировками</text>
 	</string>
 	<string id="st_detail_list_for_monsterkills">
-		<text>РЈР±РёР№СЃС‚РІРѕ РјСѓС‚Р°РЅС‚РѕРІ</text>
+		<text>Убийство мутантов</text>
 	</string>
 	<string id="st_detail_list_for_quests">
-		<text>Р’С‹РїРѕР»РЅРµРЅРЅС‹Рµ Р·Р°РґР°РЅРёСЏ</text>
+		<text>Выполненные задания</text>
 	</string>
 	<string id="st_detail_list_for_stalkerkills">
-		<text>РЈР±РёР№СЃС‚РІРѕ СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Убийство сталкеров</text>
 	</string>
 	<string id="st_map_actor">
-		<text>РњРµС‡РµРЅС‹Р№</text>
+		<text>Меченый</text>
 	</string>
 	<string id="st_news">
-		<text>РќРѕРІРѕСЃС‚СЊ</text>
+		<text>Новость</text>
 	</string>
 	<string id="st_pda_artefacts">
-		<text>РђСЂС‚РµС„Р°РєС‚С‹</text>
+		<text>Артефакты</text>
 	</string>
 	<string id="st_pda_detail_info">
-		<text>Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ</text>
+		<text>Детальная информация</text>
 	</string>
 	<string id="st_pda_monster_kills">
-		<text>РЈР±РёР№СЃС‚РІРѕ РјСѓС‚Р°РЅС‚РѕРІ</text>
+		<text>Убийство мутантов</text>
 	</string>
 	<string id="st_pda_player_statistic">
-		<text>РЎС‚Р°С‚РёСЃС‚РёРєР° РёРіСЂРѕРєР°</text>
+		<text>Статистика игрока</text>
 	</string>
 	<string id="st_pda_quest_complete">
-		<text>Р’С‹РїРѕР»РЅРµРЅРЅС‹Рµ РєРІРµСЃС‚С‹</text>
+		<text>Выполненные квесты</text>
 	</string>
 	<string id="st_pda_stalker_kills">
-		<text>РЈР±РёР№СЃС‚РІРѕ СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Убийство сталкеров</text>
 	</string>
 	<string id="st_pda_statistic_reputation">
-		<text>Р РµРїСѓС‚Р°С†РёСЏ:</text>
+		<text>Репутация:</text>
 	</string>
 	<string id="st_pda_statistic_score">
-		<text>РЎС‚Р°С‚РёСЃС‚РёРєР°</text>
+		<text>Статистика</text>
 	</string>
 	<string id="st_pda_task_detail_information">
-		<text>Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ Рѕ Р·Р°РґР°РЅРёРё</text>
+		<text>Детальная информация о задании</text>
 	</string>
 	<string id="st_pda_top20">
-		<text>Р›СѓС‡С€Р°СЏ 20-РєР° СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Лучшая 20-ка сталкеров</text>
 	</string>
 	<string id="st_pda_total">
-		<text>Р’СЃРµРіРѕ</text>
+		<text>Всего</text>
 	</string>
 	<string id="st_tip">
-		<text>РЎРѕРѕР±С‰РµРЅРёРµ</text>
+		<text>Сообщение</text>
 	</string>
 	<string id="Tasks">
-		<text>Р—Р°РґР°РЅРёСЏ</text>
+		<text>Задания</text>
 	</string>
 	<string id="Time">
-		<text>Р’СЂРµРјСЏ</text>
+		<text>Время</text>
 	</string>
 	<string id="zoom_in_btn_hint">
-		<text>РјР°СЃС€С‚Р°Р± +</text>
+		<text>масштаб +</text>
 	</string>
 	<string id="zoom_out_btn_hint">
-		<text>РјР°СЃС€С‚Р°Р± -</text>
+		<text>масштаб -</text>
 	</string>
 </string_table>
