@@ -64,7 +64,13 @@ $priorityNames = @(
     "trade_stalker.ltx","trade_monolith.ltx","trade_nebo.ltx",
     "trade_isg.ltx","trade_merc.ltx","trade_csky.ltx",
     "death_items_count.ltx","death_generic.ltx","damages.ltx",
-    "weapons.ltx","w_ak74.ltx","w_abakan.ltx","w_garand.ltx"
+    "weapons.ltx","w_ak74.ltx","w_abakan.ltx","w_garand.ltx",
+    "ogse_repair.script","rad_repair.script","z_repair_bar_relationships.script",
+    "remkit_main.script","ui_remkit.script","ui_remkit_select.script","rx_wmgr.script",
+    "ui_repair.xml","dialogs_repair.xml","stable_repair_dialogs.xml",
+    "dialogs_repair_gameplay_text.xml","ui_repair_ui_text.xml",
+    "mod_system_weapon_addons_garand.ltx","mod_system_liz_outfitanimations.ltx",
+    "rx_weapon_mgr.ltx","rx_weapon_mgr_ws.ltx"
 )
 $allowedExtensions = @(".ltx",".script",".xml",".ini",".txt",".json",".lua")
 $files = Get-ChildItem -LiteralPath $gameData -Recurse -File -ErrorAction SilentlyContinue |
