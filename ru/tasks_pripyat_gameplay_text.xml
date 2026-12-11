@@ -1,21 +1,21 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="tasks_pripyat_0">
-  <text>Найти пропавшего снайпера</text>
+  <text>РќР°Р№С‚Рё РїСЂРѕРїР°РІС€РµРіРѕ СЃРЅР°Р№РїРµСЂР°</text>
   </string>
  <string id="tasks_pripyat_1">
-  <text>Найти пропавшего снайпера</text>
+  <text>РќР°Р№С‚Рё РїСЂРѕРїР°РІС€РµРіРѕ СЃРЅР°Р№РїРµСЂР°</text>
   </string>
  <string id="tasks_pripyat_2">
-  <text>Найти снайпера иностранных наемников</text>
+  <text>РќР°Р№С‚Рё СЃРЅР°Р№РїРµСЂР° РёРЅРѕСЃС‚СЂР°РЅРЅС‹С… РЅР°РµРјРЅРёРєРѕРІ</text>
   </string>
  <string id="tasks_pripyat_3">
-  <text>Снайпер</text>
+  <text>РЎРЅР°Р№РїРµСЂ</text>
   </string>
  <string id="tasks_pripyat_4">
-  <text>Доложить о его местонахождении лидеру наемников</text>
+  <text>Р”РѕР»РѕР¶РёС‚СЊ Рѕ РµРіРѕ РјРµСЃС‚РѕРЅР°С…РѕР¶РґРµРЅРёРё Р»РёРґРµСЂСѓ РЅР°РµРјРЅРёРєРѕРІ</text>
   </string>
  <string id="tasks_pripyat_5">
-  <text>Стив Денар</text>
+  <text>РЎС‚РёРІ Р”РµРЅР°СЂ</text>
   </string>
  </string_table>
