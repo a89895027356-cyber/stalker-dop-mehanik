@@ -1,0 +1,651 @@
+﻿=== RESHADE DIAGNOSTIC AUDIT ===
+Date: 2026-12-11 21:19:56
+GameRoot: E:\Cornevai papka\ogsr\Radiophobia 3
+
+=== RESHADE FILES ===
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\dxgi.dll | SIZE=5592064 | VERSION=6.8.0.2155
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShade.ini | SIZE=3723 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShade.log | SIZE=68733 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShade.log1 | SIZE=2106 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShadePreset.ini | SIZE=29114 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ACES.fxh | SIZE=1280 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AdaptiveSharpen.fx | SIZE=15949 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AdaptiveTonemapper.fx | SIZE=7866 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AmbientLight.fx | SIZE=17410 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ArcaneBloom.fx | SIZE=13363 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ArcaneBloom.fxh | SIZE=3567 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AreaCopy.fx | SIZE=3947 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ArtisticVignette.fx | SIZE=5257 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ASCII.fx | SIZE=16023 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AspectRatioSuite.fx | SIZE=6692 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\BilateralComic.fx | SIZE=8387 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Blending.fxh | SIZE=18872 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\BloomingHDR.fx | SIZE=40825 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Border.fx | SIZE=2298 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\BulgePinch.fx | SIZE=3023 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Bumpmapping.fx | SIZE=4444 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Cartoon.fx | SIZE=1378 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CAS.fx | SIZE=6830 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Censor.fxh | SIZE=7274 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CEOG.fx | SIZE=2249 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Checkerboard.fx | SIZE=2063 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ChromaticAberration.fx | SIZE=1187 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CinematicDOF.fx | SIZE=65467 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Clarity.fx | SIZE=20714 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Clarity2.fx | SIZE=23199 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CMAA_2.fx | SIZE=39575 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ColorLab.fx | SIZE=1022 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ColorLab.fxh | SIZE=2748 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ColorMatrix.fx | SIZE=1692 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Comic.fx | SIZE=26031 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ContrastStretch.fx | SIZE=16874 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CRT.fx | SIZE=10791 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CRT_Lottes.fx | SIZE=5114 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CRT_Lottes.fxh | SIZE=21710 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CRT_Yee64.fx | SIZE=4747 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CRT_Yeetron.fx | SIZE=3488 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Cursor.fx | SIZE=1245 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Curves.fx | SIZE=6274 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daltonize.fx | SIZE=2556 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Deband.fx | SIZE=9551 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Dehaze.fx | SIZE=8660 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DepthAlpha.fx | SIZE=4813 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth_Cues.fx | SIZE=15252 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Detect_menus_and_videos_wrapper.fx | SIZE=3256 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DisplayDepth.fx | SIZE=10368 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DisplayDepth_L10N.fxh | SIZE=17519 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Dither.fx | SIZE=4689 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DLAA_Plus.fx | SIZE=21723 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DLSS5_AIO_Feed.fx | SIZE=4118 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DOF.fx | SIZE=51233 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DPX.fx | SIZE=2007 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DrawText.fxh | SIZE=9359 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DropShadow.fxh | SIZE=6528 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\EyeAdaption.fx | SIZE=6997 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FakeHDR.fx | SIZE=2879 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\fastBlur.fx | SIZE=5620 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FGFXLargeScalePerceptualObscuranceIrradiance.fx | SIZE=54140 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FilmGrain.fx | SIZE=3514 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FilmicBloom.fx | SIZE=3009 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FilmicSharpen.fx | SIZE=4441 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FisheyeHorizontal.fx | SIZE=2226 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Flair.fx | SIZE=30173 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Flashlight.fx | SIZE=2676 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FlexibleCA.fx | SIZE=2384 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FocalDOF.fx | SIZE=3829 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FramerateLimiter.fx | SIZE=2095 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXAA.fx | SIZE=3316 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXAA.fxh | SIZE=85880 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Glamayre_Fast_Effects.fx | SIZE=108306 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\GloomAO.fx | SIZE=63261 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\GrainSpread.fx | SIZE=1898 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\HexLensFlare.fx | SIZE=7137 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\KeyCodes.fxh | SIZE=5381 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Layer.fx | SIZE=2539 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Levels.fx | SIZE=2976 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\LiftGammaGain.fx | SIZE=1243 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\LiquidLens.fx | SIZE=5718 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\LocalContrastCS.fx | SIZE=18184 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\LumaSharpen.fx | SIZE=8688 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\LUT.fx | SIZE=2714 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\LV_deband.fx | SIZE=2805 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Macros.fxh | SIZE=21411 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MagicBloom.fx | SIZE=17741 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MagicBorder.fx | SIZE=9595 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MagicHDR.fx | SIZE=16667 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_LAUNCHPAD.fx | SIZE=38324 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_MOTIONBLUR.fx | SIZE=10875 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_MXAO.fx | SIZE=27678 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_SHARPEN.fx | SIZE=7933 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_SMAA.fx | SIZE=42459 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MBMB.fx | SIZE=9216 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MC_SSAO.fx | SIZE=16583 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MinimalColorGrading.fx | SIZE=3662 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Monochrome.fx | SIZE=3183 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimation.fx | SIZE=23076 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimation.fxh | SIZE=22406 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimationUI.fxh | SIZE=6930 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionVectors.fxh | SIZE=2147 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MultiFX.fx | SIZE=5784 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NeoBloom.fx | SIZE=29692 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NFAA.fx | SIZE=10532 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NormalMap.fx | SIZE=5244 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Nostalgia.fx | SIZE=22270 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Oilify.fx | SIZE=7047 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Outline.fx | SIZE=4214 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Overlay.fx | SIZE=2349 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Overwatch.fxh | SIZE=84321 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PerfectPerspective.fx | SIZE=15332 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PerfectPerspective2.fx | SIZE=14115 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PiecewiseFilmicTonemap.fx | SIZE=11903 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Pirate_Depth_DOF.fx | SIZE=16606 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Pong.fx | SIZE=8224 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PPFX_Bloom.fx | SIZE=16311 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\RadiantGI.fx | SIZE=107446 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ReShade.fxh | SIZE=4250 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ReShadeUI.fxh | SIZE=9930 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\RetroFog.fx | SIZE=6261 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\RetroTV.fxh | SIZE=12856 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ReVeil.fx | SIZE=18595 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\rj_sharpen.fx | SIZE=14986 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SCurve.fx | SIZE=969 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Sepia.fx | SIZE=549 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SharpContrast.fx | SIZE=16096 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Sketch.fx | SIZE=7165 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SlitScan.fx | SIZE=2685 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SMAA.fx | SIZE=9480 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SMAA.fxh | SIZE=57679 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Smart_Sharp.fx | SIZE=25306 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Splitscreen.fx | SIZE=4315 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Spotlight.fxh | SIZE=6121 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SSDO.fx | SIZE=17385 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\StageDepth.fxh | SIZE=7039 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\StandaloneBoundary.fx | SIZE=1104 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Swirl.fx | SIZE=3630 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Technicolor.fx | SIZE=1549 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Technicolor2.fx | SIZE=1416 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Temporal_AA.fx | SIZE=15957 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\TinyPlanet.fx | SIZE=2962 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Tonemap.fx | SIZE=2000 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\TrackingRays.fx | SIZE=4097 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Trails.fx | SIZE=8454 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\TriDither.fxh | SIZE=3475 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\UIDetect.fx | SIZE=4462 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\UIDetect.fxh | SIZE=5613 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\UIMask.fx | SIZE=8169 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\UIMaskCreator.fx | SIZE=3786 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\UnrealLens.fx | SIZE=5461 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Unsharp.fx | SIZE=2529 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Vibrance.fx | SIZE=2217 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Vignette.fx | SIZE=3502 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\VirtualResolution.fx | SIZE=3811 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\VRS_Map.fx | SIZE=12672 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\VRS_Map.fxh | SIZE=15722 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\warpsharp.fx | SIZE=5291 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\WatchDogs.fx | SIZE=2054 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Wave.fx | SIZE=3444 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\WhitepointFixer.fx | SIZE=8423 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ZigZag.fx | SIZE=2923 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\BloomingHDR.fx | SIZE=40825 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Clarity.fx | SIZE=20714 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Depth_Cues.fx | SIZE=15252 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\DLAA_Plus.fx | SIZE=21723 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\eMotionBlur.fx | SIZE=17209 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Flair.fx | SIZE=30173 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\NFAA.fx | SIZE=10532 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Overwatch.fxh | SIZE=65497 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\RadiantGI.fx | SIZE=99279 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Smart_Sharp.fx | SIZE=25306 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Temporal_AA.fx | SIZE=15957 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Trails.fx | SIZE=8454 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\OneShot\Limbo_Mod.fx | SIZE=6813 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\OneShot\SnowScape.fx | SIZE=16024 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\CanvasFog.fx | SIZE=35462 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\CanvasMask.fx | SIZE=16170 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\ColorMask.fx | SIZE=11871 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\Flip.fx | SIZE=706 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\FreezeShot.fx | SIZE=14473 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\StageDepthPlus.fx | SIZE=19251 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\StageDepthPlusMap.fxh | SIZE=2646 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\StageDepthPlus with depth buffer modification\ReShade.fxh | SIZE=8589 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\StageDepthPlus with depth buffer modification\StageDepthPlusMap.fxh | SIZE=1027 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\CorgiFX\StageDepthPlus with depth buffer modification\StageDepthPlus_WithDepthBufferMod.fx | SIZE=19842 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\AspectRatioComposition.fx | SIZE=3760 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\ColorfulPoster.fx | SIZE=7413 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\ColorIsolation.fx | SIZE=7774 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\Comic.fx | SIZE=25417 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\HotsamplingHelper.fx | SIZE=3070 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\MeshEdges.fx | SIZE=4583 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\MultiTonePoster.fx | SIZE=3113 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx | SIZE=5659 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RetroTint.fx | SIZE=668 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\AdaptiveTint.fx | SIZE=7279 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\Canvas.fxh | SIZE=9967 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\ColorIsolation2.fx | SIZE=7779 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\Composition.fx | SIZE=7131 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\DrawOverlay.fx | SIZE=1163 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\Stats.fx | SIZE=6352 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\Stats.fxh | SIZE=1281 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\Template.fx | SIZE=1513 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\dev\Tools.fxh | SIZE=19934 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Overwatch.fxh | SIZE=65497 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\SuperDepth3D.fx | SIZE=92631 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\SuperDepth3D_VR+.fx | SIZE=93566 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Others\3DToElse.fx | SIZE=21179 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Others\Depth_Tool.fx | SIZE=9469 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Others\Dimension_Plus.fx | SIZE=16348 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Others\Polynomial_Barrel_Distortion_for_HMDs.fx | SIZE=29198 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Others\SuperDepth3D_WoWvx.fx | SIZE=76547 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\Others\VirtualNose.fx | SIZE=17092 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DevShaders\FastFourierTransform.fx | SIZE=32909 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DevShaders\Histogram.fx | SIZE=7440 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DevShaders\OpticalFlow.fx | SIZE=17159 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DevShaders\PixelValueDebugger.fx | SIZE=8437 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DevShaders\ComputeShaders\FFTCompute.fx | SIZE=16811 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DevShaders\ComputeShaders\HistogramCompute.fx | SIZE=5819 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DH\dh_uber_motion.fx | SIZE=7679 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DH\dh_uber_rt.fx | SIZE=59728 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\AspectRatio.fx | SIZE=2242 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\BeforeAfter.fx | SIZE=2516 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Chromakey.fx | SIZE=4946 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Cursor.fx | SIZE=1751 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\FilmicAnamorphSharpen.fx | SIZE=8163 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\FilmicSharpen.fx | SIZE=4191 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Flipbook.fx | SIZE=3602 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Image.fx | SIZE=2663 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Interlaced.fx | SIZE=2644 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Letterbox.fx | SIZE=1835 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\LUTTools.fx | SIZE=5316 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\PerfectPerspective.fx | SIZE=15049 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\PerfectPerspective2.fx | SIZE=13520 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Prism.fx | SIZE=3369 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\ReShade.fxh | SIZE=3908 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\ReShadeUI.fxh | SIZE=14148 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\SimpleGrain.fx | SIZE=2990 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\SunsetFilter.fx | SIZE=2608 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\TiltShift.fx | SIZE=5124 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\API.fxh | SIZE=414 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\AspectRatio.fxh | SIZE=834 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Blending.fxh | SIZE=1755 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Canvas.fxh | SIZE=1246 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Common.fxh | SIZE=7813 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Convolution.fxh | SIZE=4886 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Digits.fxh | SIZE=11324 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Dithering.fxh | SIZE=516 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\KeyCodes.fxh | SIZE=4724 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Math.fxh | SIZE=3586 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Tonemap.fxh | SIZE=5613 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\FXShaders\Transform.fxh | SIZE=432 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\BulgePinch.fxh | SIZE=430 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\RadegastShaders.BlendingModes.fxh | SIZE=898 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\RadegastShaders.CommonPositional.fxh | SIZE=1278 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\RadegastShaders.Transforms.fxh | SIZE=1072 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\SlitScan.fxh | SIZE=851 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\Swirl.fxh | SIZE=1842 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\TinyPlanet.fxh | SIZE=1320 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\Wave.fxh | SIZE=1670 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Include\ZigZag.fxh | SIZE=1400 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_camera.fxh | SIZE=2483 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_colorspaces.fxh | SIZE=5873 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_deferred.fxh | SIZE=1752 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_depth.fxh | SIZE=4294 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_global.fxh | SIZE=4511 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_input.fxh | SIZE=2245 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_math.fxh | SIZE=9442 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_noise.fxh | SIZE=2252 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_qmc.fxh | SIZE=3303 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods\mmx_sampling.fxh | SIZE=6027 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\FastSharp.fx | SIZE=3296 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\HoleFiller.fx | SIZE=2743 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\NGLamps-GGX.fxh | SIZE=2445 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\NGLighting-Configs.fxh | SIZE=2492 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\NGLighting-Shader.fxh | SIZE=35326 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\NGLighting.fx | SIZE=3277 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\NGLightingUI.fxh | SIZE=12933 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\NiceGuy_Lamps.fx | SIZE=30676 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\Rim.fx | SIZE=6285 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\Scatter.fx | SIZE=27633 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\SlowSharp.fx | SIZE=3517 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\Volumetric Fog V2.0.fx | SIZE=5861 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\NGLight\VolumetricFog.fx | SIZE=6565 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OldShaders\FogRemoval.fx | SIZE=14126 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OneShot\Limbo_Mod.fx | SIZE=6813 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OneShot\SnowScape.fx | SIZE=16024 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\AdaptiveFog.fx | SIZE=4559 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\CinematicDOF.fx | SIZE=67222 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\DepthHaze.fx | SIZE=5173 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\DirectionalDepthBlur.fx | SIZE=14190 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\Emphasize.fx | SIZE=4901 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\MagicBorder.fx | SIZE=9595 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\MultiLUT.fx | SIZE=3327 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\OtisFX\PandaFX.fx | SIZE=15335 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_00_Base_Effects.fxh | SIZE=1450 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_00_Blend_Modes.fxh | SIZE=5899 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_00_Color_Spaces.fxh | SIZE=5995 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_00_Noise_Samplers.fxh | SIZE=1625 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_01A_RT_Correct_Contrast.fx | SIZE=10628 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_01B_RT_Correct_Color.fx | SIZE=22323 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_01_Color_Gamut.fx | SIZE=9198 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_02_Bloom.fx | SIZE=31531 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_02_Bonus_LUT_pack.fx | SIZE=1512 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_02_Cinetools_LUT.fx | SIZE=1111 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_02_LUT_Creator.fx | SIZE=5415 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_03_Color_Space_Curves.fx | SIZE=8343 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_03_Curved_Levels.fx | SIZE=22533 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_03_Filmic_Adaptation.fx | SIZE=6980 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_03_Levels.fx | SIZE=8525 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_03_Shadows_Midtones_Highlights.fx | SIZE=15597 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_BlacknWhite.fx | SIZE=13955 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Color_Balance.fx | SIZE=8548 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Color_Gradients.fx | SIZE=14716 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Color_Isolation.fx | SIZE=4380 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Color_Temperature.fx | SIZE=3708 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Contrast_Brightness_Saturation.fx | SIZE=13987 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Magical_Rectangle.fx | SIZE=14828 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Saturation_Limit.fx | SIZE=2802 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Selective_Color.fx | SIZE=24940 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Selective_Color_v2.fx | SIZE=50749 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Technicolor.fx | SIZE=7657 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_05_Sharpening.fx | SIZE=10904 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_06_Chromatic_Aberration.fx | SIZE=11228 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_06_Depth_Slicer.fx | SIZE=5391 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_06_Film_Grain.fx | SIZE=19736 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_06_Luma_Fade.fx | SIZE=6038 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_06_Posterize_Pixelate.fx | SIZE=6054 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_LUT_v2.fxh | SIZE=5639 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\ColorOps.fxh | SIZE=16156 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Colorspaces.fxh | SIZE=5477 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Denoise.fxh | SIZE=4040 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Depth.fxh | SIZE=3940 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Global.fxh | SIZE=1515 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Normal.fxh | SIZE=1971 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\PPFX_Bloom.fx | SIZE=16311 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Projection.fxh | SIZE=2128 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_bloom.fx | SIZE=15762 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_common.fxh | SIZE=7053 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_deband.fx | SIZE=3934 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_dof.fx | SIZE=25577 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_lightroom.fx | SIZE=30586 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_motionvectors.fx | SIZE=14708 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_mxao.fx | SIZE=26449 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_regrade.fx | SIZE=35631 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_sharp.fx | SIZE=6389 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_solaris.fx | SIZE=16344 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_ssr.fx | SIZE=15010 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SweetFX\FakeHDR.fx | SIZE=2879 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SweetFX\FXAA.fxh | SIZE=85880 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SweetFX\SMAA.fxh | SIZE=57679 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\TFAA\TFAA.fx | SIZE=14161 | VERSION=
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\TFAA\TFAAUI.fxh | SIZE=4113 | VERSION=
+
+=== CONFIGURATION FILES ===
+
+--- FILE: E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShade.ini ---
+SIZE: 3723
+ENCODING: No BOM; likely UTF-8 or legacy encoding
+NON_ASCII: False
+REPLACEMENT_CHARACTERS: False
+[ADDON]
+OverlayCollapsed=Standalone DLSS-NR + SR 2.2.4@standalone-dlssnr.addon64,Generic Depth
+[APP]
+[DEPTH]
+[GENERAL]
+EffectSearchPaths=.\reshade-shaders\Shaders,.\reshade-shaders\Shaders\qUINT,.\reshade-shaders\Shaders\PD80,.\reshade-shaders\Shaders\Depth3D,.\reshade-shaders\Shaders\AstrayFX,.\reshade-shaders\Shaders\OtisFX,.\reshade-shaders\Shaders\Daodan,.\reshade-shaders\Shaders\Fubax,.\reshade-shaders\Shaders\CorgiFX
+PresetPath=.\SEB's.ini
+PresetShortcutKeys=
+PresetShortcutPaths=
+PresetTransitionDuration=1000
+StartupPresetPath=
+TextureSearchPaths=.\reshade-shaders\Textures,.\reshade-shaders\Textures\PD80,.\reshade-shaders\Textures\GShade-Shaders
+[INPUT]
+KeyNextPreset=0,0,0,0
+KeyOverlay=36,0,0,0
+KeyPreviousPreset=0,0,0,0
+[OVERLAY]
+AutoSavePreset=1
+Language=
+NoFontScaling=1
+ShowPresetName=0
+ShowPresetTransitionMessage=1
+[PROXY]
+[SCREENSHOT]
+SaveOverlayShot=0
+SavePresetFile=0
+[Standalone.DLSSNR]
+[STYLE]
+EditorFont=ProggyClean.ttf
+EditorFontSize=13.000000
+EditorStyleIndex=0
+Font=ProggyClean.ttf
+FontScale=1.000000
+FontSize=13.000000
+HdrOverlayBrightness=203.000000
+HdrOverlayOverwriteColorSpaceTo=0
+LatinFont=
+StyleIndex=2
+
+--- FILE: E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShadePreset.ini ---
+SIZE: 29114
+ENCODING: No BOM; likely UTF-8 or legacy encoding
+NON_ASCII: False
+REPLACEMENT_CHARACTERS: False
+TechniqueSorting=MXAO@qUINT_mxao.fx,PPFXSSDO@SSDO.fx,EyeAdaption@EyeAdaption.fx,NeoBloom@NeoBloom.fx,prod80_03_Shadows_Midtones_Highlights@PD80_03_Shadows_Midtones_Highlights.fx,Vignette@Vignette.fx,FGFXLSPOIrr@FGFXLargeScalePerceptualObscuranceIrradiance.fx,Bloom@qUINT_bloom.fx,Smart_Sharp@Smart_Sharp.fx,Smart_Sharp@Smart_Sharp.fx,AdaptiveFog@AdaptiveFog.fx,AdaptiveTonemapper@AdaptiveTonemapper.fx,ADOF@qUINT_dof.fx,AdvancedCRT@CRT.fx,After@Splitscreen.fx,After@BeforeAfter.fx,AfterCanvasMask@CanvasMask.fx,AfterColorMask@ColorMask.fx,AmbientLight@AmbientLight.fx,ContrastAdaptiveSharpen@CAS.fx,ApplyLUT@LUTTools.fx,ArcaneBloom@ArcaneBloom.fx,AreaCopy@AreaCopy.fx,ArtisticVignette@ArtisticVignette.fx,ASCII@ASCII.fx,AspectRatioPS@AspectRatio.fx,AspectRatioComposition@AspectRatioComposition.fx,AspectRatioSuite@AspectRatioSuite.fx,Before@Splitscreen.fx,Before@BeforeAfter.fx,BeforeCanvasMask@CanvasMask.fx,BeforeColorMask@ColorMask.fx,BilateralComic@BilateralComic.fx,Blooming_HDR@BloomingHDR.fx,Blooming_HDR@BloomingHDR.fx,Border@Border.fx,BulgePinch@BulgePinch.fx,BUMPMAPPING@Bumpmapping.fx,CA@ChromaticAberration.fx,CanvasFog@CanvasFog.fx,Cartoon@Cartoon.fx,CEOG@CEOG.fx,Checkerboard@Checkerboard.fx,Chromakey@Chromakey.fx,ChromaticAberration@Prism.fx,CinematicDOF@CinematicDOF.fx,CinematicDOF@CinematicDOF.fx,Clarity@Clarity.fx,Clarity@Clarity.fx,ColorfulPoster@ColorfulPoster.fx,ColorIsolation@ColorIsolation.fx,ColorLab@ColorLab.fx,ColorMatrix@ColorMatrix.fx,Comic@Comic.fx,Comic@Comic.fx,ContrastStretch@ContrastStretch.fx,CRT_Lottes@CRT_Lottes.fx,CRT_Yee64@CRT_Yee64.fx,CRT_Yeetron@CRT_Yeetron.fx,Cursor@Cursor.fx,Cursor@Cursor.fx,Curves@Curves.fx,Daltonize@Daltonize.fx,Deband@Deband.fx,Debanding@qUINT_deband.fx,DeHaze@Dehaze.fx,DELC_Sharpen@qUINT_sharp.fx,DepthAlpha@DepthAlpha.fx,DepthHaze@DepthHaze.fx,DirectionalDepthBlur@DirectionalDepthBlur.fx,Directionally_Localized_Anti_Aliasing_Plus@DLAA_Plus.fx,Directionally_Localized_Anti_Aliasing_Plus@DLAA_Plus.fx,DisplayLUT@LUTTools.fx,DisplayDepth@DisplayDepth.fx,Dither@Dither.fx,DPX@DPX.fx,eMotionBlur@eMotionBlur.fx,Emphasize@Emphasize.fx,FilmGrain@FilmGrain.fx,FilmicAnamorphSharpen@FilmicAnamorphSharpen.fx,FilmicBloom@FilmicBloom.fx,FilmicSharpen@FilmicSharpen.fx,FilmicSharpen@FilmicSharpen.fx,Flair@Flair.fx,Flair@Flair.fx,Flashlight@Flashlight.fx,FlexibleCA@FlexibleCA.fx,Flip@Flip.fx,Flipbook@Flipbook.fx,FocalDOF@FocalDOF.fx,FramerateLimiter@FramerateLimiter.fx,FreezeShot@FreezeShot.fx,FXAA@FXAA.fx,GP65CJ042DOF@DOF.fx,GrainSpread@GrainSpread.fx,HDR@FakeHDR.fx,HexLensFlare@HexLensFlare.fx,HotsamplingHelper@HotsamplingHelper.fx,Interlaced@Interlaced.fx,Layer@Layer.fx,Letterbox@Letterbox.fx,Levels@Levels.fx,LiftGammaGain@LiftGammaGain.fx,Lightroom@qUINT_lightroom.fx,LiquidLens@LiquidLens.fx,LocalContrastCS@LocalContrastCS.fx,LumaSharpen@LumaSharpen.fx,LUT@LUT.fx,MagicBorder@MagicBorder.fx,MagicBorder@MagicBorder.fx,MagicDOF@DOF.fx,MagicHDR@MagicHDR.fx,MartyMcFlyDOF@DOF.fx,MatsoDOF@DOF.fx,MBMB@MBMB.fx,MC_DAO@MC_SSAO.fx,MeshEdges@MeshEdges.fx,MinimalColorGrading@MinimalColorGrading.fx,Monochrome@Monochrome.fx,Monocular_Cues@Depth_Cues.fx,Monocular_Cues@Depth_Cues.fx,MultiFX@MultiFX.fx,MultiLUT@MultiLUT.fx,MultiTonePoster@MultiTonePoster.fx,NormalMap@NormalMap.fx,Normal_Filter_Anti_Aliasing@NFAA.fx,Normal_Filter_Anti_Aliasing@NFAA.fx,Nostalgia@Nostalgia.fx,Oilify@Oilify.fx,Overlay@Overlay.fx,PandaFX@PandaFX.fx,Pantomorphic@PerfectPerspective2.fx,Pantomorphic@PerfectPerspective2.fx,PCGI_One@RadiantGI.fx,PCGI_One@RadiantGI.fx,PCGI_Two@RadiantGI.fx,PCGI_Two@RadiantGI.fx,PerfectPerspective@PerfectPerspective.fx,PerfectPerspective@PerfectPerspective.fx,PiecewiseFilmicTonemap@PiecewiseFilmicTonemap.fx,PiecewiseFilmicTonemap_Debug@PiecewiseFilmicTonemap.fx,Pirate_DOF@Pirate_Depth_DOF.fx,Pong@Pong.fx,PPFXBloom@PPFX_Bloom.fx,PPFXBloom@PPFX_Bloom.fx,prod80_01A_RT_Correct_Contrast@PD80_01A_RT_Correct_Contrast.fx,prod80_01B_RT_Correct_Color@PD80_01B_RT_Correct_Color.fx,prod80_01_Color_Gamut@PD80_01_Color_Gamut.fx,prod80_02_Bloom@PD80_02_Bloom.fx,prod80_02_Bonus_LUT_pack@PD80_02_Bonus_LUT_pack.fx,prod80_02_Cinetools_LUT@PD80_02_Cinetools_LUT.fx,prod80_02_LUT_Creator@PD80_02_LUT_Creator.fx,prod80_03_Color_Space_Curves@PD80_03_Color_Space_Curves.fx,prod80_03_CurvedLevels@PD80_03_Curved_Levels.fx,prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx,prod80_03_Levels@PD80_03_Levels.fx,prod80_04_Black_and_White@PD80_04_BlacknWhite.fx,prod80_04_ColorBalance@PD80_04_Color_Balance.fx,prod80_04_ColorGradient@PD80_04_Color_Gradients.fx,prod80_04_ColorIsolation@PD80_04_Color_Isolation.fx,prod80_04_ColorTemperature@PD80_04_Color_Temperature.fx,prod80_04_ContrastBrightnessSaturation@PD80_04_Contrast_Brightness_Saturation.fx,prod80_04_Magical_Rectangle@PD80_04_Magical_Rectangle.fx,prod80_04_Saturation_Limiter@PD80_04_Saturation_Limit.fx,prod80_04_SelectiveColor@PD80_04_Selective_Color.fx,prod80_04_SelectiveColor_v2@PD80_04_Selective_Color_v2.fx,prod80_04_Technicolor@PD80_04_Technicolor.fx,prod80_05_LumaSharpen@PD80_05_Sharpening.fx,prod80_06_ChromaticAberration@PD80_06_Chromatic_Aberration.fx,prod80_06_Depth_Slicer@PD80_06_Depth_Slicer.fx,prod80_06_FilmGrain@PD80_06_Film_Grain.fx,prod80_06_LumaFade_End@PD80_06_Luma_Fade.fx,prod80_06_LumaFade_Start@PD80_06_Luma_Fade.fx,prod80_06_Posterize_Pixelate@PD80_06_Posterize_Pixelate.fx,RemoveTint@RemoveTint.fx,RetroFog@RetroFog.fx,RetroTint@RetroTint.fx,ReVeil_Bottom@ReVeil.fx,ReVeil_Top@ReVeil.fx,RingDOF@DOF.fx,SCurve@SCurve.fx,SharpContrast@SharpContrast.fx,SimpleGrain@SimpleGrain.fx,Sketch@Sketch.fx,SlitScan@SlitScan.fx,SMAA@SMAA.fx,SSR@qUINT_ssr.fx,StageDepthPlus@StageDepthPlus.fx,SunsetFilter@SunsetFilter.fx,SuperDepth3D@SuperDepth3D.fx,SuperDepth3D_VR@SuperDepth3D_VR+.fx,Swirl@Swirl.fx,TAA@Temporal_AA.fx,TAA@Temporal_AA.fx,Technicolor@Technicolor.fx,Technicolor2@Technicolor2.fx,ImageTest@Image.fx,TiltShift@TiltShift.fx,Tint@Sepia.fx,TinyPlanet@TinyPlanet.fx,Tonemap@Tonemap.fx,TrackingRays@TrackingRays.fx,Trails@Trails.fx,Trails@Trails.fx,UIDetect@UIDetect.fx,UIDetect_After@UIDetect.fx,UIDetect_Before@UIDetect.fx,UIDetect_ShowPixel@UIDetect.fx,UIMaskCreator@UIMaskCreator.fx,UIMask_Bottom@UIMask.fx,UIMask_Top@UIMask.fx,UnrealLens@UnrealLens.fx,Unsharp@Unsharp.fx,VariableRateShading@VRS_Map.fx,Vibrance@Vibrance.fx,VirtualResolution@VirtualResolution.fx,WatchDogsTonemapping@WatchDogs.fx,Wave@Wave.fx,WhitepointerFixer@WhitepointFixer.fx,ZigZag@ZigZag.fx,qUINT_Solaris@qUINT_solaris.fx,FISHEYE_CA_HORIZONTAL@FisheyeHorizontal.fx,MartyMods_Sharpen@MartysMods_SHARPEN.fx,WarpSharp@warpsharp.fx,qUINT_MotionVectors@qUINT_motionvectors.fx,MartysMods_AntiAliasing_Prepass@MartysMods_SMAA.fx,MartysMods_AntiAliasing@MartysMods_SMAA.fx,MagicBloom@MagicBloom.fx,CMAA_2@CMAA_2.fx,Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx,Before@Detect_menus_and_videos_wrapper.fx,SSDO_Plus@GloomAO.fx,After@Detect_menus_and_videos_wrapper.fx,MartysMods_Motionblur@MartysMods_MOTIONBLUR.fx,LV_deband@LV_deband.fx,MartysMods_MXAO@MartysMods_MXAO.fx,fastblur@fastBlur.fx,Clarity2@Clarity2.fx,Glamarye_Fast_Effects_without_Fake_GI@Glamayre_Fast_Effects.fx,Outline@Outline.fx,rj_sharpen@rj_sharpen.fx,MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx,AdaptiveSharpen@AdaptiveSharpen.fx,qUINT_ReGrade@qUINT_regrade.fx,DRME@MotionEstimation.fx
+[AdaptiveFog.fx]
+[AdaptiveTonemapper.fx]
+[AmbientLight.fx]
+[ArcaneBloom.fx]
+[ArtisticVignette.fx]
+[BloomingHDR.fx]
+[Border.fx]
+[CAS.fx]
+[ChromaticAberration.fx]
+[CinematicDOF.fx]
+[DepthAlpha.fx]
+[DepthHaze.fx]
+[Depth_Cues.fx]
+[DOF.fx]
+[EyeAdaption.fx]
+[FakeHDR.fx]
+[FGFXFastCascadedSeparableBlur16X.fx]
+[FGFXLargeScalePerceptualObscuranceIrradiance.fx]
+[FilmicAnamorphSharpen.fx]
+[FilmicBloom.fx]
+[FilmicSharpen.fx]
+[Flair.fx]
+[FlexibleCA.fx]
+[FocalDOF.fx]
+[GaussianBloom.fx]
+[GaussianBlurCS.fx]
+[Letterbox.fx]
+[LiquidLens.fx]
+[LumaSharpen.fx]
+[LUTTools.fx]
+[MagicHDR.fx]
+[MC_SSAO.fx]
+[MultiFX.fx]
+[MultiLUT.fx]
+[MultiTonePoster.fx]
+[NeoBloom.fx]
+[NormalMap.fx]
+[PD80_01_Color_Gamut.fx]
+[PD80_02_Bloom.fx]
+[PD80_02_Bonus_LUT_pack.fx]
+[PD80_02_Cinetools_LUT.fx]
+[PD80_03_Filmic_Adaptation.fx]
+[PD80_03_Shadows_Midtones_Highlights.fx]
+[PD80_04_Color_Balance.fx]
+[PD80_04_Color_Gradients.fx]
+[PD80_04_Color_Temperature.fx]
+[PD80_04_Contrast_Brightness_Saturation.fx]
+[PD80_04_Technicolor.fx]
+[PD80_05_Sharpening.fx]
+[PD80_06_Chromatic_Aberration.fx]
+[PD80_06_Film_Grain.fx]
+[PiecewiseFilmicTonemap.fx]
+[Pirate_Depth_DOF.fx]
+[PPFX_Bloom.fx]
+[qUINT_bloom.fx]
+[qUINT_dof.fx]
+[qUINT_mxao.fx]
+MXAO_GLOBAL_SAMPLE_QUALITY_PRESET=0
+[qUINT_sharp.fx]
+[qUINT_ssr.fx]
+[RadiantGI.fx]
+[RetroFog.fx]
+[RetroTint.fx]
+[Sepia.fx]
+[SharpContrast.fx]
+[SimpleGrain.fx]
+[SlitScan.fx]
+[Smart_Sharp.fx]
+[SSAO.fx]
+[SSDO.fx]
+[SunsetFilter.fx]
+[TiltShift.fx]
+[Tonemap.fx]
+[TrackingRays.fx]
+[Trails.fx]
+[UIMask.fx]
+[UnrealLens.fx]
+[Vibrance.fx]
+[Vignette.fx]
+[WatchDogs.fx]
+
+=== RESHADE LOGS ===
+
+--- LOG: E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShade.log ---
+20:44:16:348 [24536] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\MultiTonePoster.fx' in 0.002000 s.
+20:44:16:348 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_MOTIONBLUR.fx' in 0.011000 s.
+20:44:16:350 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Depth3D\SuperDepth3D_VR+.fx' in 0.029000 s.
+20:44:16:351 [24536] | WARN  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx' in 0.003000 s with warnings:
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(69, 64): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(85, 76): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(100, 94): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(101, 94): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(110, 76): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(111, 76): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(116, 72): warning X3206: implicit truncation of vector type
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RemoveTint.fx(117, 72): warning X3206: implicit truncation of vector type
+
+20:44:16:352 [ 8680] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Saturation_Limit.fx' in 0.003000 s.
+20:44:16:353 [10472] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DLAA_Plus.fx' in 0.008000 s.
+20:44:16:354 [24536] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Daodan\RetroTint.fx' in 0.001000 s.
+20:44:16:355 [10472] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\DLSS5_AIO_Feed.fx' in 0.002000 s.
+20:44:16:356 [24536] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\AspectRatio.fx' in 0.002000 s.
+20:44:16:358 [ 8680] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\PD80\PD80_04_Selective_Color.fx' in 0.005000 s.
+20:44:16:358 [24536] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\BeforeAfter.fx' in 0.002000 s.
+20:44:16:360 [26144] | ERROR | Failed to compile 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_solaris.fx':
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Depth.fxh(329,2-9): warning X3554: unknown attribute branch, or attribute invalid for this statement, valid attributes are: loop, fastopt, unroll, allow_uav_condition
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Depth.fxh(367,3-10): warning X3554: unknown attribute branch, or attribute invalid for this statement, valid attributes are: loop, fastopt, unroll, allow_uav_condition
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Depth.fxh(329,2-9): warning X3554: unknown attribute branch, or attribute invalid for this statement, valid attributes are: loop, fastopt, unroll, allow_uav_condition
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Depth.fxh(367,3-10): error X3524: duplicate attribute branch
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\Depth.fxh(329,2-9): warning X3554: unknown attribute branch, or attribute invalid for this statement
+
+20:44:16:360 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\BloomingHDR.fx' in 0.009000 s.
+20:44:16:361 [ 3824] | WARN  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\RadiantGI.fx' in 0.028000 s with warnings:
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\RadiantGI.fx(542, 1): error X3020: 'V__PCGIcurrColorTex': cannot sample from texture that is also used as render target in the same pass
+
+20:44:16:361 [24536] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Fubax\Chromakey.fx' in 0.002000 s.
+20:44:16:363 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_MXAO.fx' in 0.013000 s.
+20:44:16:363 [ 3824] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\RetroFog.fx' in 0.001000 s.
+20:44:16:364 [26144] | WARN  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_ssr.fx' in 0.003000 s with warnings:
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\qUINT\qUINT_ssr.fx(115, 72): error X3004: unrecognized property 'AddressU'
+
+20:44:16:366 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_SHARPEN.fx' in 0.003000 s.
+20:44:16:368 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Clarity.fx' in 0.006000 s.
+20:44:16:374 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Depth_Cues.fx' in 0.006000 s.
+20:44:16:375 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MartysMods_SMAA.fx' in 0.009000 s.
+20:44:16:377 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MBMB.fx' in 0.001000 s.
+20:44:16:381 [26548] | WARN  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MC_SSAO.fx' in 0.003000 s with warnings:
+warning: V__AOTex2: another effect (MartysMods_MXAO.fx) already created a texture with the same name but different dimensions
+
+20:44:16:383 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MinimalColorGrading.fx' in 0.001000 s.
+20:44:16:384 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\DLAA_Plus.fx' in 0.009000 s.
+20:44:16:384 [ 3824] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\ReVeil.fx' in 0.020000 s.
+20:44:16:385 [26548] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Monochrome.fx' in 0.001000 s.
+20:44:16:388 [ 3824] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\rj_sharpen.fx' in 0.003000 s.
+20:44:16:388 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\eMotionBlur.fx' in 0.004000 s.
+20:44:16:390 [ 3824] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\SCurve.fx' in 0.001000 s.
+20:44:16:391 [ 3824] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\Sepia.fx' in 0.001000 s.
+20:44:16:392 [23516] | ERROR | Failed to compile 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\GloomAO.fx':
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\GloomAO.fx(1431, 1): error X3020: 'V__texColorsSSDO': cannot sample from texture that is also used as render target in the same pass
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\GloomAO.fx(1461, 15): error X3067: ambiguous function 'TAA_SSDO'
+
+20:44:16:394 [23516] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\GrainSpread.fx' in 0.001000 s.
+20:44:16:397 [23516] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\HexLensFlare.fx' in 0.002000 s.
+20:44:16:401 [24252] | ERROR | Failed to compile 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Flair.fx':
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Flair.fx(760, 15): error X3067: ambiguous function 'Glammor'
+
+20:44:16:404 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\NFAA.fx' in 0.003000 s.
+20:44:16:424 [24252] | WARN  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\RadiantGI.fx' in 0.019000 s with warnings:
+warning: V__PCGIpastTex: another effect (RadiantGI.fx) already created a texture with the same name but different dimensions
+warning: V__PCGIaccuTex: another effect (RadiantGI.fx) already created a texture with the same name but different dimensions
+warning: V__RadiantGITex: another effect (RadiantGI.fx) already created a texture with the same name but different dimensions
+warning: V__PCGIReconstructionTex: another effect (RadiantGI.fx) already created a texture with the same name but different dimensions
+warning: V__PCGIHorizontalTex: another effect (RadiantGI.fx) already created a texture with the same name but different dimensions
+warning: V__PCGIVerticalTex: another effect (RadiantGI.fx) already created a texture with the same name but different dimensions
+
+20:44:16:430 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Smart_Sharp.fx' in 0.005000 s.
+20:44:16:435 [24252] | INFO  | Successfully compiled 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\AstrayFX\Temporal_AA.fx' in 0.004000 s.
+20:44:16:833 [26548] | ERROR | Failed to compile 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimation.fx':
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimation.fx(512, 1): error X3020: 'V__texCur0': cannot sample from texture that is also used as render target in the same pass
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimation.fxh(337,14-17): warning X4000: use of potentially uninitialized variable ((unknown))
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\reshade-shaders\Shaders\MotionEstimation.fxh(337,7-25): error X4575: reading uninitialized value
+
+20:44:17:709 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] current-frame guide handles: VORT=MISSING feed=found mv=found depth=found sr_mask=found nr_mask=found strength=optional/missing depth_reversed=0
+20:44:17:710 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] same-frame optical-flow path unavailable; internal zero-motion fallback will be used
+20:44:31:258 [22852] | INFO  | Redirecting ID3D12Device::CreateCommandQueue(this = 0000024430295F70, pDesc = 000000FD595FEBA0, riid = {0EC870A6-5D7E-4C22-8CFC-5BAAE07616ED}, ppCommandQueue = 00007FF9D67FA068) ...
+20:44:31:263 [22852] | INFO  | > Dumping command queue description:
+20:44:31:263 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:263 [22852] | INFO  |   | Parameter                               | Value                                   |
+20:44:31:263 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:264 [22852] | INFO  |   | Type                                    | 2                                       |
+20:44:31:264 [22852] | INFO  |   | Priority                                | 0                                       |
+20:44:31:264 [22852] | INFO  |   | Flags                                   | 0                                       |
+20:44:31:264 [22852] | INFO  |   | NodeMask                                | 0                                       |
+20:44:31:265 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:286 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] asynchronous NGX queue ready: graphics=000002441DAC8770 compute=00000243B722C470
+20:44:31:287 [22852] | INFO  | Redirecting ID3D12Device::CreateCommandQueue(this = 0000024430295F70, pDesc = 000000FD595FEBA0, riid = {0EC870A6-5D7E-4C22-8CFC-5BAAE07616ED}, ppCommandQueue = 00007FF9D67FA338) ...
+20:44:31:287 [22852] | INFO  | > Dumping command queue description:
+20:44:31:287 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:287 [22852] | INFO  |   | Parameter                               | Value                                   |
+20:44:31:287 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:288 [22852] | INFO  |   | Type                                    | 2                                       |
+20:44:31:288 [22852] | INFO  |   | Priority                                | 0                                       |
+20:44:31:288 [22852] | INFO  |   | Flags                                   | 0                                       |
+20:44:31:288 [22852] | INFO  |   | NodeMask                                | 0                                       |
+20:44:31:288 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:308 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] split FG queue ready: reconstruction=00000243B722C470 framegen=00000243B722BBB0 timestamps=1000000000Hz
+20:44:31:308 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] performance telemetry ready: asynchronous D3D12 timestamps at 1000000000 Hz
+20:44:31:309 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:310 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:312 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:313 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:314 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:316 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:317 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:318 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:319 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:321 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:322 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:323 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:325 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:326 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=28
+20:44:31:327 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:328 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=34
+20:44:31:330 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:331 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=41
+20:44:31:332 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:332 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=61
+20:44:31:333 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy D3D12->D3D11 texture failed: 0x80070057; trying D3D11->D3D12
+20:44:31:334 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared texture using D3D11->D3D12 fallback: 1920x1080 fmt=61
+20:44:31:334 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] legacy shared frame resources ready: api=D3D11 1920x1080 fmt=28
+20:44:31:361 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] async fallback guides initialized once on graphics queue
+20:44:31:362 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] NVOF working resolution: mode=Auto (cap at 180p) source=1920x1080 flow=320x180
+20:44:31:363 [22852] | INFO  | Redirecting ID3D12Device::CreateCommandQueue(this = 0000024430295F70, pDesc = 000000FD595FE0F0, riid = {0EC870A6-5D7E-4C22-8CFC-5BAAE07616ED}, ppCommandQueue = 00000244347F09B0) ...
+20:44:31:363 [22852] | INFO  | > Dumping command queue description:
+20:44:31:363 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:363 [22852] | INFO  |   | Parameter                               | Value                                   |
+20:44:31:363 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:31:363 [22852] | INFO  |   | Type                                    | 6                                       |
+20:44:31:363 [22852] | INFO  |   | Priority                                | 0                                       |
+20:44:31:363 [22852] | INFO  |   | Flags                                   | 0                                       |
+20:44:31:363 [22852] | INFO  |   | NodeMask                                | 0                                       |
+20:44:31:363 [22852] | INFO  |   +-----------------------------------------+-----------------------------------------+
+20:44:33:370 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] NVOF: ready: guide 1920x1080, flow 320x180, 1x1 grid, forward/backward + cost
+20:44:33:375 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] runtime set candidate: E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ [NR=no SR=yes FG=no bridge=yes]
+20:44:33:375 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] runtime set candidate: E:\Cornevai papka\ogsr\Radiophobia 3 [NR=no SR=no FG=no bridge=no]
+20:44:33:376 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] runtime set candidate: C:\Users\Solaf\AppData\Local\RHI\Custom\Addons [NR=no SR=no FG=no bridge=no]
+20:44:33:376 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] no directory contains the complete standalone NR + SR + bridge runtime set
+20:44:33:376 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] standalone pipeline FAILED at required private runtime dependency missing: 0x00000002
+20:44:50:838 [22852] | INFO  | Unregistered add-on "OGSR Engine x64".
+20:44:50:974 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] primary runtime teardown quiesced proxy presentation before backbuffer destruction: worker_state=0
+20:44:50:975 [22852] | INFO  | Destroyed runtime environment on runtime 00000243B258ACA0 ('E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\ReShade.ini').
+20:44:50:992 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] game legacy graphics device is being destroyed; standalone session ending
+20:44:50:992 [22852] | WARN  | Reference count for ID3D11Device0 object 00000243691EF970 (0000024369AC6220) is inconsistent (15).
+20:44:51:007 [22852] | INFO  | [Standalone DLSS-NR + SR 2.2.4] startup recovery marker cleared: clean process shutdown
+
+=== FONT FILES ===
+
+=== DLL METADATA ===
+E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\dxgi.dll | PRODUCT=ReShade | VERSION=6.8.0.2155
