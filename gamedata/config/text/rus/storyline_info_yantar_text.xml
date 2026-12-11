@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
   <string id="aborigen_infa_name">
-    <text>РўРµС‚СЂР°РґСЊ РђР±РѕСЂРёРіРµРЅР°. РРЅС‚РµСЂРµСЃС‚РЅРѕРµ РїСЂРµРґР»РѕР¶РµРЅРёРµ.</text>
+    <text>Тетрадь Аборигена. Интерестное предложение.</text>
   </string>
   <string id="botsman_infa_name">
-    <text>РџР°РїРєР° Р‘РѕС†РјР°РЅР°.  Р”РµРЅСЊРіРё, Р±СѓРґСЊ РѕРЅРё РїСЂРѕРєР»СЏС‚С‹.</text>
+    <text>Папка Боцмана.  Деньги, будь они прокляты.</text>
   </string>
 </string_table>
