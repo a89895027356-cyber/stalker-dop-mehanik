@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="military_trader_name">
-    <text>Прапорщик Задов</text>
+    <text>РџСЂР°РїРѕСЂС‰РёРє Р—Р°РґРѕРІ</text>
   </string>
   <string id="bandit_trader_name">
-    <text>Барыга</text>
+    <text>Р‘Р°СЂС‹РіР°</text>
   </string>
   <string id="monolit_trader_name">
-    <text>Фурхад</text>
+    <text>Р¤СѓСЂС…Р°Рґ</text>
   </string>
   <string id="merc_trader_name">
-    <text>Голландец</text>
+    <text>Р“РѕР»Р»Р°РЅРґРµС†</text>
   </string>
 </string_table>
