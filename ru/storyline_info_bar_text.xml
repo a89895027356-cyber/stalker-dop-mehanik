@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="descr_bar_resque_information_1_name">
     <text>resque information</text>
@@ -28,54 +28,54 @@
     <text>radar deactivate</text>
   </string>
   <string id="journal_after_agroprom_documents_name">
-    <text>Даные из ПДА Круглова</text>
+    <text>Р”Р°РЅС‹Рµ РёР· РџР”Рђ РљСЂСѓРіР»РѕРІР°</text>
   </string>
   <string id="kruglov_infa_name">
-    <text>Даные из ПДА Волкодава</text>
+    <text>Р”Р°РЅС‹Рµ РёР· РџР”Рђ Р’РѕР»РєРѕРґР°РІР°</text>
   </string>
   <string id="volkodav_infa_name">
-    <text>Даные из ПДА Арни</text>
+    <text>Р”Р°РЅС‹Рµ РёР· РџР”Рђ РђСЂРЅРё</text>
   </string>
   <string id="ubit_bastu_name">
-    <text>Записная книжка Зеленого. Иногда надо быть жестоким.</text>
+    <text>Р—Р°РїРёСЃРЅР°СЏ РєРЅРёР¶РєР° Р—РµР»РµРЅРѕРіРѕ. РРЅРѕРіРґР° РЅР°РґРѕ Р±С‹С‚СЊ Р¶РµСЃС‚РѕРєРёРј.</text>
   </string>
   <string id="zeleniy_infa_name">
-    <text>Блокнот Романтика. Дайте мне понять.</text>
+    <text>Р‘Р»РѕРєРЅРѕС‚ Р РѕРјР°РЅС‚РёРєР°. Р”Р°Р№С‚Рµ РјРЅРµ РїРѕРЅСЏС‚СЊ.</text>
   </string>
   <string id="romantik_infa_name">
-    <text>Рукопись Сказочника. Нервы.</text>
+    <text>Р СѓРєРѕРїРёСЃСЊ РЎРєР°Р·РѕС‡РЅРёРєР°. РќРµСЂРІС‹.</text>
   </string>
   <string id="skazochnik_infa_name">
-    <text>Заметки Сухого. По имени смерть.</text>
+    <text>Р—Р°РјРµС‚РєРё РЎСѓС…РѕРіРѕ. РџРѕ РёРјРµРЅРё СЃРјРµСЂС‚СЊ.</text>
   </string>
   <string id="new_krot_shron_1_name">
-    <text>Крот. Наводка №1</text>
+    <text>РљСЂРѕС‚. РќР°РІРѕРґРєР° В№1</text>
   </string>
   <string id="new_krot_shron_2_name">
-    <text>Крот. Наводка №2</text>
+    <text>РљСЂРѕС‚. РќР°РІРѕРґРєР° В№2</text>
   </string>
   <string id="new_krot_shron_3_name">
-    <text>Крот. Наводка №3</text>
+    <text>РљСЂРѕС‚. РќР°РІРѕРґРєР° В№3</text>
   </string>
   <string id="new_krot_shron_4_name">
-    <text>Крот. Наводка №4</text>
+    <text>РљСЂРѕС‚. РќР°РІРѕРґРєР° В№4</text>
   </string>
   <string id="new_krot_shron_5_name">
-    <text>Крот. Наводка №5</text>
+    <text>РљСЂРѕС‚. РќР°РІРѕРґРєР° В№5</text>
   </string>
   <string id="shaman_navodka_1_name">
-    <text>Шаман. Наводка 1</text>
+    <text>РЁР°РјР°РЅ. РќР°РІРѕРґРєР° 1</text>
   </string>
   <string id="shaman_navodka_2_name">
-    <text>Шаман. Наводка 2</text>
+    <text>РЁР°РјР°РЅ. РќР°РІРѕРґРєР° 2</text>
   </string>
   <string id="shaman_navodka_3_name">
-    <text>Шаман. Наводка 3</text>
+    <text>РЁР°РјР°РЅ. РќР°РІРѕРґРєР° 3</text>
   </string>
   <string id="shaman_navodka_4_name">
-    <text>Шаман. Наводка 4</text>
+    <text>РЁР°РјР°РЅ. РќР°РІРѕРґРєР° 4</text>
   </string>
   <string id="shaman_navodka_5_name">
-    <text>Шаман. Наводка 5</text>
+    <text>РЁР°РјР°РЅ. РќР°РІРѕРґРєР° 5</text>
   </string>
 </string_table>
