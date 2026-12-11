@@ -1,61 +1,61 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 	<string id="fox_case">
-		<text>Р§РµРјРѕРґР°РЅ, РѕСЃС‚Р°РІР»РµРЅРЅС‹Р№ Р›РёСЃРѕРј</text>
+		<text>Чемодан, оставленный Лисом</text>
 	</string>
 	<string id="blokpost_case">
-		<text>РљРµР№СЃ СЃ РґРѕРєСѓРјРµРЅС‚Р°РјРё</text>
+		<text>Кейс с документами</text>
 	</string>
 		<string id="tolik">
-		<text>РўРѕР»РёРє</text>
+		<text>Толик</text>
 	</string>
 	<string id="esc_fox">
-		<text>Р Р°РЅРµРЅС‹Р№ Р›РёСЃ</text>
+		<text>Раненый Лис</text>
 	</string>
 	<string id="esc_mill">
-		<text>Р—Р°Р±СЂРѕС€РµРЅРЅР°СЏ РјРµР»СЊРЅРёС†Р°. Р“РґРµ-С‚Рѕ Р·РґРµСЃСЊ РїРѕСЃР»РµРґРЅРёР№ СЂР°Р· РІРёРґРµР»Рё РїСЂРѕРїР°РІС€РµРіРѕ Р±СЂР°С‚РєР°.</text>
+		<text>Заброшенная мельница. Где-то здесь последний раз видели пропавшего братка.</text>
 	</string>
 	<string id="escape_trader">
-		<text>РўРѕСЂРіРѕРІРµС†</text>
+		<text>Торговец</text>
 	</string>
 	<string id="factory_bandits">
-		<text>Р‘Р°РЅРґРёС‚С‹ РЅР° С„Р°Р±СЂРёРєРµ</text>
+		<text>Бандиты на фабрике</text>
 	</string>
 	<string id="killers_team">
-		<text>Р“СЂСѓРїРїР° РЅРµРёР·РІРµСЃС‚РЅС‹С… РЅР°С‘РјРЅРёРєРѕРІ</text>
+		<text>Группа неизвестных наёмников</text>
 	</string>
 	<string id="novice_leader">
-		<text>Р›РёРґРµСЂ Р»Р°РіРµСЂСЏ РЅРѕРІРёС‡РєРѕРІ</text>
+		<text>Лидер лагеря новичков</text>
 	</string>
 	<string id="soldiers_bridge">
-		<text>РџРѕСЃС‚ РІРѕРµРЅРЅС‹С… Сѓ СЂР°Р·СЂСѓС€РµРЅРЅРѕРіРѕ РјРѕСЃС‚Р°. РРЅРѕРіРґР° Р·Р° РїСЂРѕС…РѕРґ С‡РµСЂРµР· РјРѕСЃС‚ Р±РµСЂСѓС‚ РІР·СЏС‚РєСѓ.</text>
+		<text>Пост военных у разрушенного моста. Иногда за проход через мост берут взятку.</text>
 	</string>
 	<string id="tutorial_artefact">
-		<text>РђСЂС‚РµС„Р°РєС‚</text>
+		<text>Артефакт</text>
 	</string>
 	<string id="tutorial_bandits">
-		<text>Р‘Р°РЅРґРёС‚С‹, Р·Р°Р¶Р°РІС€РёРµ СЂР°Р·РІРµРґС‡РёРєР°</text>
+		<text>Бандиты, зажавшие разведчика</text>
 	</string>
 	<string id="tutorial_secret">
-		<text>РўР°Р№РЅРёРє, РѕСЃС‚Р°РІР»РµРЅРЅС‹Р№ РїРѕРіРёР±С€РёРј СЃС‚Р°Р»РєРµСЂРѕРј</text>
+		<text>Тайник, оставленный погибшим сталкером</text>
 	</string>
 	<string id="tutorial_secret_place1">
-		<text>РўР°Р№РЅРёРє, РѕСЃС‚Р°РІР»РµРЅРЅС‹Р№ РїРѕРіРёР±С€РёРј СЃС‚Р°Р»РєРµСЂРѕРј</text>
+		<text>Тайник, оставленный погибшим сталкером</text>
 	</string>
 	<string id="tutorial_secret_shustryi">
-		<text>РўР°Р№РЅРёРє, РѕСЃС‚Р°РІР»РµРЅРЅС‹Р№ РЁСѓСЃС‚СЂС‹Рј</text>
+		<text>Тайник, оставленный Шустрым</text>
 	</string>
 	<string id="tutorial_wounded">
-		<text>РџР»РµРЅРЅС‹Р№ РЁСѓСЃС‚СЂС‹Р№</text>
+		<text>Пленный Шустрый</text>
 	</string>
 	<string id="volk">
-		<text>Р’РѕР»Рє, Р»РёРґРµСЂ Р»Р°РіРµСЂСЏ РЅРѕРІРёС‡РєРѕРІ</text>
+		<text>Волк, лидер лагеря новичков</text>
 	</string>
 	<string id="wolfs_rangers">
-		<text>Р Р°Р·РІРµРґС‡РёРєРё РёР· РіСЂСѓРїРїС‹ Р’РѕР»РєР°</text>
+		<text>Разведчики из группы Волка</text>
 	</string>
 	<string id="esc_fedka_teleport">
-		<text>Р“РґРµ-С‚Рѕ Р·РґРµСЃСЊ РїСЂРѕРїР°Р» Р¤РµРґСЊРєР°</text>
+		<text>Где-то здесь пропал Федька</text>
 	</string>
 	<string id="esc_telo">
-		<text>РўРµР»Рѕ РїРѕРіРёР±С€РµРіРѕ РІ РїРµСЂРµСЃС‚СЂРµР»РєРµ СЃС‚Р°Р»РєРµСЂР°.</text>
+		<text>Тело погибшего в перестрелке сталкера.</text>
 	</string>

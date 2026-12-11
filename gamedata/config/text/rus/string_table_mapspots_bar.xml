@@ -1,25 +1,25 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 	<string id="bar_arena_locator">
-		<text>РђСЂРµРЅР°</text>
+		<text>Арена</text>
 	</string>
 	<string id="bar_bar_locator">
-		<text>Р‘Р°СЂ В«100 Р РµРЅС‚РіРµРЅВ»</text>
+		<text>Бар «100 Рентген»</text>
 	</string>
 	<string id="bar_dolg_locator">
-		<text>Р‘Р°Р·Р° РіСЂСѓРїРїРёСЂРѕРІРєРё В«Р”РѕР»РіВ»</text>
+		<text>База группировки «Долг»</text>
 	</string>
 	<string id="rostok_banda_volkodava">
-		<text>Р’РѕР»РєРѕРґР°РІ СЃ РіРѕР»РѕРІРѕСЂРµР·Р°РјРё РІРѕР·Р»Рµ РІРµСЂС‚РѕР»С‘С‚Р°</text>
+		<text>Волкодав с головорезами возле вертолёта</text>
 	</string>
 	<string id="rostok_kruglov">
-		<text>РљСЂСѓРіР»РѕРІ</text>
+		<text>Круглов</text>
 	</string>
 	<string id="rostok_tainyi_hod">
-		<text>Р—Р°СЃР°РґР° РІРѕР·Р»Рµ Р·Р°РІРѕРґР°</text>
+		<text>Засада возле завода</text>
 	</string>
 	<string id="rostok_volkodav">
-		<text>Р’РѕР»РєРѕРґР°РІ</text>
+		<text>Волкодав</text>
 	</string>
 	<string id="plichko_task">
-		<text>РџР»РёС‡РєРѕ</text>
+		<text>Пличко</text>
 	</string>	

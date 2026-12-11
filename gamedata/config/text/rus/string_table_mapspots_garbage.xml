@@ -1,49 +1,49 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 	<string id="gar_angar">
-		<text>Р—Р°Р±СЂРѕС€РµРЅРЅС‹Р№ Р°РЅРіР°СЂ</text>
+		<text>Заброшенный ангар</text>
 	</string>
 	<string id="gar_bandit_agr">
-		<text>Р›Р°РіРµСЂСЊ Р±Р°РЅРґРёС‚РѕРІ РЅР° РІС‹С…РѕРґРµ СЃ РђРіСЂРѕРїСЂРѕРјР°</text>
+		<text>Лагерь бандитов на выходе с Агропрома</text>
 	</string>
 	<string id="gar_bandit_post">
-		<text>РЈРєСЂРµРїСЂР°Р№РѕРЅ Р±Р°РЅРґРёС‚РѕРІ РїРѕ РґРѕСЂРѕРіРµ РЅР° РђРіСЂРѕРїСЂРѕРј</text>
+		<text>Укрепрайон бандитов по дороге на Агропром</text>
 	</string>
 	<string id="gar_bandits_leader">
-		<text>Р РµР№Рґ Р±Р°РЅРґРёС‚РѕРІ, РІРѕР·РіР»Р°РІР»СЏРµРјС‹Р№ РїР°С…Р°РЅРѕРј</text>
+		<text>Рейд бандитов, возглавляемый паханом</text>
 	</string>
 	<string id="gar_boars_nest">
-		<text>РЎРєРѕРїР»РµРЅРёРµ РєР°Р±Р°РЅРѕРІ</text>
+		<text>Скопление кабанов</text>
 	</string>
 	<string id="gar_car_graveyard">
-		<text>РљР»Р°РґР±РёС‰Рµ Р±СЂРѕС€РµРЅРЅРѕР№ С‚РµС…РЅРёРєРё</text>
+		<text>Кладбище брошенной техники</text>
 	</string>
 	<string id="gar_dogs_in_forest">
-		<text>Р›РµСЃ, РІ РєРѕС‚РѕСЂРѕРј РјРЅРѕРіРѕ СЃРѕР±Р°Рє</text>
+		<text>Лес, в котором много собак</text>
 	</string>
 	<string id="gar_dolg_blokpost">
-		<text>Р‘Р»РѕРєРїРѕСЃС‚ В«Р”РѕР»РіР°В» РїРѕ РґРѕСЂРѕРіРµ Рє Р±Р°СЂСѓ</text>
+		<text>Блокпост «Долга» по дороге к бару</text>
 	</string>
 	<string id="gar_hellcar">
-		<text>Р“СЂСѓРїРїР° СЃС‚Р°Р»РєРµСЂРѕРІ-РЅРµР№С‚СЂР°Р»РѕРІ Р·РѕРІС‘С‚ РЅР° РїРѕРјРѕС‰СЊ</text>
+		<text>Группа сталкеров-нейтралов зовёт на помощь</text>
 	</string>
 	<string id="gar_newbie">
-		<text>РќРѕРІРёС‡РѕРє, РёСЃРїСѓРіР°РЅРЅС‹Р№ Рё СѓСЃС‚Р°РІС€РёР№</text>
+		<text>Новичок, испуганный и уставший</text>
 	</string>
 	<string id="gar_secret1">
-		<text>РўР°Р№РЅРёРє, РѕСЃС‚Р°РІР»РµРЅРЅС‹Р№ РЅРѕРІРёС‡РєРѕРј</text>
+		<text>Тайник, оставленный новичком</text>
 	</string>
 	<string id="gar_seriy">
-		<text>Р“СЂСѓРїРїР° РЎРµСЂРѕРіРѕ</text>
+		<text>Группа Серого</text>
 	</string>
 	<string id="gar_swamp">
-		<text>В«Р“СЂРёРјРїРµРЅСЃРєР°СЏ С‚СЂСЏСЃРёРЅР°В»</text>
+		<text>«Гримпенская трясина»</text>
 	</string>
 	<string id="gar_trash1">
-		<text>РљСѓС‡Рё РјСѓСЃРѕСЂР° СЃ Р°РЅРѕРјР°Р»РёСЏРјРё Рё Р°СЂС‚РµС„Р°РєС‚Р°РјРё</text>
+		<text>Кучи мусора с аномалиями и артефактами</text>
 	</string>
 	<string id="gar_tunnel">
-		<text>Р–РµР»РµР·РЅРѕРґРѕСЂРѕР¶РЅС‹Р№ С‚РѕРЅРЅРµР»СЊ</text>
+		<text>Железнодорожный тоннель</text>
 	</string>
 	<string id="gar_wounded_help">
-		<text>РЎРёРіРЅР°Р» SOS. РћС‡РµРІРёРґРЅРѕ, СЂР°РЅРµРЅС‹Р№ СЃС‚Р°Р»РєРµСЂ.</text>
+		<text>Сигнал SOS. Очевидно, раненый сталкер.</text>
 	</string>
