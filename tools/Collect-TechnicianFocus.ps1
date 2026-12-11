@@ -65,7 +65,8 @@ foreach ($file in $allFiles) {
     }
 
     if ($isPriority -or $pathMatch -or $contentMatch) {
-        $rank = if ($isPriority) { 0 } elseif ($contentMatch) { 1 } else { 2 }
+        $upgradePath = $relative -match '(?i)upgrade'
+        $rank = if ($isPriority) { 0 } elseif ($upgradePath) { 1 } elseif ($contentMatch) { 2 } else { 3 }
         $candidates.Add([pscustomobject]@{
             File = $file
             Relative = $relative
