@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_bar_0">
+  <text>Water tower</text>
+  </string>
+ <string id="tasks_bar_1">
+  <text>Meet the agent on the way from the Army Warehouses.</text>
+  </string>
+ <string id="tasks_bar_2">
+  <text>Meet the agent on the way from the Army Warehouses.</text>
+  </string>
+ <string id="tasks_bar_3">
+  <text>Save the agent from the hands of assassins.</text>
+  </string>
+ <string id="tasks_bar_4">
+  <text>Save the agent</text>
+  </string>
+ <string id="tasks_bar_5">
+  <text>Save the agent</text>
+  </string>
+ <string id="tasks_bar_6">
+  <text>Agent</text>
+  </string>
+ <string id="tasks_bar_7">
+  <text>Kill a stalker named Basta.</text>
+  </string>
+ <string id="tasks_bar_8">
+  <text>Find and kill Basta.</text>
+  </string>
+ <string id="tasks_bar_9">
+  <text>Find and kill Basta.</text>
+  </string>
+ <string id="tasks_bar_10">
+  <text>Basta</text>
+  </string>
+ <string id="tasks_bar_11">
+  <text>Bring proof of Basta's death to Snitch</text>
+  </string>
+ <string id="tasks_bar_12">
+  <text>Snitch</text>
+  </string>
+ <string id="tasks_bar_13">
+  <text>Find the "Fern Flower"</text>
+  </string>
+ <string id="tasks_bar_14">
+  <text>Find the "Fern Flower"</text>
+  </string>
+ <string id="tasks_bar_15">
+  <text>Find the "Fern Flower"</text>
+  </string>
+ <string id="tasks_bar_16">
+  <text>Fern flower</text>
+  </string>
+ <string id="tasks_bar_17">
+  <text>Bring the "Fern Flower" to Vardock</text>
+  </string>
+ <string id="tasks_bar_18">
+  <text>Vardock</text>
+  </string>
+ <string id="tasks_bar_19">
+  <text>Find the Seeker associate.</text>
+  </string>
+ <string id="tasks_bar_20">
+  <text>Investigate sightings of the missing Seeker.</text>
+  </string>
+ <string id="tasks_bar_21">
+  <text>Ask the scientists at Yantar about the messenger.</text>
+  </string>
+ <string id="tasks_bar_22">
+  <text>Find the Seeker contact named Trofim and talk to him about the expedition.</text>
+  </string>
+ <string id="tasks_bar_23">
+  <text>Trofim</text>
+  </string>
+ <string id="tasks_bar_24">
+  <text>Search the Raven's hideout</text>
+  </string>
+ <string id="tasks_bar_25">
+  <text>Search the Raven's hideout</text>
+  </string>
+ <string id="tasks_bar_26">
+  <text>Find evidence of Raven's involvement in the Seekers' demise in the hideout</text>
+  </string>
+ <string id="tasks_bar_27">
+  <text>Raven's hideout</text>
+  </string>
+ <string id="tasks_bar_28">
+  <text>Show the evidence to Yuri.</text>
+  </string>
+ <string id="tasks_bar_29">
+  <text>Leader of the Seekers</text>
+  </string>
+ <string id="tasks_bar_30">
+  <text>Talk to the Barkeep about decrypting the data from the laptop</text>
+  </string>
+ <string id="tasks_bar_31">
+  <text>Talk to the Barkeep about decrypting the data from the laptop</text>
+  </string>
+ <string id="tasks_bar_32">
+  <text>Talk to the Barkeep about decrypting the data from the laptop</text>
+  </string>
+ <string id="tasks_bar_33">
+  <text>Talk to Barman about decrypting the data</text>
+  </string>
+ <string id="tasks_bar_34">
+  <text>Take the laptop to a person who can hack it</text>
+  </string>
+ <string id="tasks_bar_35">
+  <text>Take the laptop to a person who can hack it</text>
+  </string>
+ <string id="tasks_bar_36">
+  <text>Take the laptop to a person who can hack it</text>
+  </string>
+ <string id="tasks_bar_37">
+  <text>Lucky</text>
+  </string>
+ <string id="tasks_bar_38">
+  <text>Get Bruise a case of vodka</text>
+  </string>
+ <string id="tasks_bar_39">
+  <text>Get Bruise a case of vodka</text>
+  </string>
+ <string id="tasks_bar_40">
+  <text>Find 20 bottles of vodka</text>
+  </string>
+ <string id="tasks_bar_41">
+  <text>Bring 20 bottles of vodka to Bruise</text>
+  </string>
+ <string id="tasks_bar_42">
+  <text>Bruise</text>
+  </string>
+ <string id="tasks_bar_43">
+  <text>Get access to the Barkeep's back room</text>
+  </string>
+ <string id="tasks_bar_44">
+  <text>Get access to the Barkeep's back room</text>
+  </string>
+ <string id="tasks_bar_45">
+  <text>Find a "Flash" artifact.</text>
+  </string>
+ <string id="tasks_bar_46">
+  <text>Give the artifact to the Barkeep for access</text>
+  </string>
+ <string id="tasks_bar_47">
+  <text>Get the art kit for the Informant</text>
+  </string>
+ <string id="tasks_bar_48">
+  <text>Get the art kit for the Informant</text>
+  </string>
+ <string id="tasks_bar_49">
+  <text>Find "Urchin", "Crystal" and "Soul"</text>
+  </string>
+ <string id="tasks_bar_50">
+  <text>Give the artifacts to an Informant and get information about the right person</text>
+  </string>
+ <string id="tasks_bar_51">
+  <text>Find the attacker threatening to blow up the Bar</text>
+  </string>
+ <string id="tasks_bar_52">
+  <text>Find the attacker</text>
+  </string>
+ <string id="tasks_bar_53">
+  <text>Talk to Ivantsov</text>
+  </string>
+ <string id="tasks_bar_54">
+  <text>Ivantsov</text>
+  </string>
+ <string id="tasks_bar_55">
+  <text>Ask around the Bar</text>
+  </string>
+ <string id="tasks_bar_56">
+  <text>Find the attacker</text>
+  </string>
+ <string id="tasks_bar_57">
+  <text>Attacker threatening to blow up the Bar</text>
+  </string>
+ <string id="tasks_bar_58">
+  <text>Prevent the terrorist attack</text>
+  </string>
+ </string_table>

@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<string_table>
+
+<!--
+	TIER I ARTIFACTS
+-->
+
+	<string id="af-cristall">
+		<text>"Crystal"</text>
+	</string>
+	<string id="enc_zone_artifact_af-cristall">
+		<text>\n \nA translucent crystal that looks to be filled with a molten material. Actively consumes radiation and remains cool at all times with its inner core considered to be of exceptional beauty if polished and refined.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[255,255,128,128]Burner\n \n-->
+		</text>
+	</string>
+
+	<string id="af-drops">
+		<text>"Droplets"</text>
+	</string>
+	<string id="enc_zone_artifact_af-drops">
+		<text>\n \nA tear-shaded compound with a glossy, scorched surface, covered in cracks. It oddly "walks" on its own and has an affinity for safely absorbing dangerous radiation from the body.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[255,255,128,128]Burner\n \n-->
+		</text>
+	</string>
+
+	<string id="af_fisheye">
+		<text>"Fisheye"</text>
+	</string>
+	<string id="enc_zone_artifact_af_fisheye">
+		<text>\n \nA marble of glowing electric energy which the artifact feeds off of to steadily neutralize or weaken psi-radiation of all kinds. A very rare artifact. Only three documented specimens have ever been found, each time in the vicinity of places with increased psi radiation. \n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,255]Vortex\n \n-->
+		</text>
+	</string>
+
+	<string id="af-gold-fish">
+		<text>"Goldfish"</text>
+	</string>
+	<string id="enc_zone_artifact_af-gold-fish">
+		<text>\n \nFormed from metallic substances exposed to prolonged gravitation, the "Goldfish" is produced in an extremely rare phenomenon where three Gravi artefacts interact and combine singularity fields. Is known for its assistance in healing/closing wounds. Creates a constant small anti-gravitational singularity field that, though weak, can reduce concussive force from explosions making the difference between life and death.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,255]Vortex\n \n-->
+		</text>	
+	</string>
+
+	<string id="af-gravi">
+		<text>"Gravi"</text>
+	</string>
+	<string id="enc_zone_artifact_af-gravi">
+		<text>\n \nFormed from metallic substances exposed to prolonged gravitation. It pulsates with waves of energy that are capable of healing/closing wounds.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,255]Vortex\n \n-->
+		</text>	
+	</string>
+
+	<string id="af-medusa">
+		<text>"Jellyfish"</text>
+	</string>
+	<string id="enc_zone_artifact_af-medusa">
+		<text>\n \nAn unusually shaped gravitational artifact that vaguely resembles a jellyfish. Gives off a magnificent green and red glow and is able to shield the body and objects from physical impacts.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,0]Springboard\n \n-->
+		</text>	
+	</string>
+
+	<string id="af-dummy-glassbeads">
+		<text>"Mama's Beads"</text>
+	</string>
+	<string id="enc_zone_artifact_af-dummy-glassbeads">
+		<text>\n \nShaped like a DNA helix, this artefact constantly pulsates, increasing the rigidity of the wearer's skin. Though the mechanism behind these effects are currently unknown to science.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,255]???\n \n-->
+		</text>
+	</string>
+
+	<string id="af-mincer-meat">
+		<text>"Meat Chunk"</text>
+	</string>
+	<string id="enc_zone_artifact_af-mincer-meat">
+		<text>\n \nA collection of various organic and inorganic materials fused together that gives off a revitalizing aura. Has a soft, porous, skin-like texture and resembles and acts like a sponge.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,0]Whirligig\n \n-->
+		</text>
+	</string>
+
+	<string id="af-dummy-pellicle">
+		<text>"Pellicle"</text>
+	</string>
+	<string id="enc_zone_artifact_af-dummy-pellicle">
+		<text>\n \nA semi-transparent, ectoplasmic film. An artifact so rare that many researchers can't even imagine that such a substance can exist in a natural setting. Emits acidic chemical components that are capable of quickly neutralizing the effects of chemical burns.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,0,255]Elevator\n \n-->
+		</text>
+	</string>
+
+	<string id="af-dummy-dummy">
+		<text>"Shell"</text>
+	</string>
+	<string id="enc_zone_artifact_af-dummy-dummy">
+		<text>\n \nComposed of two incredibly bright disks of bluish color connected by a semi-transparent material of unknown nature, the "Shell" seems to pulsate almost as if breathing. An incredibly efficient absorber of heat, if the wearer is caught within an explosion, it's able to remove enough heat mid-combustion to make an otherwise fatal incident, survivable.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,255]???\n \n-->
+		</text>
+	</string>
+
+	<string id="af-ameba-slime">
+		<text>"Slime"</text>
+	</string>
+	<string id="enc_zone_artifact_af-ameba-slime">
+		<text>\n \nAn artifact of unknown material that is slimy to the touch though no amount of force is able to remove the slime from its inner core. Using mechanisms unknown to science, the "Slime" helps close open wounds.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,0]Fruit Punch\n \n-->
+		</text>
+	</string>
+
+	<string id="af-blood">
+		<text>"Stone Blood"</text>
+	</string>
+	<string id="enc_zone_artifact_af-blood">
+		<text>\n \nA reddish formation of compressed fossilized plants, soil and animal debris known to help with the healing of wounds.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,0]Whirligig\n \n-->
+		</text>
+	</string>
+
+	<string id="af_goldsphere">
+		<text>The Golden Sphere of Immortality</text>
+	</string>
+	<string id="enc_zone_artifact_af_goldsphere">
+		<text>\n \nAn artifact legend, rumored to grant its owner immortality in exchange for ruined souls.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,255]???\n \n-->
+		</text>
+	</string>
+
+	<string id="af-vyvert">
+		<text>"Wrenched"</text>
+	</string>
+	<string id="enc_zone_artifact_af-vyvert">
+		<text>\n \nAppears in places with increased gravitational activity. Although it seems almost organic, it is actually more similar to coral. Assists with closing open wounds.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,255]Vortex\n \n-->
+		</text>
+	</string>
+
+	<string id="af-zombie-hand">
+		<text>Zombie-kamikaze Hand</text>
+	</string>
+	<string id="enc_zone_artifact_zombie_hand">
+		<text>\n \nA strange artifact supposedly owned by a stalker called Fang, whom took it to the grave with him. The palm is warm to the touch and protects against gamma radiation. Scientists would be very interested in this artifact due to their ongoing research into the Zombie-kamikaze mutant, although the benefits of keeping this unique artifact are significant.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier I Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n
+		%c[0,255,255,255] • %c[0,147,112,219]Scientific Specimen\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,255]Vortex\n \n -->
+		</text>
+	</string>
+
+<!--
+	TIER II ARTIFACTS
+-->
+
+	<string id="af-rusty-kristall">
+		<text>"Crystal Thorn"</text>
+	</string>
+	<string id="enc_zone_artifact_af-rusty-kristall">
+		<text>\n \nA gravitational ball of dense dirt, rock and ultimately crystal with dangerously sharp spikes protruding from all angles. Increases the wearers blood pressure while simultaneously allowing large amounts of stored radiation to leave the body.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,165,0]Burnt Fuzz\n \n-->
+		</text>
+	</string>
+
+	<string id="af-fireball">
+		<text>"Fireball"</text>
+	</string>
+	<string id="enc_zone_artifact_af-fireball">
+		<text>\n \nA spherical artefact made of a red-colored crystal with a burning inner core that absorbs and safely stores radiation from its surroundings. Has a constant temperature of 24 degrees Celsius, regardless of its surroundings.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[255,255,128,128]Burner\n \n-->
+		</text>	
+	</string>
+
+
+	<string id="af-electra-flash">
+		<text>"Flash"</text>
+	</string>
+	<string id="enc_zone_artifact_af-electra-flash">
+		<text>\n \nResembles a plasma globe that gives off beautiful luminous beams of energy and light.  The artifact greatly invigorates its wearer.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,255]Electra\n \n-->
+		</text>
+	</string>
+
+	<string id="af-ameba-mica">
+		<text>"Mica"</text>
+	</string>
+	<string id="enc_zone_artifact_af-ameba-mica">
+		<text>\n \nA semi-transparent, dense object housing what looks like four lungs. Whether or not the "Mica" is sentient is currently unknown to science. The "Mica" is an expensive and sought-after artifact know for it's tremendous healing abilities.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,0]Fruit Punch\n \n-->
+		</text>
+	</string>
+
+	<string id="af-night-star">
+		<text>"Night Star"</text>
+	</string>
+	<string id="enc_zone_artifact_af-night-star">
+		<text>\n \nA beautifully bright ball of luminescent spires. Creates a protective field which slightly weakens the kinetic energy of fast moving projectiles.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,0]Springboard\n \n-->
+		</text>
+	</string>
+
+	<string id="af-ameba-slug">
+		<text>"Slug"</text>
+	</string>
+	<string id="enc_zone_artifact_af-ameba-slug">
+		<text>\n \nSimilar to the "Slime" artifact, this unknown material is slimy to the touch though no amount of force is able to remove the substance from its inner core. Using mechanisms unknown to science, the "Slime" helps close open wounds.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,0]Fruit Punch\n \n-->
+		</text>
+	</string>
+
+	<string id="af-soul">
+		<text>"Soul"</text>
+	</string>
+	<string id="enc_zone_artifact_af-soul">
+		<text>\n \nA unique artefact that secretes a slimy organic goo that dramatically increases the recovery rate of wounds. Considered a valuable collector's item.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,0]Whirligig\n \n-->
+		</text>
+	</string>
+
+	<string id="af-electra-sparkler">
+		<text>"Sparkler"</text>
+	</string>
+	<string id="enc_zone_artifact_af-electra-sparkler">
+		<text>\n \nA collection of what seems like translucent spider webs with the sticky properties of glue. The artifact invigorates its wearer.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,255]Electra\n \n-->
+		</text>		
+	</string>
+
+	<string id="af-cristall-flower">
+		<text>"Stone Flower"</text>
+	</string>
+	<string id="enc_zone_artifact_af-cristall-flower">
+		<text>\n \nResembles melted cheese interspersed with bright, luminescent stones that can adsorb kinetic energy in it's vicinity. Only the yellow outer shell of the artefact appears to give off radiation. It's possible to extract the non-radioactive inner parts for jewellery and other industrial purposes, making it sought-after by jewelers and collectors.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,0]Springboard\n \n-->
+		</text>
+	</string>
+
+	<string id="af-rusty-thorn">
+		<text>"Thorn"</text>
+	</string>
+	<string id="enc_zone_artifact_af-rusty-thorn">
+		<text>\n \nKnown to continuously poke the wearer while cleaning the body of radionuclides, the "Thorn" resembles a burnt assortment of organic and inorganic material dispersed with sharp thorns. Increases the wearers blood pressure while allowing stored radiation to leave the body.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier II Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,165,0]Burnt Fuzz\n \n-->
+		</text>
+	</string>
+
+<!--
+	TIER III ARTIFACTS
+-->
+
+	<string id="af-dummy-battery">
+		<text>"Battery"</text>
+	</string>
+	<string id="enc_zone_artifact_af-dummy-battery">
+		<text>\n \nA blindingly bright skeletal column connected via waves of condensed energy and plasma that absorb large amounts of electrical energy in its vicinity and stores it safely.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier III Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,255]Electra\n \n-->
+		</text>
+	</string>
+
+	<string id="af-fuzz-kolobok">
+		<text>"Kolobok"</text>
+	</string>
+	<string id="enc_zone_artifact_af-fuzz-kolobok">
+		<text>\n \nA small, sparkling sphere with a faint greenish glow covered by thousands of hair-thin needles. A relatively rare artefact, highly valued for its ability to heal most kinds of wounds and stop bleeding in a matter of minutes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier III Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,0,0]Fruit Punch\n \n-->
+		</text>	
+	</string>
+
+	<string id="af-electra-moonlight">
+		<text>"Moonlight"</text>
+	</string>
+	<string id="enc_zone_artifact_af-electra-moonlight">
+		<text>\n \nAn electrostatic artefact that continuously produces waves of light and electrostatic energy. The artifact immensely invigorates its wearer.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier III Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[255,255,128,128]Burner\n \n-->
+		</text>		
+	</string>
+
+    <string id="af-kaktus">
+        <text>"Plasma Cactus"</text>
+    </string>
+    <string id="enc_zone_artifact_af-kaktus">
+        <text>\n \nComprised of half-welded mutated plants, one of which resembles a stinging nettle, the artifact's appearance resembles a cactus with a warm luminous membrane covering the surface. Incredibly valuable, the "Plasma Cactus" invigorates its user while absorbing forms of radiation, heat and psi-energy into its proboscis tendrils.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier III Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,255,0]Whirligig\n \n-->
+		</text>
+    </string>
+
+	<string id="af-dummy-spring">
+		<text>"Spring"</text>
+	</string>
+	<string id="enc_zone_artifact_af-dummy-spring">
+		<text>\n \nComposed of two disks of bluish color connected by a semi-transparent material of unknown nature, the "Shell" seems to pulsate almost as if breathing. It is known to be an incredibly efficient absorber of kinetic energy.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,0,255,0]Springboard\n \n-->
+		</text>
+	</string>
+
+	<string id="af-rusty-sea-urchin">
+		<text>"Urchin"</text>
+	</string>
+	<string id="enc_zone_artifact_af-rusty-sea-urchin">
+		<text>\n \nA critically unstable artifact created from a combination of high-unlikely thermal and chemical reactions. Increases the wearers blood pressure while simultaneously allowing massive amounts of stored radiation to leave the body.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Tier III Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+<!--	%c[0,255,255,255]ORIGIN: %c[0,255,165,0]Burnt Fuzz\n \n-->
+		</text>
+	</string>
+
+<!-- CURRENTLY UNOBTAINABLE
+	<string id="af-prigun">
+		<text>"Jumper"</text>
+	</string>
+	<string id="enc_zone_artifact_af-prigun">
+		<text>\n \nA small, translucent ball with twitching tendrils known for its leaping ability which it can successfully transfer to the owner. While wearing this artifact, the user receives an incredible burst of energy though a rapid acceleration of the organism's aging process simultaneously begins.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,139,0,139]Artifact\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable (in belt)\n \n
+		%c[0,255,255,255]ORIGIN: %c[0,255,255,255]???\n \n
+		</text>
+	</string>
+-->
+
+<!--
+	ANOMALIES
+-->
+
+	<string id="Ameba">
+		<text>"Fruit Punch"</text>
+	</string>
+	<string id="enc_zone_anomalies_ameba">
+		<text>\n \nA puddle of liquid easily visible in almost any environment due it its bright glow and distinctive hissing and bubbling noises. An anomaly of unknown nature, on contact with skin, it inflicts injuries similar to chemical burns caused by strong acids.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Slime", "Slug", "Mica"\n
+		%c[0,255,255,255]Avoidability: Moderate\n
+		%c[0,255,255,255]Danger: %c[0,0,255,0]Low\n \n
+		</text>
+	</string>
+
+	<string id="Hvatalka">
+		<text>"Grassper"</text>
+	</string>
+	<string id="enc_zone_anomalies_hvatalka">
+		<text>\n \nMost probably the result of radioactive pollution, these half-floral, half-faunal mutants resembles a huge predator plant like "Sundew" or "Venus flytrap". Encountered by water ponds and other plant tangles, the "Grassper" camouflages easily due to its protective coloration. Can be effortlessly detected by the large amount of flies located near it which feed on the remains of its victims though once trapped, it is very difficult to break free of its closed tentacles.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]N.A.\n
+		%c[0,255,255,255]Avoidability: %c[0,0,255,0]Easy\n
+		%c[0,255,255,255]Danger: %c[0,255,0,0]High\n \n
+		</text>
+	</string>
+
+	<string id="Liana">
+		<text>"Liana"</text>
+	</string>
+	<string id="enc_zone_anomalies_liana">
+		<text>\n \nAnother mutant of floral origin and likely a result of rapid genetic mutation caused by intense radiation.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]N.A.\n
+		%c[0,255,255,255]Avoidability: %c[0,255,255,255]N.A.\n
+		%c[0,255,255,255]Danger: %c[0,255,255,255]N.A.\n \n
+		</text>
+	</string>	
+
+	<string id="Bald">
+		<text>"Springboard"</text>
+	</string>
+	<string id="enc_zone_anomalies_bald">
+		<text>\n \nAn unstable gravitational field inflicting shock damage to anyone within its radius. Remains active for a week on average with the amount of damage inflicted changing during its lifetime, ranging from minor bruises, to serious wounds to even instant death. Easy to spot in daylight, this anomaly is accompanied by air fluctuation, dancing leaves and distinctive crimson-colored stains on the ground. The "Springboard" can also be revealed by throwing objects into it.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Jellyfish", "Stone Flower", "Night Star"\n
+		%c[0,255,255,255]Avoidability: %c[0,0,255,0]Easy\n
+		%c[0,255,255,255]Danger: %c[0,0,255,0]Low %c[0,255,255,255]to %c[0,255,0,0]High\n \n
+		</text>
+	</string>
+
+	<string id="Electra">
+		<text>"Electro"</text>
+	</string>
+	<string id="enc_zone_anomalies_electra">
+		<text>\n \nAn anomalous formation, roughly 10 meters in diameter, accumulating large quantities of static electricity. When triggered, the anomaly bursts out in dozens of miniature electrical explosions, causing electric shock nearly always lethal to all living organisms. Recognizable by the bluish fog hovering above it, it may be avoided by carefully timing its moments of inactivity and moving through it or revealed by throwing objects into it.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Sparkler", "Flash", "Moonlight"\n
+		%c[0,255,255,255]Avoidability: %c[0,255,255,0]Moderate\n
+		%c[0,255,255,255]Danger: %c[0,255,0,0]High\n \n
+		</text>
+	</string>
+
+	<string id="Fuzz">
+		<text>"Burnt Fuzz"</text>
+	</string>
+	<string id="enc_zone_anomalies_fuzz">
+		<text>\n \nOne of the Zone's examples of mutated vegetation, "Burnt Fuzz" resembles moss or vines that hang down like curtains from the origin. The anomaly only seems to react to rapidly approaching living organisms by discharging a cloud of incredibly small projectiles severely irritating or injuring uncovered or lightly protected skin upon contact.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Thorn", "Crystal Thorn", "Urchin"\n
+		%c[0,255,255,255]Avoidability: %c[0,0,255,0]Easy\n
+		%c[0,255,255,255]Danger: %c[0,0,255,0]Low\n \n
+		</text>
+	</string>
+
+	<string id="Gravi">
+		<text>"Vortex"</text>
+	</string>
+	<string id="enc_zone_anomalies_gravi">
+		<text>\n \nAn anomaly of presumably gravitational nature, when triggered, the tremendous power of the "Vortex" anomaly drags everything within the radius of 10-15 meters towards its center. Victims drawn into the core have no chance of survival as their bodies are often quickly constricted into a tight lump, only to be blown up in a powerful discharge of energy. Easily recognizable in daylight by the air fluctuation above, dancing leaves, fragments of dismembered corpses lying around and a distinctive dark stain in its center. Highly dangerous at night since it can be revealed only by means of a detector or by throwing objects into it.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Wrenched", "Gravi", "Goldfish"\n
+		%c[0,255,255,255]Avoidability: %c[0,255,255,0]Moderate\n
+		%c[0,255,255,255]Danger: %c[0,255,255,0]Moderate %c[0,255,255,255]to %c[0,255,0,0]High\n \n
+		</text>
+	</string>
+
+	<string id="Lift">
+		<text>"Elevator"</text>
+	</string>
+	<string id="enc_zone_anomalies_lift">
+		<text>\n \nA harmless anomaly that temporarily negates normal gravity. Manifests itself as an area, usually several meters in diameter, where Earth's gravitational pull is greatly reduced.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Pellicle"\n
+		%c[0,255,255,255]Avoidability: %c[0,255,255,255]N.A.\n
+		%c[0,255,255,255]Danger: %c[0,255,255,255]N.A.\n \n
+		</text>
+	</string>
+
+	<string id="Meat">
+		<text>"Whirligig"</text>
+	</string>
+	<string id="enc_zone_anomalies_meat">
+		<text>\n \nThe exact nature of the "Whirligig" remains unknown. The anomaly can be recognized by a light whirlwind of dust above. Victims caught on its outer rim can escape with relatively minor injuries though those caught within are thrown up into the air and spun at breakneck speeds. After a short period of time, the anomaly releases a discharge powerful enough to dismember the victim through sheer force. until the anomaly eventually discharges.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Stone Blood", "Meat Chunk", "Soul"\n
+		%c[0,255,255,255]Avoidability: %c[0,0,255,0]Easy\n
+		%c[0,255,255,255]Danger: %c[0,0,255,0]Low %c[0,255,255,255]to %c[0,255,0,0]High\n \n
+		</text>
+	</string>
+
+	<string id="Radioactive">
+		<text>Radiation</text>
+	</string>
+	<string id="enc_zone_anomalies_radioactive">
+		<text>\n \nAn area of increased radiation, typically over 50 milliRoentgen per hour (mR/h). Staying in a radiation zone for long periods of time is strongly discouraged as it can cause radiation sickness and eventually even death.\n \n</text>
+	</string>
+
+	<string id="Time_machine">
+		<text>"Time Machine"</text>
+	</string>
+	<string id="enc_zone_anomalies_time">
+		<text>\n \nA true miracle of an anomaly several meters in diameter where the flow of time is significantly slower than usual. Appears to have no negative effect on human health, however, it can be very difficult to get out of. Interestingly, removing "Mama's Beads", an artifact usually found in the center of the anomaly, causes the "Time Machine" to disappear.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Mama's Beads"\n
+		%c[0,255,255,255]Avoidability: %c[0,255,255,255]N.A.\n
+		%c[0,255,255,255]Danger: %c[0,255,255,255]N.A.\n \n
+		</text>
+	</string>
+
+	<string id="Zharka">
+		<text>"Burner"</text>
+	</string>
+	<string id="enc_zone_anomalies_zharka">
+		<text>\n \nA barely visible cloud of hot air that, when disturbed, shoots a tall pillar of flame into the air with heat reaching up to temperatures approaching 15000°C. At night it can be revealed by powerful detectors or by throwing objects into it.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Creates: %c[0,255,255,255]"Droplets", "Fireball", "Crystal"\n
+		%c[0,255,255,255]Avoidability: %c[0,255,0,0]Difficult\n
+		%c[0,255,255,255]Danger: %c[0,255,0,0]High\n \n
+		</text>
+	</string>
+
+	<string id="psy">
+		<text>"Psi-zone"</text>
+	</string>
+	<string id="enc_zone_phenomena_psy_general">
+		<text>\n \nArea with high psi-emission activity. Causes powerful hallucinations and severe headaches. Remaining in such an area for a prolonged period of time must be avoided at all cost due to risk of brain damage, insanity and at worse, possible zombification.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Danger: %c[0,255,0,0]Extremely High\n \n
+		</text>
+	</string>
+
+	<string id="Surge">
+		<text>Surge</text>
+	</string>
+	<string id="enc_zone_phenomena_surge_general">
+		<text>\n \nIn regular intervals of time the entire Zone is rocked by surges of lethal energy combined with intense psychotropic activity. Remaining in exterior areas during this time is fatally dangerous. The earth starts shaking, the entire area is rolled over by invisible waves followed by a number of bright flashes. For a moment, the entire world seems black-and-white with the skies emitting dazzling light that eyes cannot withstand. During this time, phantom formations and light distortions can be witnessed. Anyone without special equipment will be killed within a blink of an eye if not sheltered inside of a durable, physical structure.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255]Danger: %c[0,255,0,0]Extremely High\n \n
+		\n \n
+		</text>
+	</string>
+
+<!--
+	INFORMATION
+-->
+
+	<string id="Anomalies">
+		<text>Anomalies</text>
+	</string>
+	<string id="Artifacts">
+		<text>Artifacts</text>
+	</string>
+	<string id="Locations">
+		<text>Locations</text>
+	</string>
+	<string id="Deadcity">
+		<text>Erased</text>
+	</string>
+	<string id="Zone">
+		<text>The Zone</text>
+	</string>
+	<string id="Zone-story">
+		<text>History of the Zone</text>
+	</string>
+	<string id="Surge-story">
+		<text>Surge Story</text>
+	</string>
+
+	<string id="Agroprom">
+		<text>Agroprom Research Institute</text>
+	</string>
+	<string id="enc_zone_locations_agroprom">
+		<text>\n \nA strange, heavily contaminated area. Should you wander deeper into it, you'll see a shallow lake crammed shore-to-shore with abandoned equipment and other debris. Also located here are the abandoned Institute and factory, though the military have been hanging around there quite a lot recently.</text>
+	</string>
+
+	<string id="Bar">
+		<text>Bar</text>
+	</string>
+	<string id="enc_zone_locations_bar">
+		<text>\n \nThe Duty faction have set up camp on the plain's edge and always welcome stalkers in need of rest. Consider it a desert oasis of sorts and a place completely devoid of anomalies and mutants. Be sure to check out the "100 Rads" bar in the vaults as it's a meeting point for stalkers from all over the Zone. The bar is run by the local trader, so if you're interested in selling or buying wares apart from the local gossip, that's the place to go. North of the bar is the military base, with the Garbage to the south.</text>
+	</string>
+
+	<string id="Darkdolina">
+		<text>Dark Valley</text>
+	</string>
+	<string id="enc_zone_locations_darkdolina">
+		<text>\n \nAlways gloomy, always misty and always rainy. stalkers venturing into the Dark Valley are likely to find valuable artifacts, instant death, or both. A place frequented by some of the most experienced old-timers, though you may also stumble upon some common bandits. There's supposed to be an underground lab around there somewhere, so it might be worth to look for a hidden entrance along the way. No one has returned from there alive though and no one can tell for sure just what nasty surprises await you there.</text>
+	</string>
+
+	<string id="Escape">
+		<text>Cordon</text>
+	</string>
+	<string id="enc_zone_locations_escape">
+		<text>\n \nThink of it as the Zone's antechamber. It's a good place for rookies to get their head situated. You'll find a trader in the vaults at the back of the village, next to the army outpost. Don't miss the chance to talk to him. You'd be advised to steer clear of the outpost itself, however. You don't want the soldiers to catch sight of you as most of them shoot first and don't bother asking questions later. Yet, as always, there are some who can be bribed as long as the top brass is looking the other way. Attacking the soldiers is not recommended, unless they pose a direct threat.</text>
+	</string>
+
+	<string id="Garbage">
+		<text>Garbage</text>
+	</string>
+	<string id="enc_zone_locations_garbage">
+		<text>\n \nA vast machinery graveyard. Right after the first accident, whole heaps of radioactive waste were dumped there. Mostly ruins of old buildings infested with mutants. Much like the outskirts of the Zone, the place swarms with rookie stalkers, with an occasional bandit loitering around, always on the lookout for freebies. Some artifacts to be found here, but most of them are just not worth the effort. You'll be better off elsewhere. Going north, you will get to the Wild Territory, to the west is the entrance to the Dark Valley, with the road to the Agroprom Research Institute to the east.</text>
+	</string>
+
+	<string id="Military-loc">
+		<text>Army Base</text>
+	</string>
+	<string id="enc_zone_locations_military-loc">
+		<text>\n \nA deserted army base next to a dilapidated hamlet and a small marsh. The village is an eerie place swarming with mutants. The Bloodsuckers alone are legion. stalkers do their best to keep away from it, even if it means going extra kilometers around it. The anarchists from the Freedom faction have settled down in the army base. The road connecting the base to the Zone is guarded by the "Brain Scorcher", which blocks the way to Pripyat and the Chernobyl NPP.</text>
+	</string>
+
+	<string id="Pripiat">
+		<text>Pripyat</text>
+	</string>
+	<string id="enc_zone_locations_pripiat">
+		<text>\n \nThis used to be a town built for engineers working at the Chernobyl NPP. Quite a big place once, it is now a ghost town with mutants and zombies as the only residents. There seems to be no way to get in there as the "Brain Scorcher" is blocking the way.</text>
+	</string>
+
+	<string id="Radar">
+		<text>Brain Scorcher</text>
+	</string>
+	<string id="enc_zone_locations_radar">
+		<text>\n \nA dreadful place. Easy to vanish without a trace, no matter how lucky you have been in life so far. Whoever gets close to the Brain Scorcher immediately goes insane, turns into a zombie and starts stalking the Zone restlessly as a human shell is all that’s left. Nobody has ever returned with a sound mind.</text>
+	</string>
+
+	<string id="Rostok">
+		<text>Wild Territory</text>
+	</string>
+	<string id="enc_zone_locations_rostok">
+		<text>\n \nThe Wild Territory used to be the site of a rather large manufacturing plant, currently in ruins. Many stalkers met their death there as the place is swarming with all sorts of monsters; the beasts are literally streaming over there from the entire Zone. It is said that something of great importance is hidden at this site, so there are always plenty of daredevils willing to try their luck.</text>
+	</string>
+
+	<string id="Stancia">
+		<text>Chernobyl NPP</text>
+	</string>
+	<string id="enc_zone_locations_stancia">
+		<text>\n \nThe site of the world-famous nuclear power plant. This is the heart of the Zone. If you believe the legends, this is also the site of the Wish Granter: a mysterious thing capable of granting any wish.</text>
+	</string>
+
+	<string id="Yantar">
+		<text>Yantar</text>
+	</string>
+	<string id="enc_zone_locations_yantar">
+		<text>\n \nThe legendary lake in the sector of the same name dried up long ago, leaving a shallow swamp in its morbid and death sodden place. Great dangers await any adventurous soul foolish enough to get near it. Anyone who dares to go too far goes insane. Zombie drones are rambling around the whole sector, waiting for new victims. If you walk around the lake and past the zombies, you’ll end up at the scientists' camp, where the eggheads are brought there by chopper are doing research. They are known to buy artifacts and send the occasional stalker on a mission to aid in their research.</text>
+	</string>
+
+	<string id="Story-2006">
+		<text>2006, April 12, 14:33</text>
+	</string>
+	<string id="enc_zone_zone-story_story-2006">
+		<text>\n \nThe contaminated zone was aglow with the brightest of lights, almost unbearable to the human eye. You could virtually see the clouds in the sky turning into vapor. After a moment of dead silence there came rattling thunder and then the earth shook. People fell to the ground, screwing up their eyes and covering their ears. Those who could still stand ran for their lives. It looked as though all the nuclear fuel buried under the Sarcophagus had suddenly exploded.\n \n
+		The next day the army cordoned off the new Zone. The satellites helped to establish that the epicenter of the explosion was not actually in the vicinity of the NPP reactors, but about half a kilometer away. It is believed that the personnel of the station died at once, though many people still remained within the cordoned area. The rescue operation soon proved a pointless endeavor, as all the people and machinery sent deep into the area would die or malfunction immediately.\n \n
+		A little while after the disaster, the Zone diameter hopped out by a few more kilometers. Most of the government troops guarding the border line and the research teams stationed there perished instantly. Panic stricken, people took to flight. The residents of nearby towns and villages were hastily evacuated. An enormous danger is looming over the world and we can only guess what its full impact may be.</text>
+	</string>
+
+	<string id="Story-2008">
+		<text>Year 2008</text>
+	</string>
+	<string id="enc_zone_zone-story_story-2008">
+		<text>Two years have passed since the disaster in the contaminated zone around Chernobyl NPP. Skyrocketing death toll, countless people missing, dead cattle, decaying buildings, maimed forests... until this day scientists have no explanation as to what exactly happened in Chernobyl. Meanwhile, some inconceivable anomalies were discovered in the area and the Zone keeps expanding. Rare expeditions encounter mutated species of animals exhibiting unbelievable abilities.</text>
+	</string>
+
+	<string id="Story-2010">
+		<text>Year 2010</text>
+	</string>
+	<string id="enc_zone_zone-story_story-2010">
+		<text>Following in the tracks of those foolhardy loners who call themselves the stalkers, research expeditions are once again embarking on an in-depth study of the Zone. However, the perimeter guarded by the army now has other dangerous inhabitants from common poachers to the worst bandit scum. Most of the stalkers roam the Zone in search of anomalies and the so-called artifacts for which they gain quite a profit.</text>
+	</string>
+
+	<string id="Story-raid">
+		<text>Zone Army Raid, 2010.</text>
+	</string>
+	<string id="enc_zone_zone-story_story-raid">
+		<text>The army, including special forces headed by paramilitary stalker detachments, launched a massive raid deep into the Zone. Their objective was to break through to the Chernobyl NPP and wipe out the cause of anomalous fields or at least obtain first-hand information on the current state of affairs. This endeavor, involving over a thousand people and heavy machinery, was a complete failure. Isolated groups of survivors were forced to settle within the Zone with slender hopes of rescue.</text>
+	</string>
+`
+	<string id="zone_anomalies_activation-basic">
+		<text>Artifact Activation</text>
+	</string>
+	<string id="zone_anomalies_activation-practice">
+		<text>Artifact Activation</text>
+	</string>
+	<string id="enc_zone_anomalies_activation_basic">
+		<text>In addition to other known properties, some artifacts have the ability to be "activated". The activation process releases the concentrated energy of the artifact, which develops an anomalous area similar to that of the initial "birthgiving" anomaly, whilst the artifact itself, collapses.\n \n
+		It should be noted that though outwardly alike, these anomalies differ by nature as the "classic" anomalies seem to draw energy for their existence from the Zone itself while the "artificial" anomalies consume the energy of the artifact and thus their lifespan isn't typically long. Initial cause of this phenomenon obviously lies in some of the physical processes of the activation being reversible. That allows some energies to be drawn from the artifact instead of being consumed by it, thus allowing a smaller analogue of the "mother"-anomaly to be formed. It should also be noted that such artificial anomalies are not capable of spawning their own artifacts, or else artifact cloning would have become a very profitable industry.</text>
+	</string>
+	<string id="enc_zone_anomalies_activation_practice">
+		<text>The activation of an artifact can only be performed under certain circumstances. It is required to manipulate the artifact in a specific manner so as to facilitate the necessary activation conditions. Some artifacts are activated by warmth of the body or simple movements, while others cannot be activated even with the help of top-tier technology.\n \n
+		To activate an artifact, place it into the corresponding slot in your inventory and hold the "Fire" button.</text>
+	</string>
+
+	<string id="zone_hit_from_arts">
+		<text>Harmful Artifacts</text>
+	</string>
+	<string id="enc_zone_hit_from_arts">
+		<text>According to Professor A.A.Likhodeev's research, any artifacts which make direct contact with the human organism directly, must be treated with utmost care. It was discovered that when their positive influence is excessively multiplied, the consequences may lead to possible damage to health as well as a release of anomalous energy.\n \n
+		Studies into this effect have been conclusive and have shown daunting results when tested on artifacts which affect skin durability. Such artifacts act by stiffening the skin and subcutaneous fat (making soft tissues more tenacious). After the biological hazard threshold was reached, such an effect becomes harmful due to loss of elasticity in lymphatic capillaries resulting in widespread ruptures and consequently, atrophy and cell death within affected tissues. Other artifacts like the ones protecting their bearer from high temperatures, under certain conditions, instantly start emitting heat themselves, causing severe burns before mitigative action can be taken.\n
+		Note: Professor A.A.Likhodeev died in an accident while experimenting on anomalous artifacts.</text>
+	</string>
+	
+	<string id="enc_zone_artifact_af-blood_bad">
+		<text>An artifact of the first category. Sometimes there are specimens whose properties are somewhat different from those of their brethren and this artifact is a confirmation of that. Their resistance to anomalous influences is extremely weak, but they have plenty of harmful properties. However, scientists are also interested in such examples, so they will always be willing to buy them.</text>
+	</string>
+
+<!-- UNUSED
+
+	<string id="zone_horror_time">
+		<text>Horror Time</text>
+	</string>
+	<string id="enc_zone_horror_time">
+		<text>Quite often a Surge is followed by a Psi-surge, or the so-called "Horror Time" as known locally. It is an aptly named phenomenon during which people within the Zone experience severe hallucinations and uncomfortable symptoms. Phantoms and mobile anomalies also appear during this time. Scientists in Yantar have been studying the phenomenon closely to ascertain its origin and effect on the human psyche.</text>
+	</string>
+	<string id="enc_zone_horror_time_ecolog">
+		<text>Professor Sakharov asserts that the "Horror Time" is a phenomenon of psionic nature. At some uncertain frequency, Surges are followed by an unusually strong and widespread psi-emission which triggers hallucinations and delirium. The exact location of the source remains unknown.</text>
+	</string>
+
+-->
+
+	<string id="ahmet_arts_obmen_text">
+        <text>\n \n
+		%c[0,255,255,255]Exchanges:\n
+		%c[0,0,255,255] • %c[0,255,255,255]9x18PBM: %c[0,170,170,170]Jellyfish\n
+		%c[0,0,255,255] • %c[0,255,255,255]9x19JHP: %c[0,170,170,170]Stone Blood\n
+		%c[0,0,255,255] • %c[0,255,255,255]45ACP Hydro: %c[0,170,170,170]Thorn\n
+		%c[0,0,255,255] • %c[0,255,255,255]5.45x39mm 7N22: %c[0,170,170,170]Stone Flower\n
+		%c[0,0,255,255] • %c[0,255,255,255]5.56x45mm NATO SS190: %c[0,170,170,170]Gravi\n
+		%c[0,0,255,255] • %c[0,255,255,255]7.62x54mm 7N13: %c[0,170,170,170]Fireball\n
+		%c[0,0,255,255] • %c[0,255,255,255]7.62x51mm NATO BP: %c[0,170,170,170]Crystal Thorn\n
+		%c[0,0,255,255] • %c[0,255,255,255]9x39 SP-6: %c[0,170,170,170]Slug\n
+		%c[0,0,255,255] • %c[0,255,255,255](2x) VOG-25, (2x) M-209: %c[0,170,170,170]Night Star
+		</text>
+	</string>
+</string_table>

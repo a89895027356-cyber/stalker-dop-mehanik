@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_yantar_0">
+  <text>Bring the "Goldfish" artifact to Sakharov</text>
+  </string>
+ <string id="tasks_yantar_1">
+  <text>Acquire the artifact "Goldfish". Maybe the zombified scientist Thompson at the Yantar has got some rare artifacts.</text>
+  </string>
+ <string id="tasks_yantar_2">
+  <text>Acquire a "Goldfish" artifact</text>
+  </string>
+ <string id="tasks_yantar_3">
+  <text>Bring the "Goldfish" artifact to Sakharov</text>
+  </string>
+ <string id="tasks_yantar_4">
+  <text>Find the artifact Fisheye</text>
+  </string>
+ <string id="tasks_yantar_5">
+  <text>Find the artifact Fisheye</text>
+  </string>
+ <string id="tasks_yantar_6">
+  <text>Get on the trail of the group.</text>
+  </string>
+ <string id="tasks_yantar_7">
+  <text>Get on the trail of the group.</text>
+  </string>
+ <string id="tasks_yantar_8">
+  <text>Ask the stalkers at the Army Warehouses about the unknown group.</text>
+  </string>
+ <string id="tasks_yantar_9">
+  <text>Find the camp of John Doe.</text>
+  </string>
+ <string id="tasks_yantar_10">
+  <text>Show the medallion with a strange symbol to Yuri.</text>
+  </string>
+ <string id="tasks_yantar_11">
+  <text>Show the medallion with a strange symbol to Yuri.</text>
+  </string>
+ <string id="tasks_yantar_12">
+  <text>Leader of the Seekers</text>
+  </string>
+ <string id="tasks_yantar_13">
+  <text>Help Petrov's group</text>
+  </string>
+ <string id="tasks_yantar_14">
+  <text>Help Petrov's group</text>
+  </string>
+ <string id="tasks_yantar_15">
+  <text>Find out what happened to Dr. Petrov's research group</text>
+  </string>
+ <string id="tasks_yantar_16">
+  <text>Dr. Petrov</text>
+  </string>
+ <string id="tasks_yantar_17">
+  <text>Explain the situation to Professor Sakharov</text>
+  </string>
+ <string id="tasks_yantar_18">
+  <text>Find soldiers from Major Bachinsky's detachment</text>
+  </string>
+ <string id="tasks_yantar_19">
+  <text>Find soldiers from Major Bachinsky's detachment</text>
+  </string>
+ <string id="tasks_yantar_20">
+  <text>Soldiers from the guard</text>
+  </string>
+ <string id="tasks_yantar_21">
+  <text>Return a valuable artifact</text>
+  </string>
+ <string id="tasks_yantar_22">
+  <text>Return a valuable artifact</text>
+  </string>
+ <string id="tasks_yantar_23">
+  <text>Find the stalker who stole the artifact</text>
+  </string>
+ <string id="tasks_yantar_24">
+  <text>Take the artifact Jumper from the stalker</text>
+  </string>
+ <string id="tasks_yantar_25">
+  <text>Return the artifact to Dr. Petrov</text>
+  </string>
+ <string id="tasks_yantar_26">
+  <text>Dr. Petrov</text>
+  </string>
+ </string_table>

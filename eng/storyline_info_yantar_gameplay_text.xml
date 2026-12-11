@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="storyline_info_yantar_0">
+  <text>Basta asked me to find for him a rare artifact called "Fish Eye", which should be located somewhere around the abandoned factory in Yantar. Scientists who saw the artifact managed to take a photo of the place where it was located.</text>
+  </string>
+ <string id="storyline_info_yantar_1">
+  <text>On the flash drive of the unknown sniper who shot the agent, the following message was found: \n \n"Second, I will remain behind to wait for the client in our camp near the army warehouses. Make sure the guys we hired to neutralize the agent do their work. If they fail, correct them. \n Waterman." \n \nJudging from the note, the camp of the unknown group is located somewhere in the Army Warehouses. May be worth asking some of the locals if they'd seen anything out of place.</text>
+  </string>
+ <string id="storyline_info_yantar_2">
+  <text>Trofim's contact was badly hurt by the psi field and was in no state to provide information about the expedition. However, he gave me a locket with an unknown symbol, which may mean something significant. I need to show the medallion to Yuri.</text>
+  </string>
+ <string id="storyline_info_yantar_3">
+  <text>Professor Sakharov asked me to check up on the research team of Dr. Petrov, who was dispatched to investigate the X-16 laboratory after the psi field was turned off at the Yantar plant. The scientists went down into the labs escorted by a squad of soldiers, but have since then failed to report any status updates. It is necessary to verify whether their radio silence is simply an equipment failure, or if a more sinister cause is at play.</text>
+  </string>
+ <string id="storyline_info_yantar_4">
+  <text>Dr. Petrov told me that he was robbed by an unknown stalker. According to the description, he wears a protective cloak with a hood and often repeats the phrase "ely-paly" in conversation. Where to look for him is unknown, perhaps an information broker could assist, or any veteran stalkers who get around.</text>
+  </string>
+ </string_table>

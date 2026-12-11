@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<string_table>
+
+<!--
+	FOOD
+-->
+
+	<string id="st_tushonka">
+		<text>Beef Tushonka</text>
+	</string>
+	<string id="st_tushonka_descr">
+		<text>Tushonka is a common name of canned, stewed meat produced in the Soviet Union and other Warsaw Pact countries. It has become a primary means of long-time meat preservation, used both by the civilian population and as a standard-issue Red Army food ration. Tushonka is known for its high nutrition value and relatively good taste.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="st_tushonka_rad">
+		<text>Beef Tushonka (Spoiled)</text>
+	</string>
+	<string id="st_tushonka_rad_descr">
+		<text>It's swollen, rust-speckled tin hisses a warning. Inside, the once-rich stew has turned into a treacherous sludge, teeming with toxins. A desperate stalker might ignore the rancid odor, but the gamble could be lethal.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+	</string>
+
+	<string id="Bread">
+		<text>Bread Loaf</text>
+    </string>
+	<string id="enc_equipment_food_bread1">
+		<text>A loaf of bread. Surprisingly fresh suggesting that it was recently baked somewhere within the Zone. It's a slice of hope and a reminder that amidst the anomalies and radiation, some fragments of the old world remain untouched.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="bread_rad">
+        <text>Bread Loaf (Spoiled)</text>
+    </string>
+    <string id="enc_food_bread_rad">
+		<text>Mold has claimed its crust, turning it into a spongy mass with an acrid smell. It's hard to believe this was once a staple of nourishment. Consuming it now would be a gamble to one's health.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+    </string>
+
+	<string id="st_corn">
+		<text>Canned Corn</text>
+	</string>
+	<string id="st_corn_descr">
+		<text>Imported canned sweet corn. The kernels inside, bathed in brine, are untouched by the Zone's corruption. Each can is a small vault of pre-apocalypse harvest, offering a taste of the past's simple pleasures.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="st_corn_bad">
+		<text>Canned Corn (Spoiled)</text>
+	</string>
+	<string id="st_corn_bad_descr">
+		<text>The once vibrant kernels are now a mushy, discolored mess, tainted by the invisible forces that warp all life here. The swollen can emits a hiss as it's breached, releasing a foul odor that warns of the danger within.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+	</string>
+
+	<string id="st_cheese">
+		<text>Cheese Curds</text>
+	</string>
+	<string id="st_cheese_descr">
+		<text>This traditional delicacy, reminiscent of pre-disaster comforts, is a sweet dairy product made from curd cheese, providing a much-needed boost of energy and a taste of the world beyond the exclusion zone's borders.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="st_cheese_bad">
+		<text>Cheese Curds (Spoiled)</text>
+	</string>
+	<string id="st_cheese_descr_bad">
+		<text>Once a delightful snack, now ravaged by the Zone's relentless decay. The packaging, bloated and stained, hints at the degradation within. A peek inside reveals curds that have mutated into a grotesque, inedible mass, with a stench that could ward off even the hungriest of mutants.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+	</string>
+
+	<string id="st_beans">
+		<text>Chili Beans</text>
+	</string>
+	<string id="st_beans_descr">
+		<text>These canned beans are a humble yet vital lifeline, steeped in a rich, savory sauce; a reminder of home-cooked meals now a distant memory. For the weary stalker, this simple can offers not just nourishment, but a brief respite from the ever-present dangers lurking in the shadows.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="st_beans_bad">
+		<text>Chili Beans (Spoiled)</text>
+	</string>
+	<string id="st_beans_bad_descr">
+		<text>Once a reliable source of sustenance, this can has been corrupted by the Zone's insidious influence. The exterior is rusted and pitted, a foreboding sign of the contents within. Upon opening, the murky liquid within is a breeding ground for bacteria, making it a dangerous choice for consumption. For a stalker, this can is a grim reminder that even the most basic of foods can become a deadly trap in the Zone.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+	</string>
+
+	<string id="Kolbasa">
+		<text>Doctor's Sausage</text>
+	</string>
+	<string id="enc_equipment_food_kolbasa1">
+		<text>This sausage was originally intended to be a dietary supplement for people exhibiting signs of prolonged starvation. Because it was a mild-tasting, inexpensive and relatively healthy source of meat, Doctor's Sausage became very popular in the USSR.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+    <string id="kolbasa_rad">
+        <text>Doctor's Sausage (Spoiled)</text>
+    </string>
+    <string id="enc_food_kolbasa_rad">
+		<text>The once smooth and firm casing is bloated and discolored, marred by time and neglect. Cutting into it releases a pungent, sour odor, a clear sign of the bacterial feast festering within. It's a dire testament to the Zone's ability to pervert even the most processed of foods.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+    </string>
+
+	<string id="st_nuts">
+		<text>Mixed Nuts</text>
+	</string>
+	<string id="st_nuts_descr">
+		<text>A tin of mixed nuts is welcoming nutritious find. The assortment of almonds, cashews, and walnuts offers a variety of textures and flavors, a welcome change from the monotony of survival rations.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="st_nuts_bad">
+		<text>Mixed Nuts (Spoiled)</text>
+	</string>
+	<string id="st_nuts_bad_descr">
+		<text>The nuts inside have become rancid, their natural oils turning sour and releasing an off-putting odor that permeates the air. The once-crunchy morsels are now limp and discolored, coated in a fuzzy mold that thrives in the Zone's dampness.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+	</string>
+
+	<string id="st_salmon">
+		<text>Smoked Salmon</text>
+	</string>
+	<string id="st_salmon_descr">
+		<text>The rich, smoky aroma that wafts from the can upon opening is delightful. Each slice of salmon, preserved in oil, is a concentrated bite of the taste of a life that once was, outside of the Zone.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+
+	<string id="st_salmon_bad">
+		<text>Smoked Salmon (Spoiled)</text>
+	</string>
+	<string id="st_salmon_bad_descr">
+		<text>What was once a luxurious treat is now a victim of the Zone's relentless corruption. The can, swollen and rusted, is a ticking time bomb of spoilage. Upon opening, the smoky scent is overwhelmed by the nauseating stench of decay.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Spoiled\n \n
+		</text>
+	</string>
+
+<!--
+	DRINK
+-->
+
+	<string id="st_energy_drink">
+		<text>Energy Drink</text>
+	</string>
+	<string id="st_energy_drink_descr">
+		<text>Often used by stalkers on long trips due to its sugar and caffeine content. Also will help sober up if drank, as well as induce the release of adrenaline into the bloodstream.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Unhealthy\n \n
+		</text>
+	</string>
+
+	<string id="voda">
+		<text>Bottled Water</text>
+	</string>
+	<string id="enc_equipment_food_voda1">
+		<text>In the irradiated wasteland of the Zone, clean bottled water is as precious as gold. This bottle, sealed and untainted, holds the most basic yet vital element of life. The clear liquid within promises a respite from the constant threat of dehydration and radiation sickness.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,0,128,0]Healthy\n \n
+		</text>
+	</string>
+	
+	<string id="st_vodka">
+		<text>Cossacks Vodka</text>
+	</string>
+	<string id="st_vodka_descr">
+		<text>Made by GSC. Goes down easy and considerably lowers the effects of radiation. Should be enjoyed in moderation.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Unhealthy\n \n
+		</text>
+	</string>
+
+		<string id="st_beer">
+		<text>Ukrainian Beer</text>
+	</string>
+	<string id="st_beer_descr">
+		<text>The beer inside is a rich amber, with a flavor profile that hints at hops and barley, untouched by the surrounding desolation. For stalkers gathered around a fire, sharing this brew is a momentary reprieve, a toast to survival against all odds.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,0,255,0]Consumable\n
+		%c[0,255,255,255] • %c[0,255,99,71]Unhealthy\n \n
+		</text>
+	</string>
+
+<!--
+	MEDICAL
+-->
+
+	<string id="Antirad">
+		<text>Anti-rads</text>
+	</string>
+	<string id="enc_equipment_medi_antirad1">
+		<text>Mexaminum radiation protection drugs treat and prevent radiation exposure by inducing the contraction of peripheral blood vessels via oxygen deprivation. Opiates derivatives are also included to prevent pain.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="bandage">
+		<text>Bandage Pack "IPP-1"</text>
+	</string>
+	<string id="enc_equipment_medi_bandage1">
+		<text>A disposable dressing pack for individual use supplied to the Army including one bandage and two bolsters. Its hermetical wrapping is used to apply leak-free dressing capable of stopping any kind of bleeding.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="Medkit">
+		<text>Medkit</text>
+	</string>
+	<string id="enc_equipment_medi_medkit1">
+		<text>Developed as a standard service first aid kit for various defence and law enforcement agencies and civil defense forces of the USSR. Handy for treating injuries, wounds, chemical and thermal burns and various types of poison.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="Medkit_army">
+		<text>Medkit (Army)</text>
+	</string>
+	<string id="enc_equipment_medi_medkit2">
+		<text>A specialized medical kit for providing first aid to combat casualties. The kit includes blood coagulants based on menadione, painkillers, antibiotics and immunostimulants, as well as a kit for removing bullets and fragments from the body. This medkit is issued primarily to army personnel such as Spetsnaz units venturing deep into the Zone and is popular among Duty forces.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+	<string id="Medkit_scientific">
+		<text>Medkit (Scientific)</text>
+	</string>
+	<string id="enc_equipment_medi_medkit3">
+		<text>A medical kit designed specifically for use in the Zone. The kit contains products for handling wounds, as well as preventing the development of radiation poisoning and reducing accumulated radiation in the body. Contains Vikasolum, Batilolum and Naphazoline, unlike other medkits.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+	<string id="st_stim_impro">
+		<text>Stimpack (Improvised)</text>
+	</string>
+	<string id="st_stim_impro_descr">
+		<text>Produced locally in the Zone from commonly available ingredients without proper equipment and purification. Improvised Stimpacks are popular among novice stalkers as they are easy to obtain and inexpensive to manufacture.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+	
+	<string id="st_stim_military">
+		<text>Stimpack (Military)</text>
+	</string>
+	<string id="st_stim_military_descr">
+		<text>Developed by a pharmaceutical contractor for the Ukrainian government and issued to military units operating in the Zone. Despite their production being intended exclusively for military use, they still find their way onto the black market and are popular among experienced stalkers. \n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+	
+	<string id="st_stim_scientic">
+		<text>Stimpack (Scientific)</text>
+	</string>
+	<string id="st_stim_scientic_descr">
+		<text>Created by the same defense research institute in Kiev which developed the well-known SEVA suit, this state-of-the-art solution constitutes the most potent health stabilizer available in the Zone and is standard issue for the scientific teams operating within. These Stimpacks were designed specifically for counteracting health risks associated with exploration of the Zone.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,0,0]Medical\n \n
+		</text>
+	</string>
+
+<!--
+	DETECTORS
+-->
+
+	<string id="st_id_simple">
+		<text>Detector "ECHO"</text>
+	</string>
+	<string id="enc_id_simple">
+		<text>This dated anomalous activity detector produces an alarm signal when anomalous particles enter a special chamber, allowing the device to register the presence of artefacts and measure the distance to the nearest one. The distance is indicated by the frequency of the sound the detector emits. To switch to artefact search mode, open the device's front cover.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		%c[0,255,165,0]Able to locate Tier I artifacts\n \n
+		</text>
+	</string>
+	
+	<string id="st_id_advanced">
+		<text>Detector "BEAR"</text>
+	</string>
+	<string id="enc_id_advanced">
+		<text>This last generation anomalous activity detector can be used to locate anomalous formations and has a colour diode panel, which not only indicates the direction of artefacts, but also measures the distance to them. To switch to artefact search mode, open the device's front cover. Unfortunately, the device is programmed with a somewhat outdated list of detectable artefacts.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		%c[0,255,165,0]Able to locate Tier II artifacts\n \n
+		</text>
+	</string>
+	
+	<string id="st_id_elite">
+		<text>Detector "VELES"</text>
+	</string>
+	<string id="enc_id_elite">
+		<text>A next generation, scientific detector. Thanks to its three advanced detection chambers, the position of the artefact is displayed on a special LED screen in real-time. When closed, the device registers only the particles of anomalies and radiation. To switch to artefact search mode, open the front LED display.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		%c[0,255,165,0]Able to locate Tier III artifacts\n \n
+		</text>
+	</string>
+
+	<string id="st_id_svarog">
+		<text>Detector "SVAROG"</text>
+	</string>
+	<string id="enc_id_svarog">
+		<text>A prototype detector, with the expanded functionality of an anomalous frequency scanner. This device comes with a program that identifies any static areas of anomalous activity stored in the database, while retaining the ability to locate artefacts. The positions of both anomalous areas and artefacts are displayed on a special LED screen. To switch to artefact search mode, open the front LED display.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		%c[0,255,165,0]Able to locate Tier III artifacts\n \n
+		</text>
+	</string>
+
+	<string id="enc_equipment_devic_detect1">
+		<text>Dosimeter</text>
+	</string>
+	<string id="enc_equipment_devic_detect1_descr">
+		<text>Designed to gauge exposure and photon ionizing radiation. The device emits an easily measurable detection pulse when high-energy particles (such as alpha, beta and gamma rays) are detected. This model also features a warning pulse when nearing anomalies.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+
+<!--
+	UTILITY
+-->
+
+<!-- Binoculars -->
+	<string id="enc_equipment_devic_binocul1">
+		<text>Standard Ukrainian-issue military binoculars. Useful for reconnaissance and very durable.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+
+	<string id="device-torch">
+		<text>Headlamp</text>
+	</string>
+	<string id="enc_equipment_devic_device-torch1">
+		<text>A standard, head-mounted flashlight. Useful for stalkers who find themselves out and about after dark, but may attract trouble if used unwisely. Useful as it frees up both hands for field operations.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+	<string id="enc_equipment_devic_device-torch1_m1">
+		<text>A standard, head-mounted flashlight. Useful for stalkers who find themselves out and about after dark, but may attract trouble if used unwisely. Useful as it frees up both hands for field operations.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+
+	<string id="device-nvg-bad">
+		<text>Headlamp w/ 1PN93-1 Nightvision</text>
+	</string>
+	<string id="enc_equipment_devic_device-nvg-bad">
+		<text>A standard head-mounted flashlight in fully working order. Useful for stalkers who find themselves out and about after dark, but may attract trouble if used unwisely. This head lamp comes with a standard-issue 1PN93-1 Russian Military Forces night-vision device. Offers generation 2+ image intensification, especially useful for operations at night or in low-light conditions.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]1st Generation NV\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+
+	<string id="device-nvg-good">
+		<text>Headlamp w/ PN21KL Nightvision</text>
+	</string>
+	<string id="enc_equipment_devic_device-nvg-good">
+		<text>A standard head-mounted flashlight in fully working order. Useful for stalkers who find themselves out and about after dark, but may attract trouble if used unwisely. This head lamp comes with an IIT generation 2+ image intensification, intended for operation at night under natural illumination and in the complete darkness with the switched on infrared illuminator.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]2nd Generation NV\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+
+	<string id="device-nvg-elite">
+		<text>Headlamp w/ Oracle psy-stimulator</text>
+	</string>
+	<string id="enc_equipment_devic_device-nvg-elite">
+		<text>A standard head-mounted flashlight in fully working order. Useful for stalkers who find themselves out and about after dark, but may attract trouble if used unwisely. This head lamp has an electric powerate of lenses and image-processing software that removes video noise and enhances image-intensifying capabilities of PN21K unit, thus making it a full-fledged IIT generation 3+ night vision device.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]3rd Generation NV\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+	
+
+    <string id="guitar">
+		<text>Guitar</text>
+	</string>
+    <string id="enc_equipment_food_guitar1">
+        <text>An ordinary six-stringed guitar. Most stalkers like to strum on this instrument when resting after a long and dangerous sally into the Zone. It helps to relax and boosts morale, although this is relative to the skill of the user.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,184,134,11]Playable Instrument\n \n
+		</text>
+	</string>
+
+      <string id="harmonica">
+		<text>Harmonica</text>
+	</string>
+    <string id="enc_equipment_food_harmonica1">
+        <text>Although every single bit of additional weight can cost someone his life, harmonicas remain highly sought after as portable instruments and many stalkers do not mind dedicating some space in their backpack for one of these. Helps to boost morale and unwind after a long march.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,184,134,11]Playable Instrument\n \n
+		</text>
+	</string>
+
+	<string id="device-PDA">
+		<text>PDA</text>
+	</string>
+	<string id="enc_equipment_devic_device-PDA1">
+		<text>A pocket-sized electronic device meant to encompass the basic and most vital functions of a computer. The PDA is essential for daily information sharing. It comes pre-installed with a GPS module to provide geolocation and time information to the user.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n
+		%c[0,255,255,255] • %c[0,0,255,255]Equipable\n \n
+		</text>
+	</string>
+
+	<string id="amk_matras">
+		<text>Sleeping Bag</text>
+	</string>
+	<string id="amk_matras_s">
+		<text>Sleeping Bag</text>
+	</string>
+	<string id="enc_amk_matras">
+		<text>Ideal for spending the night in the Zone when away from the comfort of a bed. Made specifically for military and survival purposes, it offers great temperature retention and excellent protection from the elements though it offers no protection against other threats such as radiation or emissions.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		%c[0,255,165,0]Use to sleep when away from a bed\n \n
+		</text>
+	</string>
+
+    <string id="hand_radio">
+		<text>Walkie-talkie</text>
+	</string>
+    <string id="enc_equipment_devic_hand_radio">
+		<text>Military walkie-talkie capable of receiving a wide range of radio bandwidths. Used by stalkers as an efficient method of instant communication, they are also convenient for intel gathering and intercepting of unencrypted transmissions.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		</text>
+	</string>
+
+    <string id="hand_radio1">
+		<text>Walkie-talkie (Broken)</text>
+	</string>
+      <string id="enc_equipment_devic_hand_radio1">
+		<text>An irreparably broken walkie-talkie. It is badly damaged and moisture seems to have gotten into the internals.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,70,130,180]Utility\n \n
+		</text>
+	</string>
+
+<!--
+	OTHER
+-->
+
+	<string id="mixture-name">
+		<text>Healing Mixture</text>
+	</string>
+	<string id="mixture-desc">
+		<text>A combination of chemicals synthesized for the treatment of the Chernobyl plague spread by infected zombies and rats.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+	<string id="zapiska">
+		<text>Note</text>
+	</string>
+	<string id="zapiska_s">
+		<text>Note</text>
+	</string>
+	<string id="zapiska_l">
+		<text>A scrap of paper with a note which reads:\n
+		"Next time he enters the Arena, arrange for him to bite the dust. - V"\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n		
+		</text>
+	</string>
+	<string id="zapiska_m1_l">
+		<text>A sloppily-written note which reads:\n
+		"Alright, I agree to establish a truce... Anything for a deal like THAT. We must take care of this marked bastard.\n
+		P.S. C'mon, dude, it's the 21st century! Cut it out with these crappy paper notes!"\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+	<string id="zapiska_m2_l">
+		<text>Someone has written:\n
+		"Glad you've decided to see reason on the matter. Let your guys muddle our "friend's" brain when they get the chance. They're great tricksters.\n
+		P.S. Do not underestimate the advantages of hard-copies. Too much digital intrusion nowadays. - V"\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!--
+	RUBLES
+-->
+
+	<string id="st_roubles">
+		<text>Rubles</text>
+	</string>
+	<string id="st_roubles_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+	<string id="st_roubles_10_name">
+		<text>10 Rubles</text>
+	</string>
+	<string id="st_roubles_10_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+	<string id="st_roubles_50_name">
+		<text>50 Rubles</text>
+	</string>
+	<string id="st_roubles_50_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+	<string id="st_roubles_100_name">
+		<text>100 Rubles</text>
+	</string>
+	<string id="st_roubles_100_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+	<string id="st_roubles_500_name">
+		<text>500 Rubles</text>
+	</string>
+	<string id="st_roubles_500_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+	<string id="st_roubles_1000_name">
+		<text>1000 Rubles</text>
+	</string>
+	<string id="st_roubles_1000_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+	<string id="st_roubles_5000_name">
+		<text>5000 Rubles</text>
+	</string>
+	<string id="st_roubles_5000_descr">
+		<text>Trade in the Zone is conducted mainly by means of electronic transactions facilitated by PDAs for safety and ease of management. Despite that, many stalkers still keep at least a few coins in their pockets just in case.
+		</text>
+	</string>
+
+</string_table>

@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<string_table>
+	<string id="completed_task_autosave">
+		<text>Completed</text>
+	</string>
+	<string id="updated_task_autosave">
+		<text>Updated</text>
+	</string>
+	<string id="sleep_place_spot">
+		<text>Bed</text>
+	</string>
+	<string id="repairman_spot">
+		<text>Technician</text>
+	</string>
+	<string id="trade_trader_spot">
+		<text>Trader</text>
+	</string>
+	<string id="questman_spot">
+		<text>Important character</text>
+	</string>
+	<string id="medic_spot">
+		<text>Medic</text>
+	</string>
+	<string id="hunter_spot">
+		<text>Hunter</text>
+	</string>
+	<string id="stash_manager_string">
+		<text>Content Description:</text>
+	</string>
+	<string id="it_is_your_companion_text">
+		<text>Your companion</text>
+	</string>
+	<string id="companion_messages">
+		<text>Your companion </text>
+	</string>
+	<string id="companion_died">
+		<text> is dead!</text>
+	</string>
+	<string id="companion_died_bad">
+		<text> is dead! You've gained bad fame among the stalker community!</text>
+	</string>
+	<string id="companion_signal1">
+		<text>Companion's PDA signal located, </text>
+	</string>
+	<string id="companion_signal2">
+		<text> is nearby!</text>
+	</string>
+	<string id="companion_became_your_enemy_string">
+		<text> became your enemy!</text>
+	</string>
+	<string id="st_body_kick">
+		<text>Kick ($$ACTION_USE$$).</text>
+	</string>
+	<string id="harvest_need_stronger_knife">
+		<text>Knife is unsuitable for field dressing this mutant.</text>
+	</string>
+	<string id="effector_nightvision_bad">
+		<text>1st Gen.</text>
+	</string>
+	<string id="effector_nightvision_good">
+		<text>2nd Gen.</text>
+	</string>
+	<string id="effector_nightvision_grey">
+		<text>3rd Gen.</text>
+	</string>
+	<string id="effector_nightvision_elite">
+		<text>4th Gen.</text>
+	</string>
+	<string id="ui_remkit_out_of_item">
+		<text>SPARES DISMANTLE - NO SUITABLE ITEMS</text>
+	</string>
+	<string id="ui_remkit_select_item">
+		<text>CHOOSE AN ITEM TO BE USED AS SPARES</text>
+	</string>
+	<string id="ui_remkit_invalid_item">
+		<text>ITEM RUINED - CHOOSE ONE IN BETTER CONDITION</text>
+	</string>
+	<string id="ui_remkit_item_not_repaireble">
+		<text>ITEM COULD OR MAY NOT BE REPAIRED ANYMORE</text>
+	</string>
+	<string id="ui_remkit_item_not_wanted">
+		<text>NO REPAIRS NEEDED</text>
+	</string>
+	<string id="ui_remkit_repair_success">
+		<text>REPAIR SUCCESS - ITEM CONDITION INCREASED</text>
+	</string>
+	<string id="ui_remkit_repair_without_changes">
+		<text>ITEM CONDITION UNCHANGED</text>
+	</string>
+	<string id="ui_remkit_repair_failure">
+		<text>REPAIR FAILURE - ITEM CONDITION DECREASED</text>
+	</string>
+	<string id="ui_repair_success">
+		<text>ITEM SUCCESSFULLY REPAIRED</text>
+	</string>	
+	<string id="ui_remkit_repair_nomoney">
+		<text>NOT ENOUGH MONEY</text>
+	</string>
+	<string id="ui_cartrade_nomoney">
+		<text>NOT ENOUGH MONEY</text>
+	</string>	
+	<string id="ui_trunk_select_item">
+		<text>CHOOSE ITEM TO BE TRANSFERRED</text>
+	</string>
+	<string id="ui_trunk_overweight">
+		<text>TRUNK FULL</text>
+	</string>
+	<string id="id_mp_money">
+		<text>Money</text>
+	</string>
+	<string id="mm_mp_pda_hunt">
+		<text>PDA Bonus</text>
+	</string>
+	<string id="st_drink">
+		<text>Drink</text>
+	</string>
+	<string id="st_mp_direct_ip">
+		<text>Direct IP</text>
+	</string>
+	<string id="ui_mm_render_2">
+		<text>Renderer 2</text>
+	</string>
+	<string id="ui_pda_details">
+		<text># /details</text>
+	</string>
+	<string id="ui_st_btn_cancel">
+		<text>Cancel</text>
+	</string>
+	<string id="ui_st_btn_no">
+		<text>No</text>
+	</string>
+	<string id="ui_st_btn_ok">
+		<text>OK</text>
+	</string>
+	<string id="ui_st_btn_yes">
+		<text>Yes</text>
+	</string>
+	<string id="ui_st_cant_run_r2">
+		<text>You cannot run Renderer 2 on your PC</text>
+	</string>
+	<string id="ui_st_conn_invalid_host">
+		<text>CONNECTION ERROR: Invalid host</text>
+	</string>
+	<string id="ui_st_conn_invalid_pass">
+		<text>CONNECTION ERROR: Invalid password</text>
+	</string>
+	<string id="ui_st_conn_rejected_server">
+		<text>CONNECTION ERROR: Connection rejected by server</text>
+	</string>
+	<string id="ui_st_conn_sess_full">
+		<text>CONNECTION ERROR: Session full</text>
+	</string>
+	<string id="ui_st_days">
+		<text>Days</text>
+	</string>
+	<string id="ui_st_error">
+		<text>Error</text>
+	</string>
+	<string id="ui_st_hours">
+		<text>hr.</text>
+	</string>
+	<string id="ui_st_leave">
+		<text>Leave</text>
+	</string>
+	<string id="ui_st_mins">
+		<text>mins</text>
+	</string>
+	<string id="ui_st_months">
+		<text>months</text>
+	</string>
+	<string id="ui_st_params">
+		<text>Parameters</text>
+	</string>
+	<string id="ui_st_secs">
+		<text>sec.</text>
+	</string>
+	<string id="ui_st_select_one_map">
+		<text>Select at least one map</text>
+	</string>
+	<string id="ui_st_take_all">
+		<text>Take All</text>
+	</string>
+	<string id="ui_st_time_remains">
+		<text>Remaining</text>
+	</string>
+	<string id="ui_st_trade">
+		<text>Trade</text>
+	</string>
+	<string id="ui_st_voting_disabled">
+		<text>Voting Disabled</text>
+	</string>
+	<string id="ui_st_your_items">
+		<text>Your Items</text>
+	</string>
+	<string id="st_level">
+		<text>Level</text>
+	</string>
+	<string id="st_opening_stream">
+		<text>OPENING STREAM</text>
+	</string>
+	<string id="st_loading_cform">
+		<text>LOADING CFORM</text>
+	</string>
+	<string id="st_prefetching_objects">
+		<text>PREFETCHING OBJECTS</text>
+	</string>
+	<string id="st_creating_new_game">
+		<text>CREATING NEW GAME</text>
+	</string>
+	<string id="st_loading_alife_simulator">
+		<text>SERVER: LOADING ALIFE SIMULATOR</text>
+	</string>
+	<string id="st_server_connecting">
+		<text>SERVER: CONNECTING</text>
+	</string>
+	<string id="st_loading_saved_game">
+		<text>LOADING SAVED GAME</text>
+	</string>
+	<string id="st_validating_cdkey">
+		<text>Validating CD Key</text>
+	</string>
+	<string id="st_loading_ai_objects">
+		<text>LOADING AI OBJECTS</text>
+	</string>
+	<string id="st_client_connecting_to">
+		<text>CLIENT: CONNECTING TO</text>
+	</string>
+	<string id="st_client_spawning">
+		<text>CLIENT: SPAWNING</text>
+	</string>
+	<string id="st_loading_textures">
+		<text>LOADING TEXTURES</text>
+	</string>
+	<string id="st_client_synchronising">
+		<text>CLIENT: SYNCHRONIZING</text>
+	</string>
+	<string id="st_server_starting">
+		<text>SERVER: STARTING</text>
+	</string>
+	<string id="st_loading_shaders">
+		<text>LOADING SHADERS</text>
+	</string>
+	<string id="st_loading_geometry">
+		<text>LOADING GEOMETRY</text>
+	</string>
+	<string id="st_loading_spatial_db">
+		<text>LOADING SPATIAL-DB</text>
+	</string>
+	<string id="st_loading_details">
+		<text>LOADING DETAILS</text>
+	</string>
+	<string id="st_loading_sectors_portals">
+		<text>LOADING SECTORS &amp; PORTALS</text>
+	</string>
+	<string id="ui_st_conn_version_differs">
+		<text>CONNECTION ERROR: Different version</text>
+	</string>
+	<string id="ui_st_conn_cdkey_invalid">
+		<text>CONNECTION ERROR: Invalid CD-Key</text>
+	</string>
+	<string id="ui_st_conn_cdkey_in_use">
+		<text>CONNECTION ERROR: CD-Key already in use</text>
+	</string>
+	<string id="ui_st_conn_cdkey_disabled">
+		<text>CONNECTION ERROR: Your CD-Key is disabled. Contact customer's service.</text>
+	</string>
+	<string id="ui_st_conn_new_patch">
+		<text>NEW PATCH AVAILABLE\n
+		VERSION: %s\n
+		LOCATION: %s\n
+		Download it now?</text>
+	</string>
+	<string id="ui_st_conn_no_new_patch">
+		<text>NO NEW PATCHES AVAILABLE</text>
+	</string>
+	<string id="st_game_paused">
+		<text>Pause</text>
+	</string>
+	<string id="st_bolt">
+		<text>Bolt</text>
+	</string>
+	<string id="st_items">
+		<text>Items</text>
+	</string>
+	<string id="st_video">
+		<text>Video</text>
+	</string>
+	<string id="st_audio">
+		<text>Sound</text>
+	</string>
+	<string id="st_game">
+		<text>Game</text>
+	</string>
+	<string id="st_controll">
+		<text>Controls</text>
+	</string>
+	<string id="ui_st_connecting_to_masterserver">
+		<text>CONNECTING TO MASTER SERVER</text>
+	</string>
+	<string id="mp_only_one_voting">
+		<text>ONLY ONE ACTIVE VOTING SESSION ALLOWED</text>
+	</string>
+	<string id="ui_st_patch_download_success">
+		<text>PATCH SUCCESSFULLY DOWNLOADED. INSTALL?</text>
+	</string>
+	<string id="ui_st_patch_download_error">
+		<text>UNABLE TO DOWNLOAD PATCH</text>
+	</string>
+
+	<string id="st_pda_change_spot_hint">
+		<text>Edit Marker Text</text>
+	</string>
+	<string id="st_pda_delete_spot">
+		<text>Delete Marker</text>
+	</string>
+
+	<string id="st_move">
+		<text>Move</text>
+	</string>
+	<string id="st_move_all">
+		<text>Move All</text>
+	</string>
+
+	<string id="st_move_to_slot_0">
+		<text>Move to Knife slot</text>
+	</string>
+	<string id="st_move_to_slot_1">
+		<text>Move to Secondary slot</text>
+	</string>
+	<string id="st_move_to_slot_2">
+		<text>Move to Primary slot</text>
+	</string>
+	<string id="st_move_to_slot_13">
+		<text>Move to Pistol slot</text>
+	</string>
+	<string id="st_attach_addon_to_wpn_in_slot_1">
+		<text>Attach %s to %s in Primary slot</text>
+	</string>
+	<string id="st_attach_addon_to_wpn_in_slot_2">
+		<text>Attach %s to %s in Secondary slot</text>
+	</string>
+	<string id="st_attach_addon_to_wpn_in_slot_13">
+		<text>Attach %s to %s in Pistol slot</text>
+	</string>
+	
+	<string id="kb_cam_1">
+		<text>First Person View</text>
+	</string>
+	<string id="kb_cam_2">
+		<text>Third Person View</text>
+	</string>
+	<string id="kb_cam_3">
+		<text>Third Person View (Freelook)</text>
+	</string>
+
+	<string id="kb_hide_hud">
+		<text>Hide HUD</text>
+	</string>
+	<string id="kb_show_hud">
+		<text>Show HUD</text>
+	</string>
+
+	<string id="inventory_item_use_or_drag">
+		<text>Pick Up ($$ACTION_USE$$)\n
+		Drag Item (SHIFT+$$ACTION_USE$$)</text>
+	</string>
+	<string id="game_object_drag">
+		<text>Drag Item (SHIFT+$$ACTION_USE$$)</text>
+	</string>
+
+	<string id="st_press_any_key">
+		<text>PRESS ANY KEY TO PLAY</text>
+	</string>
+
+	<string id="ui_st_money_descr">
+		<text>.</text>
+	</string>
+
+	<string id="discord_status_mm">
+		<text>Main Menu</text>
+	</string>
+
+	<string id="ui_mm_outfit_anim">
+		<text>Outfit Equip Animation</text>
+	</string>
+	<string id="ui_mm_hint_outfit_anim">
+		<text>Play the animation when putting on or taking off an outfit. Turn off to equip instantly.</text>
+	</string>
+	<string id="ui_mm_headgear_anim">
+		<text>Headgear Equip Animation</text>
+	</string>
+	<string id="ui_mm_hint_headgear_anim">
+		<text>Play the animation when putting on or taking off a helmet or mask. Turn off to equip instantly.</text>
+	</string>
+
+</string_table>

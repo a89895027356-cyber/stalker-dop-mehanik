@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_agroprom_0">
+  <text>Find the Pied Piper</text>
+  </string>
+ <string id="tasks_agroprom_1">
+  <text>Find the stalker called Pied Piper and talk to him about the group who seek Strelok.</text>
+  </string>
+ <string id="tasks_agroprom_2">
+  <text>Find the stalker called Pied Piper and talk to him about the group who seek Strelok.</text>
+  </string>
+ <string id="tasks_agroprom_3">
+  <text>Pied Piper</text>
+  </string>
+ <string id="tasks_agroprom_4">
+  <text>Find the agent of the unknown group.</text>
+  </string>
+ <string id="tasks_agroprom_5">
+  <text>Find the agent of the unknown group.</text>
+  </string>
+ <string id="tasks_agroprom_6">
+  <text>Find "Ruzhzho" and the padded jacket</text>
+  </string>
+ <string id="tasks_agroprom_7">
+  <text>Find the rifle "Ruzhzho" and the padded jacket</text>
+  </string>
+ <string id="tasks_agroprom_8">
+  <text>Find the rifle "Ruzhzho" and the padded jacket</text>
+  </string>
+ <string id="tasks_agroprom_9">
+  <text>Zadov</text>
+  </string>
+ <string id="tasks_agroprom_10">
+  <text>Give the "Ruzhzho" and the padded jacket to Makhnovec</text>
+  </string>
+ <string id="tasks_agroprom_11">
+  <text>Makhnovec</text>
+  </string>
+ </string_table>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<string_table>
+
+	<string id="binocular">
+		<text>Binoculars</text>
+	</string>
+	<string id="binoc_tutorial">
+		<text>To use Binoculars, press ($$ACTION_wpn_5$$) (If you have one equipped)</text>
+	</string>
+
+	<string id="crouch">
+		<text>Crouching</text>
+	</string>
+
+	<string id="crouch_tutorial">
+		<text>To crouch, press ($$ACTION_crouch$$). To crouch even lower, press ($$ACTION_crouch$$) + ($$ACTION_accel$$).</text>
+	</string>
+	<string id="crouch_down_tutorial">
+		<text>To crouch lower, press ($$ACTION_crouch$$) + (Shift).</text>
+	</string>
+	
+	<string id="hide_weapon">
+		<text>Weapon Select/Hide</text>
+	</string>
+	<string id="hide_weapon_tutorial">
+		<text>Some stalkers won't want to talk if you stick your weapon in their face.\n
+		To hide your weapon, press the weapon select button again or switch to your Bolt with ($$ACTION_wpn_6$$).</text>
+	</string>
+
+	<string id="jump">
+		<text>Jumping</text>
+	</string>
+	<string id="jump_tutorial">
+		<text>Jumping will help climb on top of medium barriers. To jump, press ($$ACTION_jump$$).</text>
+	</string>
+
+	<string id="move_tutorial">
+		<text>Movement Types</text>
+	</string>
+
+	<string id="overload">
+		<text>Over-encumbered</text>
+	</string>
+	<string id="overload_tutorial">
+		<text>When the weight of your gear exceeds your limits, stamina will be lost very quickly.\n
+		You can monitor the current weight of your equipment and the maximum weight you can carry in your inventory.</text>
+	</string>
+
+	<string id="radiation">
+		<text>Radiation</text>
+	</string>
+	<string id="radiation_tutorial">
+		<text>Wearing radioactive artifacts on the belt or entering an area with a high level of background radiation will cause loss of health and signs of radiation poisoning. Effects of radiation can be countered by using items such as Anti-radiation Drugs or Vodka.</text>
+	</string>
+
+	<string id="relation">
+		<text>Disposition</text>
+	</string>
+	<string id="relation_tutorial">
+		<text>Helping other characters improves their attitude towards you, as well as your general reputation. Better attitude and higher reputation can mean gaining additional information or purchasing items for cheaper.</text>
+	</string>
+
+	<string id="sprint">
+		<text>Sprinting</text>
+	</string>
+	<string id="sprint_tutorial">
+		<text>To sprint, press ($$ACTION_sprint_toggle$$) while running. A sprinting character runs faster and jumps further, but tires more quickly and is unable to shoot.</text>
+	</string>
+
+	<string id="satiety">
+		<text>Starvation</text>
+	</string>
+	<string id="satiety_tutorial">
+		<text>Not eating for a while will cause your character to become hungry and eventually lose health. To prevent this, you must eat regularly.</text>
+	</string>
+
+	<string id="psy1">
+		<text>Psi-influence</text>
+	</string>
+	<string id="psy1_tutorial">
+		<text>Being in a psi-zone or in an encounter with a controller will eventually cause a total loss of consciousness leading to death or zombification.</text>
+	</string>
+
+	<string id="sleep">
+		<text>Sleep</text>
+	</string>
+	<string id="sleep_tutorial">
+		<text>Without sleep, your character will get sleepy and their stats will be negatively affected. To get sleep, find a bed and set the amount of time you want to sleep.\n
+		You can also use a Sleeping Bag (if you have one) by opening the inventory, activate the Sleeping Bag and setting the amount of time you want to sleep.</text>
+	</string>
+
+	<string id="disguise">
+		<text>Disguise</text>
+	</string>
+	<string id="disguise_tutorial">
+		<text>When disguised in a specific faction's uniform, it is possible to remain "under cover". Coming too close to an enemy and/or additionally carrying a weapon may break the disguise.\n
+		Friends may also take you for an enemy if you're observed from a long distance. If that happens, approach the NPC with weapon holstered to be recognized with.</text>
+	</string>
+	
+
+	<string id="tutorial">
+		<text>Training</text>
+	</string>
+
+	<string id="weakness">
+		<text>Fatigue</text>
+	</string>
+	<string id="weakness_tutorial">
+		<text>Running for a prolonged period of time causes fatigue. When exhausted, you will not be able to run and will instead move at walking pace. The more carried, the faster fatigue sets in. Standing still for a few seconds is often enough to recuperate.</text>
+	</string>
+
+	<string id="weapon">
+		<text>Weapon Condition</text>
+	</string>
+	<string id="weapon_tutorial">
+		<text>All weapons have a durability parameter. The lower a weapon's durability, the more often it jams. To unjam, reload the weapon by pressing $$ACTION_wpn_reload$$. Durability decreases with use.</text>
+	</string>
+
+	<string id="wound">
+		<text>Bleeding</text>
+	</string>
+	<string id="wound_tutorial">
+		<text>When struck, bleeding may occur which causes constant loss of health. The more serious the bleeding (a green icon indicates light bleeding / a red icon indicates a serious hemorrhage), the faster the rate at which health is lost. Bleeding will eventually stop with time, but even serious hemorrhages can be stopped immediately using Bandages.</text>
+	</string>
+
+	<string id="pda_diary_tutorial">
+		<text>In the deceased stalker's PDA, you found his observations after anomalies in tunnels. It turns out to be that he discovered the regularity of their work. You can read this information in your PDA in "Diary" section.</text>
+	</string>
+
+	<string id="tutor_ekonomy">
+		<text>... Let me tell you about the local economy. As you can see, there are two currencies here: rubles and artifacts. Artifacts, as a means of purchase and exchange for goods, have a significant advantage over money. Why so? Judge for yourself: money, as you know, tends to depreciate; as for the artifacts, then their unique properties are practically eternal. Each of them is a kind of accumulator of anomalous energy, which feeds its properties and has a reserve designed for hundreds of years. This was discovered by scientists back when the very first samples of artifacts started to reach the outside world, so everyone knows it very well. Now traders are much more willing to accept artifacts as payment than rubles, and some goods or services they sell only in exchange for the creations of the Zone. This applies, for example, to useful equipment, repairs, or good weapons.</text>
+	</string>
+
+	<string id="tutor_af_ranks">
+		<text>...I want to warn you from the very beginning: if you are lucky enough to find an artifact, don't be in a hurry to part with it. Examine it properly first of all for radioactivity, and then for other properties. All artifacts are divided into five categories, depending on the strength of the properties that they possess. Artifacts of the first category have weakly pronounced positive properties and strongly pronounced negative ones. The artifacts of the third category are exactly the opposite, while those of the second category have practically balanced properties in terms of potential. As for the fourth category, then these are extremely rare breeds of the Zone, so little is known about their properties. But it is known that they have no negative properties, which gives them a special value. There is another category - Legendary Artifacts. There are only three of them, I was once told about them, but I do not remember their names. All I remember is that each of them has very powerful positive properties, and probably more than one.</text>
+	</string>
+
+	<string id="tutor_weapons">
+		<text>... As you can see, weapons play an important role in life here. To protect yourself from mutants or enemies, you have to have a good, accurate and killing gun, I think that's understandable. But the problem is that the stalkers can't take weapons with them into the zone: they are mostly poor people, they came here for the money, so they have nothing to buy weapons with. Local traders help them: they buy old weapons from the black market and the corrupt military and sell them to the stalkers at a discount. The trouble is that most of the weapons are very old and worn out. The local population have the right hands and keep the gun clean we know how, but not all. Many of the newcomers, like you, get their first weapon in battle, but keep in mind: if the gun or automatic rifle falls out of the hands of the killed enemy, it means he fell down. It fell on the ground, so it's more likely to have been hit by soil or sand. So if your trophy gun suddenly jams at the most crucial moment, know this: you need to keep your weapon in good condition. There are special tool kits for this purpose, you can find them on sale at the dealers.</text>
+	</string>
+
+	<string id="tutor_radseek">
+		<text>... Okay, now about the radiation. As you know, the Zone is an area of radiation disaster, so there are a lot of places where the background radiation is off the scale. Many stalkers suffer from radiation sickness. If suddenly your eyes go dark, you feel nauseous and have a metallic taste in your mouth, you have symptoms of minor radiation contamination. But if you have a persistent headache, red eyes and hair spilling out - you got a lot of X-rays. You must immediately leave the contaminated area and take anti-radiation drugs to remove the nuclides from your body. Radiation itself goes out of the body very slowly, and if you catch too high a dose, you may not live to see it completely out of your body. It is better to carry a Geiger counter, which will warn you about high radiation background in a particular area.</text>
+	</string>
+
+	<string id="tutor_shooting">
+		<text>... Weapons are your tool in the Zone that will help you survive. However, like any tool, you need to know how to use it properly. The better and more accurate you know how to shoot, the more likely you are to come out the winner in a fight with enemies. Remember: the shooter's location and the position of his body play an important role when shooting. The more comfortable you are and the tighter you hold the barrel, the more accurate your bullets will be. This is especially true for sniper weapons. Have you ever seen a sniper making a sequence of accurate shots one after the other from a standing-up position? Certainly not, because a real sniper before an accurate shot always takes a prone position or sits down low, putting his hand with the gun on the bent knee - so that the barrel doesn't move from side to side under the weight of the rifle. You should do the same if you want to shoot accurately with a sniper weapon.</text>
+	</string>
+
+</string_table>

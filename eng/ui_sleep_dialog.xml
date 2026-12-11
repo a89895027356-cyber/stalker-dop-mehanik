@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<string_table>
+
+	<string id="sleep_title_1">
+		<text>Sleep until...</text>
+	</string>
+	<string id="sleep_warning_radiation">
+		<text>Cannot sleep when irradiated.</text>
+	</string>
+	<string id="sleep_warning_surge">
+		<text>Cannot sleep during a blowout.</text>
+	</string>
+	<string id="sleep_warning_enemy">
+		<text>Cannot sleep with enemies around.</text>
+	</string>
+	<string id="sleep_warning_satiety_or_bleeding">
+		<text>Cannot sleep when famished or bleeding heavily.</text>
+	</string>
+	<string id="st_sleep_hours">
+		<text>h</text>
+	</string>
+	<string id="barman_sleep_dialog_1">
+		<text>Do you have a bed to spare for me?</text>
+	</string>
+	<string id="barman_sleep_dialog_2">
+		<text>Well, there's a place to sleep in the back. Tell the guard that I gave you permission. You can use it anytime you want.</text>
+	</string>
+	<string id="barman_sleep_dialog_3">
+		<text>Thanks.</text>
+	</string>
+	<string id="guard_sleep_dialog_1_1">
+		<text>Hello, Barkeep gave me permission to enter.</text>
+	</string>
+	<string id="guard_sleep_dialog_1_2">
+		<text>I don't care. No one is going to get in there. End of discussion.</text>
+	</string>
+	<string id="guard_sleep_dialog_1_3">
+		<text>You're kidding, right?</text>
+	</string>
+	<string id="guard_sleep_dialog_2_1">
+		<text>Let me in.</text>
+	</string>
+	<string id="guard_sleep_dialog_2_2">
+		<text>You again?</text>
+	</string>
+	<string id="guard_sleep_dialog_2_3">
+		<text>Yup...</text>
+	</string>
+	
+</string_table>

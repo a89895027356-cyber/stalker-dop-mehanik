@@ -1,0 +1,56 @@
+<!--
+	ITEM
+-->
+
+	<string id="main_item_case_esc_name">
+		<text>Fox's Documents</text>
+	</string>
+	<string id="item_case_esc_desc">
+		<text>Documents belonging to Fox.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
+	</string>
+
+<!--
+	QUEST
+-->
+
+	<string id="esc_main_case_to_trader">
+		<text>Take Fox's docs to Sidorovich</text>
+	</string>
+	<string id="esc_main_case_to_trader_1">
+		<text>Bring Fox's docs to Sidorovich</text>
+	</string>
+	<string id="esc_main_case_to_trader_text">
+		<text>Fox asked me to find a briefcase he had dropped and take it to Sidorovich. It contains some old papers that had been stolen from the army cordon. Apparently he has more important business to deal with than play courier for the trader, acts as if he doesn't give a shit anymore. He said the case was stashed behind the southern outpost's fence, near a toilet and a heap of rubbish. Man, he couldn't have found a "better" place to drop it off...</text>
+	</string>
+	<string id="esc_main_case_to_trader_2">
+		<text>Find the case that was stolen by Fox.</text>
+	</string>
+	<string id="esc_main_case_to_trader_3">
+		<text>Fox dropped off his case somewhere here...</text>
+	</string>
+
+	<string id="escape_trader_start_dialog_07770">
+        	<text>Hmm... interesting... Nothing special, but it sheds some more light on the matter... It looks like not all the docs are here. There must be another briefcase somewhere with the rest of them. Here's a small present for your trouble, Marked One. And tell Fox... No, better if I get in touch with him myself.</text>
+	</string>
+	<string id="escape_trader_start_dialog_07771">
+        	<text>Look, here's a briefcase with some papers. Fox asked me to bring it to you. He said he had stolen it from the military outpost...</text>
+	</string>
+
+	<string id="escape_fox_hello_dialog_3111000">
+        	<text>Hey, Marked One, there are some docs I've happened to filch from the military outpost some time ago. Would you care to take them to Sidorovich? I have dropped off the briefcase outside of the military cordon, around the side beyond the barbed wire fence. I'd do it myself but I really have to meet someone here urgently, so I cannot leave. You mind doing the legwork? It's just a simple courier job, I really don't have much time for these things anymore. The soldiers there are drunk most of the time so stay low in the grass and move slowly, the sentries won't see you approach. Oh, and the whole area is also a minefield, but if you move slowly and carefully, you'll be able to avoid the landmines. Get behind the barbed wire fence via the fallen tree over there, then move towards the compound to a pile of garbage... There's an old toilet nearby, so you won't miss the place - you'll smell it, ha-ha... Sidorovich is quite interested in those papers, so you won't regret the efforts!</text>
+	</string>
+	<string id="escape_fox_hello_dialog_3111003">
+        	<text>You see, Marked One, I need some papers to be delivered to Sidorovich... The problem is, I left the briefcase near that place some time ago as I was nearly caught by the soldiers. I'd do it myself but I really have to meet someone here urgently, so I cannot leave. You mind doing the legwork? It's just a simple courier job, I really don't have much time for these things anymore. The only risk for you is the minefield on the way to the cordon so treat lightly, get behind the wire via the tree-trunk over there, then along the fence to a pile of garbage... There's an old toilet nearby, so you won't miss the place - you'll smell it, ha-ha... Sidorovich is quite interested in those papers, so you won't regret the efforts!</text>
+	</string>
+	<string id="escape_fox_hello_dialog_3111001">
+        	<text>Sure, I can, why not.</text>
+	</string>
+	<string id="escape_fox_hello_dialog_3111002">
+        	<text>Sorry, I can not - I've got my hands full.</text>
+	</string>
+	<string id="escape_fox_hello_dialog_3111004">
+        	<text>You've been asking for help, haven't you?</text>
+	</string>

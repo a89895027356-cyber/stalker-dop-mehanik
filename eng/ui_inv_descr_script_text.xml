@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+	<string id="descr_condition">
+		<text>Condition</text>
+	</string>
+	<string id="descr_cost">
+		<text>Price</text>
+	</string>
+	<string id="descr_rub">
+		<text>rubles</text>
+	</string>
+	<string id="descr_weight">
+		<text>Weight</text>
+	</string>
+	<string id="descr_kg">
+		<text>kg</text>
+	</string>
+	<string id="descr_weight_power">
+		<text>Carry weight</text>
+	</string>
+	<string id="descr_damage">
+		<text>Weapon damage</text>
+	</string>
+	<string id="descr_damage_ammo">
+		<text>Ammo damage</text>
+	</string>
+	<string id="descr_distance">
+		<text>Range</text>
+	</string>
+	<string id="descr_knife_distance">
+		<text>Melee range</text>
+	</string>
+	<string id="descr_radius">
+		<text>Blast radius</text>
+	</string>
+	<string id="descr_meters">
+		<text>m</text>
+	</string>
+	<string id="descr_rate">
+		<text>Fire rate</text>
+	</string>
+	<string id="descr_speed">
+		<text>RPM</text>
+	</string>
+	<string id="descr_mag_size">
+		<text>Magazine size</text>
+	</string>
+	<string id="descr_ammo">
+		<text>rounds</text>
+	</string>
+	<string id="descr_wear_per_use">
+		<text>Wear per use</text>
+	</string>
+	<string id="descr_wear_per_shot">
+		<text>Wear per shot</text>
+	</string>
+	<string id="descr_accuracy">
+		<text>Accuracy</text>
+	</string>
+
+	<string id="descr_ammo_weapon">
+		<text>Ammunition</text>
+	</string>
+	<string id="descr_scope">
+		<text>Scope</text>
+	</string>
+	<string id="descr_scopes">
+		<text>Scopes</text>
+	</string>
+	<string id="descr_silencer">
+		<text>Suppressor</text>
+	</string>
+	<string id="descr_pg">
+		<text>Grenade launcher</text>
+	</string>
+
+	<string id="descr_time">
+		<text>Duration</text>
+	</string>
+	<string id="descr_seconds">
+		<text>sec</text>
+	</string>
+
+	<string id="descr_intox">
+		<text>Toxicity</text>
+	</string>
+ </string_table>
