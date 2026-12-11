@@ -1,54 +1,54 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
 <string id="mil_crazy_flash_info_name">
-  <text>Р¤Р»РµС€РєР° Р‘РµР·СѓРјРЅРѕРіРѕ СЃС‚Р°Р»РєРµСЂР°</text>
+  <text>Флешка Безумного сталкера</text>
 </string>
 <string id="mil_flash_ugrumy_name">
-  <text>Р¤Р»РµС€РєР° РЈРіСЂСЋРјРѕРіРѕ СЃС‚Р°Р»РєРµСЂР°</text>
+  <text>Флешка Угрюмого сталкера</text>
 </string>
 <string id="mil_courier_doc_name">
-  <text>Р”РѕРєСѓРјРµРЅС‚С‹ РєСѓСЂСЊРµСЂР°</text>
+  <text>Документы курьера</text>
 </string>
 <string id="mil_flash_bandit_name">
-  <text>Р¤Р»РµС€РєР° Р‘Р°РЅРґРёС‚Р°</text>
+  <text>Флешка Бандита</text>
 </string>
 <string id="mil_flash_max_name">
-  <text>Р¤Р»РµС€РєР° РњР°РєСЃР°</text>
+  <text>Флешка Макса</text>
 </string>
   <string id="znahar_infa_name">
-    <text>Р–СѓСЂРЅР°Р» Р—РЅР°С…Р°СЂСЏ. Р‘С‹С‚СЊ РЅР°С‡РµРєСѓ.</text>
+    <text>Журнал Знахаря. Быть начеку.</text>
   </string>
   <string id="indian_infa_name">
-    <text>Р‘Р»РѕРєРЅРѕС‚ РРЅРґРµР№С†Р°. РћРіРѕРЅСЊРєРё.</text>
+    <text>Блокнот Индейца. Огоньки.</text>
   </string>
   <string id="kapitan_infa_name">
-    <text>Р”РЅРµРІРЅРёРє РљР°РїРёС‚Р°РЅР°. РќР°С‡Р°Р»Рѕ Рё РєРѕРЅРµС†.</text>
+    <text>Дневник Капитана. Начало и конец.</text>
   </string>
   <string id="mikluha_infa_name">
-    <text>Р”Р°РЅС‹Рµ РёР· РџР”Рђ РњРёРєР»СѓС…Рё</text>
+    <text>Даные из ПДА Миклухи</text>
   </string>
   <string id="cherep_shron_name">
-    <text>РЎР’Р” Р§РµСЂРµРїР°</text>
+    <text>СВД Черепа</text>
   </string>
   <string id="voron_infa_name">
-    <text>Р—Р°РјРµС‚РєРё СЃСѓРјР°СЃС€РµРґС€РµРіРѕ</text>
+    <text>Заметки сумасшедшего</text>
   </string>
   <string id="voron_notebook_info_name">
-    <text>РќРѕСѓС‚Р±СѓРє Р’РѕСЂРѕРЅР°. Р—РѕР»РѕС‚РѕР№ С€Р°СЂ, РІРёРґ1</text>
+    <text>Ноутбук Ворона. Золотой шар, вид1</text>
   </string>
   <string id="voron_notebook_info2_name">
-    <text>РќРѕСѓС‚Р±СѓРє Р’РѕСЂРѕРЅР°. Р—РѕР»РѕС‚РѕР№ С€Р°СЂ, РІРёРґ2</text>
+    <text>Ноутбук Ворона. Золотой шар, вид2</text>
   </string>
   <string id="voron_notebook_info3_name">
-    <text>РќРѕСѓС‚Р±СѓРє Р’РѕСЂРѕРЅР°. РџРѕСЃР»Р°РЅРёРµ РњР°РіРёСЃС‚СЂСѓ.</text>
+    <text>Ноутбук Ворона. Послание Магистру.</text>
   </string>
   <string id="voron_notebook_info4_name">
-    <text>РќРѕСѓС‚Р±СѓРє Р’РѕСЂРѕРЅР°. Р›РµРіРµРЅРґР°.</text>
+    <text>Ноутбук Ворона. Легенда.</text>
   </string>
   <string id="kapitan_map_name">
-    <text>РљРѕРїРёСЏ РєР°СЂС‚С‹ РљР°РїРёС‚Р°РЅР°</text>
+    <text>Копия карты Капитана</text>
   </string>
   <string id="ahill_shron_name">
-    <text>РљРѕР»Р»РµРєС†РёСЏ РђС…РёР»Р»Р°</text>
+    <text>Коллекция Ахилла</text>
   </string>
 </string_table>

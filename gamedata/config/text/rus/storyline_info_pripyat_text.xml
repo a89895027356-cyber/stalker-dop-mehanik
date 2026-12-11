@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="haron_infa_name">
-    <text>Р”Р°РЅС‹Рµ РёР· РџР”Рђ РҐР°СЂРѕРЅР°</text>
+    <text>Даные из ПДА Харона</text>
   </string>
 </string_table>

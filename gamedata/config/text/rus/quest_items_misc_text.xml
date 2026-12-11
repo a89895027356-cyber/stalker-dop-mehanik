@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="mil_svoboda_leader_pda_desc">
   <text>Svoboda Leader PDA</text>
@@ -13,6 +13,6 @@
   <text>CodeX-18</text>
   </string>
  <string id="shevron">
-  <text>ΠΠµΠ΄Π°Π»ΡΠΉΠΎΠ½</text>
+  <text>Μεδΰλόιξν</text>
   </string>
  </string_table>

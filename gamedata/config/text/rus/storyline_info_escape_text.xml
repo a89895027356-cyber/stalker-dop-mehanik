@@ -1,27 +1,27 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
 <string id="storyline_fox_flash_info_name">
-  <text>Р¤Р»РµС€РєР° РўРѕР»РёРєР°</text>
+  <text>Флешка Толика</text>
 </string>
 <string id="storyline_seryi_info_name">
-  <text>Р¤Р»РµС€РєР° РЎРµСЂРѕРіРѕ</text>
+  <text>Флешка Серого</text>
 </string>
 <string id="tutorial_secret_place_name">
-  <text>Р¤Р»РµС€РєР° РјРµСЂС‚РІРѕРіРѕ СЃС‚Р°Р»РєРµСЂР°</text>
+  <text>Флешка мертвого сталкера</text>
 </string>
 <string id="esc_kolyan_lost_name">
-  <text>Р¤Р»РµС€РєР° Р±Р°РЅРґРёС‚Р°</text>
+  <text>Флешка бандита</text>
 </string>
 <string id="tutorial_moving_anomaly_name">
-  <text>Р¤Р»РµС€РєР° РјРµСЂС‚РІРѕРіРѕ РЅРѕРІРёС‡РєР°</text>
+  <text>Флешка мертвого новичка</text>
 </string>
   <string id="siviy_infa_name">
-    <text>Р—Р°РїРёСЃРєРё РЎРёРІРѕРіРѕ. РЎРЅР°С‡Р°Р»Р° РЅР°СЃ Р±С‹Р»Рѕ РїСЏС‚РµСЂРѕ.</text>
+    <text>Записки Сивого. Сначала нас было пятеро.</text>
   </string>
   <string id="zmey_infa_name">
-    <text>Р”РЅРµРІРЅРёРє Р—РјРµСЏ. РџСЂРёРіРѕС‚РѕРІР»РµРЅРёРµ.</text>
+    <text>Дневник Змея. Приготовление.</text>
   </string>
   <string id="infa_about_strelok_name">
-    <text>Р”Р°РЅС‹Рµ СЃ С„Р»РµС€РєРё РЅРµРёР·РІРµСЃС‚РЅРѕРіРѕ</text>
+    <text>Даные с флешки неизвестного</text>
   </string>
 </string_table>

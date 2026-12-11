@@ -1,1065 +1,1065 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="dn_0">
-  <text>Р§С‚Рѕ Р·Р° РїРѕС…РµСЂРµРЅСЊ?</text>
+  <text>Что за похерень?</text>
   </string>
  <string id="dn_1">
-  <text>Р—РЅР°РєРѕРј СЃ РЅРёРј Р±С‹Р», Р¶Р°Р»РєРѕ РїР°СЂРЅСЏ</text>
+  <text>Знаком с ним был, жалко парня</text>
   </string>
  <string id="dn_2">
-  <text>РЎР°С…Р°СЂРѕРІ, РµСЃР»Рё СЌС‚Рѕ РІС‹Р±СЂРѕСЃ, СЃРєРёРЅСЊ РјРЅРµ СЃРѕРѕР±С‰РµРЅРёРµ</text>
+  <text>Сахаров, если это выброс, скинь мне сообщение</text>
   </string>
  <string id="dn_3">
-  <text>РљРѕР»РёС‡РµСЃС‚РІРѕ РІС‹Р±СЂРѕСЃРѕРІ РЅРµСѓРјРѕР»РёРјРѕ СЂР°СЃС‚С‘С‚</text>
+  <text>Количество выбросов неумолимо растёт</text>
   </string>
  <string id="dn_4">
-  <text>РњРѕР¶РµС‚ СЌС‚Рѕ Р±С‹Р» СЃСѓРёС†РёРґ</text>
+  <text>Может это был суицид</text>
   </string>
  <string id="dn_5">
-  <text>Р”Р°РІРЅРѕ С‚Р°РєРѕР№ С…СЂРµРЅРё РЅРµ РІРёРґРµР»</text>
+  <text>Давно такой хрени не видел</text>
   </string>
  <string id="dn_6">
-  <text>РЎСѓРєРё! РўР°РєРѕРіРѕ С‡РµР»РѕРІРµРєР° РїРѕРіСѓР±РёР»Рё! РќР°Р№РґСѓ - Р¶РѕРїСѓ РЅР° Р±СЂРёС‚Р°РЅСЃРєРёР№ С„Р»Р°Рі РїРѕСЂРІСѓ!</text>
+  <text>Суки! Такого человека погубили! Найду - жопу на британский флаг порву!</text>
   </string>
  <string id="dn_7">
-  <text>РўСЂСѓРїРѕРј Р±РѕР»СЊС€Рµ - С‚СЂСѓРїРѕРј РјРµРЅСЊС€Рµ, С…РµС…!</text>
+  <text>Трупом больше - трупом меньше, хех!</text>
   </string>
  <string id="dn_8">
-  <text>Рћ! РЎРёРґСЂС‹С‡, С…РѕС‚СЊ Рё РЅРµ СЏ СѓР±РёР» РµРіРѕ, РЅРѕ СЃ С‚РµР±СЏ РІСЃС‘-СЂР°РІРЅРѕ РїСЂРёС‡РёС‚Р°РµС‚СЃСЏ!</text>
+  <text>О! Сидрыч, хоть и не я убил его, но с тебя всё-равно причитается!</text>
   </string>
  <string id="dn_9">
-  <text>Р‘Р°СЂРјРµРЅ, С‡С‘ РґРµР»Р°С‚СЊ-С‚Рѕ С‚РµРїРµСЂСЊ? Р›Р°РґРЅРѕ, РїРѕР№РґСѓ РїРѕСЃРјРѕС‚СЂСЋ РЅР° С‚СЂСѓРї, РІРґСЂСѓРі РЅР° С„Р»РµС€РєРµ РёРЅС„Р° СЌС‚Р° РµСЃС‚СЊ... Р•СЃР»Рё С‡С‘, РїРёС€Рё РІ Р»РёС‡РєСѓ.</text>
+  <text>Бармен, чё делать-то теперь? Ладно, пойду посмотрю на труп, вдруг на флешке инфа эта есть... Если чё, пиши в личку.</text>
   </string>
  <string id="dn_10">
-  <text>РћР±Р°-РЅР°, С…РѕРґРёР»-С‚Рѕ СЃ С‚Р°РєРѕР№-С‚Рѕ РїСѓС€РєРѕР№, Р° РѕС‚Р±РёС‚СЊСЃСЏ РЅРµ СЃРјРѕРі... РџРѕР№РґСѓ РїСЂРѕРіСѓР»СЏСЋСЃСЊ Р·Р° РµРіРѕ СЃС‚РІРѕР»РѕРј... Р•СЃР»Рё С‡С‘, С‚Рѕ СЏ С‘Рµ РїРµСЂРІС‹Р№ Р·Р°Р±РёР»!</text>
+  <text>Оба-на, ходил-то с такой-то пушкой, а отбиться не смог... Пойду прогуляюсь за его стволом... Если чё, то я ёе первый забил!</text>
   </string>
  <string id="dn_11">
-  <text>Р­С…, СЃРѕР±Р°РєРµ - СЃРѕР±Р°С‡СЊСЏ СЃРјРµСЂС‚СЊ.</text>
+  <text>Эх, собаке - собачья смерть.</text>
   </string>
  <string id="dn_12">
-  <text>РЁР°РєР°Р»СЊС‘ СЃРѕРІСЃРµРј РѕР·РІРµСЂРµР»Рѕ, РґР°РІРЅРѕ РїРѕСЂР° СЌС‚РёС… СѓСЂРѕРґРѕРІ РІ СЂР°СЃС…РѕРґ...</text>
+  <text>Шакальё совсем озверело, давно пора этих уродов в расход...</text>
   </string>
  <string id="dn_13">
-  <text>РЈСЂРѕРґС‹! РњР°С‚СЊ РёС…! РЎРѕРІСЃРµРј СЃС‚СЂР°С… РїРѕС‚РµСЂСЏР»Рё!... &#8199;</text>
+  <text>Уроды! Мать их! Совсем страх потеряли!... &#8199;</text>
   </string>
  <string id="dn_14">
-  <text>Р­СЌСЌСЌСЌСЌ... РќСѓ С‡С‘, Р±СЂР°С‚С†С‹?! РљС‚Рѕ СЃРѕ РјРЅРѕР№ РєСЂС‹СЃ СЌС‚РёС… РјРѕС‡РёС‚СЊ?!... &#8199;</text>
+  <text>Ээээээ... Ну чё, братцы?! Кто со мной крыс этих мочить?!... &#8199;</text>
   </string>
  <string id="dn_15">
-  <text>Р”Р° РєРѕРіРґР° Р¶ СЌС‚Рѕ РєРѕРЅС‡РёС‚СЃСЏ?!... &#8199;</text>
+  <text>Да когда ж это кончится?!... &#8199;</text>
   </string>
  <string id="dn_16">
-  <text>РўРІРѕСЋ РјР°С‚СЊ! Рђ СЏ-С‚Рѕ РґСѓРјР°Р», С‡С‚Рѕ РІСЃРµС… РїРѕСЂРµС€РёР»...</text>
+  <text>Твою мать! А я-то думал, что всех порешил...</text>
   </string>
  <string id="dn_17">
-  <text>РњР»СЏ, С‚РѕР»СЊРєРѕ РІС‡РµСЂР° СЃ РЅРёРј РІРёРґРµР»РёСЃСЊ...   Р–Р°Р»СЊ РїР°С†Р°РЅР°...</text>
+  <text>Мля, только вчера с ним виделись...   Жаль пацана...</text>
   </string>
  <string id="dn_18">
-  <text>Р—РµРјР»СЏ РїСѓС…РѕРј! РҐРѕСЂРѕС€РёР№ СЃС‚Р°Р»РєРµСЂ Р±С‹Р»...   РџРѕР№РґСѓ РљРџРљ РїРѕРґР±РµСЂСѓ, РјРѕР¶ С…Р°Р±Р°СЂ РѕСЃС‚Р°Р»СЃСЏ...</text>
+  <text>Земля пухом! Хороший сталкер был...   Пойду КПК подберу, мож хабар остался...</text>
   </string>
  <string id="dn_19">
-  <text>Р§С‚Рѕ СЃ Р·РѕРЅРѕР№ РїСЂРѕРёСЃС…РѕРґРёС‚?...  Р Р°РЅСЊС€Рµ РІРѕС‚ Р·Р° С…Р°Р±Р°СЂРѕРј С…РѕРґРёР»Рё, Р±РѕСЏР»РёСЃСЊ РјРѕРЅСЃС‚СЂРѕРІ Рё Р°РЅРѕРјР°Р»РёР№, Р° СЃРµР№С‡Р°СЃ Рё Р±СЂР°С‚Р° СЃС‚Р°Р»РєРµСЂР° РѕРїР°СЃР°С‚СЊСЃСЏ РїСЂРёС…РѕРґРёС‚СЃСЏ...</text>
+  <text>Что с зоной происходит?...  Раньше вот за хабаром ходили, боялись монстров и аномалий, а сейчас и брата сталкера опасаться приходится...</text>
   </string>
  <string id="dn_20">
-  <text>РќСѓ РІРѕС‚ Рё РµС‰С‘ РѕРґРёРЅ РєРѕРЅРєСѓСЂРµРЅС‚ РІ РјРёСЂ РёРЅРѕР№ РѕС‚РѕС€С‘Р»... РђРјРёРЅСЊ!...</text>
+  <text>Ну вот и ещё один конкурент в мир иной отошёл... Аминь!...</text>
   </string>
  <string id="dn_21">
-  <text>Рђ РіРѕРІРѕСЂРёР» - Р·Р°РіРѕРІРѕСЂС‘РЅРЅС‹Р№!...   С…РµС…!...</text>
+  <text>А говорил - заговорённый!...   хех!...</text>
   </string>
  <string id="dn_22">
-  <text>Р’РѕС‚ РјР»СЏ, Р° РѕРЅ РјРЅРµ РґРµРЅРµРі РґРѕР»Р¶РµРЅ!</text>
+  <text>Вот мля, а он мне денег должен!</text>
   </string>
  <string id="dn_23">
-  <text>Р§С‚Рѕ Сѓ РЅРµРіРѕ Р±С‹Р»Рѕ РїСЂРё СЃРµР±Рµ? РР»СЊ РІСЃС‘ СѓР±РёР№С†Р° РІС‹РіСЂРµР±?</text>
+  <text>Что у него было при себе? Иль всё убийца выгреб?</text>
   </string>
  <string id="dn_24">
-  <text>РўР°РєРѕРіРѕ С‡РµР»РѕРІРµРєР° РїРѕРіСѓР±РёР»Рё!!!</text>
+  <text>Такого человека погубили!!!</text>
   </string>
  <string id="dn_25">
-  <text>РќСѓ Рё РїРѕРґРµР»РѕРј РµРјСѓ!!!</text>
+  <text>Ну и поделом ему!!!</text>
   </string>
  <string id="dn_26">
-  <text>РЇ РЅРµРґР°Р»РµРєРѕ! РњРѕРіСѓ РїРѕРјРѕС‡СЊ!</text>
+  <text>Я недалеко! Могу помочь!</text>
   </string>
  <string id="dn_27">
-  <text>Р”СЂСѓРіР° РјРѕРµРіРѕ СЃРІРѕР»РѕС‡Рё СѓР±РёР»Рё! РџР°СЂРЅРё, РІС‹ РЅРµ РІРёРґРµР»Рё РєС‚Рѕ СЌС‚Рѕ СЃРґРµР»Р°Р»? Р•СЃР»Рё РІРёРґРµР»Рё, СЃС‚СѓРєРЅРёС‚Рµ РІ Р»РёС‡РєСѓ</text>
+  <text>Друга моего сволочи убили! Парни, вы не видели кто это сделал? Если видели, стукните в личку</text>
   </string>
  <string id="dn_28">
-  <text>РћРґРЅРёРј 'СЃС‚Р°СЂРёРєРѕРј' РјРµРЅСЊС€Рµ.</text>
+  <text>Одним 'стариком' меньше.</text>
   </string>
  <string id="dn_29">
-  <text>РњРµС‡РµРЅС‹Р№, РЅРµР±РѕР№СЃСЊ, РїСЂРёР±РёР» Р±РµРґРЅРѕРіРѕ.</text>
+  <text>Меченый, небойсь, прибил бедного.</text>
   </string>
  <string id="dn_30">
-  <text>Р–РѕРїРѕР№ С‡СѓСЋ, РЅРµ Рє РґРѕР±СЂСѓ СЌС‚Рѕ...</text>
+  <text>Жопой чую, не к добру это...</text>
   </string>
  <string id="dn_31">
-  <text>РќСѓ РіРѕРІРѕСЂРёР» Р¶Рµ СЏ РµРјСѓ, С‡С‚Рѕ С‚Р°Рј С‚РІР°СЂРё СЌС‚Рё С€Р»СЏСЋС‚СЃСЏ! РќРµ РїРѕСЃР»СѓС€Р°Р», Рё РІРѕС‚ СЂРµР·СѓР»СЊС‚Р°С‚...</text>
+  <text>Ну говорил же я ему, что там твари эти шляются! Не послушал, и вот результат...</text>
   </string>
  <string id="dn_32">
-  <text>РќРµСѓРґР°С‡РЅРёРє...</text>
+  <text>Неудачник...</text>
   </string>
  <string id="dn_33">
-  <text>РЇ РїСѓРїРµСЋ... Р“РѕРІРѕСЂРёР», С‡С‚Рѕ Р±РµР·РѕРїР°СЃРЅРѕ С‚Р°Рј, Р±РµР·РѕРїР°СЃРЅРѕ... РҐРѕСЂРѕС€Рѕ С‡С‚Рѕ СЏ РѕС‚РєР°Р·Р°Р»СЃСЏ РІ РїРѕСЃР»РµРґРЅРёР№ РјРѕРјРµРЅС‚ СЃ РЅРёРј РёРґС‚Рё, Р° С‚Рѕ Р±С‹, РіР»СЏРґРёС€СЊ, СЂСЏРґРѕРј СЃ РЅРёРј РїРѕР»С‘Рі...</text>
+  <text>Я пупею... Говорил, что безопасно там, безопасно... Хорошо что я отказался в последний момент с ним идти, а то бы, глядишь, рядом с ним полёг...</text>
   </string>
  <string id="dn_34">
-  <text>РќРґР°... РџСЂРѕРіСѓР»СЏР»СЃСЏ Р·Р° С…Р°Р±Р°СЂРѕРј... РЎСѓРґСЊР±Р°...</text>
+  <text>Нда... Прогулялся за хабаром... Судьба...</text>
   </string>
  <string id="dn_35">
-  <text>Р§С‚Рѕ СЃРєР°Р·Р°С‚СЊ?...   Р—РѕРЅР° РґР»СЏ СЃС‚Р°Р»РєРµСЂР° РЅРµ РјРµСЃС‚Рѕ РґР»СЏ РїСЂРѕРіСѓР»РєРёвЂ¦</text>
+  <text>Что сказать?...   Зона для сталкера не место для прогулки…</text>
   </string>
  <string id="dn_36">
-  <text>РЎС‚СЂР°С€РЅР°СЏ СЃРјРµСЂС‚СЊ! РќР°РґРµСЋСЃСЊ РЅРµ РјСѓС‡РёР»СЃСЏ Р±СЂР°РґСЏРіР°...</text>
+  <text>Страшная смерть! Надеюсь не мучился брадяга...</text>
   </string>
  <string id="dn_37">
-  <text>Р’С‡РµСЂР° С‚РѕР»СЊРєРѕ С‚Р°Рј Р·Р°С‡РёСЃС‚РєСѓ РґРµР»Р°Р»Рё, С‚СЂРѕРїРєСѓ СЃРґРµР»Р°С‚СЊ РЅР°РґРѕ Р±С‹Р»Рѕ...  РњР»СЏ...</text>
+  <text>Вчера только там зачистку делали, тропку сделать надо было...  Мля...</text>
   </string>
  <string id="dn_38">
-  <text>Р”Р° РіРѕРІРѕСЂРёР» СЏ РІСЃРµРј СѓР¶Рµ - РЅРµ С…РѕРґРёС‚СЊ РІ С‚Рѕ РјРµСЃС‚Рѕ, С‚РІР°СЂРµР№ РЅРµ РјРµСЂРµРЅРѕ!... РџРѕС‡РµРјСѓ Р§Рµ РІ СЃРµС‚СЊ РЅРµ СЃРєРёРЅСѓР»?...</text>
+  <text>Да говорил я всем уже - не ходить в то место, тварей не мерено!... Почему Че в сеть не скинул?...</text>
   </string>
  <string id="dn_39">
-  <text>РҐРѕСЂРѕС€РёР№ РјСѓР¶РёРє Р±С‹Р», СЂРёСЃРєРѕРІС‹Р№, С…Р°Р±Р°СЂРѕРј РґРµР»РёР»СЃСЏ РєРѕРіРґР° С‚СѓРіРѕ Р±С‹Р»Рѕ, Р·РµРјР»СЏ РїСѓС…РѕРј, Р±СЂР°С‚ СЃС‚Р°Р»РєРµСЂ!</text>
+  <text>Хороший мужик был, рисковый, хабаром делился когда туго было, земля пухом, брат сталкер!</text>
   </string>
  <string id="dn_40">
-  <text>Р•С‰С‘ РѕРґРёРЅ РІ Р·РѕРЅСѓ РїРѕРїС‘СЂСЃСЏ, РєРѕРіРґР° СѓР¶Рµ СЂР°Р·СѓРјСѓ РЅР°Р±РµСЂСѓС‚СЃСЏ?...   Р’СЃРµ Р¶Рµ Р·РЅР°СЋС‚ - РЅРµ РјРµРЅСЊС€Рµ С‡РµРј РїРѕ РїРѕ РґРІРѕРµ С…РѕРґРёС‚СЊ РЅР°РґРѕ!...</text>
+  <text>Ещё один в зону попёрся, когда уже разуму наберутся?...   Все же знают - не меньше чем по по двое ходить надо!...</text>
   </string>
  <string id="dn_41">
-  <text>Р Р°Р·РѕСЂРІР°Р»Рё Р±СЂРѕРґСЏРіСѓ!... РќСѓ СѓР¶ РЅРµС‚, СЏ СЂР°РЅСЊС€Рµ РїСѓР»СЋ РІ РіРѕР»РѕРІСѓ СЃРµР±Рµ РїСѓС‰Сѓ!...</text>
+  <text>Разорвали бродягу!... Ну уж нет, я раньше пулю в голову себе пущу!...</text>
   </string>
  <string id="dn_42">
-  <text>РўР°Р°Рє... Р“РґРµ СЌС‚Рѕ РѕРЅ РЅР°РїРѕСЂРѕР»СЃСЏ?...  РќР°РґРѕ СЃСЂРёСЃРѕРІР°С‚СЊ РєРѕРѕСЂРґРёРЅР°С‚С‹...</text>
+  <text>Таак... Где это он напоролся?...  Надо срисовать координаты...</text>
   </string>
  <string id="dn_43">
-  <text>Р‘СЊСЋС‚ С‚РІР°СЂРµР№ Р±СЊСЋС‚, Р° РёС… РІСЃС‘ Р±РѕР»СЊС€Рµ СЃС‚Р°РЅРѕРІРёС‚СЃСЏ...</text>
+  <text>Бьют тварей бьют, а их всё больше становится...</text>
   </string>
  <string id="dn_44">
-  <text>Р’Рѕ Р¶РёРІРЅРѕСЃС‚СЊ РїР»РѕРґРёС‚СЃСЏ - СЃС‚Р°Р»РєРµСЂСѓ С€Р°РіРЅСѓС‚СЊ РЅРµРіРґРµ!</text>
+  <text>Во живность плодится - сталкеру шагнуть негде!</text>
   </string>
  <string id="dn_45">
-  <text>Р–РёРІРѕС‚РЅРѕРµ, РіРѕРІРѕСЂРёС‚Рµ, СѓР±РёР»Рѕ?</text>
+  <text>Животное, говорите, убило?</text>
   </string>
  <string id="dn_46">
-  <text>Р’Рѕ РјРѕР»РѕРґС‘Р¶Рё РїРѕРЅР°РµС…Р°Р»Рѕ, СѓР¶Рµ РјРѕРЅСЃС‚СЂР° СѓР±РёС‚СЊ РЅРµ РјРѕРіСѓС‚...</text>
+  <text>Во молодёжи понаехало, уже монстра убить не могут...</text>
   </string>
  <string id="dn_47">
-  <text>РЎС‚СѓС‡РёС‚Рµ РІ Р»РёС‡РєСѓ! РџРѕР№РґРµРј РЅР° РјРѕРЅСЃС‚СЂР°.</text>
+  <text>Стучите в личку! Пойдем на монстра.</text>
   </string>
  <string id="dn_48">
-  <text>РЇ РЅР°С€РµР» С‚СЂСѓРї! РќРёРєРѕРјСѓ Р±С‹ РЅРµ РїРѕР¶РµР»Р°Р» С‚Р°РєРѕР№ СЃРјРµСЂС‚Рё.</text>
+  <text>Я нашел труп! Никому бы не пожелал такой смерти.</text>
   </string>
  <string id="dn_49">
-  <text>РњРѕРЅСЃС‚СЂ РµРіРѕ РЅР° РєСѓСЃРєРё СЂР°Р·РѕСЂРІР°Р».</text>
+  <text>Монстр его на куски разорвал.</text>
   </string>
  <string id="dn_50">
-  <text>РўР°Рє РµРјСѓ Рё РЅР°РґРѕ!</text>
+  <text>Так ему и надо!</text>
   </string>
  <string id="dn_51">
-  <text>Р­С… Р·РѕРЅР° СЃРєРѕР»СЊРєРѕ Р¶РёР·РЅРµР№ Р·Р°РіСѓР±РёР»Р°...</text>
+  <text>Эх зона сколько жизней загубила...</text>
   </string>
  <string id="dn_52">
-  <text>РЇ С‚СѓС‚ РїРѕ СЌС‚РѕРјСѓ РїРѕРІРѕРґСѓ Р°РЅРµРєРґРѕС‚ РІСЃРїРѕРјРЅРёР»...</text>
+  <text>Я тут по этому поводу анекдот вспомнил...</text>
   </string>
  <string id="dn_53">
-  <text>Р СѓСЃР»Р°РЅ</text>
+  <text>Руслан</text>
   </string>
  <string id="dn_54">
-  <text>РЎР°С€Р°</text>
+  <text>Саша</text>
   </string>
  <string id="dn_55">
-  <text>РЎРµСЂРіРµР№</text>
+  <text>Сергей</text>
   </string>
  <string id="dn_56">
-  <text>РЎР»Р°РІР°</text>
+  <text>Слава</text>
   </string>
  <string id="dn_57">
-  <text>РўРѕР»РёРє</text>
+  <text>Толик</text>
   </string>
  <string id="dn_58">
-  <text>Р®СЂР°</text>
+  <text>Юра</text>
   </string>
  <string id="dn_59">
-  <text>Р‘РѕРіРґР°РЅ</text>
+  <text>Богдан</text>
   </string>
  <string id="dn_60">
-  <text>Р’РµРЅРёР°РјРёРЅ</text>
+  <text>Вениамин</text>
   </string>
  <string id="dn_61">
-  <text>Р’РёС‚Р°Р»РёР№</text>
+  <text>Виталий</text>
   </string>
  <string id="dn_62">
-  <text>Р’РѕРІР°</text>
+  <text>Вова</text>
   </string>
  <string id="dn_63">
-  <text>Р”РёРјР°</text>
+  <text>Дима</text>
   </string>
  <string id="dn_64">
-  <text>РРІР°РЅ</text>
+  <text>Иван</text>
   </string>
  <string id="dn_65">
-  <text>РљРѕСЃС‚СЏ</text>
+  <text>Костя</text>
   </string>
  <string id="dn_66">
-  <text>Р›РµС€Р°</text>
+  <text>Леша</text>
   </string>
  <string id="dn_67">
-  <text>РђРЅРґСЂРµР№</text>
+  <text>Андрей</text>
   </string>
  <string id="dn_68">
-  <text>РЎР°РЅРµРє</text>
+  <text>Санек</text>
   </string>
  <string id="dn_69">
-  <text>РЁСѓСЂРёРє</text>
+  <text>Шурик</text>
   </string>
  <string id="dn_70">
-  <text>Р’Р°РґСЏ</text>
+  <text>Вадя</text>
   </string>
  <string id="dn_71">
-  <text>Р’Р°СЃСЏРЅ</text>
+  <text>Васян</text>
   </string>
  <string id="dn_72">
-  <text>Р’Р°СЃРµРє</text>
+  <text>Васек</text>
   </string>
  <string id="dn_73">
-  <text>Р’РёС‚СЋС…Р°</text>
+  <text>Витюха</text>
   </string>
  <string id="dn_74">
-  <text>Р’РµС‚Р°Р»СЊ</text>
+  <text>Веталь</text>
   </string>
  <string id="dn_75">
-  <text>Р’РѕРІР°РЅ</text>
+  <text>Вован</text>
   </string>
  <string id="dn_76">
-  <text>Р–РѕСЂРєР°</text>
+  <text>Жорка</text>
   </string>
  <string id="dn_77">
-  <text>Р“СЂРёС€РєР°</text>
+  <text>Гришка</text>
   </string>
  <string id="dn_78">
-  <text>Р“СЂРёС€РєРѕ</text>
+  <text>Гришко</text>
   </string>
  <string id="dn_79">
-  <text>Р”РёРјРѕРЅ</text>
+  <text>Димон</text>
   </string>
  <string id="dn_80">
-  <text>Р›РµС…Р°</text>
+  <text>Леха</text>
   </string>
  <string id="dn_81">
-  <text>Р”РёРјСѓС…Р°</text>
+  <text>Димуха</text>
   </string>
  <string id="dn_82">
-  <text>Р–РµРєР°</text>
+  <text>Жека</text>
   </string>
  <string id="dn_83">
-  <text>Р¤РёРјРєР°</text>
+  <text>Фимка</text>
   </string>
  <string id="dn_84">
-  <text>РР»СЋС…Р°</text>
+  <text>Илюха</text>
   </string>
  <string id="dn_85">
-  <text>РљРѕСЃС‚СЏРЅ</text>
+  <text>Костян</text>
   </string>
  <string id="dn_86">
-  <text>РњРёС‚СЊРєР°</text>
+  <text>Митька</text>
   </string>
  <string id="dn_87">
-  <text>РњРёС…Р°Р»</text>
+  <text>Михал</text>
   </string>
  <string id="dn_88">
-  <text>РњРёС…Р°</text>
+  <text>Миха</text>
   </string>
  <string id="dn_89">
-  <text>РњРёС…Р°СЃСЊ</text>
+  <text>Михась</text>
   </string>
  <string id="dn_90">
-  <text>РљРѕР»СЏРЅ</text>
+  <text>Колян</text>
   </string>
  <string id="dn_91">
-  <text>РўРѕР»СЏРЅ</text>
+  <text>Толян</text>
   </string>
  <string id="dn_92">
-  <text>РџР°РІР»СѓС…Р°</text>
+  <text>Павлуха</text>
   </string>
  <string id="dn_93">
-  <text>РџРµС‚СЂСѓС…Р°</text>
+  <text>Петруха</text>
   </string>
  <string id="dn_94">
-  <text>РЎС‚РµРїРєР°</text>
+  <text>Степка</text>
   </string>
  <string id="dn_95">
-  <text>РЎС‚РµРїСѓС…Р°</text>
+  <text>Степуха</text>
   </string>
  <string id="dn_96">
-  <text>РўРёРјРѕС…Р°</text>
+  <text>Тимоха</text>
   </string>
  <string id="dn_97">
-  <text>Р¤РµР»СЊРєР°</text>
+  <text>Фелька</text>
   </string>
  <string id="dn_98">
-  <text>Р®СЂР°СЃСЊ</text>
+  <text>Юрась</text>
   </string>
  <string id="dn_99">
-  <text>РЇС€РєР°</text>
+  <text>Яшка</text>
   </string>
  <string id="dn_100">
-  <text>РђРЅРґСЂСЋС…Р°</text>
+  <text>Андрюха</text>
   </string>
  <string id="dn_101">
-  <text>РўРѕС…Р°</text>
+  <text>Тоха</text>
   </string>
  <string id="dn_102">
-  <text>РђСЂРєР°С€Р°</text>
+  <text>Аркаша</text>
   </string>
  <string id="dn_103">
-  <text>РўС‘РјРєР°</text>
+  <text>Тёмка</text>
   </string>
  <string id="dn_104">
-  <text>Р‘РѕСЂСЏРЅ</text>
+  <text>Борян</text>
   </string>
  <string id="dn_105">
-  <text>Р‘РѕРґСЏ</text>
+  <text>Бодя</text>
   </string>
  <string id="dn_106">
-  <text>РђРЅРґСЂРµР№</text>
+  <text>Андрей</text>
   </string>
  <string id="dn_107">
-  <text>РђРЅС‚РѕРЅ</text>
+  <text>Антон</text>
   </string>
  <string id="dn_108">
-  <text>РћР»РµРі</text>
+  <text>Олег</text>
   </string>
  <string id="dn_109">
-  <text>Р РѕРјР°РЅ</text>
+  <text>Роман</text>
   </string>
  <string id="dn_110">
-  <text>РђР»РµРєСЃР°РЅРґСЂ</text>
+  <text>Александр</text>
   </string>
  <string id="dn_111">
-  <text>РЎРµСЂРіРµР№</text>
+  <text>Сергей</text>
   </string>
  <string id="dn_112">
-  <text>РђРЅР°С‚РѕР»РёР№</text>
+  <text>Анатолий</text>
   </string>
  <string id="dn_113">
-  <text>Р®СЂРёР№</text>
+  <text>Юрий</text>
   </string>
  <string id="dn_114">
-  <text>Р‘РѕРіРґР°РЅ</text>
+  <text>Богдан</text>
   </string>
  <string id="dn_115">
-  <text>Р’РµРЅРёР°РјРёРЅ</text>
+  <text>Вениамин</text>
   </string>
  <string id="dn_116">
-  <text>Р’РёС‚Р°Р»РёР№</text>
+  <text>Виталий</text>
   </string>
  <string id="dn_117">
-  <text>Р’Р»Р°РґРёРјРёСЂ</text>
+  <text>Владимир</text>
   </string>
  <string id="dn_118">
-  <text>Р”РјРёС‚СЂРёР№</text>
+  <text>Дмитрий</text>
   </string>
  <string id="dn_119">
-  <text>РРІР°РЅ</text>
+  <text>Иван</text>
   </string>
  <string id="dn_120">
-  <text>РљРѕРЅСЃС‚Р°РЅС‚РёРЅ</text>
+  <text>Константин</text>
   </string>
  <string id="dn_121">
-  <text>РђР»РµРєСЃРµР№</text>
+  <text>Алексей</text>
   </string>
  <string id="dn_122">
-  <text>РЎР°РЅСЏ</text>
+  <text>Саня</text>
   </string>
  <string id="dn_123">
-  <text>РЎР°РЅРµРє</text>
+  <text>Санек</text>
   </string>
  <string id="dn_124">
-  <text>РђСЂС‚СѓСЂ</text>
+  <text>Артур</text>
   </string>
  <string id="dn_125">
-  <text>РЇС€РєР°</text>
+  <text>Яшка</text>
   </string>
  <string id="dn_126">
-  <text>РЇСЂРёРє</text>
+  <text>Ярик</text>
   </string>
  <string id="dn_127">
-  <text>РЇСЂР°</text>
+  <text>Яра</text>
   </string>
  <string id="dn_128">
-  <text>РЎР»Р°РІР°</text>
+  <text>Слава</text>
   </string>
  <string id="dn_129">
-  <text>Р‘РѕСЂСЏ</text>
+  <text>Боря</text>
   </string>
  <string id="dn_130">
-  <text>Р‘РѕСЂСЊРєР°</text>
+  <text>Борька</text>
   </string>
  <string id="dn_131">
-  <text>Р‘РѕРіРґР°РЅ</text>
+  <text>Богдан</text>
   </string>
  <string id="dn_132">
-  <text>РЎР»Р°РІРёРє</text>
+  <text>Славик</text>
   </string>
  <string id="dn_133">
-  <text>Р’Р°РґРёРј</text>
+  <text>Вадим</text>
   </string>
  <string id="dn_134">
-  <text>Р’Р°РґСЏ</text>
+  <text>Вадя</text>
   </string>
  <string id="dn_135">
-  <text>Р’Р°РґРёРє</text>
+  <text>Вадик</text>
   </string>
  <string id="dn_136">
-  <text>Р’Р°Р»РёРє</text>
+  <text>Валик</text>
   </string>
  <string id="dn_137">
-  <text>Р’Р°Р»РµСЂР°</text>
+  <text>Валера</text>
   </string>
  <string id="dn_138">
-  <text>РЁСѓСЂРёРє</text>
+  <text>Шурик</text>
   </string>
  <string id="dn_139">
-  <text>Р’Р°СЃСЏ</text>
+  <text>Вася</text>
   </string>
  <string id="dn_140">
-  <text>Р’Р°СЃСЊРєР°</text>
+  <text>Васька</text>
   </string>
  <string id="dn_141">
-  <text>Р’Р°СЃСЊРєРѕ</text>
+  <text>Васько</text>
   </string>
  <string id="dn_142">
-  <text>Р’РµРЅСЏ</text>
+  <text>Веня</text>
   </string>
  <string id="dn_143">
-  <text>Р’РёС‚СЏ</text>
+  <text>Витя</text>
   </string>
  <string id="dn_144">
-  <text>Р’РёС‚СЊРєР°</text>
+  <text>Витька</text>
   </string>
  <string id="dn_145">
-  <text>Р’РёС‚Р°Р»РёРє</text>
+  <text>Виталик</text>
   </string>
  <string id="dn_146">
-  <text>Р’Р»Р°Рґ</text>
+  <text>Влад</text>
   </string>
  <string id="dn_147">
-  <text>Р’РѕРІР°</text>
+  <text>Вова</text>
   </string>
  <string id="dn_148">
-  <text>Р’РѕРІРєР°</text>
+  <text>Вовка</text>
   </string>
  <string id="dn_149">
-  <text>Р›РµРЅСЏ</text>
+  <text>Леня</text>
   </string>
  <string id="dn_150">
-  <text>РЎРµРІР°</text>
+  <text>Сева</text>
   </string>
  <string id="dn_151">
-  <text>РЎРµРІРєР°</text>
+  <text>Севка</text>
   </string>
  <string id="dn_152">
-  <text>Р“РµРЅР°</text>
+  <text>Гена</text>
   </string>
  <string id="dn_153">
-  <text>Р“РµРЅРєР°</text>
+  <text>Генка</text>
   </string>
  <string id="dn_154">
-  <text>Р“РµРѕСЂРі</text>
+  <text>Георг</text>
   </string>
  <string id="dn_155">
-  <text>Р“РѕС€Р°</text>
+  <text>Гоша</text>
   </string>
  <string id="dn_156">
-  <text>Р–РѕСЂР°</text>
+  <text>Жора</text>
   </string>
  <string id="dn_157">
-  <text>Р“РµСЂРјР°РЅ</text>
+  <text>Герман</text>
   </string>
  <string id="dn_158">
-  <text>Р“Р»РµР±</text>
+  <text>Глеб</text>
   </string>
  <string id="dn_159">
-  <text>Р“СЂРёС€Р°</text>
+  <text>Гриша</text>
   </string>
  <string id="dn_160">
-  <text>РђР»РµРєСЃ</text>
+  <text>Алекс</text>
   </string>
  <string id="dn_161">
-  <text>Р“СЂРёС€РєР°</text>
+  <text>Гришка</text>
   </string>
  <string id="dn_162">
-  <text>Р“СЂРёС€РєРѕ</text>
+  <text>Гришко</text>
   </string>
  <string id="dn_163">
-  <text>Р”Р°РЅСЏ</text>
+  <text>Даня</text>
   </string>
  <string id="dn_164">
-  <text>Р”Р°РЅРёР»Р°</text>
+  <text>Данила</text>
   </string>
  <string id="dn_165">
-  <text>Р”Р°РЅСЊРєРѕ</text>
+  <text>Данько</text>
   </string>
  <string id="dn_166">
-  <text>Р”РµРЅРёСЃ</text>
+  <text>Денис</text>
   </string>
  <string id="dn_167">
-  <text>Р”РёРјР°</text>
+  <text>Дима</text>
   </string>
  <string id="dn_168">
-  <text>Р”РёРјРєР°</text>
+  <text>Димка</text>
   </string>
  <string id="dn_169">
-  <text>Р”РјРёС‚СЂРѕ</text>
+  <text>Дмитро</text>
   </string>
  <string id="dn_170">
-  <text>Р–РµРЅСЏ</text>
+  <text>Женя</text>
   </string>
  <string id="dn_171">
-  <text>Р›РµС€РєР°</text>
+  <text>Лешка</text>
   </string>
  <string id="dn_172">
-  <text>Р–РµРЅСЊРєР°</text>
+  <text>Женька</text>
   </string>
  <string id="dn_173">
-  <text>Р•РіРѕСЂ</text>
+  <text>Егор</text>
   </string>
  <string id="dn_174">
-  <text>Р•РіРѕСЂРєР°</text>
+  <text>Егорка</text>
   </string>
  <string id="dn_175">
-  <text>Р¤РёРјР°</text>
+  <text>Фима</text>
   </string>
  <string id="dn_176">
-  <text>Р’Р°РЅСЏ</text>
+  <text>Ваня</text>
   </string>
  <string id="dn_177">
-  <text>Р’Р°РЅСЊРєР°</text>
+  <text>Ванька</text>
   </string>
  <string id="dn_178">
-  <text>РРіРѕСЂРµРє</text>
+  <text>Игорек</text>
   </string>
  <string id="dn_179">
-  <text>РР»СЊСЏ</text>
+  <text>Илья</text>
   </string>
  <string id="dn_180">
-  <text>РљРѕСЃС‚СЏ</text>
+  <text>Костя</text>
   </string>
  <string id="dn_181">
-  <text>РљРѕСЃС‚РёРє</text>
+  <text>Костик</text>
   </string>
  <string id="dn_182">
-  <text>РўРѕР»РёРє</text>
+  <text>Толик</text>
   </string>
  <string id="dn_183">
-  <text>Р›РµРІР°</text>
+  <text>Лева</text>
   </string>
  <string id="dn_184">
-  <text>Р›РµРЅСЏ</text>
+  <text>Леня</text>
   </string>
  <string id="dn_185">
-  <text>Р›РµРЅСЊРєР°</text>
+  <text>Ленька</text>
   </string>
  <string id="dn_186">
-  <text>РњР°РєСЃ</text>
+  <text>Макс</text>
   </string>
  <string id="dn_187">
-  <text>РњР°С‚РІРµР№</text>
+  <text>Матвей</text>
   </string>
  <string id="dn_188">
-  <text>РњРёС‚СЏ</text>
+  <text>Митя</text>
   </string>
  <string id="dn_189">
-  <text>РњРёС€Р°</text>
+  <text>Миша</text>
   </string>
  <string id="dn_190">
-  <text>РњРёС€РєР°</text>
+  <text>Мишка</text>
   </string>
  <string id="dn_191">
-  <text>РќРёРєРёС‚Р°</text>
+  <text>Никита</text>
   </string>
  <string id="dn_192">
-  <text>РќРёРє</text>
+  <text>Ник</text>
   </string>
  <string id="dn_193">
-  <text>РђРЅС‚РѕРЅ</text>
+  <text>Антон</text>
   </string>
  <string id="dn_194">
-  <text>РљРѕР»СЏ</text>
+  <text>Коля</text>
   </string>
  <string id="dn_195">
-  <text>РћР»РµРі</text>
+  <text>Олег</text>
   </string>
  <string id="dn_196">
-  <text>РџР°С€Р°</text>
+  <text>Паша</text>
   </string>
  <string id="dn_197">
-  <text>РџР°С€РєР°</text>
+  <text>Пашка</text>
   </string>
  <string id="dn_198">
-  <text>РџРµС‚СЂРѕ</text>
+  <text>Петро</text>
   </string>
  <string id="dn_199">
-  <text>РџРµС‚СЏ</text>
+  <text>Петя</text>
   </string>
  <string id="dn_200">
-  <text>РџРµС‚СЊРєР°</text>
+  <text>Петька</text>
   </string>
  <string id="dn_201">
-  <text>Р РѕРјР°</text>
+  <text>Рома</text>
   </string>
  <string id="dn_202">
-  <text>Р РѕРјРєР°</text>
+  <text>Ромка</text>
   </string>
  <string id="dn_203">
-  <text>Р РѕСЃС‚РёРє</text>
+  <text>Ростик</text>
   </string>
  <string id="dn_204">
-  <text>РўРѕС€РєР°</text>
+  <text>Тошка</text>
   </string>
  <string id="dn_205">
-  <text>Р СѓСЃ</text>
+  <text>Рус</text>
   </string>
  <string id="dn_206">
-  <text>РЎР°РІР°</text>
+  <text>Сава</text>
   </string>
  <string id="dn_207">
-  <text>РЎРµРјРµРЅ</text>
+  <text>Семен</text>
   </string>
  <string id="dn_208">
-  <text>РЎРµРјР°</text>
+  <text>Сема</text>
   </string>
  <string id="dn_209">
-  <text>РЎРµСЂРµРіР°</text>
+  <text>Серега</text>
   </string>
  <string id="dn_210">
-  <text>РЎРµРЅСЏ</text>
+  <text>Сеня</text>
   </string>
  <string id="dn_211">
-  <text>РЎС‚РµРїР°РЅ</text>
+  <text>Степан</text>
   </string>
  <string id="dn_212">
-  <text>РЎС‚РµРїР°</text>
+  <text>Степа</text>
   </string>
  <string id="dn_213">
-  <text>РўРёРјР°</text>
+  <text>Тима</text>
   </string>
  <string id="dn_214">
-  <text>РўРёРјРєР°</text>
+  <text>Тимка</text>
   </string>
  <string id="dn_215">
-  <text>РђСЂС‚РµРј</text>
+  <text>Артем</text>
   </string>
  <string id="dn_216">
-  <text>Р¤РµРґРѕСЂ</text>
+  <text>Федор</text>
   </string>
  <string id="dn_217">
-  <text>Р¤РµРґСЏ</text>
+  <text>Федя</text>
   </string>
  <string id="dn_218">
-  <text>Р¤РµРґСЊРєР°</text>
+  <text>Федька</text>
   </string>
  <string id="dn_219">
-  <text>Р¤РёР»СЏ</text>
+  <text>Филя</text>
   </string>
  <string id="dn_220">
-  <text>Р¤РёР»СЊРєР°</text>
+  <text>Филька</text>
   </string>
  <string id="dn_221">
-  <text>Р­РґРёРє</text>
+  <text>Эдик</text>
   </string>
  <string id="dn_222">
-  <text>Р®СЂРєР°</text>
+  <text>Юрка</text>
   </string>
  <string id="dn_223">
-  <text>Р®СЂРёРє</text>
+  <text>Юрик</text>
   </string>
  <string id="dn_224">
-  <text>Р®СЂРєРѕ</text>
+  <text>Юрко</text>
   </string>
  <string id="dn_225">
-  <text>РЇС€Р°</text>
+  <text>Яша</text>
   </string>
  <string id="dn_226">
-  <text>РҐРёСЂСѓСЂРі</text>
+  <text>Хирург</text>
   </string>
  <string id="dn_227">
-  <text>РЁРїРёРѕРЅ</text>
+  <text>Шпион</text>
   </string>
  <string id="dn_228">
-  <text>Р‘РёР·РѕРЅ</text>
+  <text>Бизон</text>
   </string>
  <string id="dn_229">
-  <text>Р‘РѕР±РµСЂ</text>
+  <text>Бобер</text>
   </string>
  <string id="dn_230">
-  <text>Р‘СѓР»СЊРґРѕРі</text>
+  <text>Бульдог</text>
   </string>
  <string id="dn_231">
-  <text>Р‘С‹Рє</text>
+  <text>Бык</text>
   </string>
  <string id="dn_232">
-  <text>Р’РѕСЂРѕР±РµР№</text>
+  <text>Воробей</text>
   </string>
  <string id="dn_233">
-  <text>Р”СЏС‚РµР»</text>
+  <text>Дятел</text>
   </string>
  <string id="dn_234">
-  <text>Р—РІРµСЂСЊ</text>
+  <text>Зверь</text>
   </string>
  <string id="dn_235">
-  <text>Р—РјРµР№</text>
+  <text>Змей</text>
   </string>
  <string id="dn_236">
-  <text>Р“РѕСЂР±СѓРЅ</text>
+  <text>Горбун</text>
   </string>
  <string id="dn_237">
-  <text>РљР°Р±Р°РЅ</text>
+  <text>Кабан</text>
   </string>
  <string id="dn_238">
-  <text>РљР°СЂР°СЃСЊ</text>
+  <text>Карась</text>
   </string>
  <string id="dn_239">
-  <text>РљРµРЅР°СЂСЊ</text>
+  <text>Кенарь</text>
   </string>
  <string id="dn_240">
-  <text>РљР»РѕРї</text>
+  <text>Клоп</text>
   </string>
  <string id="dn_241">
-  <text>Р›РµРіР°РІС‹Р№</text>
+  <text>Легавый</text>
   </string>
  <string id="dn_242">
-  <text>Р›РѕСЃСЊ</text>
+  <text>Лось</text>
   </string>
  <string id="dn_243">
-  <text>РџР°С†СЋРє</text>
+  <text>Пацюк</text>
   </string>
  <string id="dn_244">
-  <text>РЈРґР°РІ</text>
+  <text>Удав</text>
   </string>
  <string id="dn_245">
-  <text>Р‘Р°С‚РѕРЅ</text>
+  <text>Батон</text>
   </string>
  <string id="dn_246">
-  <text>Р‘РёС‚С‹Р№</text>
+  <text>Битый</text>
   </string>
  <string id="dn_247">
-  <text>Р”Р»РёРЅРЅС‹Р№</text>
+  <text>Длинный</text>
   </string>
  <string id="dn_248">
-  <text>Р‘РµСЃРїСЂРµРґРµР»</text>
+  <text>Беспредел</text>
   </string>
  <string id="dn_249">
-  <text>Р‘РѕР»С‚</text>
+  <text>Болт</text>
   </string>
  <string id="dn_250">
-  <text>Р‘СЂРёС‚РІР°</text>
+  <text>Бритва</text>
   </string>
  <string id="dn_251">
-  <text>Р‘СѓР±РµРЅ</text>
+  <text>Бубен</text>
   </string>
  <string id="dn_252">
-  <text>Р’Р°Р»РµС‚</text>
+  <text>Валет</text>
   </string>
  <string id="dn_253">
-  <text>Р’РёРЅС‚</text>
+  <text>Винт</text>
   </string>
  <string id="dn_254">
-  <text>Р”РёРЅР°РјРёС‚</text>
+  <text>Динамит</text>
   </string>
  <string id="dn_255">
-  <text>РљРѕР·С‹СЂСЊ</text>
+  <text>Козырь</text>
   </string>
  <string id="dn_256">
-  <text>РљР°СЃС‚РµС‚</text>
+  <text>Кастет</text>
   </string>
  <string id="dn_257">
-  <text>РљРѕСЃСЏРє</text>
+  <text>Косяк</text>
   </string>
  <string id="dn_258">
-  <text>Р”РѕС…Р»С‹Р№</text>
+  <text>Дохлый</text>
   </string>
  <string id="dn_259">
-  <text>РљСЂРµСЃС‚</text>
+  <text>Крест</text>
   </string>
  <string id="dn_260">
-  <text>РљСЂСЋРє</text>
+  <text>Крюк</text>
   </string>
  <string id="dn_261">
-  <text>Р›Р°РїРѕС‚СЊ</text>
+  <text>Лапоть</text>
   </string>
  <string id="dn_262">
-  <text>Р›РѕРј</text>
+  <text>Лом</text>
   </string>
  <string id="dn_263">
-  <text>РџР°РЅР°РґРѕР»</text>
+  <text>Панадол</text>
   </string>
  <string id="dn_264">
-  <text>РџРµСЂРѕ</text>
+  <text>Перо</text>
   </string>
  <string id="dn_265">
-  <text>РџРёСЃС‚РѕРЅ</text>
+  <text>Пистон</text>
   </string>
  <string id="dn_266">
-  <text>РџСЏС‚Р°Рє</text>
+  <text>Пятак</text>
   </string>
  <string id="dn_267">
-  <text>Р РµС€РєР°</text>
+  <text>Решка</text>
   </string>
  <string id="dn_268">
-  <text>РЎРјРµСЂС‚СЊ</text>
+  <text>Смерть</text>
   </string>
  <string id="dn_269">
-  <text>Р”РѕС…РѕРґСЏРіР°</text>
+  <text>Доходяга</text>
   </string>
  <string id="dn_270">
-  <text>РўРѕС‡РёР»Рѕ</text>
+  <text>Точило</text>
   </string>
  <string id="dn_271">
-  <text>РўСѓР·</text>
+  <text>Туз</text>
   </string>
  <string id="dn_272">
-  <text>Р§РµРєР°РЅ</text>
+  <text>Чекан</text>
   </string>
  <string id="dn_273">
-  <text>Р§СѓС‡РµР»Рѕ</text>
+  <text>Чучело</text>
   </string>
  <string id="dn_274">
-  <text>РЁРёР»Рѕ</text>
+  <text>Шило</text>
   </string>
  <string id="dn_275">
-  <text>РЁРїР°Р»Р°</text>
+  <text>Шпала</text>
   </string>
  <string id="dn_276">
-  <text>РЁС‚С‹СЂСЊ</text>
+  <text>Штырь</text>
   </string>
  <string id="dn_277">
-  <text>РЁСѓС…РµСЂ</text>
+  <text>Шухер</text>
   </string>
  <string id="dn_278">
-  <text>РљСѓР»Р°Рє</text>
+  <text>Кулак</text>
   </string>
  <string id="dn_279">
-  <text>Р§РµСЂРµРї</text>
+  <text>Череп</text>
   </string>
  <string id="dn_280">
-  <text>Р”РѕС…Р»СЏРє</text>
+  <text>Дохляк</text>
   </string>
  <string id="dn_281">
-  <text>Р‘Р°СЂРјР°Р»РµР№</text>
+  <text>Бармалей</text>
   </string>
  <string id="dn_282">
-  <text>Р‘Р°С‚С‹Р№</text>
+  <text>Батый</text>
   </string>
  <string id="dn_283">
-  <text>РљР°С‰РµР№</text>
+  <text>Кащей</text>
   </string>
  <string id="dn_284">
-  <text>Р РµРјР±Рѕ</text>
+  <text>Рембо</text>
   </string>
  <string id="dn_285">
-  <text>РЎСѓСЃР°РЅРёРЅ</text>
+  <text>Сусанин</text>
   </string>
  <string id="dn_286">
-  <text>РўРµСЂРјРёРЅР°С‚РѕСЂ</text>
+  <text>Терминатор</text>
   </string>
  <string id="dn_287">
-  <text>Р§Р°РїР°Р№</text>
+  <text>Чапай</text>
   </string>
  <string id="dn_288">
-  <text>Р§РёРЅРіРёР·</text>
+  <text>Чингиз</text>
   </string>
  <string id="dn_289">
-  <text>Р‘Р°РЅР°РЅ</text>
+  <text>Банан</text>
   </string>
  <string id="dn_290">
-  <text>Р‘Р°С‚РѕРЅ</text>
+  <text>Батон</text>
   </string>
  <string id="dn_291">
-  <text>Р”С‹СЂСЏРІС‹Р№</text>
+  <text>Дырявый</text>
   </string>
  <string id="dn_292">
-  <text>Р‘Р°С‚СЏ</text>
+  <text>Батя</text>
   </string>
  <string id="dn_293">
-  <text>Р‘Р°СЏРЅ</text>
+  <text>Баян</text>
   </string>
  <string id="dn_294">
-  <text>Р‘СЂР°С‚Р°РЅ</text>
+  <text>Братан</text>
   </string>
  <string id="dn_295">
-  <text>Р“Р°РЅРіСЂРµРЅР°</text>
+  <text>Гангрена</text>
   </string>
  <string id="dn_296">
-  <text>Р“Р»СЋРє</text>
+  <text>Глюк</text>
   </string>
  <string id="dn_297">
-  <text>Р“СЂР°РґСѓСЃ</text>
+  <text>Градус</text>
   </string>
  <string id="dn_298">
-  <text>Р”СѓС…</text>
+  <text>Дух</text>
   </string>
  <string id="dn_299">
-  <text>Р—РІРµР·РґРµС†</text>
+  <text>Звездец</text>
   </string>
  <string id="dn_300">
-  <text>РР·РіРѕР№</text>
+  <text>Изгой</text>
   </string>
  <string id="dn_301">
-  <text>РљР°СЃС‚РµС‚</text>
+  <text>Кастет</text>
   </string>
  <string id="dn_302">
-  <text>Р–Р¶РµРЅС‹Р№</text>
+  <text>Жженый</text>
   </string>
  <string id="dn_303">
-  <text>РљРѕР·С‹СЂСЊ</text>
+  <text>Козырь</text>
   </string>
  <string id="dn_304">
-  <text>РљРѕСЃСЏРє</text>
+  <text>Косяк</text>
   </string>
  <string id="dn_305">
-  <text>Р›Р°РїРѕС‚СЊ</text>
+  <text>Лапоть</text>
   </string>
  <string id="dn_306">
-  <text>Р›РµС€РёР№</text>
+  <text>Леший</text>
   </string>
  <string id="dn_307">
-  <text>РњР°РІСЂ</text>
+  <text>Мавр</text>
   </string>
  <string id="dn_308">
-  <text>РќРёС€С‚СЏРє</text>
+  <text>Ништяк</text>
   </string>
  <string id="dn_309">
-  <text>РћР±Р»РѕРј</text>
+  <text>Облом</text>
   </string>
  <string id="dn_310">
-  <text>РџРµР»СЊРјРµРЅСЊ</text>
+  <text>Пельмень</text>
   </string>
  <string id="dn_311">
-  <text>РџРµСЂРµС†</text>
+  <text>Перец</text>
   </string>
  <string id="dn_312">
-  <text>Р Р°С€РїРёР»СЊ</text>
+  <text>Рашпиль</text>
   </string>
  <string id="dn_313">
-  <text>Р–РёСЂРґСЏР№</text>
+  <text>Жирдяй</text>
   </string>
  <string id="dn_314">
-  <text>РЎСѓС…Р°СЂСЊ</text>
+  <text>Сухарь</text>
   </string>
  <string id="dn_315">
-  <text>РЈРїС‹СЂСЊ</text>
+  <text>Упырь</text>
   </string>
  <string id="dn_316">
-  <text>Р–Р»РѕР±</text>
+  <text>Жлоб</text>
   </string>
  <string id="dn_317">
-  <text>Р‘РёС‚С‹Р№</text>
+  <text>Битый</text>
   </string>
  <string id="dn_318">
-  <text>Р–РјРѕС‚</text>
+  <text>Жмот</text>
   </string>
  <string id="dn_319">
-  <text>Р–РјСѓСЂ</text>
+  <text>Жмур</text>
   </string>
  <string id="dn_320">
-  <text>РР·РІРµСЂРі</text>
+  <text>Изверг</text>
   </string>
  <string id="dn_321">
-  <text>РљР°Р»РµРєР°</text>
+  <text>Калека</text>
   </string>
  <string id="dn_322">
-  <text>РљРѕР»РѕС‚СѓРЅ</text>
+  <text>Колотун</text>
   </string>
  <string id="dn_323">
-  <text>РљРѕСЃРѕР№</text>
+  <text>Косой</text>
   </string>
  <string id="dn_324">
-  <text>РљСЂРёРІРѕР№</text>
+  <text>Кривой</text>
   </string>
  <string id="dn_325">
-  <text>Р›РѕРІРєР°С‡</text>
+  <text>Ловкач</text>
   </string>
  <string id="dn_326">
-  <text>Р›С‹СЃС‹Р№</text>
+  <text>Лысый</text>
   </string>
  <string id="dn_327">
-  <text>Р›СЋС‚С‹Р№</text>
+  <text>Лютый</text>
   </string>
  <string id="dn_328">
-  <text>Р‘Р»Р°С‚РЅРѕР№</text>
+  <text>Блатной</text>
   </string>
  <string id="dn_329">
-  <text>РњРµСЃС‚РЅС‹Р№</text>
+  <text>Местный</text>
   </string>
  <string id="dn_330">
-  <text>РњСѓС‚РЅС‹Р№</text>
+  <text>Мутный</text>
   </string>
  <string id="dn_331">
-  <text>РњСЏС‚С‹Р№</text>
+  <text>Мятый</text>
   </string>
  <string id="dn_332">
-  <text>РћРґРЅРѕРіР»Р°Р·С‹Р№</text>
+  <text>Одноглазый</text>
   </string>
  <string id="dn_333">
-  <text>РџР°РґР»Р°</text>
+  <text>Падла</text>
   </string>
  <string id="dn_334">
-  <text>РџР°СЂР°Р·РёС‚</text>
+  <text>Паразит</text>
   </string>
  <string id="dn_335">
-  <text>РџРёР¶РѕРЅ</text>
+  <text>Пижон</text>
   </string>
  <string id="dn_336">
-  <text>РџРѕРґР»РµС†</text>
+  <text>Подлец</text>
   </string>
  <string id="dn_337">
-  <text>РџРѕРєРѕР№РЅРёРє</text>
+  <text>Покойник</text>
   </string>
  <string id="dn_338">
-  <text>РџСЃРёС…</text>
+  <text>Псих</text>
   </string>
  <string id="dn_339">
-  <text>Р‘РѕР»С‚СѓРЅ</text>
+  <text>Болтун</text>
   </string>
  <string id="dn_340">
-  <text>Р РІР°РЅС‹Р№</text>
+  <text>Рваный</text>
   </string>
  <string id="dn_341">
-  <text>Р РІР°С‡</text>
+  <text>Рвач</text>
   </string>
  <string id="dn_342">
-  <text>РЎР»РµРїРѕР№</text>
+  <text>Слепой</text>
   </string>
  <string id="dn_343">
-  <text>РЎРѕРїР»СЏ</text>
+  <text>Сопля</text>
   </string>
  <string id="dn_344">
-  <text>РЎС‚РёР»СЏРіР°</text>
+  <text>Стиляга</text>
   </string>
  <string id="dn_345">
-  <text>РЎС‚РѕР»РёС‡РЅС‹Р№</text>
+  <text>Столичный</text>
   </string>
  <string id="dn_346">
-  <text>РўСЂСѓРїР°Рє</text>
+  <text>Трупак</text>
   </string>
  <string id="dn_347">
-  <text>РЈС…Р°СЂСЊ</text>
+  <text>Ухарь</text>
   </string>
  <string id="dn_348">
-  <text>РЈС€Р°СЃС‚С‹Р№</text>
+  <text>Ушастый</text>
   </string>
  <string id="dn_349">
-  <text>РҐРѕС…РјР°С‡</text>
+  <text>Хохмач</text>
   </string>
  <string id="dn_350">
-  <text>Р‘РѕСЂР·РѕР№</text>
+  <text>Борзой</text>
   </string>
  <string id="dn_351">
-  <text>Р“РЅРёР»РѕР№</text>
+  <text>Гнилой</text>
   </string>
  <string id="dn_352">
-  <text>), СѓР±РёР» СЃС‚Р°Р»РєРµСЂР° &#8199;</text>
+  <text>), убил сталкера &#8199;</text>
   </string>
  <string id="dn_353">
-  <text>). Р›РѕРєР°С†РёСЏ: &#8199;</text>
+  <text>). Локация: &#8199;</text>
   </string>
  </string_table>

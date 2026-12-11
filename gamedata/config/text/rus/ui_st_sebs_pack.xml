@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <string_table>
     <string id="ui_mm_backpack_anim"><text>Анимация рюкзака</text></string>
     <string id="ui_mm_hint_backpack_anim"><text>Анимация открытия и закрытия рюкзака в инвентаре.</text></string>

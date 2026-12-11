@@ -1,151 +1,150 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="mil_blockpost_job">
-		<text>РћРєР°Р·Р°С‚СЊ РїРѕРјРѕС‰СЊ Р±Р»РѕРєРїРѕСЃС‚Сѓ В«РЎРІРѕР±РѕРґС‹В» Сѓ В«Р‘Р°СЂСЊРµСЂР°В»</text>
+		<text>Оказать помощь блокпосту «Свободы» у «Барьера»</text>
 	</string>
 	<string id="mil_courier">
-		<text>РЎС‚СѓРєР°С‡</text>
+		<text>Стукач</text>
 	</string>
 	<string id="mil_courier_job">
-		<text>Р Р°Р·РѕР±СЂР°С‚СЊСЃСЏ СЃРѕ СЃС‚СѓРєР°С‡РѕРј</text>
+		<text>Разобраться со стукачом</text>
 	</string>
 	<string id="mil_courier_phase1">
-		<text>Р”РѕР±СЂР°С‚СЊСЃСЏ РґРѕ С…СѓС‚РѕСЂР°</text>
+		<text>Добраться до хутора</text>
 	</string>
 	<string id="mil_courier_phase2">
-		<text>Р”РѕР¶РґР°С‚СЊСЃСЏ, РїРѕРєР° СЃС‚СѓРєР°С‡ РІС‹Р·РѕРІРµС‚ РёРЅС„РѕСЂРјР°С‚РѕСЂР°</text>
+		<text>Дождаться, пока стукач вызовет информатора</text>
 	</string>
 	<string id="mil_courier_phase3">
-		<text>РЈР±РёС‚СЊ СЃС‚СѓРєР°С‡Р°</text>
+		<text>Убить стукача</text>
 	</string>
 	<string id="mil_courier_phase4">
-		<text>РЈР±РёС‚СЊ РёРЅС„РѕСЂРјР°С‚РѕСЂР°</text>
+		<text>Убить информатора</text>
 	</string>
 	<string id="mil_courier_phase5">
-		<text>Р”РѕР»РѕР¶РёС‚СЊ Р›СѓРєР°С€Сѓ Рѕ РІС‹РїРѕР»РЅРµРЅРёРё</text>
+		<text>Доложить Лукашу о выполнении</text>
 	</string>
 	<string id="mil_crazy">
-		<text>Р‘РµР·СѓРјРЅС‹Р№ СЃС‚Р°Р»РєРµСЂ</text>
+		<text>Безумный сталкер</text>
 	</string>
 	<string id="mil_dolg">
-		<text>Р“СЂСѓРїРїР° В«Р”РѕР»РіР°В»</text>
+		<text>Группа «Долга»</text>
 	</string>
 	<string id="mil_dolg_assault_freedom">
-		<text>РџРѕРјРѕС‡СЊ РѕС‚СЂСЏРґСѓ В«Р”РѕР»РіР°В» РІ СѓСЃС‚СЂР°РЅРµРЅРёРё Р›СѓРєР°С€Р°</text>
+		<text>Помочь отряду «Долга» в устранении Лукаша</text>
 	</string>
 	<string id="mil_kill_lukash">
-		<text>РЈР±РёС‚СЊ Р›СѓРєР°С€Р°</text>
+		<text>Убить Лукаша</text>
 	</string>
 	<string id="mil_dolg_assault_support">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ СЃРЅР°Р№РїРµСЂР°</text>
+		<text>Уничтожить снайпера</text>
 	</string>
 	<string id="mil_dolg_return_to_khutor">
-		<text>Р’РµСЂРЅСѓС‚СЊСЃСЏ РЅР° С…СѓС‚РѕСЂ В«Р”РѕР»РіР°В» Рё РїРѕР»СѓС‡РёС‚СЊ РіРѕРЅРѕСЂР°СЂ</text>
+		<text>Вернуться на хутор «Долга» и получить гонорар</text>
 	</string>
 	<string id="mil_dolg_return_to_skull">
-		<text>Р’РµСЂРЅСѓС‚СЊСЃСЏ Рє Р§РµСЂРµРїСѓ</text>
+		<text>Вернуться к Черепу</text>
 	</string>
 	<string id="mil_fblockpost_commander">
-		<text>РљРѕРјР°РЅРґРёСЂ Р±Р»РѕРєРїРѕСЃС‚Р° РљСЌРї</text>
+		<text>Командир блокпоста Кэп</text>
 	</string>
 	<string id="mil_fblockpost_phase2">
-		<text>РџРѕРјРѕС‡СЊ РІ СѓРЅРёС‡С‚РѕР¶РµРЅРёРё РїСЂРѕСЂС‹РІР°СЋС‰РµРіРѕСЃСЏ РѕС‚СЂСЏРґР° В«РњРѕРЅРѕР»РёС‚Р°В»</text>
+		<text>Помочь в уничтожении прорывающегося отряда «Монолита»</text>
 	</string>
 	<string id="mil_fblockpost_phase3">
-		<text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РєРѕРјР°РЅРґРёСЂРѕРј Р±Р»РѕРєРїРѕСЃС‚Р° В«Р‘Р°СЂСЊРµСЂВ»</text>
+		<text>Поговорить с командиром блокпоста «Барьер»</text>
 	</string>
 	<string id="mil_find_cook">
-		<text>РќР°Р№С‚Рё РїРѕРІР°СЂР° РЅР° Р±Р°Р·Рµ В«РЎРІРѕР±РѕРґС‹В»</text>
+		<text>Найти повара на базе «Свободы»</text>
 	</string>
 	<string id="mil_freedom_rg6_task">
-		<text>Р”РѕСЃС‚Р°С‚СЊ Р Р“-6 Сѓ В«РЎРІРѕР±РѕРґС‹В»</text>
+		<text>Достать РГ-6 у «Свободы»</text>
 	</string>
 	<string id="mil_go_max">
-		<text>Р”РѕР»РѕР¶РёС‚СЊ РњР°РєСЃСѓ</text>
+		<text>Доложить Максу</text>
 	</string>
 	<string id="mil_go_to_miser_task">
-		<text>РЎС…РѕРґРёС‚СЊ РЅР° Р±Р°Р·Сѓ В«РЎРІРѕР±РѕРґС‹В» Рє РЎРєСЂСЏРіРµ Р·Р° РЅР°РіСЂР°РґРѕР№</text>
+		<text>Сходить на базу «Свободы» к Скряге за наградой</text>
 	</string>
 	<string id="mil_go_to_miser_task_main">
-		<text>РџРѕР»СѓС‡РёС‚СЊ РЅР°РіСЂР°РґСѓ Р·Р° СѓР±РёС‚С‹С… РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
+		<text>Получить награду за убитых кровососов</text>
 	</string>
 	<string id="mil_hunters_phase1">
-		<text>РќР°Р№С‚Рё РЈРіСЂСЋРјРѕРіРѕ РІ РґРµСЂРµРІРЅРµ</text>
+		<text>Найти Угрюмого в деревне</text>
 	</string>
 	<string id="mil_hunters_phase2">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
+		<text>Уничтожить кровососов</text>
 	</string>
 	<string id="mil_hunters_phase3">
-		<text>Р’РµСЂРЅСѓС‚СЊСЃСЏ Рє РЎРєСЂСЏРіРµ Р·Р° Р°СЂС‚РµС„Р°РєС‚РѕРј</text>
+		<text>Вернуться к Скряге за артефактом</text>
 	</string>
 	<string id="mil_hunters_task">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РєСЂРѕРІРѕСЃРѕСЃРѕРІ РІ РґРµСЂРµРІРЅРµ</text>
+		<text>Уничтожить кровососов в деревне</text>
 	</string>
 	<string id="mil_kill_controller">
-		<text>РЈР±РёС‚СЊ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
+		<text>Убить кровососов</text>
 	</string>
 	<string id="mil_kill_controller_main">
-		<text>РЈР±РёС‚СЊ РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
+		<text>Убить кровососов</text>
 	</string>
 	<string id="mil_kill_dolg">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РіСЂСѓРїРїСѓ</text>
+		<text>Уничтожить группу</text>
 	</string>
 	<string id="mil_lukash">
-		<text>Р›СѓРєР°С€</text>
+		<text>Лукаш</text>
 	</string>
 	<string id="mil_max">
-		<text>РњР°РєСЃ</text>
+		<text>Макс</text>
 	</string>
 	<string id="mil_put_flash_to_max">
-		<text>Р”РѕР»РѕР¶РёС‚СЊ РѕР± СѓСЃС‚СЂР°РЅРµРЅРёРё СЃРЅР°Р№РїРµСЂР° Р›СѓРєР°С€Сѓ</text>
+		<text>Доложить об устранении снайпера Лукашу</text>
 	</string>
 	<string id="mil_kill_sniper">
-		<text>РЈР±РёС‚СЊ СЃРЅР°Р№РїРµСЂР° РЅР° РІС‹С€РєРµ</text>
+		<text>Убить снайпера на вышке</text>
 	</string>
 	<string id="mil_quest_report_dolg">
-		<text>РЎРѕРѕР±С‰РёС‚СЊ Рѕ РІС‹РїРѕР»РЅРµРЅРёРё РіСЂСѓРїРїРµ В«Р”РѕР»РіР°В»</text>
+		<text>Сообщить о выполнении группе «Долга»</text>
 	</string>
 	<string id="mil_return_lukash">
-		<text>Р’РµСЂРЅСѓС‚СЊСЃСЏ Рє Р›СѓРєР°С€Сѓ</text>
+		<text>Вернуться к Лукашу</text>
 	</string>
 	<string id="mil_return_to_ugrumy">
-		<text>РЎРѕРѕР±С‰РёС‚СЊ РЈРіСЂСЋРјРѕРјСѓ Рѕ РІС‹РїРѕР»РЅРµРЅРёРё</text>
+		<text>Сообщить Угрюмому о выполнении</text>
 	</string>
 	<string id="mil_return_to_voronin">
-		<text>РћС‚РЅРµСЃС‚Рё Р Р“-6 РіРµРЅРµСЂР°Р»Сѓ Р’РѕСЂРѕРЅРёРЅСѓ</text>
+		<text>Отнести РГ-6 генералу Воронину</text>
 	</string>
 	<string id="mil_rg6">
-		<text>РќР°Р№С‚Рё Р Р“-6</text>
+		<text>Найти РГ-6</text>
 	</string>
 	<string id="mil_secret">
-		<text>РЎС…СЂРѕРЅ Р±Р°РЅРґРёС‚РѕРІ</text>
+		<text>Схрон бандитов</text>
 	</string>
 	<string id="mil_sniper">
-		<text>РЎРЅР°Р№РїРµСЂ</text>
+		<text>Снайпер</text>
 	</string>
 	<string id="mil_mad_job">
-		<text>РќРµР№С‚СЂР°Р»РёР·РѕРІР°С‚СЊ СЃСѓРјР°СЃС€РµРґС€РµРіРѕ СЃРЅР°Р№РїРµСЂР°</text>
+		<text>Нейтрализовать сумасшедшего снайпера</text>
 	</string>
 	<string id="mil_talk_cook">
-		<text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РїРѕРІР°СЂРѕРј</text>
+		<text>Поговорить с поваром</text>
 	</string>
 	<string id="mil_talk_with_cap">
-		<text>РџРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РєРѕРјР°РЅРґРёСЂРѕРј Р±Р»РѕРєРїРѕСЃС‚Р° В«РЎРІРѕР±РѕРґС‹В» РљСЌРїРѕРј</text>
+		<text>Поговорить с командиром блокпоста «Свободы» Кэпом</text>
 	</string>
 	<string id="mil_test_task_phase1">
-		<text>Р—Р°Р№С‚Рё РІ СЂРµСЃС‚СЂРёРєС‚РѕСЂ 1</text>
+		<text>Зайти в рестриктор 1</text>
 	</string>
 	<string id="mil_test_task_phase2">
-		<text>Р—Р°Р№С‚Рё РІ СЂРµСЃС‚СЂРёРєС‚РѕСЂ 2</text>
+		<text>Зайти в рестриктор 2</text>
 	</string>
 	<string id="mil_test_task_phase3">
-		<text>РџРѕРґРЅСЏС‚СЊ Р Р“-6 РґР»СЏ РІС‹РїРѕР»РЅРµРЅРёСЏ Р·Р°РґР°С‡Рё РёР»Рё LR-300 РґР»СЏ РїСЂРѕРІР°Р»Р°</text>
+		<text>Поднять РГ-6 для выполнения задачи или LR-300 для провала</text>
 	</string>
 	<string id="mil_test_task_title">
-		<text>РўРµСЃС‚РѕРІР°СЏ Р·Р°РґР°С‡Р°</text>
+		<text>Тестовая задача</text>
 	</string>
 	<string id="mil_ugrumy">
-		<text>РЈРіСЂСЋРјС‹Р№</text>
+		<text>Угрюмый</text>
 	</string>
 	<string id="mil_lukash_job">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РіСЂСѓРїРїСѓ В«Р”РѕР»РіР°В»</text>
+		<text>Уничтожить группу «Долга»</text>
 	</string>

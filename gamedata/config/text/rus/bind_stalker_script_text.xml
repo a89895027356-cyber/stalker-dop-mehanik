@@ -1,36 +1,36 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="bind_stalker_0">
-  <text>Р—Р°РїРёСЃСЊ РІ РґРЅРµРІРЅРёРєРµ:</text>
+  <text>Запись в дневнике:</text>
  </string>
  <string id="bind_stalker_1">
-  <text>Р—Р°РјРµС‚РєР° Рѕ РјСѓС‚Р°РЅС‚Р°С…:</text>
+  <text>Заметка о мутантах:</text>
  </string>
  <string id="bind_stalker_2">
-  <text>РРЅС„РѕСЂРјР°С†РёСЏ Рѕ С„СЂР°РєС†РёСЏС…:</text>
+  <text>Информация о фракциях:</text>
  </string>
  <string id="bind_stalker_3">
-  <text>Р—Р°РјРµС‚РєР° РѕР± Р°СЂС‚РµС„Р°РєС‚Р°С…:</text>
+  <text>Заметка об артефактах:</text>
  </string>
  <string id="bind_stalker_4">
-  <text>Р—Р°РјРµС‚РєР° РѕР± Р°РЅРѕРјР°Р»РёСЏС…:</text>
+  <text>Заметка об аномалиях:</text>
  </string>
  <string id="bind_stalker_5">
-  <text>РРЅС„РѕСЂРјР°С†РёСЏ Рѕ Р»РѕРєР°С†РёСЏС…:</text>
+  <text>Информация о локациях:</text>
  </string>
  <string id="bind_stalker_6">
-  <text>РСЃС‚РѕСЂРёСЏ Р—РѕРЅС‹:</text>
+  <text>История Зоны:</text>
  </string>
  <string id="bind_stalker_7">
-  <text>РњРµСЃС‚РЅС‹Р№ С„РѕР»СЊРєР»РѕСЂ:</text>
+  <text>Местный фольклор:</text>
  </string>
  <string id="bind_stalker_8">
-  <text>Р§Р°СЃС‚РЅС‹Рµ Р·Р°РјРµС‚РєРё:</text>
+  <text>Частные заметки:</text>
  </string>
  <string id="bind_stalker_9">
-  <text>Р—Р°РіСЂСѓР¶РµРЅРЅС‹Рµ РґР°РЅРЅС‹Рµ:</text>
+  <text>Загруженные данные:</text>
  </string>
  <string id="bind_stalker_10">
-  <text>Р—Р°РјРµС‚РєР° РІ РґРЅРµРІРЅРёРєРµ:</text>
+  <text>Заметка в дневнике:</text>
  </string>
 </string_table>

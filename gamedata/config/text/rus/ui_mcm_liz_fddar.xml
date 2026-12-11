@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 
     <string id="ui_mcm_menu_fddar">
@@ -6,77 +6,77 @@
     </string>
 
     <string id="ui_mcm_menu_consumables">
-        <text>РђРЅРёРјР°С†РёСЏ РµРґС‹</text>
+        <text>Анимация еды</text>
     </string>
 
     <string id="ui_mcm_menu_backpack">
-        <text>Р СЋРєР·Р°Рє</text>
+        <text>Рюкзак</text>
     </string>
 
     <string id="ui_mcm_menu_skinning">
-        <text>Р Р°Р·РґРµР»РєР° РјСѓС‚Р°РЅС‚РѕРІ</text>
+        <text>Разделка мутантов</text>
     </string>
 
     <string id="ui_mcm_menu_pickup">
-        <text>РђРЅРёРјР°С†РёСЏ РїРѕРґР±РѕСЂР°</text>
+        <text>Анимация подбора</text>
     </string>
 
     <string id="ui_mcm_menu_nvg">
-        <text>РђРЅРёРјР°С†РёСЏ РїСЂРёР±РѕСЂР° РЅРѕС‡РЅРѕРіРѕ РІРёРґРµРЅРёСЏ</text>
+        <text>Анимация прибора ночного видения</text>
     </string>
 
     <string id="ui_mcm_menu_headgear_anm">
-        <text>Р“РѕР»РѕРІРЅС‹Рµ СѓР±РѕСЂС‹</text>
+        <text>Головные уборы</text>
     </string>
 
     <string id="ui_mcm_menu_outfit_anm">
-        <text>РљРѕСЃС‚СЋРјС‹</text>
+        <text>Костюмы</text>
     </string>
 
     <string id="ui_mcm_menu_body_search">
-        <text>РћР±С‹СЃРє С‚РµР»</text>
+        <text>Обыск тел</text>
     </string>
 
 
 
     <string id="ui_mcm_fddar_backpack_speed_type_mcm">
-        <text>РћР±С‰Р°СЏ СЃРєРѕСЂРѕСЃС‚СЊ РґР»СЏ РІСЃРµС… СЂСЋРєР·Р°РєРѕРІ</text>
+        <text>Общая скорость для всех рюкзаков</text>
     </string>
 
     <string id="ui_mcm_fddar_backpack_speed_type_load">
-        <text>РЎРєРѕСЂРѕСЃС‚СЊ Р·Р°РІРёСЃРёС‚ РѕС‚ РїРµСЂРµРЅРѕСЃРёРјРѕРіРѕ РІРµСЃР°</text>
+        <text>Скорость зависит от переносимого веса</text>
     </string>
 
     <string id="ui_mcm_fddar_backpack_speed_type_config">
-        <text>РЎРєРѕСЂРѕСЃС‚СЊ Р·Р°РІРёСЃРёС‚ РѕС‚ СЂСЋРєР·Р°РєР°</text>
+        <text>Скорость зависит от рюкзака</text>
     </string>
 
     
 
     <string id="ui_mcm_liz_body_search_wpn_lower_type_none">
-        <text>РЅРµ РѕРїСѓСЃРєР°С‚СЊ РѕСЂСѓР¶РёРµ</text>
+        <text>не опускать оружие</text>
     </string>
 
     <string id="ui_mcm_liz_body_search_wpn_lower_type_pistols">
-        <text>РѕРїСѓСЃРєР°С‚СЊ С‚РѕР»СЊРєРѕ РїРёСЃС‚РѕР»РµС‚С‹</text>
+        <text>опускать только пистолеты</text>
     </string>
 
     <string id="ui_mcm_liz_body_search_wpn_lower_type_all">
-        <text>РѕРїСѓСЃРєР°С‚СЊ РІСЃРµ РѕСЂСѓР¶РёРµ</text>
+        <text>опускать все оружие</text>
     </string>
 
     
 
     <string id="ui_mcm_liz_qht_icon_state_none">
-        <text>РЎРєСЂС‹С‚СЊ</text>
+        <text>Скрыть</text>
     </string>
 
     <string id="ui_mcm_liz_qht_icon_state_enabled">
-        <text>РџРѕРєР°Р·Р°С‚СЊ РєРѕРіРґР° С€Р»РµРј РѕРґРµС‚</text>
+        <text>Показать когда шлем одет</text>
     </string>
 
     <string id="ui_mcm_liz_qht_icon_state_inverted">
-        <text>РџРѕРєР°Р·Р°С‚СЊ РєРѕРіРґР° С€Р»РµРј СЃРЅСЏС‚</text>
+        <text>Показать когда шлем снят</text>
     </string>
 
 
@@ -92,109 +92,109 @@
 
 
     <string id="ui_mcm_fddar_consumables_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ</text>
+        <text>Включить анимацию</text>
     </string>
     
     <string id="ui_mcm_fddar_consumables_recepie_anim_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ С‡С‚РµРЅРёСЏ СЂРµС†РµРїС‚РѕРІ</text>
+        <text>Включить анимацию чтения рецептов</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_allow_skip_abuse">
-        <text>Р Р°Р·СЂРµС€РёС‚СЊ СЃРєРёРї Р°РЅРёРјР°С†РёРё РїРѕСЃР»Рµ С‚РѕРіРѕ РєР°Рє СЌС„С„РµРєС‚ РїСЂРµРґРјРµС‚Р° СѓР¶Рµ РїСЂРёРјРµРЅРµРЅ</text>
+        <text>Разрешить скип анимации после того как эффект предмета уже применен</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_strict_sprinting">
-        <text>РћС‚РєР»СЋС‡РёС‚СЊ РёСЃРїРѕР»СЊР·РѕРІР°РЅРёРµ РїСЂРµРґРјРµС‚РѕРІ РІРѕ РІСЂРµРјСЏ СЃРїСЂРёРЅС‚Р°</text>
+        <text>Отключить использование предметов во время спринта</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_unequip_helmet">
-        <text>РђРІС‚РѕРјР°С‚РёС‡РµСЃРєРё СЃРЅРёРјР°С‚СЊ С€Р»РµРј</text>
+        <text>Автоматически снимать шлем</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_auto_cancel">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєСѓСЋ РѕС‚РјРµРЅСѓ Р°РЅРёРјР°С†РёР№</text>
+        <text>Включить автоматическую отмену анимаций</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_ac_wound">
-        <text>РћС‚РјРµРЅСЏС‚СЊ Р°РЅРёРјР°С†РёРё РїСЂРё РїСЂРё СѓСЂРѕРЅРµ РѕС‚ РјСѓС‚Р°РЅС‚Р°</text>
+        <text>Отменять анимации при при уроне от мутанта</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_ac_fire_wound">
-        <text>РћС‚РјРµРЅСЏС‚СЊ Р°РЅРёРјР°С†РёРё РїСЂРё РѕРіРЅРµСЃС‚СЂРµР»СЊРЅРѕРј СЂР°РЅРµРЅРёРё</text>
+        <text>Отменять анимации при огнестрельном ранении</text>
     </string>
 
     <string id="ui_mcm_fddar_consumables_ac_explosion">
-        <text>РћС‚РјРµРЅСЏС‚СЊ Р°РЅРёРјР°С†РёРё РїСЂРё СѓСЂРѕРЅРµ РѕС‚ РІР·СЂС‹РІР°</text>
+        <text>Отменять анимации при уроне от взрыва</text>
     </string>
 
     
 
     <string id="ui_mcm_fddar_backpack_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ</text>
+        <text>Включить анимацию</text>
     </string>
 
     <string id="ui_mcm_fddar_backpack_type">
-        <text>РЎРєРѕСЂРѕСЃС‚СЊ СЂСЋРєР·Р°РєР° Р·Р°РІРёСЃРёС‚ РѕС‚:</text>
+        <text>Скорость рюкзака зависит от:</text>
     </string>
 
     <string id="ui_mcm_fddar_backpack_max_speed">
-        <text>РњР°РєСЃРёРјР°Р»СЊРЅР°СЏ СЃРєРѕСЂРѕСЃС‚СЊ Р°РЅРёРјР°С†РёРё</text>
+        <text>Максимальная скорость анимации</text>
     </string>
 
     <string id="ui_mcm_fddar_backpack_min_weight_multiplier">
-        <text>Р—Р°РіСЂСѓР¶РµРЅРЅРѕСЃС‚СЊ СЂСЋРєР·Р°РєР° СЃ РєРѕС‚РѕСЂРѕР№ РЅР°С‡РЅРµС‚ СЃРЅРёР¶Р°С‚СЃСЏ СЃРєРѕСЂРѕСЃС‚СЊ Р°РЅРёРјР°С†РёРё</text>
+        <text>Загруженность рюкзака с которой начнет снижатся скорость анимации</text>
     </string>
 
     
 
     <string id="ui_mcm_fddar_skinning_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ</text>
+        <text>Включить анимацию</text>
     </string>
 
     <string id="ui_mcm_fddar_skinning_auto_loot_all">
-        <text>РђРІС‚РѕРјР°С‚РёС‡РµСЃРєРё Р±СЂР°С‚СЊ РІСЃРµ (РЅРµ РїРѕРєР°Р·С‹РІР°С‚СЊ UI)</text>
+        <text>Автоматически брать все (не показывать UI)</text>
     </string>
 
     <string id="ui_mcm_fddar_skinning_every_part_pickup">
-        <text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёСЋ РґР»СЏ РєР°Р¶РґРѕР№ РїРѕРґРѕР±СЂР°РЅРѕР№ С‡Р°СЃС‚Рё РјСѓС‚Р°РЅС‚Р°</text>
+        <text>Проигрывать анимацию для каждой подобраной части мутанта</text>
     </string>
 
     
 
     <string id="ui_mcm_fddar_pickup_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ</text>
+        <text>Включить анимацию</text>
     </string>
     
     <string id="ui_mcm_fddar_pickup_multipickup">
-        <text>РџРѕРґР±РёСЂР°С‚СЊ РЅРµСЃРєРѕР»СЊРєРѕ РїСЂРµРґРјРµС‚РѕРІ СЃСЂР°Р·Сѓ</text>
+        <text>Подбирать несколько предметов сразу</text>
     </string>
 
     <string id="ui_mcm_fddar_pickup_speed">
-        <text>РЎРєРѕСЂРѕСЃС‚СЊ Р°РЅРёРјР°С†РёРё РїРѕРґР±РѕСЂР°</text>
+        <text>Скорость анимации подбора</text>
     </string>
 
     <string id="ui_mcm_fddar_pickup_use_attachments">
-        <text>РџСЂРёРєСЂРµРїРёС‚СЊ РїСЂРµРґРјРµС‚ Рє СЂСѓРєРµ РІРѕ РІСЂРµРјСЏ Р°РЅРёРјР°С†РёРё</text>
+        <text>Прикрепить предмет к руке во время анимации</text>
     </string>
 
 
     
     <string id="ui_mcm_fddar_nvg_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ</text>
+        <text>Включить анимацию</text>
     </string>
 
     
 
     <string id="ui_mcm_fddar_headgear_anm_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјС†РёСЋ</text>
+        <text>Включить анимцию</text>
     </string>
 
     <string id="ui_mcm_fddar_headgear_anm_keybind">
-        <text>РљР»Р°РІРёС€Р° СЃРЅСЏС‚СЊ/РѕРґРµС‚СЊ РїСЂРѕС‚РёРІРѕРіР°Р·</text>
+        <text>Клавиша снять/одеть противогаз</text>
     </string>
 
     <string id="ui_mcm_fddar_update_mcm">
-        <text>Р’Р°С€Р° РІРµСЂСЃРёСЏ MCM СЃР»РёС€РєРѕРј СѓСЃС‚Р°СЂРµР»Р°. РћР±РЅРѕРІРёС‚РµСЃСЊ РґРѕ Р±РѕР»РµРµ СЃРІРµР¶РµР№ РІРµСЂСЃРёРё.</text>
+        <text>Ваша версия MCM слишком устарела. Обновитесь до более свежей версии.</text>
     </string>
 
     <!-- <string id="ui_mcm_fddar_headgear_anm_modifier">
@@ -210,29 +210,29 @@
     </string> -->
 
     <string id="ui_mcm_fddar_headgear_anm_speed">
-        <text>РЎРєРѕСЂРѕСЃС‚СЊ Р°РЅРёРјР°С†РёРё</text>
+        <text>Скорость анимации</text>
     </string>
 
     <string id="ui_mcm_fddar_headgear_anm_strict_helmets">
-        <text>Р РµР¶РёРј СЃС‚СЂРѕРіРёС… С€Р»РµРјРѕРІ</text>
+        <text>Режим строгих шлемов</text>
     </string>
 
     <string id="ui_mcm_fddar_headgear_anm_icon_state">
-        <text>РџРѕРєР°Р·Р°С‚СЊ РёРєРѕРЅРєСѓ СЃС‚Р°С‚СѓСЃР° С€Р»РµРјР°/РїСЂРѕС‚РёРІРѕРіР°Р·Р°</text>
+        <text>Показать иконку статуса шлема/противогаза</text>
     </string>
 
     <string id="ui_mcm_fddar_headgear_anm_icon_type">
-        <text>РЎС‚РёР»СЊ РёРєРѕРЅРєРё СЃС‚Р°С‚СѓСЃР°</text>
+        <text>Стиль иконки статуса</text>
     </string>
 
     <string id="liz_ha_text_cant_consume_item">
-        <text>РќРµР»СЊР·СЏ СѓРїРѕС‚СЂРµР±РёС‚СЊ РёР·-Р·Р° С€Р»РµРјР°</text>
+        <text>Нельзя употребить из-за шлема</text>
     </string>
 
     
 
     <string id="ui_mcm_fddar_outfit_anm_keybind">
-        <text>РџСЂРѕРёРіСЂР°С‚СЊ Р°РЅРёРјР°С†РёСЋ РѕСЃРјРѕС‚СЂР° Р±СЂРѕРЅРё</text>
+        <text>Проиграть анимацию осмотра брони</text>
     </string>
 
     <!-- <string id="ui_mcm_fddar_outfit_anm_mode">
@@ -248,73 +248,73 @@
     </string> -->
 
     <string id="ui_mcm_fddar_outfit_anm_memory">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р·Р°РїРѕРјРёРЅР°РЅРёРµ Р±СЂРѕРЅРё</text>
+        <text>Включить запоминание брони</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_memory_size">
-        <text>РњР°РєСЃРёРјР°Р»СЊРЅРѕРµ РєРѕР»РёС‡РµСЃС‚РІРѕ Р·Р°РїРѕРјРёРЅР°РµРјРѕР№ Р±СЂРѕРЅРё</text>
+        <text>Максимальное количество запоминаемой брони</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_allow_movement">
-        <text>Р Р°Р·СЂРµС€РёС‚СЊ РґРІРёРіР°С‚СЊСЃСЏ РІРѕ РІСЂРµРјСЏ Р°РЅРёРјР°С†РёРё</text>
+        <text>Разрешить двигаться во время анимации</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_enable_outfit_equip">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ РЅР°РґРµРІР°РЅРёСЏ Р±СЂРѕРЅРё</text>
+        <text>Включить анимацию надевания брони</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_always_short">
-        <text>Р’СЃРµРіРґР° РёСЃРїРѕР»СЊР·РѕРІР°С‚СЊ РєРѕСЂРѕС‚РєСѓСЋ РІРµСЂСЃРёСЋ Р°РЅРёРјР°С†РёРё</text>
+        <text>Всегда использовать короткую версию анимации</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_enable_backpack_equip">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ РЅР°РґРµРІР°РЅРёСЏ/СЃРЅСЏС‚РёСЏ СЂСЋРєР·Р°РєР°</text>
+        <text>Включить анимацию надевания/снятия рюкзака</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_enable_plate_equip">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ РЅР°РґРµРІР°РЅРёСЏ/СЃРЅСЏС‚РёСЏ Р±СЂРѕРЅРµРїР»Р°СЃС‚РёРЅ</text>
+        <text>Включить анимацию надевания/снятия бронепластин</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_enable_patches">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёРё РЅР°С€РёРІРѕРє</text>
+        <text>Включить анимации нашивок</text>
     </string>
 
     <string id="ui_mcm_fddar_outfit_anm_enable_patches_inventory">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёРё РЅР°С€РёРІРѕРє РґР»СЏ РЅРµ СЌРєРёРїРёСЂРѕРІР°РЅРЅРѕР№ Р±СЂРѕРЅРё</text>
+        <text>Включить анимации нашивок для не экипированной брони</text>
     </string>
 
     
 
     <string id="ui_mcm_fddar_body_search_enable">
-        <text>Р’РєР»СЋС‡РёС‚СЊ Р°РЅРёРјР°С†РёСЋ</text>
+        <text>Включить анимацию</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_ui_open_delay">
-        <text>Р—Р°РґРµСЂР¶РєР° РїРµСЂРµРґ РѕС‚РєСЂС‹С‚РёРµРј РёРЅРІРµРЅС‚Р°СЂСЏ РїСЂРѕС‚РёРІРЅРёРєР°</text>
+        <text>Задержка перед открытием инвентаря противника</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_wpn_lower_mode">
-        <text>РћРїСѓСЃС‚РёС‚СЊ РѕСЂСѓР¶РёРµ РІРѕ РІСЂРµРјСЏ РѕР±С‹СЃРєР°</text>
+        <text>Опустить оружие во время обыска</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_enable_anm_for_containers">
-        <text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёСЋ РґР»СЏ РєРѕРЅС‚РµР№РЅРµСЂРѕРІ</text>
+        <text>Проигрывать анимацию для контейнеров</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_enable_crouch">
-        <text>Р’РєР»СЋС‡РёС‚СЊ РїСЂРёСЃРµРґР°РЅРёРµ</text>
+        <text>Включить приседание</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_disable_walk">
-        <text>РћС‚РєР»СЋС‡РёС‚СЊ С…РѕРґСЊР±Сѓ РІРѕ РІСЂРµРјСЏ РѕР±С‹СЃРєР°</text>
+        <text>Отключить ходьбу во время обыска</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_enable_random_search_time">
-        <text>РСЃРїРѕР»СЊР·РѕРІР°С‚СЊ СЃР»СѓС‡Р°Р№РЅСѓСЋ Р·Р°РґРµСЂР¶РєСѓ</text>
+        <text>Использовать случайную задержку</text>
     </string>
 
     <string id="ui_mcm_fddar_body_search_random_search_time_max">
-        <text>Р Р°Р·РјРµСЂ СЃР»СѓС‡Р°Р№РЅРѕР№ Р·Р°РґРµСЂР¶РєРё</text>
+        <text>Размер случайной задержки</text>
     </string>
 
 

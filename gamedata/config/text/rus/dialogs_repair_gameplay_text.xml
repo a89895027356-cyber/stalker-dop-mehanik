@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="dialogs_repair_0">
-  <text>РќСѓ РґР°РІР°Р№ РїРѕРіР»СЏРґРёРј РЅР° С‚РІРѕРё СЂР°СЃС†РµРЅРєРё.</text>
+  <text>Ну давай поглядим на твои расценки.</text>
   </string>
  <string id="dialogs_repair_1">
-  <text>РЎРµР№С‡Р°СЃ РїРѕРєР°Р¶Сѓ.</text>
+  <text>Сейчас покажу.</text>
   </string>
  <string id="dialogs_repair_2">
-  <text>Р§С‚Рѕ РїРѕРґРµР»Р°С‚СЊ, СЃРѕРіР»Р°СЃРµРЅ.</text>
+  <text>Что поделать, согласен.</text>
   </string>
  <string id="dialogs_repair_3">
-  <text>РЎРµР№С‡Р°СЃ РїРѕРєР°Р¶Сѓ.</text>
+  <text>Сейчас покажу.</text>
   </string>
  <string id="dialogs_repair_4">
-  <text>РџРѕРЅСЏС‚РЅРѕРµ РґРµР»Рѕ.</text>
+  <text>Понятное дело.</text>
   </string>
  </string_table>

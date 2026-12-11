@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="opasniy_name">
-    <text>РћРїР°СЃРЅС‹Р№</text>
+    <text>Опасный</text>
   </string>
   <string id="mahnowec_name">
-    <text>РњР°С…РЅРѕРІРµС†</text>
+    <text>Махновец</text>
   </string>
   <string id="iskatel_5_name">
-    <text>РџР°С†СЋРє</text>
+    <text>Пацюк</text>
   </string>
   <string id="iskatel_6_name">
-    <text>Р”Р»РёРЅРЅС‹Р№</text>
+    <text>Длинный</text>
   </string>
   <string id="agr_stalker_krisolov_name">
-    <text>РљСЂС‹СЃРѕР»РѕРІ</text>
+    <text>Крысолов</text>
   </string>
 </string_table>

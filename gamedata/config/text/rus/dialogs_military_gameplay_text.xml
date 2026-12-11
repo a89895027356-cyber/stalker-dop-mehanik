@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="dialogs_military_0">
-  <text>РЎРµР№С‡Р°СЃ СЃРѕРѕР±СЂР°Р¶Сѓ, РїРѕРєР°Р·С‹РІР°Р№ С‡С‚Рѕ Сѓ С‚РµР±СЏ РµСЃС‚СЊ.</text>
+  <text>Сейчас соображу, показывай что у тебя есть.</text>
   </string>
  <string id="dialogs_military_1">
-  <text>РЎРїР°СЃРёР±Рѕ. "РљР°РєС‚СѓСЃ" РјРЅРµ РїСЂРёРіРѕРґРёС‚СЃСЏ.</text>
+  <text>Спасибо. "Кактус" мне пригодится.</text>
   </string>
  </string_table>

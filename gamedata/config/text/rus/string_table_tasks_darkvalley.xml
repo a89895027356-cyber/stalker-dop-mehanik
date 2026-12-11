@@ -1,73 +1,72 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="bar_darklab_documents">
-		<text>РџСЂРѕРЅРёРєРЅСѓС‚СЊ РІ РїРѕРґР·РµРјРЅСѓСЋ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ</text>
+		<text>Проникнуть в подземную лабораторию</text>
 	</string>
 	<string id="bar_darklab_documents_1">
-		<text>Р—Р°Р±СЂР°С‚СЊ Сѓ Р‘РѕСЂРѕРІР° РєР»СЋС‡ РѕС‚ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё</text>
+		<text>Забрать у Борова ключ от лаборатории</text>
 	</string>
 	<string id="bar_darklab_documents_2">
-		<text>Р’С‹Р±СЂР°С‚СЊСЃСЏ СЃ Р±Р°Р·С‹ Р±Р°РЅРґРёС‚РѕРІ</text>
+		<text>Выбраться с базы бандитов</text>
 	</string>
 	<string id="bar_darklab_documents_3">
-		<text>РќР°Р№С‚Рё РІС…РѕРґ РІ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ</text>
+		<text>Найти вход в лабораторию</text>
 	</string>
 	<string id="bar_darklab_documents_4">
-		<text>РџСЂРѕР±СЂР°С‚СЊСЃСЏ РЅР° Р±Р°Р·Сѓ</text>
+		<text>Пробраться на базу</text>
 	</string>
 	<string id="bar_darklab_documents2">
-		<text>РќР°Р№С‚Рё РґРѕРєСѓРјРµРЅС‚С‹ РІ РҐ-18</text>
+		<text>Найти документы в Х-18</text>
 	</string>
 	<string id="bar_darklab_documents2_1">
-		<text>РќР°Р№С‚Рё РґРѕРєСѓРјРµРЅС‚С‹</text>
+		<text>Найти документы</text>
 	</string>
 	<string id="bar_darklab_documents2_2">
-		<text>РџСЂРёРЅРµСЃС‚Рё РґРѕРєСѓРјРµРЅС‚С‹ Р±Р°СЂРјРµРЅСѓ</text>
+		<text>Принести документы бармену</text>
 	</string>
 	<string id="dar_codedoor_1">
-		<text>РћС‚РєСЂС‹С‚СЊ РєРѕРґРѕРІСѓСЋ РґРІРµСЂСЊ</text>
+		<text>Открыть кодовую дверь</text>
 	</string>
 	<string id="dar_codedoor_1_1">
-		<text>РќР°Р№С‚Рё РєРѕРґ Рє РґРІРµСЂРё</text>
+		<text>Найти код к двери</text>
 	</string>
 	<string id="dar_codedoor_1_2">
-		<text>РћС‚РєСЂС‹С‚СЊ РґРІРµСЂСЊ СЃ РїРѕРјРѕС‰СЊСЋ РєРѕРґР°</text>
+		<text>Открыть дверь с помощью кода</text>
 	</string>
 	<string id="dar_codedoor_2">
-		<text>РћС‚РєСЂС‹С‚СЊ РґРІРµСЂСЊ РІ РєРѕРјР°РЅРґРЅС‹Р№ С†РµРЅС‚СЂ</text>
+		<text>Открыть дверь в командный центр</text>
 	</string>
 	<string id="dar_codedoor_2_1">
-		<text>РќР°Р№С‚Рё РєРѕРґ Рє РґРІРµСЂРё</text>
+		<text>Найти код к двери</text>
 	</string>
 	<string id="dar_codedoor_2_2">
-		<text>РћС‚РєСЂС‹С‚СЊ РґРІРµСЂСЊ СЃ РїРѕРјРѕС‰СЊСЋ РєРѕРґР°</text>
+		<text>Открыть дверь с помощью кода</text>
 	</string>
 	<string id="val_captive_help">
-		<text>РћС‚Р±РёС‚СЊ РґРѕР»РіРѕРІС†Р°</text>
+		<text>Отбить долговца</text>
 	</string>
 	<string id="val_captive_help_1">
-		<text>РЎР»РµРґРѕРІР°С‚СЊ Р·Р° РџСѓР»РµР№ Рє РјРµСЃС‚Сѓ Р·Р°СЃР°РґС‹</text>
+		<text>Следовать за Пулей к месту засады</text>
 	</string>
 	<string id="val_captive_help_2">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ Р±Р°РЅРґРёС‚РѕРІ Рё СЃРїР°СЃС‚Рё РґРѕР»РіРѕРІС†Р°</text>
+		<text>Уничтожить бандитов и спасти долговца</text>
 	</string>
 	<string id="val_come_to_trader">
-		<text>Р’С‹Р±СЂР°С‚СЊСЃСЏ С‡РµСЂРµР· СЋР¶РЅС‹Рµ РІРѕСЂРѕС‚Р°</text>
+		<text>Выбраться через южные ворота</text>
 	</string>
 	<string id="val_come_to_trader_0">
-		<text>Р’РµСЂРЅСѓС‚СЊСЃСЏ Рє С‚РѕСЂРіРѕРІС†Сѓ</text>
+		<text>Вернуться к торговцу</text>
 	</string>
 	<string id="val_come_to_trader_1">
-		<text>Р’С‹Р±СЂР°С‚СЊСЃСЏ РёР· РўС‘РјРЅРѕР№ Р”РѕР»РёРЅС‹</text>
+		<text>Выбраться из Тёмной Долины</text>
 	</string>
 	<string id="val_come_to_trader_2">
-		<text>РџРѕРєР°Р·Р°С‚СЊ РґРѕРєСѓРјРµРЅС‚С‹ С‚РѕСЂРіРѕРІС†Сѓ</text>
+		<text>Показать документы торговцу</text>
 	</string>
 	<string id="val_prisoner_help">
-		<text>РЎРїР°СЃС‚Рё РґРѕР»РіРѕРІС†Р°</text>
+		<text>Спасти долговца</text>
 	</string>
 	<string id="val_prisoner_help_0">
-		<text>Р’С‹С‚Р°С‰РёС‚СЊ РґРѕР»РіРѕРІС†Р° РёР· РїР»РµРЅР° Р±Р°РЅРґРёС‚РѕРІ</text>
+		<text>Вытащить долговца из плена бандитов</text>
 	</string>
 	<string id="val_prisoner_help_main">
-		<text>РћСЃРІРѕР±РѕРґРёС‚СЊ РґРѕР»РіРѕРІС†Р° РёР· С‚СЋСЂСЊРјС‹ Р±Р°РЅРґРёС‚РѕРІ</text>
+		<text>Освободить долговца из тюрьмы бандитов</text>
 	</string>

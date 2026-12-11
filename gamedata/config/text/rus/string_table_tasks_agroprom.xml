@@ -1,79 +1,78 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="agr_find_ghost">
-		<text>РЈР·РЅР°С‚СЊ Рѕ СЃСѓРґСЊР±Рµ РџСЂРёР·СЂР°РєР°</text>
+		<text>Узнать о судьбе Призрака</text>
 	</string>
 	<string id="agr_gunslinger_cache">
-		<text>РўР°Р№РЅРёРє РЎС‚СЂРµР»РєР°</text>
+		<text>Тайник Стрелка</text>
 	</string>
 	<string id="agr_help_krot">
-		<text>РЎРїР°СЃС‚Рё РљСЂРѕС‚Р°</text>
+		<text>Спасти Крота</text>
 	</string>
 	<string id="agr_help_krot_0">
-		<text>РџРѕРјРѕС‡СЊ РљСЂРѕС‚Сѓ РѕС‚Р±РёС‚СЊСЃСЏ РѕС‚ РІРѕРµРЅРЅС‹С…</text>
+		<text>Помочь Кроту отбиться от военных</text>
 	</string>
 	<string id="agr_help_krot_1">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РІРѕРµРЅРЅС‹С…</text>
+		<text>Уничтожить военных</text>
 	</string>
 	<string id="agr_help_krot_2">
-		<text>РЎРїР°СЃС‚Рё РљСЂРѕС‚Р°</text>
+		<text>Спасти Крота</text>
 	</string>
 	<string id="agr_help_stalkers">
-		<text>РџРѕРјРѕС‡СЊ СЃС‚Р°Р»РєРµСЂР°Рј</text>
+		<text>Помочь сталкерам</text>
 	</string>
 	<string id="agr_help_stalkers_0">
-		<text>РџРѕРјРѕС‡СЊ СЃС‚Р°Р»РєРµСЂР°Рј РѕС‚Р±РёС‚СЊСЃСЏ РѕС‚ РІРѕРµРЅРЅС‹С…</text>
+		<text>Помочь сталкерам отбиться от военных</text>
 	</string>
 	<string id="agr_help_stalkers_1">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РІРѕРµРЅРЅС‹С…</text>
+		<text>Уничтожить военных</text>
 	</string>
 	<string id="agr_help_stalkers_2">
-		<text>РџРѕРјРѕС‡СЊ СЃС‚Р°Р»РєРµСЂР°Рј РѕС‚Р±РёС‚СЊСЃСЏ РѕС‚ РІРѕРµРЅРЅС‹С…</text>
+		<text>Помочь сталкерам отбиться от военных</text>
 	</string>
 	<string id="agr_krot">
-		<text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃРѕ СЃС‚Р°Р»РєРµСЂР°РјРё</text>
+		<text>Встретиться со сталкерами</text>
 	</string>
 	<string id="agr_meet_krot_band">
-		<text>РџРѕР»СѓС‡РёС‚СЊ РёРЅС„РѕСЂРјР°С†РёСЋ Рѕ РЎС‚СЂРµР»РєРµ</text>
+		<text>Получить информацию о Стрелке</text>
 	</string>
 	<string id="agr_meet_krot_band_0">
-		<text>РџРѕР»СѓС‡РёС‚СЊ РѕС‚ РљСЂРѕС‚Р° РёРЅС„РѕСЂРјР°С†РёСЋ</text>
+		<text>Получить от Крота информацию</text>
 	</string>
 	<string id="agr_meet_krot_band_1">
-		<text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃ РіСЂСѓРїРїРёСЂРѕРІРєРѕР№ РљСЂРѕС‚Р°</text>
+		<text>Встретиться с группировкой Крота</text>
 	</string>
 	<string id="agr_meet_krot_band_2">
-		<text>РџРѕР»СѓС‡РёС‚СЊ РёРЅС„РѕСЂРјР°С†РёСЋ РѕС‚ РљСЂРѕС‚Р°</text>
+		<text>Получить информацию от Крота</text>
 	</string>
 	<string id="agroprom_find_gunslinger_cache">
-		<text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє РіСЂСѓРїРїРёСЂРѕРІРєРё РЎС‚СЂРµР»РєР°</text>
+		<text>Найти тайник группировки Стрелка</text>
 	</string>
 	<string id="agroprom_find_gunslinger_cache_0">
-		<text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє РіСЂСѓРїРїРёСЂРѕРІРєРё РЎС‚СЂРµР»РєР°</text>
+		<text>Найти тайник группировки Стрелка</text>
 	</string>
 	<string id="agroprom_find_gunslinger_cache_1">
-		<text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє</text>
+		<text>Найти тайник</text>
 	</string>
 	<string id="agroprom_find_gunslinger_cache_2">
-		<text>РќР°Р№С‚Рё РІ С‚Р°Р№РЅРёРєРµ РёРЅС„РѕСЂРјР°С†РёСЋ Рѕ РЎС‚СЂРµР»РєРµ</text>
+		<text>Найти в тайнике информацию о Стрелке</text>
 	</string>
 	<string id="agroprom_find_gunslinger_cache_3">
-		<text>Р’С‹Р±СЂР°С‚СЊСЃСЏ РёР· РїРѕРґР·РµРјРµР»СЊСЏ</text>
+		<text>Выбраться из подземелья</text>
 	</string>
 	<string id="agroprom_find_stalker_phantom">
-		<text>РќР°Р№С‚Рё РџСЂРёР·СЂР°РєР°</text>
+		<text>Найти Призрака</text>
 	</string>
 	<string id="agroprom_find_stalker_phantom_0">
-		<text>РџСЂРёР·СЂР°Рє Р·РЅР°РµС‚, РіРґРµ РЎС‚СЂРµР»РѕРє</text>
+		<text>Призрак знает, где Стрелок</text>
 	</string>
 	<string id="agroprom_get_military_documents">
-		<text>РќР°Р№С‚Рё РґРѕРєСѓРјРµРЅС‚С‹ РІРѕРµРЅРЅС‹С…</text>
+		<text>Найти документы военных</text>
 	</string>
 	<string id="agroprom_get_military_documents_0">
-		<text>РќРР В«РђРіСЂРѕРїСЂРѕРјВ»</text>
+		<text>НИИ «Агропром»</text>
 	</string>
 	<string id="agroprom_get_military_documents_1">
-		<text>Р’С‹РєСЂР°СЃС‚СЊ РґРѕРєСѓРјРµРЅС‚С‹</text>
+		<text>Выкрасть документы</text>
 	</string>
 	<string id="agroprom_get_military_documents_2">
-		<text>РћС‚РЅРµСЃС‚Рё РґРѕРєСѓРјРµРЅС‚С‹ Р±Р°СЂРјРµРЅСѓ</text>
+		<text>Отнести документы бармену</text>
 	</string>

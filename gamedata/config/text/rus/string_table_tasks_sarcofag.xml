@@ -1,50 +1,49 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="sar_monolith">
-		<text>РСЃРїРѕР»РЅРёС‚РµР»СЊ Р¶РµР»Р°РЅРёР№</text>
+		<text>Исполнитель желаний</text>
 	</string>
 	<string id="sar_monolith_0">
-		<text>РџСЂРёР№С‚Рё Рє РњРѕРЅРѕР»РёС‚Сѓ</text>
+		<text>Прийти к Монолиту</text>
 	</string>
 	<string id="sar_monolith_1">
-		<text>РџСЂРѕРЅРёРєРЅСѓС‚СЊ РІ РЎР°СЂРєРѕС„Р°Рі</text>
+		<text>Проникнуть в Саркофаг</text>
 	</string>
 	<string id="sar_monolith_2">
-		<text>РќР°Р№С‚Рё РСЃРїРѕР»РЅРёС‚РµР»СЊ Р¶РµР»Р°РЅРёР№</text>
+		<text>Найти Исполнитель желаний</text>
 	</string>
 	<string id="sar_monolith_destroy">
-		<text>Р—Р°РіР°РґРєР° РњРѕРЅРѕР»РёС‚Р°</text>
+		<text>Загадка Монолита</text>
 	</string>
 	<string id="sar_monolith_destroy_0">
-		<text>РџСЂРѕРЅРёРєРЅСѓС‚СЊ РІ СЃРµРєСЂРµС‚РЅСѓСЋ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ</text>
+		<text>Проникнуть в секретную лабораторию</text>
 	</string>
 	<string id="sar_monolith_destroy_1">
-		<text>Р Р°Р·РіР°РґР°С‚СЊ Р·Р°РіР°РґРєСѓ РњРѕРЅРѕР»РёС‚Р°</text>
+		<text>Разгадать загадку Монолита</text>
 	</string>
 	<string id="sar_monolith_destroy_2">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ РіРµРЅРµСЂР°С‚РѕСЂС‹ РїРёС‚Р°РЅРёСЏ РњРѕРЅРѕР»РёС‚Р°</text>
+		<text>Уничтожить генераторы питания Монолита</text>
 	</string>
 	<string id="sar_perception">
-		<text>Р—Р°РіР°РґРєР° Р—РѕРЅС‹</text>
+		<text>Загадка Зоны</text>
 	</string>
 <!--	<string id="sar_perception_1">
-		<text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃ С‚РµРјРё, РєС‚Рѕ СЃС‚РѕСЏР» Р·Р° РњРѕРЅРѕР»РёС‚РѕРј</text>
+		<text>Встретиться с теми, кто стоял за Монолитом</text>
 	</string>  
 		<string id="sar_perception_1"> -->
 	<string id="sar_perception_1">
-		<text>РќР°Р№С‚Рё СЃРµРєСЂРµС‚РЅСѓСЋ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЋ Рё РІСЃС‚СЂРµС‚РёС‚СЊ В«РєСѓРєР»РѕРІРѕРґРѕРІВ»</text>
+		<text>Найти секретную лабораторию и встретить «кукловодов»</text>
 	</string>
 	<string id="sar_secret_lab">
-		<text>РЎРµРєСЂРµС‚РЅР°СЏ Р»Р°Р±РѕСЂР°С‚РѕСЂРёСЏ</text>
+		<text>Секретная лаборатория</text>
 	</string>
 	<string id="sar_secret_lab_0">
-		<text>РџРѕРїР°СЃС‚СЊ РІ СЃРµРєСЂРµС‚РЅС‹Р№ Р±СѓРЅРєРµСЂ</text>
+		<text>Попасть в секретный бункер</text>
 	</string>
 	<string id="sar_secret_lab_1">
-		<text>РќР°Р№С‚Рё С‚Р°Р№РЅСѓСЋ РґРІРµСЂСЊ</text>
+		<text>Найти тайную дверь</text>
 	</string>
 	<string id="sar_secret_lab_2">
-		<text>РћС‚РєСЂС‹С‚СЊ РµС‘ СЃ РїРѕРјРѕС‰СЊСЋ РґРµРєРѕРґРµСЂР°</text>
+		<text>Открыть её с помощью декодера</text>
 	</string>
 	<string id="sar_secret_lab_3">
-		<text>Р Р°Р·РІРµРґР°С‚СЊ, С‡С‚Рѕ РЅР°С…РѕРґРёС‚СЃСЏ Р·Р° РґРІРµСЂСЊСЋ</text>
+		<text>Разведать, что находится за дверью</text>
 	</string>

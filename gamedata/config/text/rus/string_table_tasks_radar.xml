@@ -1,22 +1,21 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="pripyat_task_objective_1">
-		<text>РЎР»РµРґРѕРІР°С‚СЊ Р·Р° РіСЂСѓРїРїРѕР№ СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Следовать за группой сталкеров</text>
 	</string>
 	<string id="pripyat_task_objective_2">
-		<text>РќР°Р№С‚Рё РІС‹С…РѕРґ РЅР° Р§РђР­РЎ</text>
+		<text>Найти выход на ЧАЭС</text>
 	</string>
 	<string id="pripyat_task_title">
-		<text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃ РіСЂСѓРїРїРѕР№ СЃС‚Р°Р»РєРµСЂРѕРІ</text>
+		<text>Встретиться с группой сталкеров</text>
 	</string>
 	<string id="rad_antenna">
-		<text>РђРЅС‚РµРЅРЅС‹</text>
+		<text>Антенны</text>
 	</string>
 	<string id="rad_get_to_aes">
-		<text>РќР°Р№С‚Рё РІС…РѕРґ РІ РЎР°СЂРєРѕС„Р°Рі РЅР° Р§РђР­РЎ</text>
+		<text>Найти вход в Саркофаг на ЧАЭС</text>
 	</string>
 	<string id="rad_get_to_aes_0">
-		<text>РџСЂРѕР№С‚Рё РЅР° С‚РµСЂСЂРёС‚РѕСЂРёСЋ СЃС‚Р°РЅС†РёРё</text>
+		<text>Пройти на территорию станции</text>
 	</string>
 	<string id="rad_get_to_aes_1">
-		<text>РќР°Р№С‚Рё РІС…РѕРґ РІ РЎР°СЂРєРѕС„Р°Рі</text>
+		<text>Найти вход в Саркофаг</text>
 	</string>

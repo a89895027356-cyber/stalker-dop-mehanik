@@ -1,42 +1,42 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
 <string id="news_manager_1">
-  <text>&#8199; РЅР° РљРѕСЂРґРѕРЅРµ</text>
+  <text>&#8199; на Кордоне</text>
 </string>
 <string id="news_manager_2">
-  <text>&#8199; РЅР° РЎРІР°Р»РєРµ</text>
+  <text>&#8199; на Свалке</text>
 </string>
 <string id="news_manager_3">
-  <text>&#8199; РІ С‚СѓРЅРЅРµР»СЏС… РђРіСЂРѕРїСЂРѕРјР°</text>
+  <text>&#8199; в туннелях Агропрома</text>
 </string>
 <string id="news_manager_4">
-  <text>&#8199; РЅР° РђРіСЂРѕРїСЂРѕРјРµ</text>
+  <text>&#8199; на Агропроме</text>
 </string>
 <string id="news_manager_5">
-  <text>&#8199; РІ РўС‘РјРЅРѕРµ Р”РѕР»РёРЅРµ</text>
+  <text>&#8199; в Тёмное Долине</text>
 </string>
 <string id="news_manager_6">
-  <text>&#8199; РЅР° РђСЂРјРµР№СЃРєРёР№ РЎРєР»Р°РґР°С…</text>
+  <text>&#8199; на Армейский Складах</text>
 </string>
 <string id="news_manager_7">
-  <text>&#8199; РЅР° РЇРЅС‚Р°СЂРµ</text>
+  <text>&#8199; на Янтаре</text>
 </string>
 <string id="news_manager_8">
-  <text>&#8199; РІ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё X-16</text>
+  <text>&#8199; в лаборатории X-16</text>
 </string>
 <string id="news_manager_9">
-  <text>&#8199; РЅР° Р Р°РґР°СЂРµ</text>
+  <text>&#8199; на Радаре</text>
 </string>
 <string id="news_manager_10">
-  <text>&#8199; РІ РџСЂРёРїСЏС‚Рё</text>
+  <text>&#8199; в Припяти</text>
 </string>
 <string id="news_manager_11">
-  <text>&#8199; РІ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё X-18</text>
+  <text>&#8199; в лаборатории X-18</text>
 </string>
 <string id="news_manager_12">
-  <text>&#8199; РІ Р‘Р°СЂРµ</text>
+  <text>&#8199; в Баре</text>
 </string>
 <string id="news_manager_13">
-  <text>&#8199; РЅР° Р”РёРєРѕР№ РўРµСЂСЂРёС‚РѕСЂРёРё</text>
+  <text>&#8199; на Дикой Территории</text>
 </string>
  </string_table>

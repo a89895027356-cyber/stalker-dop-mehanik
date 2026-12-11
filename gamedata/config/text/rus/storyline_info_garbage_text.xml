@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="karas_infa_name">
-    <text>РџРѕРјРµС‚РєРё РёР· Р±Р»РѕРєРЅРѕС‚Р° РљР°СЂР°СЃСЏ. РќРµРїРѕРЅСЏС‚РЅС‹Р№ СЃРѕРЅ.</text>
+    <text>Пометки из блокнота Карася. Непонятный сон.</text>
   </string>
   <string id="ushastiy_infa_name">
-    <text>Р—Р°РїРёСЃРё РЈС€Р°СЃС‚РѕРіРѕ. РќРµРґРѕРІРѕР»СЊСЃС‚РІРѕ.</text>
+    <text>Записи Ушастого. Недовольство.</text>
   </string>
 </string_table>

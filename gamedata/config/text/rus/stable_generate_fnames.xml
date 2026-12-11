@@ -1,556 +1,555 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="name_1">
-		<text>РђРЅС‚РѕРЅ</text>
+		<text>Антон</text>
 	</string>
 	<string id="name_10">
-		<text>РћР»РµРі</text>
+		<text>Олег</text>
 	</string>
 	<string id="name_11">
-		<text>РћР»РµСЃСЊ</text>
+		<text>Олесь</text>
 	</string>
 	<string id="name_12">
-		<text>Р РѕРјР°</text>
+		<text>Рома</text>
 	</string>
 	<string id="name_13">
-		<text>Р СѓСЃР»Р°РЅ</text>
+		<text>Руслан</text>
 	</string>
 	<string id="name_14">
-		<text>РЎР°С€Р°</text>
+		<text>Саша</text>
 	</string>
 	<string id="name_15">
-		<text>РЎРµСЂРіРµР№</text>
+		<text>Сергей</text>
 	</string>
 	<string id="name_16">
-		<text>РЎР»Р°РІР°</text>
+		<text>Слава</text>
 	</string>
 	<string id="name_17">
-		<text>РўРѕР»РёРє</text>
+		<text>Толик</text>
 	</string>
 	<string id="name_18">
-		<text>Р®СЂР°</text>
+		<text>Юра</text>
 	</string>
 	<string id="name_2">
-		<text>Р‘РѕРіРґР°РЅ</text>
+		<text>Богдан</text>
 	</string>
 	<string id="name_3">
-		<text>Р’РµРЅРёР°РјРёРЅ</text>
+		<text>Вениамин</text>
 	</string>
 	<string id="name_4">
-		<text>Р’РёС‚Р°Р»РёР№</text>
+		<text>Виталий</text>
 	</string>
 	<string id="name_5">
-		<text>Р’РѕРІР°</text>
+		<text>Вова</text>
 	</string>
 	<string id="name_6">
-		<text>Р”РёРјР°</text>
+		<text>Дима</text>
 	</string>
 	<string id="name_7">
-		<text>РРІР°РЅ</text>
+		<text>Иван</text>
 	</string>
 	<string id="name_8">
-		<text>РљРѕСЃС‚СЏ</text>
+		<text>Костя</text>
 	</string>
 	<string id="name_9">
-		<text>Р›С‘С€Р°</text>
+		<text>Лёша</text>
 	</string>
 	<string id="name_army_0">
-		<text>РђРЅРґСЂРµР№</text>
+		<text>Андрей</text>
 	</string>
 	<string id="name_bandit_0">
-		<text>РЎР°РЅС‘Рє</text>
+		<text>Санёк</text>
 	</string>
 	<string id="name_bandit_1">
-		<text>РЁСѓСЂРёРє</text>
+		<text>Шурик</text>
 	</string>
 	<string id="name_bandit_10">
-		<text>Р’Р°РґСЏ</text>
+		<text>Вадя</text>
 	</string>
 	<string id="name_bandit_11">
-		<text>Р’Р°СЃСЏРЅ</text>
+		<text>Васян</text>
 	</string>
 	<string id="name_bandit_12">
-		<text>Р’Р°СЃС‘Рє</text>
+		<text>Васёк</text>
 	</string>
 	<string id="name_bandit_13">
-		<text>Р’РёС‚СЋС…Р°</text>
+		<text>Витюха</text>
 	</string>
 	<string id="name_bandit_14">
-		<text>Р’РµС‚Р°Р»СЊ</text>
+		<text>Веталь</text>
 	</string>
 	<string id="name_bandit_15">
-		<text>Р’РѕРІР°РЅ</text>
+		<text>Вован</text>
 	</string>
 	<string id="name_bandit_16">
-		<text>Р–РѕСЂРєР°</text>
+		<text>Жорка</text>
 	</string>
 	<string id="name_bandit_17">
-		<text>Р“СЂРёС€РєР°</text>
+		<text>Гришка</text>
 	</string>
 	<string id="name_bandit_18">
-		<text>Р“СЂРёС€РєРѕ</text>
+		<text>Гришко</text>
 	</string>
 	<string id="name_bandit_19">
-		<text>Р”РёРјРѕРЅ</text>
+		<text>Димон</text>
 	</string>
 	<string id="name_bandit_2">
-		<text>Р›С‘С…Р°</text>
+		<text>Лёха</text>
 	</string>
 	<string id="name_bandit_20">
-		<text>Р”РёРјСѓС…Р°</text>
+		<text>Димуха</text>
 	</string>
 	<string id="name_bandit_21">
-		<text>Р–РµРєР°</text>
+		<text>Жека</text>
 	</string>
 	<string id="name_bandit_22">
-		<text>Р¤РёРјРєР°</text>
+		<text>Фимка</text>
 	</string>
 	<string id="name_bandit_23">
-		<text>РР»СЋС…Р°</text>
+		<text>Илюха</text>
 	</string>
 	<string id="name_bandit_24">
-		<text>РљРѕСЃС‚СЏРЅ</text>
+		<text>Костян</text>
 	</string>
 	<string id="name_bandit_25">
-		<text>РњРёС‚СЊРєР°</text>
+		<text>Митька</text>
 	</string>
 	<string id="name_bandit_26">
-		<text>РњРёС…Р°Р»</text>
+		<text>Михал</text>
 	</string>
 	<string id="name_bandit_27">
-		<text>РњРёС…Р°</text>
+		<text>Миха</text>
 	</string>
 	<string id="name_bandit_28">
-		<text>РњРёС…Р°СЃСЊ</text>
+		<text>Михась</text>
 	</string>
 	<string id="name_bandit_29">
-		<text>РљРѕР»СЏРЅ</text>
+		<text>Колян</text>
 	</string>
 	<string id="name_bandit_3">
-		<text>РўРѕР»СЏРЅ</text>
+		<text>Толян</text>
 	</string>
 	<string id="name_bandit_30">
-		<text>РџР°РІР»СѓС…Р°</text>
+		<text>Павлуха</text>
 	</string>
 	<string id="name_bandit_31">
-		<text>РџРµС‚СЂСѓС…Р°</text>
+		<text>Петруха</text>
 	</string>
 	<string id="name_bandit_32">
-		<text>РЎС‚С‘РїРєР°</text>
+		<text>Стёпка</text>
 	</string>
 	<string id="name_bandit_33">
-		<text>РЎС‚РµРїСѓС…Р°</text>
+		<text>Степуха</text>
 	</string>
 	<string id="name_bandit_34">
-		<text>РўРёРјРѕС…Р°</text>
+		<text>Тимоха</text>
 	</string>
 	<string id="name_bandit_35">
-		<text>Р¤РёР»СЊРєР°</text>
+		<text>Филька</text>
 	</string>
 	<string id="name_bandit_36">
-		<text>Р®СЂР°СЃСЊ</text>
+		<text>Юрась</text>
 	</string>
 	<string id="name_bandit_37">
-		<text>РЇС€РєР°</text>
+		<text>Яшка</text>
 	</string>
 	<string id="name_bandit_4">
-		<text>РђРЅРґСЂСЋС…Р°</text>
+		<text>Андрюха</text>
 	</string>
 	<string id="name_bandit_5">
-		<text>РўРѕС…Р°</text>
+		<text>Тоха</text>
 	</string>
 	<string id="name_bandit_6">
-		<text>РђСЂРєР°С€Р°</text>
+		<text>Аркаша</text>
 	</string>
 	<string id="name_bandit_7">
-		<text>РўС‘РјРєР°</text>
+		<text>Тёмка</text>
 	</string>
 	<string id="name_bandit_8">
-		<text>Р‘РѕСЂСЏРЅ</text>
+		<text>Борян</text>
 	</string>
 	<string id="name_bandit_9">
-		<text>Р‘РѕРґСЏ</text>
+		<text>Бодя</text>
 	</string>
 	<string id="name_captain_0">
-		<text>РљР°РїРёС‚Р°РЅ</text>
+		<text>Капитан</text>
 	</string>
 	<string id="name_captain_1">
-		<text>РљР°РїРёС‚Р°РЅ</text>
+		<text>Капитан</text>
 	</string>
 	<string id="name_lieutenant_0">
-		<text>Р›РµР№С‚РµРЅР°РЅС‚</text>
+		<text>Лейтенант</text>
 	</string>
 	<string id="name_lieutenant_1">
-		<text>Р›РµР№С‚РµРЅР°РЅС‚</text>
+		<text>Лейтенант</text>
 	</string>
 	<string id="name_private_0">
-		<text>Р СЏРґРѕРІРѕР№</text>
+		<text>Рядовой</text>
 	</string>
 	<string id="name_private_1">
-		<text>Р СЏРґРѕРІРѕР№</text>
+		<text>Рядовой</text>
 	</string>
 	<string id="name_science_0">
-		<text>РђРЅРґСЂРµР№</text>
+		<text>Андрей</text>
 	</string>
 	<string id="name_science_1">
-		<text>РђРЅС‚РѕРЅ</text>
+		<text>Антон</text>
 	</string>
 	<string id="name_science_10">
-		<text>РћР»РµРі</text>
+		<text>Олег</text>
 	</string>
 	<string id="name_science_11">
-		<text>Р РѕРјР°РЅ</text>
+		<text>Роман</text>
 	</string>
 	<string id="name_science_12">
-		<text>РђР»РµРєСЃР°РЅРґСЂ</text>
+		<text>Александр</text>
 	</string>
 	<string id="name_science_13">
-		<text>РЎРµСЂРіРµР№</text>
+		<text>Сергей</text>
 	</string>
 	<string id="name_science_14">
-		<text>РђРЅР°С‚РѕР»РёР№</text>
+		<text>Анатолий</text>
 	</string>
 	<string id="name_science_15">
-		<text>Р®СЂРёР№</text>
+		<text>Юрий</text>
 	</string>
 	<string id="name_science_2">
-		<text>Р‘РѕРіРґР°РЅ</text>
+		<text>Богдан</text>
 	</string>
 	<string id="name_science_3">
-		<text>Р’РµРЅРёР°РјРёРЅ</text>
+		<text>Вениамин</text>
 	</string>
 	<string id="name_science_4">
-		<text>Р’РёС‚Р°Р»РёР№</text>
+		<text>Виталий</text>
 	</string>
 	<string id="name_science_5">
-		<text>Р’Р»Р°РґРёРјРёСЂ</text>
+		<text>Владимир</text>
 	</string>
 	<string id="name_science_6">
-		<text>Р”РјРёС‚СЂРёР№</text>
+		<text>Дмитрий</text>
 	</string>
 	<string id="name_science_7">
-		<text>РРІР°РЅ</text>
+		<text>Иван</text>
 	</string>
 	<string id="name_science_8">
-		<text>РљРѕРЅСЃС‚Р°РЅС‚РёРЅ</text>
+		<text>Константин</text>
 	</string>
 	<string id="name_science_9">
-		<text>РђР»РµРєСЃРµР№</text>
+		<text>Алексей</text>
 	</string>
 	<string id="name_sergeant_0">
-		<text>РЎРµСЂР¶Р°РЅС‚</text>
+		<text>Сержант</text>
 	</string>
 	<string id="name_sergeant_1">
-		<text>РЎРµСЂР¶Р°РЅС‚</text>
+		<text>Сержант</text>
 	</string>
 	<string id="name_stalker_0">
-		<text>РЎР°РЅСЏ</text>
+		<text>Саня</text>
 	</string>
 	<string id="name_stalker_1">
-		<text>РЎР°РЅС‘Рє</text>
+		<text>Санёк</text>
 	</string>
 	<string id="name_stalker_10">
-		<text>РђСЂС‚СѓСЂ</text>
+		<text>Артур</text>
 	</string>
 	<string id="name_stalker_100">
-		<text>РЇС€РєР°</text>
+		<text>Яшка</text>
 	</string>
 	<string id="name_stalker_101">
-		<text>РЇСЂРёРє</text>
+		<text>Ярик</text>
 	</string>
 	<string id="name_stalker_102">
-		<text>РЇСЂР°</text>
+		<text>Яра</text>
 	</string>
 	<string id="name_stalker_103">
-		<text>РЎР»Р°РІР°</text>
+		<text>Слава</text>
 	</string>
 	<string id="name_stalker_11">
-		<text>Р‘РѕСЂСЏ</text>
+		<text>Боря</text>
 	</string>
 	<string id="name_stalker_12">
-		<text>Р‘РѕСЂСЊРєР°</text>
+		<text>Борька</text>
 	</string>
 	<string id="name_stalker_13">
-		<text>Р‘РѕРіРґР°РЅ</text>
+		<text>Богдан</text>
 	</string>
 	<string id="name_stalker_14">
-		<text>РЎР»Р°РІРёРє</text>
+		<text>Славик</text>
 	</string>
 	<string id="name_stalker_15">
-		<text>Р’Р°РґРёРј</text>
+		<text>Вадим</text>
 	</string>
 	<string id="name_stalker_16">
-		<text>Р’Р°РґСЏ</text>
+		<text>Вадя</text>
 	</string>
 	<string id="name_stalker_17">
-		<text>Р’Р°РґРёРє</text>
+		<text>Вадик</text>
 	</string>
 	<string id="name_stalker_18">
-		<text>Р’Р°Р»РёРє</text>
+		<text>Валик</text>
 	</string>
 	<string id="name_stalker_19">
-		<text>Р’Р°Р»РµСЂР°</text>
+		<text>Валера</text>
 	</string>
 	<string id="name_stalker_2">
-		<text>РЁСѓСЂРёРє</text>
+		<text>Шурик</text>
 	</string>
 	<string id="name_stalker_20">
-		<text>Р’Р°СЃСЏ</text>
+		<text>Вася</text>
 	</string>
 	<string id="name_stalker_21">
-		<text>Р’Р°СЃСЊРєР°</text>
+		<text>Васька</text>
 	</string>
 	<string id="name_stalker_22">
-		<text>Р’Р°СЃСЊРєРѕ</text>
+		<text>Васько</text>
 	</string>
 	<string id="name_stalker_23">
-		<text>Р’РµРЅСЏ</text>
+		<text>Веня</text>
 	</string>
 	<string id="name_stalker_24">
-		<text>Р’РёС‚СЏ</text>
+		<text>Витя</text>
 	</string>
 	<string id="name_stalker_25">
-		<text>Р’РёС‚СЊРєР°</text>
+		<text>Витька</text>
 	</string>
 	<string id="name_stalker_26">
-		<text>Р’РёС‚Р°Р»РёРє</text>
+		<text>Виталик</text>
 	</string>
 	<string id="name_stalker_27">
-		<text>Р’Р»Р°Рґ</text>
+		<text>Влад</text>
 	</string>
 	<string id="name_stalker_28">
-		<text>Р’РѕРІР°</text>
+		<text>Вова</text>
 	</string>
 	<string id="name_stalker_29">
-		<text>Р’РѕРІРєР°</text>
+		<text>Вовка</text>
 	</string>
 	<string id="name_stalker_3">
-		<text>Р›С‘РЅСЏ</text>
+		<text>Лёня</text>
 	</string>
 	<string id="name_stalker_30">
-		<text>РЎРµРІР°</text>
+		<text>Сева</text>
 	</string>
 	<string id="name_stalker_31">
-		<text>РЎРµРІРєР°</text>
+		<text>Севка</text>
 	</string>
 	<string id="name_stalker_32">
-		<text>Р“РµРЅР°</text>
+		<text>Гена</text>
 	</string>
 	<string id="name_stalker_33">
-		<text>Р“РµРЅРєР°</text>
+		<text>Генка</text>
 	</string>
 	<string id="name_stalker_34">
-		<text>Р“РµРѕСЂРі</text>
+		<text>Георг</text>
 	</string>
 	<string id="name_stalker_35">
-		<text>Р“РѕС€Р°</text>
+		<text>Гоша</text>
 	</string>
 	<string id="name_stalker_36">
-		<text>Р–РѕСЂР°</text>
+		<text>Жора</text>
 	</string>
 	<string id="name_stalker_37">
-		<text>Р“РµСЂРјР°РЅ</text>
+		<text>Герман</text>
 	</string>
 	<string id="name_stalker_38">
-		<text>Р“Р»РµР±</text>
+		<text>Глеб</text>
 	</string>
 	<string id="name_stalker_39">
-		<text>Р“СЂРёС€Р°</text>
+		<text>Гриша</text>
 	</string>
 	<string id="name_stalker_4">
-		<text>РђР»РµРєСЃ</text>
+		<text>Алекс</text>
 	</string>
 	<string id="name_stalker_40">
-		<text>Р“СЂРёС€РєР°</text>
+		<text>Гришка</text>
 	</string>
 	<string id="name_stalker_41">
-		<text>Р“СЂРёС€РєРѕ</text>
+		<text>Гришко</text>
 	</string>
 	<string id="name_stalker_42">
-		<text>Р”Р°РЅСЏ</text>
+		<text>Даня</text>
 	</string>
 	<string id="name_stalker_43">
-		<text>Р”Р°РЅРёР»Р°</text>
+		<text>Данила</text>
 	</string>
 	<string id="name_stalker_44">
-		<text>Р”Р°РЅСЊРєРѕ</text>
+		<text>Данько</text>
 	</string>
 	<string id="name_stalker_45">
-		<text>Р”РµРЅРёСЃ</text>
+		<text>Денис</text>
 	</string>
 	<string id="name_stalker_46">
-		<text>Р”РёРјР°</text>
+		<text>Дима</text>
 	</string>
 	<string id="name_stalker_47">
-		<text>Р”РёРјРєР°</text>
+		<text>Димка</text>
 	</string>
 	<string id="name_stalker_48">
-		<text>Р”РјРёС‚СЂРѕ</text>
+		<text>Дмитро</text>
 	</string>
 	<string id="name_stalker_49">
-		<text>Р–РµРЅСЏ</text>
+		<text>Женя</text>
 	</string>
 	<string id="name_stalker_5">
-		<text>Р›С‘С€РєР°</text>
+		<text>Лёшка</text>
 	</string>
 	<string id="name_stalker_50">
-		<text>Р–РµРЅСЊРєР°</text>
+		<text>Женька</text>
 	</string>
 	<string id="name_stalker_51">
-		<text>Р•РіРѕСЂ</text>
+		<text>Егор</text>
 	</string>
 	<string id="name_stalker_52">
-		<text>Р•РіРѕСЂРєР°</text>
+		<text>Егорка</text>
 	</string>
 	<string id="name_stalker_53">
-		<text>Р¤РёРјР°</text>
+		<text>Фима</text>
 	</string>
 	<string id="name_stalker_54">
-		<text>Р’Р°РЅСЏ</text>
+		<text>Ваня</text>
 	</string>
 	<string id="name_stalker_55">
-		<text>Р’Р°РЅСЊРєР°</text>
+		<text>Ванька</text>
 	</string>
 	<string id="name_stalker_56">
-		<text>РРіРѕСЂС‘Рє</text>
+		<text>Игорёк</text>
 	</string>
 	<string id="name_stalker_57">
-		<text>РР»СЊСЏ</text>
+		<text>Илья</text>
 	</string>
 	<string id="name_stalker_58">
-		<text>РљРѕСЃС‚СЏ</text>
+		<text>Костя</text>
 	</string>
 	<string id="name_stalker_59">
-		<text>РљРѕСЃС‚РёРє</text>
+		<text>Костик</text>
 	</string>
 	<string id="name_stalker_6">
-		<text>РўРѕР»РёРє</text>
+		<text>Толик</text>
 	</string>
 	<string id="name_stalker_60">
-		<text>Р›С‘РІР°</text>
+		<text>Лёва</text>
 	</string>
 	<string id="name_stalker_61">
-		<text>Р›С‘РЅСЏ</text>
+		<text>Лёня</text>
 	</string>
 	<string id="name_stalker_62">
-		<text>Р›С‘РЅСЊРєР°</text>
+		<text>Лёнька</text>
 	</string>
 	<string id="name_stalker_63">
-		<text>РњР°РєСЃ</text>
+		<text>Макс</text>
 	</string>
 	<string id="name_stalker_64">
-		<text>РњР°С‚РІРµР№</text>
+		<text>Матвей</text>
 	</string>
 	<string id="name_stalker_65">
-		<text>РњРёС‚СЏ</text>
+		<text>Митя</text>
 	</string>
 	<string id="name_stalker_66">
-		<text>РњРёС€Р°</text>
+		<text>Миша</text>
 	</string>
 	<string id="name_stalker_67">
-		<text>РњРёС€РєР°</text>
+		<text>Мишка</text>
 	</string>
 	<string id="name_stalker_68">
-		<text>РќРёРєРёС‚Р°</text>
+		<text>Никита</text>
 	</string>
 	<string id="name_stalker_69">
-		<text>РќРёРє</text>
+		<text>Ник</text>
 	</string>
 	<string id="name_stalker_7">
-		<text>РђРЅС‚РѕРЅ</text>
+		<text>Антон</text>
 	</string>
 	<string id="name_stalker_70">
-		<text>РљРѕР»СЏ</text>
+		<text>Коля</text>
 	</string>
 	<string id="name_stalker_71">
-		<text>РћР»РµРі</text>
+		<text>Олег</text>
 	</string>
 	<string id="name_stalker_72">
-		<text>РџР°С€Р°</text>
+		<text>Паша</text>
 	</string>
 	<string id="name_stalker_73">
-		<text>РџР°С€РєР°</text>
+		<text>Пашка</text>
 	</string>
 	<string id="name_stalker_74">
-		<text>РџРµС‚СЂРѕ</text>
+		<text>Петро</text>
 	</string>
 	<string id="name_stalker_75">
-		<text>РџРµС‚СЏ</text>
+		<text>Петя</text>
 	</string>
 	<string id="name_stalker_76">
-		<text>РџРµС‚СЊРєР°</text>
+		<text>Петька</text>
 	</string>
 	<string id="name_stalker_77">
-		<text>Р РѕРјР°</text>
+		<text>Рома</text>
 	</string>
 	<string id="name_stalker_78">
-		<text>Р РѕРјРєР°</text>
+		<text>Ромка</text>
 	</string>
 	<string id="name_stalker_79">
-		<text>Р РѕСЃС‚РёРє</text>
+		<text>Ростик</text>
 	</string>
 	<string id="name_stalker_8">
-		<text>РўРѕС€РєР°</text>
+		<text>Тошка</text>
 	</string>
 	<string id="name_stalker_80">
-		<text>Р СѓСЃ</text>
+		<text>Рус</text>
 	</string>
 	<string id="name_stalker_81">
-		<text>РЎР°РІР°</text>
+		<text>Сава</text>
 	</string>
 	<string id="name_stalker_82">
-		<text>РЎРµРјС‘РЅ</text>
+		<text>Семён</text>
 	</string>
 	<string id="name_stalker_83">
-		<text>РЎС‘РјР°</text>
+		<text>Сёма</text>
 	</string>
 	<string id="name_stalker_84">
-		<text>РЎРµСЂС‘РіР°</text>
+		<text>Серёга</text>
 	</string>
 	<string id="name_stalker_85">
-		<text>РЎРµРЅСЏ</text>
+		<text>Сеня</text>
 	</string>
 	<string id="name_stalker_86">
-		<text>РЎС‚РµРїР°РЅ</text>
+		<text>Степан</text>
 	</string>
 	<string id="name_stalker_87">
-		<text>РЎС‚С‘РїР°</text>
+		<text>Стёпа</text>
 	</string>
 	<string id="name_stalker_88">
-		<text>РўРёРјР°</text>
+		<text>Тима</text>
 	</string>
 	<string id="name_stalker_89">
-		<text>РўРёРјРєР°</text>
+		<text>Тимка</text>
 	</string>
 	<string id="name_stalker_9">
-		<text>РђСЂС‚С‘Рј</text>
+		<text>Артём</text>
 	</string>
 	<string id="name_stalker_90">
-		<text>Р¤С‘РґРѕСЂ</text>
+		<text>Фёдор</text>
 	</string>
 	<string id="name_stalker_91">
-		<text>Р¤РµРґСЏ</text>
+		<text>Федя</text>
 	</string>
 	<string id="name_stalker_92">
-		<text>Р¤РµРґСЊРєР°</text>
+		<text>Федька</text>
 	</string>
 	<string id="name_stalker_93">
-		<text>Р¤РёР»СЏ</text>
+		<text>Филя</text>
 	</string>
 	<string id="name_stalker_94">
-		<text>Р¤РёР»СЊРєР°</text>
+		<text>Филька</text>
 	</string>
 	<string id="name_stalker_95">
-		<text>Р­РґРёРє</text>
+		<text>Эдик</text>
 	</string>
 	<string id="name_stalker_96">
-		<text>Р®СЂРєР°</text>
+		<text>Юрка</text>
 	</string>
 	<string id="name_stalker_97">
-		<text>Р®СЂРёРє</text>
+		<text>Юрик</text>
 	</string>
 	<string id="name_stalker_98">
-		<text>Р®СЂРєРѕ</text>
+		<text>Юрко</text>
 	</string>
 	<string id="name_stalker_99">
-		<text>РЇС€Р°</text>
+		<text>Яша</text>
 	</string>

@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="kandibober_name">
-    <text>РЇР·СЊ</text>
+    <text>Язь</text>
   </string>
   <string id="lucky_name">
-    <text>РЎС‡Р°СЃС‚Р»РёРІС‡РёРє</text>
+    <text>Счастливчик</text>
   </string>
   <string id="iskatel_15_name">
-    <text>Р—РЅР°С…Р°СЂСЊ</text>
+    <text>Знахарь</text>
   </string>
   <string id="iskatel_16_name">
-    <text>РРЅРґРµРµС†</text>
+    <text>Индеец</text>
   </string>
   <string id="iskatel_17_name">
-    <text>РљР°РїРёС‚Р°РЅ</text>
+    <text>Капитан</text>
   </string>
   <string id="stalker_kosyak_name">
-    <text>РљРѕСЃСЏРє</text>
+    <text>Косяк</text>
   </string>
   <string id="alan_name">
-    <text>РђР»Р°РЅ</text>
+    <text>Алан</text>
   </string>
 </string_table>

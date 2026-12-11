@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="ui_car_trade_0">
   <text>Buy the transport</text>
   </string>
  <string id="ui_car_trade_1">
-  <text>Р¦РµРЅС‹</text>
+  <text>Цены</text>
   </string>
  <string id="ui_car_trade_2">
-  <text>РљСѓРїРёС‚СЊ</text>
+  <text>Купить</text>
   </string>
  <string id="ui_car_trade_3">
-  <text>Р’С‹Р±РµСЂРё С‚СЂР°РЅСЃРїРѕСЂС‚ РєРѕС‚РѕСЂС‹Р№ С…РѕС‡РµС€СЊ РєСѓРїРёС‚СЊ</text>
+  <text>Выбери транспорт который хочешь купить</text>
   </string>
  <string id="ui_car_trade_4">
-  <text>РљРѕР»-РІРѕ РґРµРЅРµРі:</text>
+  <text>Кол-во денег:</text>
   </string>
  <string id="ui_car_trade_5">
-  <text>Р¦РµРЅР° С‚СЂР°РЅСЃРїРѕСЂС‚Р°:</text>
+  <text>Цена транспорта:</text>
   </string>
  <string id="ui_car_trade_6">
-  <text>РљСѓРїРёС‚СЊ С‚СЂР°РЅСЃРїРѕСЂС‚</text>
+  <text>Купить транспорт</text>
   </string>
  </string_table>

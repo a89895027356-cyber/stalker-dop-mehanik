@@ -1,21 +1,21 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
 <string id="dar_password_info2_name">
-  <text>Р’С‚РѕСЂР°СЏ РєР°СЂС‚Р° РґРѕСЃС‚СѓРїР° Р›Р°Р±РѕСЂР°С‚РѕСЂРёРё X-18</text>
+  <text>Вторая карта доступа Лаборатории X-18</text>
 </string>
 <string id="dar_password_info11_name">
-  <text>РџРµСЂРІР°СЏ РєР°СЂС‚Р° РґРѕСЃС‚СѓРїР° Р›Р°Р±РѕСЂР°С‚РѕСЂРёРё X-18</text>
+  <text>Первая карта доступа Лаборатории X-18</text>
 </string>
 <string id="dar_password_info22_name">
-  <text>Р’С‚РѕСЂР°СЏ РєР°СЂС‚Р° РґРѕСЃС‚СѓРїР° Р›Р°Р±РѕСЂР°С‚РѕСЂРёРё X-18</text>
+  <text>Вторая карта доступа Лаборатории X-18</text>
 </string>
   <string id="bolt_infa_name">
-    <text>РџСѓС‚РµРІС‹Рµ Р·Р°РјРµС‚РєРё Р‘РѕР»С‚Р°. РќРµРѕР¶РёРґР°РЅРЅРѕСЃС‚СЊ.</text>
+    <text>Путевые заметки Болта. Неожиданность.</text>
   </string>
   <string id="kozir_infa_name">
-    <text>Р”РЅРµРІРЅРёРє РљРѕР·С‹СЂСЏ. РћСЃРЅРѕРІР° РІСЃРµС… РѕСЃРЅРѕРІ.</text>
+    <text>Дневник Козыря. Основа всех основ.</text>
   </string>
   <string id="vovan_infa_name">
-    <text>Р”Р°РЅС‹Рµ РѕС‚ Р’РѕРІР°РЅР°</text>
+    <text>Даные от Вована</text>
   </string>
 </string_table>

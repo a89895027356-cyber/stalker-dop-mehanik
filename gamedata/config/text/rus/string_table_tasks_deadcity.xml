@@ -1,16 +1,15 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="cit_doctor_task">
-		<text>РўР°Р№РЅРёРє РІ РџСЂРёРїСЏС‚Рё</text>
+		<text>Тайник в Припяти</text>
 	</string>
 	<string id="cit_doctor_task_0">
-		<text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє РЎС‚СЂРµР»РєР° РІ РџСЂРёРїСЏС‚Рё</text>
+		<text>Найти тайник Стрелка в Припяти</text>
 	</string>
 	<string id="cit_doctor_task_1">
-		<text>Р”РѕР±СЂР°С‚СЊСЃСЏ РґРѕ РіРѕСЃС‚РёРЅРёС†С‹</text>
+		<text>Добраться до гостиницы</text>
 	</string>
 	<string id="cit_doctor_task_2">
-		<text>РќР°Р№С‚Рё РєРѕРјРЅР°С‚Сѓ СЃ С‚Р°Р№РЅРёРєРѕРј</text>
+		<text>Найти комнату с тайником</text>
 	</string>
 	<string id="cit_doctor_task_3">
-		<text>РћР±СЃР»РµРґРѕРІР°С‚СЊ С‚Р°Р№РЅРёРє</text>
+		<text>Обследовать тайник</text>
 	</string>

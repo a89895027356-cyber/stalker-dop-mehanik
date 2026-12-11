@@ -1,105 +1,105 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="bar_rostok">
-		<text>Р”РёРєР°СЏ С‚РµСЂСЂРёС‚РѕСЂРёСЏ - Р РѕСЃС‚РѕРє</text>
+		<text>Дикая территория - Росток</text>
 	</string>
 	<string id="car_character_use">
-		<text>РћС‚РєСЂС‹С‚СЊ РґРІРµСЂСЊ ($$ACTION_USE$$). \nРћС‚РєСЂС‹С‚СЊ Р±Р°РіР°Р¶РЅРёРє ($$ACTION_SCORES$$) СЃС‚РѕСЏ РїРѕР·Р°РґРё РјР°С€РёРЅС‹.</text>
+		<text>Открыть дверь ($$ACTION_USE$$). \nОткрыть багажник ($$ACTION_SCORES$$) стоя позади машины.</text>
 	</string>
 	<string id="character_use">
-		<text>Р“РѕРІРѕСЂРёС‚СЊ ($$ACTION_USE$$).</text>
+		<text>Говорить ($$ACTION_USE$$).</text>
 	</string>
 	<string id="dead_character_use_or_drag">
-		<text>РћР±С‹СЃРєР°С‚СЊ С‚СЂСѓРї ($$ACTION_USE$$). \n РўР°С‰РёС‚СЊ С‚СЂСѓРї (SHIFT+$$ACTION_USE$$).</text>
+		<text>Обыскать труп ($$ACTION_USE$$). \n Тащить труп (SHIFT+$$ACTION_USE$$).</text>
 	</string>
 	<string id="dead_character_use">
-		<text>РћР±С‹СЃРєР°С‚СЊ С‚СЂСѓРї ($$ACTION_USE$$).</text>
+		<text>Обыскать труп ($$ACTION_USE$$).</text>
 	</string>
 	<string id="general_complete_task">
-		<text>Р—Р°РґР°РЅРёРµ РІС‹РїРѕР»РЅРµРЅРѕ:</text>
+		<text>Задание выполнено:</text>
 	</string>
 	<string id="general_fail_task">
-		<text>Р—Р°РґР°РЅРёРµ РїСЂРѕРІР°Р»РµРЅРѕ:</text>
+		<text>Задание провалено:</text>
 	</string>
 	<string id="general_help">
-		<text>РЎСЂРѕС‡РЅРѕ РЅСѓР¶РЅР° Р°РїС‚РµС‡РєР°, РїРѕРјРёСЂР°СЋ!!!</text>
+		<text>Срочно нужна аптечка, помираю!!!</text>
 	</string>
 	<string id="general_in_item">
-		<text>РџРѕР»СѓС‡РµРЅ РїСЂРµРґРјРµС‚:</text>
+		<text>Получен предмет:</text>
 	</string>
 	<string id="general_in_money">
-		<text>РџРѕР»СѓС‡РµРЅС‹ РґРµРЅСЊРіРё:</text>
+		<text>Получены деньги:</text>
 	</string>
 	<string id="general_new_diary">
-		<text>РќРѕРІР°СЏ Р·Р°РїРёСЃСЊ РІ РґРЅРµРІРЅРёРєРµ.</text>
+		<text>Новая запись в дневнике.</text>
 	</string>
 	<string id="general_new_encyclopedy">
-		<text>РќРѕРІР°СЏ СЃС‚Р°С‚СЊСЏ РІ СЌРЅС†РёРєР»РѕРїРµРґРёРё.</text>
+		<text>Новая статья в энциклопедии.</text>
 	</string>
 	<string id="general_new_task">
-		<text>РќРѕРІРѕРµ Р·Р°РґР°РЅРёРµ:</text>
+		<text>Новое задание:</text>
 	</string>
 	<string id="general_out_item">
-		<text>РџРѕС‚РµСЂСЏРЅ РїСЂРµРґРјРµС‚:</text>
+		<text>Потерян предмет:</text>
 	</string>
 	<string id="general_out_money">
-		<text>РџРѕС‚РµСЂСЏРЅС‹ РґРµРЅСЊРіРё:</text>
+		<text>Потеряны деньги:</text>
 	</string>
 	<string id="general_update_task">
-		<text>Р—Р°РґР°РЅРёРµ РѕР±РЅРѕРІР»РµРЅРѕ:</text>
+		<text>Задание обновлено:</text>
 	</string>
 	<string id="physic_shell_use">
-		<text>Р”РІРёРіР°С‚СЊ РѕР±СЉРµРєС‚ ($$ACTION_USE$$).</text>
+		<text>Двигать объект ($$ACTION_USE$$).</text>
 	</string>
 	<string id="st_codelock">
-		<text>РљРѕРґРѕРІС‹Р№ Р·Р°РјРѕРє ($$ACTION_USE$$).</text>
+		<text>Кодовый замок ($$ACTION_USE$$).</text>
 	</string>
 	<string id="to_aes">
-		<text>РќР° Р§РђР­РЎ</text>
+		<text>На ЧАЭС</text>
 	</string>
 	<string id="to_agroprom">
-		<text>РќР° РђРіСЂРѕРїСЂРѕРј</text>
+		<text>На Агропром</text>
 	</string>
 	<string id="to_agroprom_underground">
-		<text>Р’ РєР°С‚Р°РєРѕРјР±С‹</text>
+		<text>В катакомбы</text>
 	</string>
 	<string id="to_bar">
-		<text>РќР° Р РѕСЃС‚РѕРє</text>
+		<text>На Росток</text>
 	</string>
 	<string id="to_darkvalley">
-		<text>Р’ РўС‘РјРЅСѓСЋ Р”РѕР»РёРЅСѓ</text>
+		<text>В Тёмную Долину</text>
 	</string>
 	<string id="to_escape">
-		<text>РќР° РљРѕСЂРґРѕРЅ</text>
+		<text>На Кордон</text>
 	</string>
 	<string id="to_garbage">
-		<text>РќР° РЎРІР°Р»РєСѓ</text>
+		<text>На Свалку</text>
 	</string>
 	<string id="to_military">
-		<text>РќР° СЃРєР»Р°РґС‹</text>
+		<text>На склады</text>
 	</string>
 	<string id="to_pripyat">
-		<text>РќР° РџСЂРёРїСЏС‚СЊ</text>
+		<text>На Припять</text>
 	</string>
 	<string id="to_radar">
-		<text>Рљ Р’С‹Р¶РёРіР°С‚РµР»СЋ РјРѕР·РіРѕРІ</text>
+		<text>К Выжигателю мозгов</text>
 	</string>
 	<string id="to_rostok">
-		<text>РќР° Р”РёРєСѓСЋ С‚РµСЂСЂРёС‚РѕСЂРёСЋ</text>
+		<text>На Дикую территорию</text>
 	</string>
 	<string id="to_yantar">
-		<text>РќР° РЇРЅС‚Р°СЂСЊ</text>
+		<text>На Янтарь</text>
 	</string>
 	<string id="st_helmet_countdown">
-		<text>РћС‚РєР»СЋС‡РµРЅРёРµ Р·Р°С‰РёС‚С‹</text>
+		<text>Отключение защиты</text>
 	</string>
 	<string id="st_psy_danger">
-		<text>РљСЂРёС‚РёС‡РµСЃРєРёР№ СѓСЂРѕРІРµРЅСЊ РїСЃРё-РёР·Р»СѓС‡РµРЅРёСЏ. РќРµРјРµРґР»РµРЅРЅРѕ РїРѕРєРёРЅСЊС‚Рµ РѕРїР°СЃРЅСѓСЋ Р·РѕРЅСѓ!</text>
+		<text>Критический уровень пси-излучения. Немедленно покиньте опасную зону!</text>
 	</string>
 	<string id="st_radiation_danger">
-		<text>РћРїР°СЃРЅС‹Р№ СѓСЂРѕРІРµРЅСЊ СЂР°РґРёР°С†РёРё. РќРµРѕР±С…РѕРґРёРјР° Р·Р°С‰РёС‚Р°, С‡С‚РѕР±С‹ РїСЂРѕР№С‚Рё.</text>
+		<text>Опасный уровень радиации. Необходима защита, чтобы пройти.</text>
 	</string>
 	<string id="st_found_new_pda">
-		<text>РќР°Р№РґРµРЅР° РёРЅС„РѕСЂРјР°С†РёСЏ:</text>
+		<text>Найдена информация:</text>
 	</string>
 </string_table>

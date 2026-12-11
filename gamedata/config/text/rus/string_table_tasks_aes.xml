@@ -1,40 +1,39 @@
-<?xml version="1.0" encoding="UTF-8" ?>
 	<string id="aes_military_task_1">
-		<text>Р—Р°С…РІР°С‚РёС‚СЊ РІРѕСЂРѕС‚Р°</text>
+		<text>Захватить ворота</text>
 	</string>
 	<string id="aes_military_task_10">
-		<text>Р“СЂСѓРїРїР° В«РЎРѕРєРѕР»В»</text>
+		<text>Группа «Сокол»</text>
 	</string>
 	<string id="aes_military_task_11">
-		<text>Р“СЂСѓРїРїР° В«Р“СЂРёС„В»</text>
+		<text>Группа «Гриф»</text>
 	</string>
 	<string id="aes_military_task_12">
-		<text>Р“СЂСѓРїРїР° В«РЎРѕРІР°В»</text>
+		<text>Группа «Сова»</text>
 	</string>
 	<string id="aes_military_task_13">
-		<text>Р“СЂСѓРїРїР° В«Р›СѓРЅСЊВ»</text>
+		<text>Группа «Лунь»</text>
 	</string>
 	<string id="aes_military_task_2">
-		<text>Р—Р°РєСЂРµРїРёС‚СЊСЃСЏ</text>
+		<text>Закрепиться</text>
 	</string>
 	<string id="aes_military_task_3">
-		<text>РџСЂРѕСЂРІР°С‚СЊСЃСЏ Рє РЎР°СЂРєРѕС„Р°РіСѓ</text>
+		<text>Прорваться к Саркофагу</text>
 	</string>
 	<string id="aes_military_task_4">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ СѓРєСЂРµРїР»РµРЅРёСЏ РњРѕРЅРѕР»РёС‚-1</text>
+		<text>Уничтожить укрепления Монолит-1</text>
 	</string>
 	<string id="aes_military_task_5">
-		<text>РЈРЅРёС‡С‚РѕР¶РёС‚СЊ СѓРєСЂРµРїР»РµРЅРёСЏ РњРѕРЅРѕР»РёС‚-2</text>
+		<text>Уничтожить укрепления Монолит-2</text>
 	</string>
 	<string id="aes_military_task_6">
-		<text>Р“СЂСѓРїРїР° В«РЎР°РїСЃР°РЅВ»</text>
+		<text>Группа «Сапсан»</text>
 	</string>
 	<string id="aes_military_task_7">
-		<text>Р“СЂСѓРїРїР° В«РљРѕСЂС€СѓРЅВ»</text>
+		<text>Группа «Коршун»</text>
 	</string>
 	<string id="aes_military_task_8">
-		<text>Р“СЂСѓРїРїР° В«РЇСЃС‚СЂРµР±В»</text>
+		<text>Группа «Ястреб»</text>
 	</string>
 	<string id="aes_military_task_9">
-		<text>Р“СЂСѓРїРїР° В«РџСѓСЃС‚РµР»СЊРіР°В»</text>
+		<text>Группа «Пустельга»</text>
 	</string>

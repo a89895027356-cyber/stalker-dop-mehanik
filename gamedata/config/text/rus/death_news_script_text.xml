@@ -1,534 +1,534 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="death_news_0">
-  <text>РљРѕСЂРґРѕРЅ</text>
+  <text>Кордон</text>
   </string>
  <string id="death_news_1">
-  <text>РќР° РљРѕСЂРґРѕРЅРµ</text>
+  <text>На Кордоне</text>
   </string>
  <string id="death_news_2">
-  <text>РЎРІР°Р»РєР°</text>
+  <text>Свалка</text>
   </string>
  <string id="death_news_3">
-  <text>РќР° РЎРІР°Р»РєРµ</text>
+  <text>На Свалке</text>
   </string>
  <string id="death_news_4">
-  <text>РќРР РђРіСЂРѕРїСЂРѕРј</text>
+  <text>НИИ Агропром</text>
   </string>
  <string id="death_news_5">
-  <text>РќР° РђРіСЂРѕРїСЂРѕРјРµ</text>
+  <text>На Агропроме</text>
   </string>
  <string id="death_news_6">
-  <text>РџРѕРґРІР°Р»С‹ РђРіСЂРѕРїСЂРѕРјР°</text>
+  <text>Подвалы Агропрома</text>
   </string>
  <string id="death_news_7">
-  <text>Р’ РїРѕРґРІР°Р»Р°С… РђРіСЂРѕРїСЂРѕРјР°</text>
+  <text>В подвалах Агропрома</text>
   </string>
  <string id="death_news_8">
-  <text>РўРµРјРЅР°СЏ Р”РѕР»РёРЅР°</text>
+  <text>Темная Долина</text>
   </string>
  <string id="death_news_9">
-  <text>Р’ РўРµРјРЅРѕР№ Р”РѕР»РёРЅРµ</text>
+  <text>В Темной Долине</text>
   </string>
  <string id="death_news_10">
-  <text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ x18</text>
+  <text>Лаборатория x18</text>
   </string>
  <string id="death_news_11">
-  <text>Р’ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё x18</text>
+  <text>В лаборатории x18</text>
   </string>
  <string id="death_news_12">
-  <text>Р—Р°РІРѕРґ 'Р РѕСЃС‚РѕРє'</text>
+  <text>Завод 'Росток'</text>
   </string>
  <string id="death_news_13">
-  <text>РќР° Р·Р°РІРѕРґРµ 'Р РѕСЃС‚РѕРє'</text>
+  <text>На заводе 'Росток'</text>
   </string>
  <string id="death_news_14">
-  <text>Р”РёРєР°СЏ С‚РµСЂСЂРёС‚РѕСЂРёСЏ</text>
+  <text>Дикая территория</text>
   </string>
  <string id="death_news_15">
-  <text>РќР° Р”РёРєРѕР№ С‚РµСЂСЂРёС‚РѕСЂРёРё</text>
+  <text>На Дикой территории</text>
   </string>
  <string id="death_news_16">
-  <text>РђСЂРјРµР№СЃРєРёРµ СЃРєР»Р°РґС‹</text>
+  <text>Армейские склады</text>
   </string>
  <string id="death_news_17">
-  <text>РќР° РђСЂРјРµР№СЃРєРёС… СЃРєР»Р°РґР°С…</text>
+  <text>На Армейских складах</text>
   </string>
  <string id="death_news_18">
-  <text>РЇРЅС‚Р°СЂСЊ</text>
+  <text>Янтарь</text>
   </string>
  <string id="death_news_19">
-  <text>РќР° РЇРЅС‚Р°СЂРµ</text>
+  <text>На Янтаре</text>
   </string>
  <string id="death_news_20">
-  <text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ x16</text>
+  <text>Лаборатория x16</text>
   </string>
  <string id="death_news_21">
-  <text>Р’ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё С…16</text>
+  <text>В лаборатории х16</text>
   </string>
  <string id="death_news_22">
-  <text>Р Р°РґР°СЂ</text>
+  <text>Радар</text>
   </string>
  <string id="death_news_23">
-  <text>РќР° Р Р°РґР°СЂРµ</text>
+  <text>На Радаре</text>
   </string>
  <string id="death_news_24">
-  <text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ X10</text>
+  <text>Лаборатория X10</text>
   </string>
  <string id="death_news_25">
-  <text>Р’ Р»Р°Р±РѕСЂР°С‚РѕСЂРёРё X10</text>
+  <text>В лаборатории X10</text>
   </string>
  <string id="death_news_26">
-  <text>РџСЂРёРїСЏС‚СЊ</text>
+  <text>Припять</text>
   </string>
  <string id="death_news_27">
-  <text>Р’ РџСЂРёРїСЏС‚Рё</text>
+  <text>В Припяти</text>
   </string>
  <string id="death_news_28">
-  <text>Р§РђР­РЎ</text>
+  <text>ЧАЭС</text>
   </string>
  <string id="death_news_29">
-  <text>РќР° Р§РђР­РЎ</text>
+  <text>На ЧАЭС</text>
   </string>
  <string id="death_news_30">
-  <text>Р§РђР­РЎ</text>
+  <text>ЧАЭС</text>
   </string>
  <string id="death_news_31">
-  <text>РќР° Р§РђР­РЎ</text>
+  <text>На ЧАЭС</text>
   </string>
  <string id="death_news_32">
-  <text>Р§РђР­РЎ</text>
+  <text>ЧАЭС</text>
   </string>
  <string id="death_news_33">
-  <text>РќР° Р§РђР­РЎ</text>
+  <text>На ЧАЭС</text>
   </string>
  <string id="death_news_34">
-  <text>РЎР°СЂРєРѕС„Р°Рі</text>
+  <text>Саркофаг</text>
   </string>
  <string id="death_news_35">
-  <text>Р’ РЎР°СЂРєРѕС„Р°РіРµ</text>
+  <text>В Саркофаге</text>
   </string>
  <string id="death_news_36">
-  <text>РЎС‚Р°Р»РєРµСЂ</text>
+  <text>Сталкер</text>
   </string>
  <string id="death_news_37">
-  <text>РњРѕРЅРѕР»РёС‚</text>
+  <text>Монолит</text>
   </string>
  <string id="death_news_38">
-  <text>Р’РѕРµРЅРЅС‹Р№</text>
+  <text>Военный</text>
   </string>
  <string id="death_news_39">
-  <text>РќР°С‘РјРЅРёРє</text>
+  <text>Наёмник</text>
   </string>
  <string id="death_news_40">
-  <text>Р”РѕР»Рі</text>
+  <text>Долг</text>
   </string>
  <string id="death_news_41">
-  <text>РЎРІРѕР±РѕРґР°</text>
+  <text>Свобода</text>
   </string>
  <string id="death_news_42">
-  <text>Р‘Р°РЅРґРёС‚</text>
+  <text>Бандит</text>
   </string>
  <string id="death_news_43">
-  <text>Р—РѕРјР±РёСЂРѕРІР°РЅРЅС‹Р№ РЎС‚Р°Р»РєРµСЂ</text>
+  <text>Зомбированный Сталкер</text>
   </string>
  <string id="death_news_44">
-  <text>РЎС‚Р°Р»РєРµСЂ</text>
+  <text>Сталкер</text>
   </string>
  <string id="death_news_45">
-  <text>РєРѕРЅС‚СЂРѕР»Р»С‘СЂ</text>
+  <text>контроллёр</text>
   </string>
  <string id="death_news_46">
-  <text>РєРѕРЅС‚СЂРѕР»Р»С‘СЂР°</text>
+  <text>контроллёра</text>
   </string>
  <string id="death_news_47">
-  <text>РєРѕРЅС‚СЂРѕР»Р»С‘СЂР°</text>
+  <text>контроллёра</text>
   </string>
  <string id="death_news_48">
-  <text>РєРѕРЅС‚СЂРѕР»Р»С‘СЂСѓ</text>
+  <text>контроллёру</text>
   </string>
  <string id="death_news_49">
-  <text>РєРѕРЅС‚СЂРѕР»Р»С‘СЂРѕРІ</text>
+  <text>контроллёров</text>
   </string>
  <string id="death_news_50">
-  <text>С…РёРјРµСЂР°</text>
+  <text>химера</text>
   </string>
  <string id="death_news_51">
-  <text>С…РёРјРµСЂС‹</text>
+  <text>химеры</text>
   </string>
  <string id="death_news_52">
-  <text>С…РёРјРµСЂСѓ</text>
+  <text>химеру</text>
   </string>
  <string id="death_news_53">
-  <text>С…РёРјРµСЂРµ</text>
+  <text>химере</text>
   </string>
  <string id="death_news_54">
-  <text>С…РёРјРµСЂ</text>
+  <text>химер</text>
   </string>
  <string id="death_news_55">
-  <text>РїРѕР»С‚РµСЂРіРµР№СЃС‚</text>
+  <text>полтергейст</text>
   </string>
  <string id="death_news_56">
-  <text>РїРѕР»С‚РµСЂРіРµР№СЃС‚Р°</text>
+  <text>полтергейста</text>
   </string>
  <string id="death_news_57">
-  <text>РїРѕР»С‚РµСЂРіРµР№СЃС‚Р°</text>
+  <text>полтергейста</text>
   </string>
  <string id="death_news_58">
-  <text>РїРѕР»С‚РµСЂРіРµР№СЃС‚Сѓ</text>
+  <text>полтергейсту</text>
   </string>
  <string id="death_news_59">
-  <text>РїРѕР»С‚РµСЂРіРµР№СЃС‚РѕРІ</text>
+  <text>полтергейстов</text>
   </string>
  <string id="death_news_60">
-  <text>СЃРЅРѕСЂРє</text>
+  <text>снорк</text>
   </string>
  <string id="death_news_61">
-  <text>СЃРЅРѕСЂРєР°</text>
+  <text>снорка</text>
   </string>
  <string id="death_news_62">
-  <text>СЃРЅРѕСЂРєР°</text>
+  <text>снорка</text>
   </string>
  <string id="death_news_63">
-  <text>СЃРЅРѕСЂРєСѓ</text>
+  <text>снорку</text>
   </string>
  <string id="death_news_64">
-  <text>СЃРЅРѕСЂРєРѕРІ</text>
+  <text>снорков</text>
   </string>
  <string id="death_news_65">
-  <text>РїСЃРµРІРґРѕРіРёРіР°РЅС‚</text>
+  <text>псевдогигант</text>
   </string>
  <string id="death_news_66">
-  <text>РїСЃРµРІРґРѕРіРёРіР°РЅС‚Р°</text>
+  <text>псевдогиганта</text>
   </string>
  <string id="death_news_67">
-  <text>РїСЃРµРІРґРѕРіРёРіР°РЅС‚Р°</text>
+  <text>псевдогиганта</text>
   </string>
  <string id="death_news_68">
-  <text>РїСЃРµРІРґРѕРіРёРіР°РЅС‚Сѓ</text>
+  <text>псевдогиганту</text>
   </string>
  <string id="death_news_69">
-  <text>РїСЃРµРІРґРѕРіРёРіР°РЅС‚РѕРІ</text>
+  <text>псевдогигантов</text>
   </string>
  <string id="death_news_70">
-  <text>Р±СЋСЂРµСЂ</text>
+  <text>бюрер</text>
   </string>
  <string id="death_news_71">
-  <text>Р±СЋСЂРµСЂР°</text>
+  <text>бюрера</text>
   </string>
  <string id="death_news_72">
-  <text>Р±СЋСЂРµСЂР°</text>
+  <text>бюрера</text>
   </string>
  <string id="death_news_73">
-  <text>Р±СЋСЂРµСЂСѓ</text>
+  <text>бюреру</text>
   </string>
  <string id="death_news_74">
-  <text>Р±СЋСЂРµСЂРѕРІ</text>
+  <text>бюреров</text>
   </string>
  <string id="death_news_75">
-  <text>РєСЂРѕРІРѕСЃРѕСЃ</text>
+  <text>кровосос</text>
   </string>
  <string id="death_news_76">
-  <text>РєСЂРѕРІРѕСЃРѕСЃР°</text>
+  <text>кровососа</text>
   </string>
  <string id="death_news_77">
-  <text>РєСЂРѕРІРѕСЃРѕСЃР°</text>
+  <text>кровососа</text>
   </string>
  <string id="death_news_78">
-  <text>РєСЂРѕРІРѕСЃРѕСЃСѓ</text>
+  <text>кровососу</text>
   </string>
  <string id="death_news_79">
-  <text>РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
+  <text>кровососов</text>
   </string>
  <string id="death_news_80">
-  <text>Р·РѕРјР±Рё</text>
+  <text>зомби</text>
   </string>
  <string id="death_news_81">
-  <text>Р·РѕРјР±Рё</text>
+  <text>зомби</text>
   </string>
  <string id="death_news_82">
-  <text>Р·РѕРјР±Рё</text>
+  <text>зомби</text>
   </string>
  <string id="death_news_83">
-  <text>Р·РѕРјР±Рё</text>
+  <text>зомби</text>
   </string>
  <string id="death_news_84">
-  <text>Р·РѕРјР±Рё</text>
+  <text>зомби</text>
   </string>
  <string id="death_news_85">
-  <text>РєР°Р±Р°РЅ</text>
+  <text>кабан</text>
   </string>
  <string id="death_news_86">
-  <text>РєР°Р±Р°РЅР°</text>
+  <text>кабана</text>
   </string>
  <string id="death_news_87">
-  <text>РєР°Р±Р°РЅР°</text>
+  <text>кабана</text>
   </string>
  <string id="death_news_88">
-  <text>РєР°Р±Р°РЅСѓ</text>
+  <text>кабану</text>
   </string>
  <string id="death_news_89">
-  <text>РєР°Р±Р°РЅРѕРІ</text>
+  <text>кабанов</text>
   </string>
  <string id="death_news_90">
-  <text>РєРѕС‚</text>
+  <text>кот</text>
   </string>
  <string id="death_news_91">
-  <text>РєРѕС‚Р°</text>
+  <text>кота</text>
   </string>
  <string id="death_news_92">
-  <text>РєРѕС‚Р°</text>
+  <text>кота</text>
   </string>
  <string id="death_news_93">
-  <text>РєРѕС‚Сѓ</text>
+  <text>коту</text>
   </string>
  <string id="death_news_94">
-  <text>РєРѕС‚РѕРІ</text>
+  <text>котов</text>
   </string>
  <string id="death_news_95">
-  <text>РїСЃРµРІРґРѕСЃРѕР±Р°РєР°</text>
+  <text>псевдособака</text>
   </string>
  <string id="death_news_96">
-  <text>РїСЃРµРІРґРѕСЃРѕР±Р°РєРё</text>
+  <text>псевдособаки</text>
   </string>
  <string id="death_news_97">
-  <text>РїСЃРµРІРґРѕСЃРѕР±Р°РєСѓ</text>
+  <text>псевдособаку</text>
   </string>
  <string id="death_news_98">
-  <text>РїСЃРµРІРґРѕСЃРѕР±Р°РєР°Рј</text>
+  <text>псевдособакам</text>
   </string>
  <string id="death_news_99">
-  <text>РїСЃРµРІРґРѕСЃРѕР±Р°Рє</text>
+  <text>псевдособак</text>
   </string>
  <string id="death_news_100">
-  <text>РїСЃРё-СЃРѕР±Р°РєР°</text>
+  <text>пси-собака</text>
   </string>
  <string id="death_news_101">
-  <text>РїСЃРё-СЃРѕР±Р°РєРё</text>
+  <text>пси-собаки</text>
   </string>
  <string id="death_news_102">
-  <text>РїСЃРё-СЃРѕР±Р°РєСѓ</text>
+  <text>пси-собаку</text>
   </string>
  <string id="death_news_103">
-  <text>РїСЃРё-СЃРѕР±Р°РєР°Рј</text>
+  <text>пси-собакам</text>
   </string>
  <string id="death_news_104">
-  <text>РїСЃРё-СЃРѕР±Р°Рє</text>
+  <text>пси-собак</text>
   </string>
  <string id="death_news_105">
-  <text>СЃРѕР±Р°РєР°</text>
+  <text>собака</text>
   </string>
  <string id="death_news_106">
-  <text>СЃРѕР±Р°РєРё</text>
+  <text>собаки</text>
   </string>
  <string id="death_news_107">
-  <text>СЃРѕР±Р°РєСѓ</text>
+  <text>собаку</text>
   </string>
  <string id="death_news_108">
-  <text>СЃРѕР±Р°РєР°Рј</text>
+  <text>собакам</text>
   </string>
  <string id="death_news_109">
-  <text>СЃРѕР±Р°Рє</text>
+  <text>собак</text>
   </string>
  <string id="death_news_110">
-  <text>РїР»РѕС‚СЊ</text>
+  <text>плоть</text>
   </string>
  <string id="death_news_111">
-  <text>РїР»РѕС‚Рё</text>
+  <text>плоти</text>
   </string>
  <string id="death_news_112">
-  <text>РїР»РѕС‚СЊ</text>
+  <text>плоть</text>
   </string>
  <string id="death_news_113">
-  <text>РїР»РѕС‚Рё</text>
+  <text>плоти</text>
   </string>
  <string id="death_news_114">
-  <text>РїР»РѕС‚РµР№</text>
+  <text>плотей</text>
   </string>
  <string id="death_news_115">
-  <text>С‚СѓС€РєР°РЅ</text>
+  <text>тушкан</text>
   </string>
  <string id="death_news_116">
-  <text>С‚СѓС€РєР°РЅР°</text>
+  <text>тушкана</text>
   </string>
  <string id="death_news_117">
-  <text>С‚СѓС€РєР°РЅРѕРІ</text>
+  <text>тушканов</text>
   </string>
  <string id="death_news_118">
-  <text>С‚СѓС€РєР°РЅР°Рј</text>
+  <text>тушканам</text>
   </string>
  <string id="death_news_119">
-  <text>С‚СѓС€РєР°РЅРѕРІ</text>
+  <text>тушканов</text>
   </string>
  <string id="death_news_120">
-  <text>РёР·Р»РѕРј</text>
+  <text>излом</text>
   </string>
  <string id="death_news_121">
-  <text>РёР·Р»РѕРјР°</text>
+  <text>излома</text>
   </string>
  <string id="death_news_122">
-  <text>РёР·Р»РѕРјР°</text>
+  <text>излома</text>
   </string>
  <string id="death_news_123">
-  <text>РёР·Р»РѕРјСѓ</text>
+  <text>излому</text>
   </string>
  <string id="death_news_124">
-  <text>РёР·Р»РѕРјРѕРІ</text>
+  <text>изломов</text>
   </string>
  <string id="death_news_125">
-  <text>Р Р¶Р°РІС‹Рµ РІРѕР»РѕСЃС‹</text>
+  <text>Ржавые волосы</text>
   </string>
  <string id="death_news_126">
-  <text>СЂР¶Р°РІС‹Рµ РІРѕР»РѕСЃС‹</text>
+  <text>ржавые волосы</text>
   </string>
  <string id="death_news_127">
-  <text>Р’РѕСЂРѕРЅРєР°</text>
+  <text>Воронка</text>
   </string>
  <string id="death_news_128">
-  <text>РІРѕСЂРѕРЅРєСѓ</text>
+  <text>воронку</text>
   </string>
  <string id="death_news_129">
-  <text>Р’РѕСЂРѕРЅРєР°</text>
+  <text>Воронка</text>
   </string>
  <string id="death_news_130">
-  <text>РІРѕСЂРѕРЅРєСѓ</text>
+  <text>воронку</text>
   </string>
  <string id="death_news_131">
-  <text>РљР°СЂСѓСЃРµР»СЊ</text>
+  <text>Карусель</text>
   </string>
  <string id="death_news_132">
-  <text>РєР°СЂСѓСЃРµР»СЊ</text>
+  <text>карусель</text>
   </string>
  <string id="death_news_133">
-  <text>РљР°СЂСѓСЃРµР»СЊ</text>
+  <text>Карусель</text>
   </string>
  <string id="death_news_134">
-  <text>РєР°СЂСѓСЃРµР»СЊ</text>
+  <text>карусель</text>
   </string>
  <string id="death_news_135">
-  <text>РўСЂР°РјРїР»РёРЅ</text>
+  <text>Трамплин</text>
   </string>
  <string id="death_news_136">
-  <text>С‚СЂР°РјРїР»РёРЅ</text>
+  <text>трамплин</text>
   </string>
  <string id="death_news_137">
-  <text>РўСЂР°РјРїР»РёРЅ</text>
+  <text>Трамплин</text>
   </string>
  <string id="death_news_138">
-  <text>С‚СЂР°РјРїР»РёРЅ</text>
+  <text>трамплин</text>
   </string>
  <string id="death_news_139">
-  <text>РҐРѕР»РѕРґРµС†</text>
+  <text>Холодец</text>
   </string>
  <string id="death_news_140">
-  <text>С…РѕР»РѕРґРµС†</text>
+  <text>холодец</text>
   </string>
  <string id="death_news_141">
-  <text>РўСЂСѓРїРѕРј Р±РѕР»СЊС€Рµ - С‚СЂСѓРїРѕРј РјРµРЅСЊС€Рµ, С…РµС…!</text>
+  <text>Трупом больше - трупом меньше, хех!</text>
   </string>
  <string id="death_news_142">
-  <text>Рћ! РЎРёРґСЂС‹С‡, С…РѕС‚СЊ Рё РЅРµ СЏ СѓР±РёР» РµРіРѕ, РЅРѕ СЃ С‚РµР±СЏ РІСЃС‘ СЂР°РІРЅРѕ РїСЂРёС‡РёС‚Р°РµС‚СЃСЏ!</text>
+  <text>О! Сидрыч, хоть и не я убил его, но с тебя всё равно причитается!</text>
   </string>
  <string id="death_news_143">
-  <text>Р‘Р°СЂРјРµРЅ, Рё С‡С‘ РґРµР»Р°С‚СЊ-С‚Рѕ С‚РµРїРµСЂСЊ? Р›Р°РґРЅРѕ, РїРѕР№РґСѓ РїРѕСЃРјРѕС‚СЂСЋ РЅР° С‚СЂСѓРї, РІРґСЂСѓРі РЅР° С„Р»РµС€РєРµ РёРЅС„Р° СЌС‚Р° РµСЃС‚СЊ... Р•СЃР»Рё С‡С‘ - РїРёС€Рё РІ Р»РёС‡РєСѓ.</text>
+  <text>Бармен, и чё делать-то теперь? Ладно, пойду посмотрю на труп, вдруг на флешке инфа эта есть... Если чё - пиши в личку.</text>
   </string>
  <string id="death_news_144">
-  <text>Р”Р° РєРѕРіРґР° Р¶ СЌС‚Рѕ РєРѕРЅС‡РёС‚СЃСЏ?!... &#8199;</text>
+  <text>Да когда ж это кончится?!... &#8199;</text>
   </string>
  <string id="death_news_145">
-  <text>РўРІРѕСЋ РјР°С‚СЊ! Рђ СЏ-С‚Рѕ РґСѓРјР°Р», С‡С‚Рѕ РІСЃРµС… РїРѕСЂРµС€РёР»...</text>
+  <text>Твою мать! А я-то думал, что всех порешил...</text>
   </string>
  <string id="death_news_146">
-  <text>РњР»СЏ, С‚РѕР»СЊРєРѕ РІС‡РµСЂР° СЃ РЅРёРј РІРёРґРµР»РёСЃСЊ... Р–Р°Р»СЊ РїР°С†Р°РЅР°...</text>
+  <text>Мля, только вчера с ним виделись... Жаль пацана...</text>
   </string>
  <string id="death_news_147">
-  <text>Р—РµРјР»СЏ РїСѓС…РѕРј! РҐРѕСЂРѕС€РёР№ СЃС‚Р°Р»РєРµСЂ Р±С‹Р»... РџРѕР№РґСѓ РљРџРљ РїРѕРґР±РµСЂСѓ - РјРѕР¶ С…Р°Р±Р°СЂ РѕСЃС‚Р°Р»СЃСЏ...</text>
+  <text>Земля пухом! Хороший сталкер был... Пойду КПК подберу - мож хабар остался...</text>
   </string>
  <string id="death_news_148">
-  <text>РќСѓ, РІРѕС‚ Рё РµС‰С‘ РѕРґРёРЅ РєРѕРЅРєСѓСЂРµРЅС‚ РІ РјРёСЂ РёРЅРѕР№ РѕС‚РѕС€С‘Р»... РђРјРёРЅСЊ!...</text>
+  <text>Ну, вот и ещё один конкурент в мир иной отошёл... Аминь!...</text>
   </string>
  <string id="death_news_149">
-  <text>Рђ РіРѕРІРѕСЂРёР» - Р·Р°РіРѕРІРѕСЂС‘РЅРЅС‹Р№!... С…РµС…!...</text>
+  <text>А говорил - заговорённый!... хех!...</text>
   </string>
  <string id="death_news_150">
-  <text>Р’РѕС‚ РјР»СЏ, Р° РѕРЅ РјРЅРµ РґРµРЅРµРі РґРѕР»Р¶РµРЅ...</text>
+  <text>Вот мля, а он мне денег должен...</text>
   </string>
  <string id="death_news_151">
-  <text>РќСѓ Рё РїРѕРґРµР»РѕРј РµРјСѓ!!!</text>
+  <text>Ну и поделом ему!!!</text>
   </string>
  <string id="death_news_152">
-  <text>РћРґРЅРёРј СЃС‚Р°Р»РєРµСЂРѕРј РјРµРЅСЊС€Рµ, РѕРґРЅРёРј С‚СЂСѓРїРѕРј Р±РѕР»СЊС€Рµ.</text>
+  <text>Одним сталкером меньше, одним трупом больше.</text>
   </string>
  <string id="death_news_153">
-  <text>Р–РѕРїРѕР№ С‡СѓСЋ - РЅРµ Рє РґРѕР±СЂСѓ СЌС‚Рѕ...</text>
+  <text>Жопой чую - не к добру это...</text>
   </string>
  <string id="death_news_154">
-  <text>РќРµСѓРґР°С‡РЅРёРє...</text>
+  <text>Неудачник...</text>
   </string>
  <string id="death_news_155">
-  <text>РЇ РїСѓРїРµСЋ... Р“РѕРІРѕСЂРёР», С‡С‚Рѕ Р±РµР·РѕРїР°СЃРЅРѕ С‚Р°Рј, Р±РµР·РѕРїР°СЃРЅРѕ... РҐРѕСЂРѕС€Рѕ, С‡С‚Рѕ СЏ РѕС‚РєР°Р·Р°Р»СЃСЏ РІ РїРѕСЃР»РµРґРЅРёР№ РјРѕРјРµРЅС‚ СЃ РЅРёРј РёРґС‚Рё, Р° С‚Рѕ РіР»СЏРґРёС€СЊ - СЂСЏРґРѕРј СЃ РЅРёРј Рё РїРѕР»С‘Рі Р±С‹...</text>
+  <text>Я пупею... Говорил, что безопасно там, безопасно... Хорошо, что я отказался в последний момент с ним идти, а то глядишь - рядом с ним и полёг бы...</text>
   </string>
  <string id="death_news_156">
-  <text>РќРґР°... РџСЂРѕРіСѓР»СЏР»СЃСЏ Р·Р° С…Р°Р±Р°СЂРѕРј... РЎСѓРґСЊР±Р°...</text>
+  <text>Нда... Прогулялся за хабаром... Судьба...</text>
   </string>
  <string id="death_news_157">
-  <text>Р§С‚Рѕ СЃРєР°Р·Р°С‚СЊ?...   Р—РѕРЅР° РґР»СЏ СЃС‚Р°Р»РєРµСЂР° - РЅРµ РјРµСЃС‚Рѕ РґР»СЏ РїСЂРѕРіСѓР»РєРё...</text>
+  <text>Что сказать?...   Зона для сталкера - не место для прогулки...</text>
   </string>
  <string id="death_news_158">
-  <text>РќР°РґРµСЋСЃСЊ, РЅРµ РјСѓС‡РёР»СЃСЏ Р±СЂРѕРґСЏРіР°...</text>
+  <text>Надеюсь, не мучился бродяга...</text>
   </string>
  <string id="death_news_159">
-  <text>Р’С‡РµСЂР° С‚РѕР»СЊРєРѕ С‚Р°Рј Р·Р°С‡РёСЃС‚РєСѓ РґРµР»Р°Р»Рё, С‚СЂРѕРїРєСѓ СЃРґРµР»Р°С‚СЊ РЅР°РґРѕ Р±С‹Р»Рѕ...  РњР»СЏ...</text>
+  <text>Вчера только там зачистку делали, тропку сделать надо было...  Мля...</text>
   </string>
  <string id="death_news_160">
-  <text>РҐРѕСЂРѕС€РёР№ РјСѓР¶РёРє Р±С‹Р», СЂРёСЃРєРѕРІС‹Р№, С…Р°Р±Р°СЂРѕРј РґРµР»РёР»СЃСЏ РєРѕРіРґР° С‚СѓРіРѕ Р±С‹Р»Рѕ, Р·РµРјР»СЏ РїСѓС…РѕРј, Р±СЂР°С‚ СЃС‚Р°Р»РєРµСЂ!</text>
+  <text>Хороший мужик был, рисковый, хабаром делился когда туго было, земля пухом, брат сталкер!</text>
   </string>
  <string id="death_news_161">
-  <text>Р•С‰С‘ РѕРґРёРЅ РІ Р·РѕРЅСѓ РїРѕРїС‘СЂСЃСЏ, РєРѕРіРґР° СѓР¶Рµ СЂР°Р·СѓРјСѓ РЅР°Р±РµСЂСѓС‚СЃСЏ?...   Р’СЃРµ Р¶Рµ Р·РЅР°СЋС‚ - РЅРµ РјРµРЅСЊС€Рµ С‡РµРј РїРѕРґРІРѕРµ С…РѕРґРёС‚СЊ РЅР°РґРѕ!...</text>
+  <text>Ещё один в зону попёрся, когда уже разуму наберутся?...   Все же знают - не меньше чем подвое ходить надо!...</text>
   </string>
  <string id="death_news_162">
-  <text>РўР°-Р°-Р°Рє... Р“РґРµ СЌС‚Рѕ РѕРЅ СѓРіСЂРѕР±РёР»СЃСЏ?...  РќР°РґРѕ СЃСЂРёСЃРѕРІР°С‚СЊ РєРѕРѕСЂРґРёРЅР°С‚С‹...</text>
+  <text>Та-а-ак... Где это он угробился?...  Надо срисовать координаты...</text>
   </string>
  <string id="death_news_163">
-  <text>РўР°Рє РµРјСѓ Рё РЅР°РґРѕ!</text>
+  <text>Так ему и надо!</text>
   </string>
  <string id="death_news_164">
-  <text>Р­С…, Р—РѕРЅР°... СЃРєРѕР»СЊРєРѕ Р¶РёР·РЅРµР№ Р·Р°РіСѓР±РёР»Р°...</text>
+  <text>Эх, Зона... сколько жизней загубила...</text>
   </string>
  <string id="death_news_165">
-  <text>Р­С…, С…РѕСЂРѕС€РёР№ С‡РµР»РѕРІРµРє Р±С‹Р», РЅРѕ СЃР°РјРѕСѓРІРµСЂРµРЅРЅС‹Р№ С‡РµСЂРµСЃС‡СѓСЂ, РІРѕС‚ Рё РІР»СЏРїР°Р»СЃСЏ...</text>
+  <text>Эх, хороший человек был, но самоуверенный чересчур, вот и вляпался...</text>
   </string>
  <string id="death_news_166">
-  <text>Р­СЌСЌС…... Рђ РѕРЅ РјРЅРµ РѕР±РµС‰Р°Р» СЃС‚РІРѕР» РєРѕРЅРґРѕРІС‹Р№ РґРѕСЃС‚Р°С‚СЊ... РћРїСЏС‚СЊ С…Р°Р±Р°СЂ РЎРёРґРѕСЂСѓ РЅРµСЃС‚Рё...</text>
+  <text>Эээх... А он мне обещал ствол кондовый достать... Опять хабар Сидору нести...</text>
   </string>
  <string id="death_news_167">
-  <text>Р“РѕРІРѕСЂРёР»Рё Р¶Рµ!...  РќРµ РІРѕР·РІСЂР°С‰Р°Р№СЃСЏ РїРѕ С‚РѕРјСѓ Р¶Рµ РїСѓС‚Рё!...</text>
+  <text>Говорили же!...  Не возвращайся по тому же пути!...</text>
   </string>
  <string id="death_news_168">
-  <text>Р‘Р°! Рђ РЅРµ С‚РѕС‚ Р»Рё СЌС‚Рѕ СЃС‚Р°Р»РєРµСЂ, С‡С‚Рѕ РІС‡РµСЂР° РІ Р±Р°СЂРµ РЅР°СЂРµР·Р°Р»СЃСЏ?...</text>
+  <text>Ба! А не тот ли это сталкер, что вчера в баре нарезался?...</text>
   </string>
  <string id="death_news_169">
-  <text>РћР±Р°-РЅР°! РњРЅРµ С‚РµРїРµСЂСЊ РіСЂРµС… РЅР° РґСѓС€Сѓ РЅРµ Р±СЂР°С‚СЊ! РќРѕ Р±Р°Р±Р»Рѕ СЃ Р‘Р°СЂРјРµРЅР° СЃС‚СЂСЏСЃСѓ...</text>
+  <text>Оба-на! Мне теперь грех на душу не брать! Но бабло с Бармена стрясу...</text>
   </string>
  <string id="death_news_170">
-  <text>Р•С‰С‘ РѕРґРЅСѓ РґСѓС€Сѓ Р—РѕРЅР° Р·Р°Р±СЂР°Р»Р°... РЎРєРѕР»СЊРєРѕ РµС‰С‘ Р·Р°Р±РµСЂС‘С‚?...</text>
+  <text>Ещё одну душу Зона забрала... Сколько ещё заберёт?...</text>
   </string>
  <string id="death_news_171">
-  <text>Р–Р°Р»РєРѕ РїР°СЂРЅСЏ...</text>
+  <text>Жалко парня...</text>
   </string>
  <string id="death_news_172">
-  <text>РЇ С‚СѓС‚ РїРѕ СЌС‚РѕРјСѓ РїРѕРІРѕРґСѓ Р°РЅРµРєРґРѕС‚ РІСЃРїРѕРјРЅРёР»...</text>
+  <text>Я тут по этому поводу анекдот вспомнил...</text>
   </string>
  <string id="death_news_173">
-  <text>РџРѕРіРёР± СЃС‚Р°Р»РєРµСЂ:</text>
+  <text>Погиб сталкер:</text>
   </string>
  <string id="death_news_174">
-  <text>&#8199; РІРёРґРµР»Рё &#8199;</text>
+  <text>&#8199; видели &#8199;</text>
   </string>
  <string id="death_news_175">
-  <text>РРЅС„РѕСЂРјР°С†РёРѕРЅРЅС‹Р№ РєР°РЅР°Р»:</text>
+  <text>Информационный канал:</text>
   </string>
   <string id="death_news_176">
-  <text>РЃРєРѕР»РѕРі</text>
+  <text>Ёколог</text>
   </string>
  </string_table>

@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="bomba_atom_name">
-  <text>РђС‚РѕРјРЅР°СЏ Р±РѕРјР±Р°</text>
+  <text>Атомная бомба</text>
   </string>
  <string id="detonator_2_name">
-  <text>Р”РµС‚РѕРЅР°С‚РѕСЂ СѓСЃРёР»РµРЅРЅС‹Р№</text>
+  <text>Детонатор усиленный</text>
   </string>
  </string_table>

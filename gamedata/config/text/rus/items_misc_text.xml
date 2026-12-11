@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="mobile_changer_desc">
-  <text>РўРµР»РµРїРѕСЂС‚Р°С‚РѕСЂ</text>
+  <text>Телепортатор</text>
   </string>
  <string id="mobile_changer_name">
-  <text>РўРµР»РµРїРѕСЂС‚Р°С‚РѕСЂ</text>
+  <text>Телепортатор</text>
   </string>
  <string id="high_power_charge_descr">
   <text>Increased power charge with a timer.</text>

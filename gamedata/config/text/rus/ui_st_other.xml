@@ -1,332 +1,332 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="completed_task_autosave">
-		<text>Р’С‹РїРѕР»РЅРµРЅРѕ</text>
+		<text>Выполнено</text>
 	</string>
 	<string id="updated_task_autosave">
-		<text>РћР±РЅРѕРІР»РµРЅРѕ</text>
+		<text>Обновлено</text>
 	</string>
 	<string id="sleep_place_spot">
-		<text>РљСЂРѕРІР°С‚СЊ</text>
+		<text>Кровать</text>
 	</string>
 	<string id="repairman_spot">
-		<text>РўРµС…РЅРёРє</text>
+		<text>Техник</text>
 	</string>
 	<string id="trade_trader_spot">
-		<text>РўРѕСЂРіРѕРІРµС†</text>
+		<text>Торговец</text>
 	</string>
 	<string id="questman_spot">
-		<text>Р’Р°Р¶РЅС‹Р№ РїРµСЂСЃРѕРЅР°Р¶</text>
+		<text>Важный персонаж</text>
 	</string>
 	<string id="medic_spot">
-		<text>РњРµРґРёРє</text>
+		<text>Медик</text>
 	</string>
 	<string id="hunter_spot">
-		<text>РћС…РѕС‚РЅРёРє</text>
+		<text>Охотник</text>
 	</string>
 	<string id="stash_manager_string">
-		<text>РЎРѕРґРµСЂР¶РёРјРѕРµ:</text>
+		<text>Содержимое:</text>
 	</string>
 
 	<string id="st_body_kick">
-		<text>РљРёРє ($$ACTION_USE$$).</text>
+		<text>Кик ($$ACTION_USE$$).</text>
 	</string>
 	<string id="harvest_need_stronger_knife">
-		<text>РќРѕР¶ РЅРµРїСЂРёРіРѕРґРµРЅ РґР»СЏ СЂР°Р·РґРµР»РєРё СЌС‚РѕРіРѕ РјСѓС‚Р°РЅС‚Р°.</text>
+		<text>Нож непригоден для разделки этого мутанта.</text>
 	</string>
 	<string id="companion_messages">
-		<text>Р’Р°С€ РЅР°РїР°СЂРЅРёРє </text>
+		<text>Ваш напарник </text>
 	</string>
 	<string id="companion_died">
-		<text> РїРѕРіРёР±!</text>
+		<text> погиб!</text>
 	</string>
 	<string id="companion_died_bad">
-		<text> РїРѕРіРёР± РІ РѕС‡РµСЂРµРґРЅРѕР№ СЂР°Р·! Р’С‹ РїСЂРёРѕР±СЂРµР»Рё РґСѓСЂРЅСѓСЋ СЃР»Р°РІСѓ СЃСЂРµРґРё СЃС‚Р°Р»РєРµСЂРѕРІ!</text>
+		<text> погиб в очередной раз! Вы приобрели дурную славу среди сталкеров!</text>
 	</string>
 	<string id="companion_signal1">
-		<text>РћР±РЅР°СЂСѓР¶РµРЅ СЃРёРіРЅР°Р» РљРџРљ РІР°С€РµРіРѕ РЅР°РїР°СЂРЅРёРєР°. </text>
+		<text>Обнаружен сигнал КПК вашего напарника. </text>
 	</string>
 	<string id="companion_became_your_enemy_string">
-		<text> СЃС‚Р°Р» РІР°С€РёРј РІСЂР°РіРѕРј!</text>
+		<text> стал вашим врагом!</text>
 	</string>
 	<string id="effector_nightvision_bad">
-		<text>1-Рµ РїРѕРєРѕР»РµРЅРёРµ</text>
+		<text>1-е поколение</text>
 	</string>
 	<string id="effector_nightvision_good">
-		<text>2-Рµ РїРѕРєРѕР»РµРЅРёРµ</text>
+		<text>2-е поколение</text>
 	</string>
 	<string id="effector_nightvision_grey">
-		<text>3-Рµ РїРѕРєРѕР»РµРЅРёРµ</text>
+		<text>3-е поколение</text>
 	</string>
 	<string id="effector_nightvision_elite">
-		<text>4-Рµ РїРѕРєРѕР»РµРЅРёРµ</text>
+		<text>4-е поколение</text>
 	</string>
 	<string id="companion_signal2">
-		<text> РЅР°С…РѕРґРёС‚СЃСЏ РїРѕР±Р»РёР·РѕСЃС‚Рё!</text>
+		<text> находится поблизости!</text>
 	</string>
 	<string id="id_mp_money">
-		<text>Р”РµРЅСЊРіРё</text>
+		<text>Деньги</text>
 	</string>
 	<string id="mm_mp_pda_hunt">
-		<text>Р‘РѕРЅСѓСЃ Р·Р° РљРџРљ</text>
+		<text>Бонус за КПК</text>
 	</string>
 	<string id="st_drink">
-		<text>РІС‹РїРёС‚СЊ</text>
+		<text>выпить</text>
 	</string>
 	<string id="st_mp_direct_ip">
-		<text>РџСЂСЏРјРѕР№ IP</text>
+		<text>Прямой IP</text>
 	</string>
 	<string id="ui_mm_render_2">
-		<text>Р РµРЅРґРµСЂ-2</text>
+		<text>Рендер-2</text>
 	</string>
 	<string id="ui_pda_details">
-		<text># /РґРµС‚Р°Р»Рё</text>
+		<text># /детали</text>
 	</string>
 	<string id="ui_st_btn_cancel">
-		<text>РћС‚РјРµРЅР°</text>
+		<text>Отмена</text>
 	</string>
 	<string id="ui_st_btn_no">
-		<text>РќРµС‚</text>
+		<text>Нет</text>
 	</string>
 	<string id="ui_st_btn_ok">
-		<text>РћРљ</text>
+		<text>ОК</text>
 	</string>
 	<string id="ui_st_btn_yes">
-		<text>Р”Р°</text>
+		<text>Да</text>
 	</string>
 	<string id="ui_st_cant_run_r2">
-		<text>Р’С‹ РЅРµ РјРѕР¶РµС‚Рµ Р·Р°РїСѓСЃС‚РёС‚СЊ РІС‚РѕСЂРѕР№ СЂРµРЅРґРµСЂ РЅР° РІР°С€РµРј РєРѕРјРїСЊСЋС‚РµСЂРµ</text>
+		<text>Вы не можете запустить второй рендер на вашем компьютере</text>
 	</string>
 	<string id="ui_st_conn_invalid_host">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: РЅРµРІРµСЂРЅС‹Р№ С…РѕСЃС‚</text>
+		<text>Ошибка соединения: неверный хост</text>
 	</string>
 	<string id="ui_st_conn_invalid_pass">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: РЅРµРІРµСЂРЅС‹Р№ РїР°СЂРѕР»СЊ</text>
+		<text>Ошибка соединения: неверный пароль</text>
 	</string>
 	<string id="ui_st_conn_rejected_server">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: СЃРѕРµРґРёРЅРµРЅРёРµ РїСЂРµСЂРІР°РЅРѕ СЃРµСЂРІРµСЂРѕРј</text>
+		<text>Ошибка соединения: соединение прервано сервером</text>
 	</string>
 	<string id="ui_st_conn_sess_full">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: СЃРµСЂРІРµСЂ Р·Р°РїРѕР»РЅРµРЅ</text>
+		<text>Ошибка соединения: сервер заполнен</text>
 	</string>
 	<string id="ui_st_days">
-		<text>РґРЅ.</text>
+		<text>дн.</text>
 	</string>
 	<string id="ui_st_error">
-		<text>РћС€РёР±РєР°</text>
+		<text>Ошибка</text>
 	</string>
 	<string id="ui_st_hours">
-		<text>С‡Р°СЃ.</text>
+		<text>час.</text>
 	</string>
 	<string id="ui_st_leave">
-		<text>РЈР№С‚Рё</text>
+		<text>Уйти</text>
 	</string>
 	<string id="ui_st_mins">
-		<text>РјРёРЅ.</text>
+		<text>мин.</text>
 	</string>
 	<string id="ui_st_months">
-		<text>РјРµСЃ.</text>
+		<text>мес.</text>
 	</string>
 	<string id="ui_st_params">
-		<text>РџР°СЂР°РјРµС‚СЂС‹</text>
+		<text>Параметры</text>
 	</string>
 	<string id="ui_st_secs">
-		<text>СЃРµРє.</text>
+		<text>сек.</text>
 	</string>
 	<string id="ui_st_select_one_map">
-		<text>РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІС‹Р±РµСЂРёС‚Рµ С…РѕС‚СЏ Р±С‹ РѕРґРЅСѓ РєР°СЂС‚Сѓ</text>
+		<text>Пожалуйста, выберите хотя бы одну карту</text>
 	</string>
 	<string id="ui_st_take_all">
-		<text>Р’Р·СЏС‚СЊ РІСЃРµ</text>
+		<text>Взять все</text>
 	</string>
 	<string id="ui_st_time_remains">
-		<text>РћСЃС‚Р°Р»РѕСЃСЊ</text>
+		<text>Осталось</text>
 	</string>
 	<string id="ui_st_trade">
-		<text>РўРѕСЂРіРѕРІР°С‚СЊ</text>
+		<text>Торговать</text>
 	</string>
 	<string id="ui_st_voting_disabled">
-		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ РѕС‚РєР»СЋС‡РµРЅРѕ</text>
+		<text>Голосование отключено</text>
 	</string>
 	<string id="ui_st_your_items">
-		<text>Р’РµС‰Рё РњРµС‡РµРЅРѕРіРѕ</text>
+		<text>Вещи Меченого</text>
 	</string>
 	<string id="st_level">
-		<text>РЈСЂРѕРІРµРЅСЊ</text>
+		<text>Уровень</text>
 	</string>
 	<string id="st_opening_stream">
-		<text>РћС‚РєСЂС‹С‚РёРµ РїРѕС‚РѕРєР°</text>
+		<text>Открытие потока</text>
 	</string>
 	<string id="st_loading_cform">
-		<text>Р—Р°РіСЂСѓР·РєР° С„РѕСЂРјС‹ РѕР±СЉРµРєС‚РѕРІ</text>
+		<text>Загрузка формы объектов</text>
 	</string>
 	<string id="st_prefetching_objects">
-		<text>РљСЌС€РёСЂРѕРІР°РЅРёРµ РѕР±СЉРµРєС‚РѕРІ</text>
+		<text>Кэширование объектов</text>
 	</string>
 	<string id="st_creating_new_game">
-		<text>РЎРѕР·РґР°РЅРёРµ РЅРѕРІРѕР№ РёРіСЂС‹</text>
+		<text>Создание новой игры</text>
 	</string>
 	<string id="st_loading_alife_simulator">
-		<text>РЎРµСЂРІРµСЂ: Р—Р°РіСЂСѓР·РєР° СЃРёРјСѓР»СЏС†РёРё Р¶РёР·РЅРё</text>
+		<text>Сервер: Загрузка симуляции жизни</text>
 	</string>
 	<string id="st_server_connecting">
-		<text>РЎРµСЂРІРµСЂ: РЎРѕРµРґРёРЅСЏРµРјСЃСЏ</text>
+		<text>Сервер: Соединяемся</text>
 	</string>
 	<string id="st_loading_saved_game">
-		<text>Р—Р°РіСЂСѓР·РєР° РёРіСЂС‹</text>
+		<text>Загрузка игры</text>
 	</string>
 	<string id="st_validating_cdkey">
-		<text>РџСЂРѕРІРµСЂРєР° РєР»СЋС‡Р°</text>
+		<text>Проверка ключа</text>
 	</string>
 	<string id="st_loading_ai_objects">
-		<text>Р—Р°РіСЂСѓР·РєР° РР РѕР±СЉРµРєС‚РѕРІ</text>
+		<text>Загрузка ИИ объектов</text>
 	</string>
 	<string id="st_client_connecting_to">
-		<text>РљР»РёРµРЅС‚: РЎРѕРµРґРёРЅРµРЅРёРµ СЃ</text>
+		<text>Клиент: Соединение с</text>
 	</string>
 	<string id="st_client_spawning">
-		<text>РљР»РёРµРЅС‚: РЎРѕР·РґР°РЅРёРµ</text>
+		<text>Клиент: Создание</text>
 	</string>
 	<string id="st_loading_textures">
-		<text>Р—Р°РіСЂСѓР·РєР° С‚РµРєСЃС‚СѓСЂ</text>
+		<text>Загрузка текстур</text>
 	</string>
 	<string id="st_client_synchronising">
-		<text>РљР»РёРµРЅС‚: РЎРёРЅС…СЂРѕРЅРёР·Р°С†РёСЏ</text>
+		<text>Клиент: Синхронизация</text>
 	</string>
 	<string id="st_server_starting">
-		<text>РЎРµСЂРІРµСЂ: РЎС‚Р°СЂС‚</text>
+		<text>Сервер: Старт</text>
 	</string>
 	<string id="st_loading_shaders">
-		<text>Р—Р°РіСЂСѓР·РєР° С€РµР№РґРµСЂРѕРІ</text>
+		<text>Загрузка шейдеров</text>
 	</string>
 	<string id="st_loading_geometry">
-		<text>Р—Р°РіСЂСѓР·РєР° РіРµРѕРјРµС‚СЂРёРё</text>
+		<text>Загрузка геометрии</text>
 	</string>
 	<string id="st_loading_spatial_db">
-		<text>Р—Р°РіСЂСѓР·РєР° Р±Р°Р·С‹ РїСЂРѕСЃС‚СЂР°РЅСЃС‚РІ</text>
+		<text>Загрузка базы пространств</text>
 	</string>
 	<string id="st_loading_details">
-		<text>Р—Р°РіСЂСѓР·РєР° РґРµС‚Р°Р»СЊРЅС‹С… РѕР±СЉРµРєС‚РѕРІ</text>
+		<text>Загрузка детальных объектов</text>
 	</string>
 	<string id="st_loading_sectors_portals">
-		<text>Р—Р°РіСЂСѓР·РєР° СЃРµРєС‚РѕСЂРѕРІ Рё РїРѕСЂС‚Р°Р»РѕРІ</text>
+		<text>Загрузка секторов и порталов</text>
 	</string>
 	<string id="ui_st_conn_version_differs">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: РћС‚Р»РёС‡Р°СЋС‚СЃСЏ РІРµСЂСЃРёРё.</text>
+		<text>Ошибка соединения: Отличаются версии.</text>
 	</string>
 	<string id="ui_st_conn_cdkey_invalid">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: РќРµРІРµСЂРЅС‹Р№ CD-Key.</text>
+		<text>Ошибка соединения: Неверный CD-Key.</text>
 	</string>
 	<string id="ui_st_conn_cdkey_in_use">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: РўР°РєРѕР№ CD-Key СѓР¶Рµ РёСЃРїРѕР»СЊР·СѓРµС‚СЃСЏ.</text>
+		<text>Ошибка соединения: Такой CD-Key уже используется.</text>
 	</string>
 	<string id="ui_st_conn_cdkey_disabled">
-		<text>РћС€РёР±РєР° СЃРѕРµРґРёРЅРµРЅРёСЏ: Р’Р°С€ CD-Key Р·Р°Р±Р»РѕРєРёСЂРѕРІР°РЅ. РЎРІСЏР¶РёС‚РµСЃСЊ СЃРѕ СЃР»СѓР¶Р±РѕР№ РїРѕРґРґРµСЂР¶РєРё.</text>
+		<text>Ошибка соединения: Ваш CD-Key заблокирован. Свяжитесь со службой поддержки.</text>
 	</string>
 	<string id="ui_st_conn_new_patch">
-		<text>Р”РѕСЃС‚СѓРїРµРЅ РЅРѕРІС‹Р№ РїР°С‚С‡. \n Р’РµСЂСЃРёСЏ: %s\n %s\n РҐРѕС‚РёС‚Рµ Р·Р°РіСЂСѓР·РёС‚СЊ РµРіРѕ СЃРµР№С‡Р°СЃ?</text>
+		<text>Доступен новый патч. \n Версия: %s\n %s\n Хотите загрузить его сейчас?</text>
 	</string>
 	<string id="ui_st_conn_no_new_patch">
-		<text>РќРµС‚ РЅРѕРІС‹С… РїР°С‚С‡РµР№</text>
+		<text>Нет новых патчей</text>
 	</string>
 	<string id="st_game_paused">
-		<text>РџР°СѓР·Р°</text>
+		<text>Пауза</text>
 	</string>
 	<string id="st_bolt">
-		<text>Р‘РѕР»С‚</text>
+		<text>Болт</text>
 	</string>
 	<string id="st_items">
-		<text>РџСЂРµРґРјРµС‚С‹</text>
+		<text>Предметы</text>
 	</string>
 	<string id="st_video">
-		<text>Р’РёРґРµРѕ</text>
+		<text>Видео</text>
 	</string>
 	<string id="st_audio">
-		<text>Р—РІСѓРє</text>
+		<text>Звук</text>
 	</string>
 	<string id="st_game">
-		<text>РРіСЂР°</text>
+		<text>Игра</text>
 	</string>
 	<string id="st_controll">
-		<text>РЈРїСЂР°РІР»РµРЅРёРµ</text>
+		<text>Управление</text>
 	</string>
 	<string id="ui_st_connecting_to_masterserver">
-		<text>РџСЂРёСЃРѕРµРґРёРЅРµРЅРёРµ Рє РјР°СЃС‚РµСЂ-СЃРµСЂРІРµСЂСѓ</text>
+		<text>Присоединение к мастер-серверу</text>
 	</string>
 	<string id="mp_only_one_voting">
-		<text>Р Р°Р·СЂРµС€РµРЅРѕ С‚РѕР»СЊРєРѕ РѕРґРЅРѕ Р°РєС‚РёРІРЅРѕРµ РіРѕР»РѕСЃРѕРІР°РЅРёРµ</text>
+		<text>Разрешено только одно активное голосование</text>
 	</string>
 	<string id="ui_st_patch_download_success">
-		<text>РџР°С‚С‡ СѓСЃРїРµС€РЅРѕ СЃРєР°С‡Р°РЅ. РЈСЃС‚Р°РЅРѕРІРёС‚СЊ?</text>
+		<text>Патч успешно скачан. Установить?</text>
 	</string>
 	<string id="ui_st_patch_download_error">
-		<text>РќРµРІРѕР·РјРѕР¶РЅРѕ СЃРєР°С‡Р°С‚СЊ РїР°С‚С‡.</text>
+		<text>Невозможно скачать патч.</text>
 	</string>
 
 	<string id="st_pda_change_spot_hint">
-		<text>РР·РјРµРЅРёС‚СЊ С‚РµРєСЃС‚ РјРµС‚РєРё</text>
+		<text>Изменить текст метки</text>
 	</string>
 	<string id="st_pda_delete_spot">
-		<text>РЈРґР°Р»РёС‚СЊ РјРµС‚РєСѓ</text>
+		<text>Удалить метку</text>
 	</string>
 
 	<string id="st_move">
-		<text>РїРµСЂРµРЅРµСЃС‚Рё</text>
+		<text>перенести</text>
 	</string>
 	
 		<string id="st_move_to_slot_0">
-		<text>РїРµСЂРµРЅРµСЃС‚Рё РІ РЅСѓР»РµРІРѕР№ СЃР»РѕС‚</text>
+		<text>перенести в нулевой слот</text>
 	</string>
 	
 	<string id="st_move_all">
-		<text>РїРµСЂРµРЅРµСЃС‚Рё РІСЃРµ</text>
+		<text>перенести все</text>
 	</string>
 
 	<string id="st_move_to_slot_1">
-		<text>РїРµСЂРµРјРµСЃС‚РёС‚СЊ РІ РїРµСЂРІС‹Р№ СЃР»РѕС‚</text>
+		<text>переместить в первый слот</text>
 	</string>
 	<string id="st_move_to_slot_2">
-		<text>РїРµСЂРµРјРµСЃС‚РёС‚СЊ РІРѕ РІС‚РѕСЂРѕР№ СЃР»РѕС‚</text>
+		<text>переместить во второй слот</text>
 	</string>
 	<string id="st_attach_addon_to_wpn_in_slot_1">
-		<text>РїСЂРёРєСЂРµРїРёС‚СЊ %s Рє %s РІ РїРµСЂРІРѕРј СЃР»РѕС‚Рµ</text>
+		<text>прикрепить %s к %s в первом слоте</text>
 	</string>
 	<string id="st_attach_addon_to_wpn_in_slot_2">
-		<text>РїСЂРёРєСЂРµРїРёС‚СЊ %s Рє %s РІРѕ РІС‚РѕСЂРѕРј СЃР»РѕС‚Рµ</text>
+		<text>прикрепить %s к %s во втором слоте</text>
 	</string>
 	<string id="st_move_to_slot_13">
-		<text>РџРµСЂРµРјРµСЃС‚РёС‚СЊ РІ СЃР»РѕС‚ РїРёСЃС‚РѕР»РµС‚Р°</text>
+		<text>Переместить в слот пистолета</text>
 	</string>
 	<string id="st_attach_addon_to_wpn_in_slot_13">
-		<text>РџСЂРёРєСЂРµРїРёС‚СЊ %s Рє %s РІ СЃР»РѕС‚Рµ РїРёСЃС‚РѕР»РµС‚Р°</text>
+		<text>Прикрепить %s к %s в слоте пистолета</text>
 	</string>
 	
 	<string id="kb_cam_1">
-		<text>Р’РёРґ РѕС‚ РїРµСЂРІРѕРіРѕ Р»РёС†Р°</text>
+		<text>Вид от первого лица</text>
 	</string>
 	<string id="kb_cam_2">
-		<text>Р’РёРґ РѕС‚ С‚СЂРµС‚СЊРµРіРѕ Р»РёС†Р°</text>
+		<text>Вид от третьего лица</text>
 	</string>
 	<string id="kb_cam_3">
-		<text>Р’РёРґ РѕС‚ С‚СЂРµС‚СЊРµРіРѕ Р»РёС†Р° (freelook)</text>
+		<text>Вид от третьего лица (freelook)</text>
 	</string>
 
 	<string id="kb_hide_hud">
-		<text>РЎРєСЂС‹С‚СЊ HUD</text>
+		<text>Скрыть HUD</text>
 	</string>
 	<string id="kb_show_hud">
-		<text>РџРѕРєР°Р·Р°С‚СЊ HUD</text>
+		<text>Показать HUD</text>
 	</string>
 
 	<string id="inventory_item_use_or_drag">
-		<text>РџРѕРґРЅСЏС‚СЊ РїСЂРµРґРјРµС‚ ($$ACTION_USE$$) \n РџРµСЂРµС‚Р°С‰РёС‚СЊ РїСЂРµРґРјРµС‚ (SHIFT+$$ACTION_USE$$)</text>
+		<text>Поднять предмет ($$ACTION_USE$$) \n Перетащить предмет (SHIFT+$$ACTION_USE$$)</text>
 	</string>
 	<string id="game_object_drag">
-		<text>РџРµСЂРµС‚Р°С‰РёС‚СЊ РїСЂРµРґРјРµС‚ (SHIFT+$$ACTION_USE$$)</text>
+		<text>Перетащить предмет (SHIFT+$$ACTION_USE$$)</text>
 	</string>
 
 	<string id="st_press_any_key">
-		<text>РќР°Р¶РјРёС‚Рµ Р»СЋР±СѓСЋ РєР»Р°РІРёС€Сѓ РґР»СЏ РїРµСЂРµС…РѕРґР° Рє РёРіСЂРµ</text>
+		<text>Нажмите любую клавишу для перехода к игре</text>
 	</string>
 
 	<string id="ui_st_money_descr">
@@ -334,20 +334,20 @@
 	</string>
 
 	<string id="discord_status_mm">
-		<text>Р’ РіР»Р°РІРЅРѕРј РјРµРЅСЋ</text>
+		<text>В главном меню</text>
 	</string>
 
 	<string id="ui_mm_outfit_anim">
-		<text>РђРЅРёРјР°С†РёСЏ РЅР°РґРµРІР°РЅРёСЏ РєРѕСЃС‚СЋРјР°</text>
+		<text>Анимация надевания костюма</text>
 	</string>
 	<string id="ui_mm_hint_outfit_anim">
-		<text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёСЋ РїСЂРё РЅР°РґРµРІР°РЅРёРё Рё СЃРЅСЏС‚РёРё РєРѕСЃС‚СЋРјР°. Р’С‹РєР»СЋС‡РёС‚Рµ, С‡С‚РѕР±С‹ РЅР°РґРµРІР°С‚СЊ РјРіРЅРѕРІРµРЅРЅРѕ.</text>
+		<text>Проигрывать анимацию при надевании и снятии костюма. Выключите, чтобы надевать мгновенно.</text>
 	</string>
 	<string id="ui_mm_headgear_anim">
-		<text>РђРЅРёРјР°С†РёСЏ РЅР°РґРµРІР°РЅРёСЏ С€Р»РµРјР°</text>
+		<text>Анимация надевания шлема</text>
 	</string>
 	<string id="ui_mm_hint_headgear_anim">
-		<text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёСЋ РїСЂРё РЅР°РґРµРІР°РЅРёРё Рё СЃРЅСЏС‚РёРё С€Р»РµРјР° РёР»Рё РјР°СЃРєРё. Р’С‹РєР»СЋС‡РёС‚Рµ, С‡С‚РѕР±С‹ РЅР°РґРµРІР°С‚СЊ РјРіРЅРѕРІРµРЅРЅРѕ.</text>
+		<text>Проигрывать анимацию при надевании и снятии шлема или маски. Выключите, чтобы надевать мгновенно.</text>
 	</string>
 
 </string_table>

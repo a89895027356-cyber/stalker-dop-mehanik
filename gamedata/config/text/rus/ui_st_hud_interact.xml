@@ -1,166 +1,166 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="st_hud_interact_use">
-		<text>РСЃРїРѕР»СЊР·РѕРІР°С‚СЊ</text>
+		<text>Использовать</text>
 	</string>
 	<string id="st_hud_interact_take">
-		<text>Р’Р·СЏС‚СЊ</text>
+		<text>Взять</text>
 	</string>
 	<string id="st_hud_interact_talk">
-		<text>Р“РѕРІРѕСЂРёС‚СЊ</text>
+		<text>Говорить</text>
 	</string>
 	<string id="st_hud_interact_search">
-		<text>РћР±С‹СЃРєР°С‚СЊ</text>
+		<text>Обыскать</text>
 	</string>
 	<string id="st_hud_interact_empty">
-		<text>(РџСѓСЃС‚Рѕ)</text>
+		<text>(Пусто)</text>
 	</string>
 	<string id="st_hud_interact_enter">
-		<text>РЎРµСЃС‚СЊ</text>
+		<text>Сесть</text>
 	</string>
 	<string id="st_hud_interact_drag">
-		<text>РўР°С‰РёС‚СЊ</text>
+		<text>Тащить</text>
 	</string>
 	<string id="st_hud_interact_cut">
-		<text>Р’С‹СЂРµР·Р°С‚СЊ С‚СЂРѕС„РµР№</text>
+		<text>Вырезать трофей</text>
 	</string>
 	<string id="st_hud_interact_need_knife">
-		<text>РќСѓР¶РµРЅ РЅРѕР¶, С‡С‚РѕР±С‹ СЃСЂРµР·Р°С‚СЊ С‚СЂРѕС„РµР№</text>
+		<text>Нужен нож, чтобы срезать трофей</text>
 	</string>
 	<string id="st_hud_interact_damaged_carcass">
-		<text>РџРѕРІСЂРµР¶РґРµРЅРЅР°СЏ С‚СѓС€Р°</text>
+		<text>Поврежденная туша</text>
 	</string>
 	<string id="ui_mm_hud_interact">
 		<text>&#x0422;&#x043E;&#x0447;&#x043A;&#x0438; &#x0432;&#x0437;&#x0430;&#x0438;&#x043C;&#x043E;&#x0434;&#x0435;&#x0439;&#x0441;&#x0442;&#x0432;&#x0438;&#x044F;</text>
 	</string>
 	<string id="ui_mm_bullet_penetration">
-		<text>РџСЂРѕР±РёС‚РёРµ СЃС‚РµРЅ</text>
+		<text>Пробитие стен</text>
 	</string>
 	<string id="st_bullet_pen_on">
-		<text>Р’РєР»</text>
+		<text>Вкл</text>
 	</string>
 	<string id="st_bullet_pen_reduced">
-		<text>РћСЃР»Р°Р±Р»РµРЅРѕ</text>
+		<text>Ослаблено</text>
 	</string>
 	<string id="st_bullet_pen_off">
-		<text>Р’С‹РєР»</text>
+		<text>Выкл</text>
 	</string>
 	<string id="ui_mm_tactical_compass">
-		<text>РљРѕРјРїР°СЃ</text>
+		<text>Компас</text>
 	</string>
 	<string id="st_compass_stalker2">
 		<text>Stalker 2</text>
 	</string>
 	<string id="st_compass_classic">
-		<text>РљР»Р°СЃСЃРёРєР°</text>
+		<text>Классика</text>
 	</string>
 	<string id="st_compass_off">
-		<text>Р’С‹РєР»</text>
+		<text>Выкл</text>
 	</string>
 	<string id="ui_mm_compass_pos">
-		<text>РџРѕР·. РєРѕРјРїР°СЃР°</text>
+		<text>Поз. компаса</text>
 	</string>
 	<string id="st_compass_pos_bottom">
-		<text>РЎРЅРёР·Сѓ</text>
+		<text>Снизу</text>
 	</string>
 	<string id="st_compass_pos_top">
-		<text>РЎРІРµСЂС…Сѓ</text>
+		<text>Сверху</text>
 	</string>
 	<string id="ui_mm_minimap_pos">
-		<text>РџРѕР·. РјРёРЅРёРєР°СЂС‚С‹</text>
+		<text>Поз. миникарты</text>
 	</string>
 	<string id="st_minimap_pos_bl">
-		<text>РЎР»РµРІР° СЃРЅРёР·Сѓ</text>
+		<text>Слева снизу</text>
 	</string>
 	<string id="st_minimap_pos_br">
-		<text>РЎРїСЂР°РІР° СЃРЅРёР·Сѓ</text>
+		<text>Справа снизу</text>
 	</string>
 	<string id="st_minimap_pos_tl">
-		<text>РЎР»РµРІР° СЃРІРµСЂС…Сѓ</text>
+		<text>Слева сверху</text>
 	</string>
 	<string id="st_minimap_pos_tr">
-		<text>РЎРїСЂР°РІР° СЃРІРµСЂС…Сѓ</text>
+		<text>Справа сверху</text>
 	</string>
 	<string id="st_minimap_pos_off">
-		<text>Р’С‹РєР».</text>
+		<text>Выкл.</text>
 	</string>
 	<string id="ui_mm_compass_range">
-		<text>Р”Р°Р»СЊРЅРѕСЃС‚СЊ РєРѕРјРїР°СЃР°</text>
+		<text>Дальность компаса</text>
 	</string>
 	<string id="ui_mm_compass_scale">
-		<text>РњР°СЃС€С‚Р°Р± РєРѕРјРїР°СЃР°</text>
+		<text>Масштаб компаса</text>
 	</string>
 	<string id="ui_mm_compass_x">
-		<text>РљРѕРјРїР°СЃ X</text>
+		<text>Компас X</text>
 	</string>
 	<string id="ui_mm_compass_y">
-		<text>РљРѕРјРїР°СЃ Y</text>
+		<text>Компас Y</text>
 	</string>
 	<string id="ui_mm_minimap_scale">
-		<text>РњР°СЃС€С‚Р°Р± РјРёРЅРёРєР°СЂС‚С‹</text>
+		<text>Масштаб миникарты</text>
 	</string>
 	<string id="ui_mm_minimap_x">
-		<text>РњРёРЅРёРєР°СЂС‚Р° X</text>
+		<text>Миникарта X</text>
 	</string>
 	<string id="ui_mm_minimap_y">
-		<text>РњРёРЅРёРєР°СЂС‚Р° Y</text>
+		<text>Миникарта Y</text>
 	</string>
 	<string id="ui_mm_tab_game">
-		<text>РРіСЂР°</text>
+		<text>Игра</text>
 	</string>
 	<string id="ui_mm_tab_hud">
 		<text>HUD</text>
 	</string>
 	<string id="ui_mm_sec_difficulty">
-		<text>РЎР»РѕР¶РЅРѕСЃС‚СЊ</text>
+		<text>Сложность</text>
 	</string>
 	<string id="ui_mm_sec_combat">
-		<text>Р‘РѕР№</text>
+		<text>Бой</text>
 	</string>
 	<string id="ui_mm_sec_world">
-		<text>РњРёСЂ</text>
+		<text>Мир</text>
 	</string>
 	<string id="ui_mm_sec_immersion">
-		<text>РРјРјРµСЂСЃРёСЏ</text>
+		<text>Иммерсия</text>
 	</string>
 	<string id="ui_mm_sec_display">
-		<text>Р­РєСЂР°РЅ</text>
+		<text>Экран</text>
 	</string>
 	<string id="ui_mm_sec_compass">
-		<text>РљРѕРјРїР°СЃ</text>
+		<text>Компас</text>
 	</string>
 	<string id="ui_mm_sec_minimap">
-		<text>РњРёРЅРёРєР°СЂС‚Р°</text>
+		<text>Миникарта</text>
 	</string>
 	<string id="st_cap_list_difficulty">
-		<text>РЎР»РѕР¶РЅРѕСЃС‚СЊ</text>
+		<text>Сложность</text>
 	</string>
 	<string id="st_cap_list_economy">
-		<text>Р­РєРѕРЅРѕРјРёРєР°</text>
+		<text>Экономика</text>
 	</string>
 	<string id="ui_mm_language">
-		<text>РЇР·С‹Рє</text>
+		<text>Язык</text>
 	</string>
 	<string id="ui_mm_subtitles">
-		<text>РЎСѓР±С‚РёС‚СЂС‹</text>
+		<text>Субтитры</text>
 	</string>
 	<string id="ui_mm_alternative">
-		<text>РђР»СЊС‚РµСЂРЅР°С‚РёРІРЅС‹Р№</text>
+		<text>Альтернативный</text>
 	</string>
 	<string id="ui_mm_aim_toggle">
-		<text>РџСЂРёС†РµР» РїРµСЂРµРєР»СЋС‡РµРЅРёРµРј</text>
+		<text>Прицел переключением</text>
 	</string>
 	<string id="ui_mm_auto_aim_zoom">
 		<text>&#x041F;&#x0440;&#x0438;&#x0431;&#x043B;&#x0438;&#x0436;&#x0435;&#x043D;&#x0438;&#x0435; &#x043F;&#x0440;&#x0438; &#x043F;&#x0440;&#x0438;&#x0446;&#x0435;&#x043B;&#x0438;&#x0432;&#x0430;&#x043D;&#x0438;&#x0438;</text>
 	</string>
 	<string id="ui_mm_autounload_wpn">
-		<text>Р Р°Р·СЂСЏР¶Р°С‚СЊ РѕСЂСѓР¶РёРµ</text>
+		<text>Разряжать оружие</text>
 	</string>
 	<string id="ui_mm_crosshair_hard">
-		<text>Р РµР°Р»РёСЃС‚РёС‡РЅС‹Р№ РїСЂРёС†РµР»</text>
+		<text>Реалистичный прицел</text>
 	</string>
 	<string id="ui_mm_lean_toggle">
-		<text>РќР°РєР»РѕРЅ РїРµСЂРµРєР»СЋС‡РµРЅРёРµРј</text>
+		<text>Наклон переключением</text>
 	</string>
 	<string id="ui_mm_sprint_lower_weapon">
 		<text>&#x0421;&#x043F;&#x0440;&#x0438;&#x043D;&#x0442; &#x0441; &#x043E;&#x043F;&#x0443;&#x0449;&#x0435;&#x043D;&#x043D;&#x044B;&#x043C; &#x043E;&#x0440;&#x0443;&#x0436;&#x0438;&#x0435;&#x043C;</text>
@@ -178,88 +178,88 @@
 		<text>&#x041F;&#x0440;&#x043E;&#x0449;&#x0430;&#x044E;&#x0449;&#x0435;&#x0435; &#x043F;&#x0440;&#x0435;&#x0440;&#x044B;&#x0432;&#x0430;&#x043D;&#x0438;&#x0435; &#x043F;&#x0435;&#x0440;&#x0435;&#x0437;&#x0430;&#x0440;&#x044F;&#x0434;&#x043A;&#x0438;</text>
 	</string>
 	<string id="ui_mm_use_anims">
-		<text>РђРЅРёРјР°С†РёРё РёСЃРїРѕР»СЊР·РѕРІР°РЅРёСЏ</text>
+		<text>Анимации использования</text>
 	</string>
 	<string id="ui_mm_pickup_anim">
-		<text>РђРЅРёРјР°С†РёСЏ РїРѕРґР±РѕСЂР°</text>
+		<text>Анимация подбора</text>
 	</string>
 	<string id="ui_mm_backpack_anim">
 		<text>&#x0410;&#x043D;&#x0438;&#x043C;&#x0430;&#x0446;&#x0438;&#x044F; &#x0440;&#x044E;&#x043A;&#x0437;&#x0430;&#x043A;&#x0430;</text>
 	</string>
 	<string id="ui_mm_harvest_anim">
-		<text>РђРЅРёРјР°С†РёСЏ РґРѕР±С‹С‡Рё</text>
+		<text>Анимация добычи</text>
 	</string>
 	<string id="ui_mm_ledge_grab">
-		<text>Р—Р°С†РµРї Р·Р° СѓСЃС‚СѓРїС‹</text>
+		<text>Зацеп за уступы</text>
 	</string>
 	<string id="ui_mm_legs">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РЅРѕРіРё</text>
+		<text>Показывать ноги</text>
 	</string>
 	<string id="ui_mm_dialog_ui">
 		<text>&#x0414;&#x0438;&#x043D;&#x0430;&#x043C;&#x0438;&#x0447;&#x0435;&#x0441;&#x043A;&#x0438;&#x0439; &#x0438;&#x043D;&#x0442;&#x0435;&#x0440;&#x0444;&#x0435;&#x0439;&#x0441; &#x0434;&#x0438;&#x0430;&#x043B;&#x043E;&#x0433;&#x0430;</text>
 	</string>
 	<string id="ui_mm_dynamic_news">
-		<text>Р”РёРЅР°РјРёС‡РµСЃРєРёРµ РЅРѕРІРѕСЃС‚Рё</text>
+		<text>Динамические новости</text>
 	</string>
 	<string id="ui_mm_task_autosave">
-		<text>РђРІС‚РѕСЃРѕС…СЂР°РЅРµРЅРёРµ Р·Р°РґР°РЅРёР№</text>
+		<text>Автосохранение заданий</text>
 	</string>
 	<string id="ui_mm_mutants_after_blowout">
-		<text>РњСѓС‚Р°РЅС‚С‹ РїРѕСЃР»Рµ РІС‹Р±СЂРѕСЃР°</text>
+		<text>Мутанты после выброса</text>
 	</string>
 	<string id="ui_mm_hit_snd">
-		<text>Р—РІСѓРєРё РїРѕРїР°РґР°РЅРёР№</text>
+		<text>Звуки попаданий</text>
 	</string>
 	<string id="ui_mm_gasmask_breath_snd">
-		<text>Р”С‹С…Р°РЅРёРµ РІ РїСЂРѕС‚РёРІРѕРіР°Р·Рµ</text>
+		<text>Дыхание в противогазе</text>
 	</string>
 	<string id="ui_mm_fakelens">
-		<text>РРјРёС‚Р°С†РёСЏ Р»РёРЅР·С‹</text>
+		<text>Имитация линзы</text>
 	</string>
 	<string id="ui_mm_soft_particles">
-		<text>РњСЏРіРєРёРµ С‡Р°СЃС‚РёС†С‹</text>
+		<text>Мягкие частицы</text>
 	</string>
 	<string id="ui_mm_msaa_alphatest">
 		<text>MSAA alpha test</text>
 	</string>
 	<string id="ui_mm_hint_default">
-		<text>Р’С‹Р±РµСЂРёС‚Рµ РїР°СЂР°РјРµС‚СЂ, С‡С‚РѕР±С‹ СѓРІРёРґРµС‚СЊ РѕРїРёСЃР°РЅРёРµ.</text>
+		<text>Выберите параметр, чтобы увидеть описание.</text>
 	</string>
 	<string id="ui_mm_hint_page_game">
-		<text>РќР°СЃС‚СЂРѕР№РєРё РіРµР№РјРїР»РµСЏ, Р±РѕСЏ, РјРёСЂР° Рё РёРјРјРµСЂСЃРёРё.</text>
+		<text>Настройки геймплея, боя, мира и иммерсии.</text>
 	</string>
 	<string id="ui_mm_hint_page_hud">
-		<text>РќР°СЃС‚СЂРѕР№РєРё HUD, РєРѕРјРїР°СЃР° Рё РјРёРЅРёРєР°СЂС‚С‹.</text>
+		<text>Настройки HUD, компаса и миникарты.</text>
 	</string>
 	<string id="ui_mm_hint_difficulty">
-		<text>РћР±С‰Р°СЏ СЃР»РѕР¶РЅРѕСЃС‚СЊ РёРіСЂС‹.</text>
+		<text>Общая сложность игры.</text>
 	</string>
 	<string id="ui_mm_hint_economy">
-		<text>Р¦РµРЅС‹ С‚РѕСЂРіРѕРІС†РµРІ Рё СЌРєРѕРЅРѕРјРёРєР° Р»СѓС‚Р°.</text>
+		<text>Цены торговцев и экономика лута.</text>
 	</string>
 	<string id="ui_mm_hint_bullet_pen">
-		<text>РџСЂРѕР±РёС‚РёРµ СѓРєСЂС‹С‚РёР№ РїСѓР»СЏРјРё.</text>
+		<text>Пробитие укрытий пулями.</text>
 	</string>
 	<string id="ui_mm_hint_aim_toggle">
-		<text>РџСЂРёС†РµР»РёРІР°РЅРёРµ РїРѕ РЅР°Р¶Р°С‚РёСЋ, Р° РЅРµ СѓРґРµСЂР¶Р°РЅРёРµРј.</text>
+		<text>Прицеливание по нажатию, а не удержанием.</text>
 	</string>
 	<string id="ui_mm_hint_auto_aim_zoom">
 		<text>&#x0414;&#x043E;&#x0431;&#x0430;&#x0432;&#x043B;&#x044F;&#x0435;&#x0442; &#x0434;&#x043E;&#x043F;&#x043E;&#x043B;&#x043D;&#x0438;&#x0442;&#x0435;&#x043B;&#x044C;&#x043D;&#x043E;&#x0435; &#x043F;&#x0440;&#x0438;&#x0431;&#x043B;&#x0438;&#x0436;&#x0435;&#x043D;&#x0438;&#x0435; &#x043F;&#x0440;&#x0438; &#x043F;&#x0440;&#x0438;&#x0446;&#x0435;&#x043B;&#x0438;&#x0432;&#x0430;&#x043D;&#x0438;&#x0438; &#x0447;&#x0435;&#x0440;&#x0435;&#x0437; &#x043D;&#x0435;&#x043C;&#x0430;&#x0433;&#x043D;&#x0438;&#x0444;&#x0438;&#x0446;&#x0438;&#x0440;&#x0443;&#x044E;&#x0449;&#x0438;&#x0435; &#x043F;&#x0440;&#x0438;&#x0446;&#x0435;&#x043B;&#x044B;.</text>
 	</string>
 	<string id="ui_mm_hint_autounload_wpn">
-		<text>Р Р°Р·СЂСЏР¶Р°С‚СЊ РѕСЂСѓР¶РёРµ РїСЂРё СЃРјРµРЅРµ.</text>
+		<text>Разряжать оружие при смене.</text>
 	</string>
 	<string id="ui_mm_hint_crosshair">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РїСЂРёС†РµР» РЅР° СЌРєСЂР°РЅРµ.</text>
+		<text>Показывать прицел на экране.</text>
 	</string>
 	<string id="ui_mm_hint_crosshair_hard">
-		<text>РЎС‚СЂРµР»СЊР±Р° РёР· СЃС‚РІРѕР»Р°, Р° РЅРµ РёР· РєР°РјРµСЂС‹.</text>
+		<text>Стрельба из ствола, а не из камеры.</text>
 	</string>
 	<string id="ui_mm_hint_dist">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РґРёСЃС‚Р°РЅС†РёСЋ РЅР° РїСЂРёС†РµР»Рµ.</text>
+		<text>Показывать дистанцию на прицеле.</text>
 	</string>
 	<string id="ui_mm_hint_lean_toggle">
-		<text>РќР°РєР»РѕРЅ РїРѕ РЅР°Р¶Р°С‚РёСЋ, Р° РЅРµ СѓРґРµСЂР¶Р°РЅРёРµРј.</text>
+		<text>Наклон по нажатию, а не удержанием.</text>
 	</string>
 	<string id="ui_mm_hint_sprint_lower_weapon">
 		<text>&#x0417;&#x0430;&#x043C;&#x0435;&#x043D;&#x044F;&#x0435;&#x0442; &#x0430;&#x043D;&#x0438;&#x043C;&#x0430;&#x0446;&#x0438;&#x0438; &#x0441;&#x043F;&#x0440;&#x0438;&#x043D;&#x0442;&#x0430; &#x0442;&#x043E;&#x0439; &#x0436;&#x0435; &#x043F;&#x043E;&#x0437;&#x043E;&#x0439;, &#x0447;&#x0442;&#x043E; &#x0438; &#x00AB;&#x041E;&#x043F;&#x0443;&#x0441;&#x0442;&#x0438;&#x0442;&#x044C; &#x043E;&#x0440;&#x0443;&#x0436;&#x0438;&#x0435;&#x00BB;.</text>
@@ -274,114 +274,114 @@
 		<text>&#x0421;&#x0447;&#x0438;&#x0442;&#x0430;&#x0435;&#x0442; &#x043E;&#x0431;&#x044B;&#x0447;&#x043D;&#x0443;&#x044E; &#x043F;&#x0435;&#x0440;&#x0435;&#x0437;&#x0430;&#x0440;&#x044F;&#x0434;&#x043A;&#x0443; &#x0437;&#x0430;&#x0432;&#x0435;&#x0440;&#x0448;&#x0451;&#x043D;&#x043D;&#x043E;&#x0439;, &#x0435;&#x0441;&#x043B;&#x0438; &#x043E;&#x0440;&#x0443;&#x0436;&#x0438;&#x0435; &#x0431;&#x044B;&#x043B;&#x043E; &#x0441;&#x043A;&#x0440;&#x044B;&#x0442;&#x043E; &#x043F;&#x043E;&#x0441;&#x043B;&#x0435; 80% &#x0430;&#x043D;&#x0438;&#x043C;&#x0430;&#x0446;&#x0438;&#x0438;. &#x041F;&#x0435;&#x0440;&#x0435;&#x0437;&#x0430;&#x0440;&#x044F;&#x0434;&#x043A;&#x0430; &#x043F;&#x043E; &#x043E;&#x0434;&#x043D;&#x043E;&#x043C;&#x0443; &#x043F;&#x0430;&#x0442;&#x0440;&#x043E;&#x043D;&#x0443; &#x0438; &#x0430;&#x043D;&#x0438;&#x043C;&#x0430;&#x0446;&#x0438;&#x0438; &#x0441; &#x043E;&#x0442;&#x043C;&#x0435;&#x0442;&#x043A;&#x043E;&#x0439; &#x0437;&#x0430;&#x0432;&#x0435;&#x0440;&#x0448;&#x0435;&#x043D;&#x0438;&#x044F; &#x043D;&#x0435; &#x043C;&#x0435;&#x043D;&#x044F;&#x044E;&#x0442;&#x0441;&#x044F;.</text>
 	</string>
 	<string id="ui_mm_hint_switch_slot">
-		<text>РџРѕРІРµРґРµРЅРёРµ Р±С‹СЃС‚СЂРѕРіРѕ РїРµСЂРµРєР»СЋС‡РµРЅРёСЏ СЃР»РѕС‚РѕРІ.</text>
+		<text>Поведение быстрого переключения слотов.</text>
 	</string>
 	<string id="ui_mm_hint_use_anims">
-		<text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёРё РёСЃРїРѕР»СЊР·РѕРІР°РЅРёСЏ РїСЂРµРґРјРµС‚РѕРІ.</text>
+		<text>Проигрывать анимации использования предметов.</text>
 	</string>
 	<string id="ui_mm_hint_pickup_anim">
-		<text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёРё РїРѕРґР±РѕСЂР°.</text>
+		<text>Проигрывать анимации подбора.</text>
 	</string>
 	<string id="ui_mm_hint_harvest_anim">
-		<text>РџСЂРѕРёРіСЂС‹РІР°С‚СЊ Р°РЅРёРјР°С†РёРё РґРѕР±С‹С‡Рё СЃ РјСѓС‚Р°РЅС‚РѕРІ.</text>
+		<text>Проигрывать анимации добычи с мутантов.</text>
 	</string>
 	<string id="ui_mm_hint_backpack_anim">
 		<text>&#x0412;&#x043E;&#x0441;&#x043F;&#x0440;&#x043E;&#x0438;&#x0437;&#x0432;&#x043E;&#x0434;&#x0438;&#x0442;&#x044C; &#x0430;&#x043D;&#x0438;&#x043C;&#x0430;&#x0446;&#x0438;&#x044E; &#x043E;&#x0442;&#x043A;&#x0440;&#x044B;&#x0442;&#x0438;&#x044F; &#x0438; &#x0437;&#x0430;&#x043A;&#x0440;&#x044B;&#x0442;&#x0438;&#x044F; &#x0440;&#x044E;&#x043A;&#x0437;&#x0430;&#x043A;&#x0430;.</text>
 	</string>
 	<string id="ui_mm_hint_ledge_grab">
-		<text>Р Р°Р·СЂРµС€РёС‚СЊ Р·Р°Р»РµР·Р°РЅРёРµ РЅР° СѓСЃС‚СѓРїС‹.</text>
+		<text>Разрешить залезание на уступы.</text>
 	</string>
 	<string id="ui_mm_hint_legs">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РЅРѕРіРё РѕС‚ РїРµСЂРІРѕРіРѕ Р»РёС†Р°.</text>
+		<text>Показывать ноги от первого лица.</text>
 	</string>
 	<string id="ui_mm_hint_dialog_ui">
 		<text>&#x0418;&#x043D;&#x0442;&#x0435;&#x0440;&#x0444;&#x0435;&#x0439;&#x0441; &#x0434;&#x0438;&#x0430;&#x043B;&#x043E;&#x0433;&#x043E;&#x0432; &#x0432; &#x0441;&#x0442;&#x0438;&#x043B;&#x0435; Oblivion</text>
 	</string>
 	<string id="ui_mm_hint_dynamic_news">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РґРёРЅР°РјРёС‡РµСЃРєРёРµ РЅРѕРІРѕСЃС‚Рё РјРёСЂР°.</text>
+		<text>Показывать динамические новости мира.</text>
 	</string>
 	<string id="ui_mm_hint_task_autosave">
-		<text>РЎРѕС…СЂР°РЅСЏС‚СЊСЃСЏ РїСЂРё РІР·СЏС‚РёРё Р·Р°РґР°РЅРёСЏ.</text>
+		<text>Сохраняться при взятии задания.</text>
 	</string>
 	<string id="ui_mm_hint_mutants_after_blowout">
-		<text>РЎРїР°РІРЅРёС‚СЊ Р±РѕР»СЊС€Рµ РјСѓС‚Р°РЅС‚РѕРІ РїРѕСЃР»Рµ РІС‹Р±СЂРѕСЃР°.</text>
+		<text>Спавнить больше мутантов после выброса.</text>
 	</string>
 	<string id="ui_mm_hint_3d_pda">
-		<text>РСЃРїРѕР»СЊР·РѕРІР°С‚СЊ 3D-РјРѕРґРµР»СЊ РљРџРљ.</text>
+		<text>Использовать 3D-модель КПК.</text>
 	</string>
 	<string id="ui_mm_hint_ambient">
-		<text>РРіСЂР°С‚СЊ С„РѕРЅРѕРІСѓСЋ РјСѓР·С‹РєСѓ.</text>
+		<text>Играть фоновую музыку.</text>
 	</string>
 	<string id="ui_mm_hint_tips">
-		<text>РџРѕРєР°Р·С‹РІР°С‚СЊ РїРѕРґСЃРєР°Р·РєРё.</text>
+		<text>Показывать подсказки.</text>
 	</string>
 	<string id="ui_mm_hint_autopause">
-		<text>РџР°СѓР·Р° РїСЂРё РїРѕС‚РµСЂРµ С„РѕРєСѓСЃР° РѕРєРЅР°.</text>
+		<text>Пауза при потере фокуса окна.</text>
 	</string>
 	<string id="ui_mm_hint_hit_snd">
-		<text>Р—РІСѓРєРё РїРѕРґС‚РІРµСЂР¶РґРµРЅРёСЏ РїРѕРїР°РґР°РЅРёСЏ.</text>
+		<text>Звуки подтверждения попадания.</text>
 	</string>
 	<string id="ui_mm_hint_gasmask_breath_snd">
-		<text>Р”С‹С…Р°РЅРёРµ РІ РїСЂРѕС‚РёРІРѕРіР°Р·Рµ.</text>
+		<text>Дыхание в противогазе.</text>
 	</string>
 	<string id="ui_mm_hint_fakelens">
-		<text>РћРІРµСЂР»РµР№ Р»РёРЅР·С‹ РїСЂРё РїСЂРёС†РµР»РёРІР°РЅРёРё.</text>
+		<text>Оверлей линзы при прицеливании.</text>
 	</string>
 	<string id="ui_mm_hint_hud_interact">
 		<text>&#x041F;&#x043E;&#x043A;&#x0430;&#x0437;&#x044B;&#x0432;&#x0430;&#x0442;&#x044C; &#x0442;&#x043E;&#x0447;&#x043A;&#x0438; &#x043D;&#x0430;&#x0434; &#x0431;&#x043B;&#x0438;&#x0436;&#x0430;&#x0439;&#x0448;&#x0438;&#x043C;&#x0438; &#x043E;&#x0431;&#x044A;&#x0435;&#x043A;&#x0442;&#x0430;&#x043C;&#x0438;, &#x0441; &#x043A;&#x043E;&#x0442;&#x043E;&#x0440;&#x044B;&#x043C;&#x0438; &#x043C;&#x043E;&#x0436;&#x043D;&#x043E; &#x0432;&#x0437;&#x0430;&#x0438;&#x043C;&#x043E;&#x0434;&#x0435;&#x0439;&#x0441;&#x0442;&#x0432;&#x043E;&#x0432;&#x0430;&#x0442;&#x044C;.</text>
 	</string>
 	<string id="ui_mm_hint_compass">
-		<text>РЎС‚РёР»СЊ РєРѕРјРїР°СЃР°.</text>
+		<text>Стиль компаса.</text>
 	</string>
 	<string id="ui_mm_hint_compass_pos">
-		<text>РџРѕР»РѕР¶РµРЅРёРµ РєРѕРјРїР°СЃР° РЅР° СЌРєСЂР°РЅРµ.</text>
+		<text>Положение компаса на экране.</text>
 	</string>
 	<string id="ui_mm_hint_compass_range">
-		<text>Р”Р°Р»СЊРЅРѕСЃС‚СЊ РјРµС‚РѕРє РЅР° РєРѕРјРїР°СЃРµ.</text>
+		<text>Дальность меток на компасе.</text>
 	</string>
 	<string id="ui_mm_hint_compass_scale">
-		<text>Р Р°Р·РјРµСЂ РєРѕРјРїР°СЃР°.</text>
+		<text>Размер компаса.</text>
 	</string>
 	<string id="ui_mm_hint_compass_x">
-		<text>РЎРјРµС‰РµРЅРёРµ РєРѕРјРїР°СЃР° РїРѕ РіРѕСЂРёР·РѕРЅС‚Р°Р»Рё.</text>
+		<text>Смещение компаса по горизонтали.</text>
 	</string>
 	<string id="ui_mm_hint_compass_y">
-		<text>РЎРјРµС‰РµРЅРёРµ РєРѕРјРїР°СЃР° РїРѕ РІРµСЂС‚РёРєР°Р»Рё.</text>
+		<text>Смещение компаса по вертикали.</text>
 	</string>
 	<string id="ui_mm_hint_minimap_pos">
-		<text>Р’С‹Р±РµСЂРёС‚Рµ СѓРіРѕР» СЌРєСЂР°РЅР° РґР»СЏ РјРёРЅРё-РєР°СЂС‚С‹ РёР»Рё В«Р’С‹РєР».В», С‡С‚РѕР±С‹ СЃРєСЂС‹С‚СЊ РµС‘.</text>
+		<text>Выберите угол экрана для мини-карты или «Выкл.», чтобы скрыть её.</text>
 	</string>
 	<string id="ui_mm_hint_minimap_scale">
-		<text>Р Р°Р·РјРµСЂ РјРёРЅРёРєР°СЂС‚С‹.</text>
+		<text>Размер миникарты.</text>
 	</string>
 	<string id="ui_mm_hint_minimap_x">
-		<text>РЎРјРµС‰РµРЅРёРµ РјРёРЅРёРєР°СЂС‚С‹ РїРѕ РіРѕСЂРёР·РѕРЅС‚Р°Р»Рё.</text>
+		<text>Смещение миникарты по горизонтали.</text>
 	</string>
 	<string id="ui_mm_hint_minimap_y">
-		<text>РЎРјРµС‰РµРЅРёРµ РјРёРЅРёРєР°СЂС‚С‹ РїРѕ РІРµСЂС‚РёРєР°Р»Рё.</text>
+		<text>Смещение миникарты по вертикали.</text>
 	</string>
 	<string id="st_add_to_wheel">
-		<text>Р”РѕР±Р°РІРёС‚СЊ РЅР° РєРѕР»РµСЃРѕ</text>
+		<text>Добавить на колесо</text>
 	</string>
 	<string id="st_remove_from_wheel">
-		<text>РЈР±СЂР°С‚СЊ СЃ РєРѕР»РµСЃР°</text>
+		<text>Убрать с колеса</text>
 	</string>
 	<string id="st_item_wheel_pins">
-		<text>Р—Р°РєСЂРµРїР»С‘РЅРЅС‹Рµ</text>
+		<text>Закреплённые</text>
 	</string>
 	<string id="st_item_wheel_meds">
-		<text>РњРµРґРёРєР°РјРµРЅС‚С‹</text>
+		<text>Медикаменты</text>
 	</string>
 	<string id="st_item_wheel_food">
-		<text>Р•РґР°</text>
+		<text>Еда</text>
 	</string>
 	<string id="st_item_wheel_grenades">
-		<text>Р“СЂР°РЅР°С‚С‹</text>
+		<text>Гранаты</text>
 	</string>
 	<string id="st_item_wheel_attachments">
 		<text>&#x041E;&#x0431;&#x0432;&#x0435;&#x0441;&#x044B;</text>
 	</string>
 	<string id="st_item_wheel_empty">
-		<text>РџСѓСЃС‚Рѕ</text>
+		<text>Пусто</text>
 	</string>
 </string_table>
