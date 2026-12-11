@@ -6,8 +6,8 @@
 [CmdletBinding()]
 param(
     [string]$GameRoot = "",
-    [int]$MaxFileMB = 8,
-    [int]$MaxTotalMB = 80
+    [int]$MaxFileMB = 4,
+    [int]$MaxTotalMB = 18
 )
 
 $ErrorActionPreference = "Stop"
