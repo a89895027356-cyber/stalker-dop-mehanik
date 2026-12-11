@@ -1,405 +1,405 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
 	<string id="mp_art_destroyed">
-		<text>Артефакт был уничтожен.</text>
+		<text>РђСЂС‚РµС„Р°РєС‚ Р±С‹Р» СѓРЅРёС‡С‚РѕР¶РµРЅ.</text>
 	</string>
 	<string id="mp_art_spowned">
-		<text>Артефакт рождён. Принесите его на базу, чтобы заработать очко.</text>
+		<text>РђСЂС‚РµС„Р°РєС‚ СЂРѕР¶РґС‘РЅ. РџСЂРёРЅРµСЃРёС‚Рµ РµРіРѕ РЅР° Р±Р°Р·Сѓ, С‡С‚РѕР±С‹ Р·Р°СЂР°Р±РѕС‚Р°С‚СЊ РѕС‡РєРѕ.</text>
 	</string>
 	<string id="mp_artefacts">
-		<text>Артефакты</text>
+		<text>РђСЂС‚РµС„Р°РєС‚С‹</text>
 	</string>
 	<string id="mp_artefacts_upcase">
-		<text>Артефактов</text>
+		<text>РђСЂС‚РµС„Р°РєС‚РѕРІ</text>
 	</string>
 	<string id="mp_auto_select">
-		<text>Автовыбор</text>
+		<text>РђРІС‚РѕРІС‹Р±РѕСЂ</text>
 	</string>
 	<string id="mp_back">
-		<text>Назад</text>
+		<text>РќР°Р·Р°Рґ</text>
 	</string>
 	<string id="mp_ban">
-		<text>Заблокировать</text>
+		<text>Р—Р°Р±Р»РѕРєРёСЂРѕРІР°С‚СЊ</text>
 	</string>
 	<string id="mp_by_anomaly">
-		<text>аномалией</text>
+		<text>Р°РЅРѕРјР°Р»РёРµР№</text>
 	</string>
 	<string id="mp_cancel">
-		<text>Отмена</text>
+		<text>РћС‚РјРµРЅР°</text>
 	</string>
 	<string id="mp_change_map">
-		<text>Изменить карту</text>
+		<text>РР·РјРµРЅРёС‚СЊ РєР°СЂС‚Сѓ</text>
 	</string>
 	<string id="mp_change_weather">
-		<text>Изменить погоду</text>
+		<text>РР·РјРµРЅРёС‚СЊ РїРѕРіРѕРґСѓ</text>
 	</string>
 	<string id="mp_chat">
-		<text>Чат</text>
+		<text>Р§Р°С‚</text>
 	</string>
 	<string id="mp_connected">
-		<text>подсоединился</text>
+		<text>РїРѕРґСЃРѕРµРґРёРЅРёР»СЃСЏ</text>
 	</string>
 	<string id="mp_deaths">
-		<text>смерти</text>
+		<text>СЃРјРµСЂС‚Рё</text>
 	</string>
 	<string id="mp_description">
-		<text>Описание</text>
+		<text>РћРїРёСЃР°РЅРёРµ</text>
 	</string>
 	<string id="mp_disconnected">
-		<text>отсоединился</text>
+		<text>РѕС‚СЃРѕРµРґРёРЅРёР»СЃСЏ</text>
 	</string>
 	<string id="mp_enter_text">
-		<text>Введите текст для голосования</text>
+		<text>Р’РІРµРґРёС‚Рµ С‚РµРєСЃС‚ РґР»СЏ РіРѕР»РѕСЃРѕРІР°РЅРёСЏ</text>
 	</string>
 	<string id="mp_entered_game">
-		<text>вошёл в игру</text>
+		<text>РІРѕС€С‘Р» РІ РёРіСЂСѓ</text>
 	</string>
 	<string id="mp_first_eye">
-		<text>(От первого лица)</text>
+		<text>(РћС‚ РїРµСЂРІРѕРіРѕ Р»РёС†Р°)</text>
 	</string>
 	<string id="mp_frags">
-		<text>Фраги</text>
+		<text>Р¤СЂР°РіРё</text>
 	</string>
 	<string id="mp_frags_upcase">
-		<text>Фрагов</text>
+		<text>Р¤СЂР°РіРѕРІ</text>
 	</string>
 	<string id="mp_free_fly">
-		<text>(Свободный полёт)</text>
+		<text>(РЎРІРѕР±РѕРґРЅС‹Р№ РїРѕР»С‘С‚)</text>
 	</string>
 	<string id="mp_free_look">
-		<text>(От третьего лица)</text>
+		<text>(РћС‚ С‚СЂРµС‚СЊРµРіРѕ Р»РёС†Р°)</text>
 	</string>
 	<string id="mp_from">
-		<text>от</text>
+		<text>РѕС‚</text>
 	</string>
 	<string id="mp_go">
-		<text>ВПЕРЁД!</text>
+		<text>Р’РџР•Р РЃР”!</text>
 	</string>
 	<string id="mp_has_drop_art">
-		<text>потерял %s Артефакт</text>
+		<text>РїРѕС‚РµСЂСЏР» %s РђСЂС‚РµС„Р°РєС‚</text>
 	</string>
 	<string id="mp_has_tak_art">
-		<text>взял %s Артефакт</text>
+		<text>РІР·СЏР» %s РђСЂС‚РµС„Р°РєС‚</text>
 	</string>
 	<string id="mp_headhuntrs">
-		<text>«Наёмники»</text>
+		<text>В«РќР°С‘РјРЅРёРєРёВ»</text>
 	</string>
 	<string id="mp_is_now">
-		<text>теперь</text>
+		<text>С‚РµРїРµСЂСЊ</text>
 	</string>
 	<string id="mp_joined">
-		<text>присоединился к</text>
+		<text>РїСЂРёСЃРѕРµРґРёРЅРёР»СЃСЏ Рє</text>
 	</string>
 	<string id="mp_kick">
-		<text>Выбросить</text>
+		<text>Р’С‹Р±СЂРѕСЃРёС‚СЊ</text>
 	</string>
 	<string id="mp_look_at">
-		<text>(Свободно привязанный)</text>
+		<text>(РЎРІРѕР±РѕРґРЅРѕ РїСЂРёРІСЏР·Р°РЅРЅС‹Р№)</text>
 	</string>
 	<string id="mp_map_desc">
-		<text>Описание карты</text>
+		<text>РћРїРёСЃР°РЅРёРµ РєР°СЂС‚С‹</text>
 	</string>
 	<string id="mp_match_started">
-		<text>Началось сражение!!!</text>
+		<text>РќР°С‡Р°Р»РѕСЃСЊ СЃСЂР°Р¶РµРЅРёРµ!!!</text>
 	</string>
 	<string id="mp_modes">
-		<text>Режимы</text>
+		<text>Р РµР¶РёРјС‹</text>
 	</string>
 	<string id="mp_name">
-		<text>Имя</text>
+		<text>РРјСЏ</text>
 	</string>
 	<string id="mp_next">
-		<text>Дальше</text>
+		<text>Р”Р°Р»СЊС€Рµ</text>
 	</string>
 	<string id="mp_no_voted">
-		<text>Не проголосовали</text>
+		<text>РќРµ РїСЂРѕРіРѕР»РѕСЃРѕРІР°Р»Рё</text>
 	</string>
 	<string id="mp_ping">
-		<text>Пинг</text>
+		<text>РџРёРЅРі</text>
 	</string>
 	<string id="mp_player_wins">
-		<text>Игрок %s выиграл бой!</text>
+		<text>РРіСЂРѕРє %s РІС‹РёРіСЂР°Р» Р±РѕР№!</text>
 	</string>
 	<string id="mp_players">
-		<text>Игроков</text>
+		<text>РРіСЂРѕРєРѕРІ</text>
 	</string>
 	<string id="mp_press_fire2spectator">
-		<text>Нажмите «огонь», чтобы перейти в режим наблюдения.</text>
+		<text>РќР°Р¶РјРёС‚Рµ В«РѕРіРѕРЅСЊВ», С‡С‚РѕР±С‹ РїРµСЂРµР№С‚Рё РІ СЂРµР¶РёРј РЅР°Р±Р»СЋРґРµРЅРёСЏ.</text>
 	</string>
 	<string id="mp_press_jump2pay_spaw">
-		<text>Нажмите прыжок, чтобы купить моментальное рождение.</text>
+		<text>РќР°Р¶РјРёС‚Рµ РїСЂС‹Р¶РѕРє, С‡С‚РѕР±С‹ РєСѓРїРёС‚СЊ РјРѕРјРµРЅС‚Р°Р»СЊРЅРѕРµ СЂРѕР¶РґРµРЅРёРµ.</text>
 	</string>
 	<string id="mp_press_jump2select_skin">
-		<text>Нажмите прыжок, чтобы выбрать форму.</text>
+		<text>РќР°Р¶РјРёС‚Рµ РїСЂС‹Р¶РѕРє, С‡С‚РѕР±С‹ РІС‹Р±СЂР°С‚СЊ С„РѕСЂРјСѓ.</text>
 	</string>
 	<string id="mp_press_jump2select_team">
-		<text>Нажмите прыжок, чтобы выбрать команду.</text>
+		<text>РќР°Р¶РјРёС‚Рµ РїСЂС‹Р¶РѕРє, С‡С‚РѕР±С‹ РІС‹Р±СЂР°С‚СЊ РєРѕРјР°РЅРґСѓ.</text>
 	</string>
 	<string id="mp_press_jump2spawn">
-		<text>Нажмите прыжок, чтобы родиться.</text>
+		<text>РќР°Р¶РјРёС‚Рµ РїСЂС‹Р¶РѕРє, С‡С‚РѕР±С‹ СЂРѕРґРёС‚СЊСЃСЏ.</text>
 	</string>
 	<string id="mp_press_jump2start">
-		<text>Нажмите прыжок, чтобы стартовать.</text>
+		<text>РќР°Р¶РјРёС‚Рµ РїСЂС‹Р¶РѕРє, С‡С‚РѕР±С‹ СЃС‚Р°СЂС‚РѕРІР°С‚СЊ.</text>
 	</string>
 	<string id="mp_press_to_buy">
-		<text>Нажмите ($$ACTION_BUY_MENU$$) для доступа к меню покупки.</text>
+		<text>РќР°Р¶РјРёС‚Рµ ($$ACTION_BUY_MENU$$) РґР»СЏ РґРѕСЃС‚СѓРїР° Рє РјРµРЅСЋ РїРѕРєСѓРїРєРё.</text>
 	</string>
 	<string id="mp_press_yes2pay">
-		<text>Вы имеете %d$. Вы можете купить рождение за %d$. Нажмите «Да», чтобы заплатить.</text>
+		<text>Р’С‹ РёРјРµРµС‚Рµ %d$. Р’С‹ РјРѕР¶РµС‚Рµ РєСѓРїРёС‚СЊ СЂРѕР¶РґРµРЅРёРµ Р·Р° %d$. РќР°Р¶РјРёС‚Рµ В«Р”Р°В», С‡С‚РѕР±С‹ Р·Р°РїР»Р°С‚РёС‚СЊ.</text>
 	</string>
 	<string id="mp_ready">
-		<text>Внимание...</text>
+		<text>Р’РЅРёРјР°РЅРёРµ...</text>
 	</string>
 	<string id="mp_restart">
-		<text>Рестарт</text>
+		<text>Р РµСЃС‚Р°СЂС‚</text>
 	</string>
 	<string id="mp_restart_fast">
-		<text>Быстрый рестарт</text>
+		<text>Р‘С‹СЃС‚СЂС‹Р№ СЂРµСЃС‚Р°СЂС‚</text>
 	</string>
 	<string id="mp_scores">
-		<text>зарабатывают очко</text>
+		<text>Р·Р°СЂР°Р±Р°С‚С‹РІР°СЋС‚ РѕС‡РєРѕ</text>
 	</string>
 	<string id="mp_select_ban">
-		<text>Выберите игрока, для которого назначить голосование, чтобы его заблокировать.</text>
+		<text>Р’С‹Р±РµСЂРёС‚Рµ РёРіСЂРѕРєР°, РґР»СЏ РєРѕС‚РѕСЂРѕРіРѕ РЅР°Р·РЅР°С‡РёС‚СЊ РіРѕР»РѕСЃРѕРІР°РЅРёРµ, С‡С‚РѕР±С‹ РµРіРѕ Р·Р°Р±Р»РѕРєРёСЂРѕРІР°С‚СЊ.</text>
 	</string>
 	<string id="mp_select_category">
-		<text>Выберите категорию голосования</text>
+		<text>Р’С‹Р±РµСЂРёС‚Рµ РєР°С‚РµРіРѕСЂРёСЋ РіРѕР»РѕСЃРѕРІР°РЅРёСЏ</text>
 	</string>
 	<string id="mp_select_kick">
-		<text>Выберите игрока, для которого назначить голосование, чтобы его выкинуть.</text>
+		<text>Р’С‹Р±РµСЂРёС‚Рµ РёРіСЂРѕРєР°, РґР»СЏ РєРѕС‚РѕСЂРѕРіРѕ РЅР°Р·РЅР°С‡РёС‚СЊ РіРѕР»РѕСЃРѕРІР°РЅРёРµ, С‡С‚РѕР±С‹ РµРіРѕ РІС‹РєРёРЅСѓС‚СЊ.</text>
 	</string>
 	<string id="mp_select_kick_player">
-		<text>Выберите игрока, для которого назначить голосование, чтобы его выкинуть.</text>
+		<text>Р’С‹Р±РµСЂРёС‚Рµ РёРіСЂРѕРєР°, РґР»СЏ РєРѕС‚РѕСЂРѕРіРѕ РЅР°Р·РЅР°С‡РёС‚СЊ РіРѕР»РѕСЃРѕРІР°РЅРёРµ, С‡С‚РѕР±С‹ РµРіРѕ РІС‹РєРёРЅСѓС‚СЊ.</text>
 	</string>
 	<string id="mp_select_map">
-		<text>Выберите карту для голосования</text>
+		<text>Р’С‹Р±РµСЂРёС‚Рµ РєР°СЂС‚Сѓ РґР»СЏ РіРѕР»РѕСЃРѕРІР°РЅРёСЏ</text>
 	</string>
 	<string id="mp_skin_selection">
-		<text>Выбор формы</text>
+		<text>Р’С‹Р±РѕСЂ С„РѕСЂРјС‹</text>
 	</string>
 	<string id="mp_spectator">
-		<text>Наблюдатель</text>
+		<text>РќР°Р±Р»СЋРґР°С‚РµР»СЊ</text>
 	</string>
 	<string id="mp_spectators">
-		<text>НАБЛЮДАТЕЛИ</text>
+		<text>РќРђР‘Р›Р®Р”РђРўР•Р›Р</text>
 	</string>
 	<string id="mp_status">
-		<text>Статус</text>
+		<text>РЎС‚Р°С‚СѓСЃ</text>
 	</string>
 	<string id="mp_switched_to">
-		<text>перешёл к</text>
+		<text>РїРµСЂРµС€С‘Р» Рє</text>
 	</string>
 	<string id="mp_team_free_stalkers">
-		<text>«Свобода»</text>
+		<text>В«РЎРІРѕР±РѕРґР°В»</text>
 	</string>
 	<string id="mp_team_selection">
-		<text>Выбор команды</text>
+		<text>Р’С‹Р±РѕСЂ РєРѕРјР°РЅРґС‹</text>
 	</string>
 	<string id="mp_team_wins">
-		<text>Команда %s ВЫИГРЫВАЕТ!</text>
+		<text>РљРѕРјР°РЅРґР° %s Р’Р«РР“Р Р«Р’РђР•Рў!</text>
 	</string>
 	<string id="mp_text">
-		<text>Текст</text>
+		<text>РўРµРєСЃС‚</text>
 	</string>
 	<string id="mp_time2respawn">
-		<text>Время до рождения:</text>
+		<text>Р’СЂРµРјСЏ РґРѕ СЂРѕР¶РґРµРЅРёСЏ:</text>
 	</string>
 	<string id="mp_time2start">
-		<text>Время до старта:</text>
+		<text>Р’СЂРµРјСЏ РґРѕ СЃС‚Р°СЂС‚Р°:</text>
 	</string>
 	<string id="mp_timeleft">
-		<text>Осталось времени : %d:%d; Agreed %.2f%</text>
+		<text>РћСЃС‚Р°Р»РѕСЃСЊ РІСЂРµРјРµРЅРё : %d:%d; Agreed %.2f%</text>
 	</string>
 	<string id="mp_vote_no">
-		<text>Против</text>
+		<text>РџСЂРѕС‚РёРІ</text>
 	</string>
 	<string id="mp_vote_yes">
-		<text>За</text>
+		<text>Р—Р°</text>
 	</string>
 	<string id="mp_voted">
-		<text>проголосовал</text>
+		<text>РїСЂРѕРіРѕР»РѕСЃРѕРІР°Р»</text>
 	</string>
 	<string id="mp_voted_no">
-		<text>«Против»</text>
+		<text>В«РџСЂРѕС‚РёРІВ»</text>
 	</string>
 	<string id="mp_voted_yes">
-		<text>«За»</text>
+		<text>В«Р—Р°В»</text>
 	</string>
 	<string id="mp_voting_broken">
-		<text>Голосование аннулировано сервером!</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ Р°РЅРЅСѓР»РёСЂРѕРІР°РЅРѕ СЃРµСЂРІРµСЂРѕРј!</text>
 	</string>
 	<string id="mp_voting_started">
-		<text>Голосование '%s' было начато %s.</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ '%s' Р±С‹Р»Рѕ РЅР°С‡Р°С‚Рѕ %s.</text>
 	</string>
 	<string id="mp_voting_started_msg">
-		<text>Голосование начато!</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ РЅР°С‡Р°С‚Рѕ!</text>
 	</string>
 	<string id="mp_weather_clear">
-		<text>Чистая</text>
+		<text>Р§РёСЃС‚Р°СЏ</text>
 	</string>
 	<string id="mp_weather_cloudy">
-		<text>Облачная</text>
+		<text>РћР±Р»Р°С‡РЅР°СЏ</text>
 	</string>
 	<string id="mp_weather_night">
-		<text>Ночь</text>
+		<text>РќРѕС‡СЊ</text>
 	</string>
 	<string id="mp_weather_rain">
-		<text>Дождь</text>
+		<text>Р”РѕР¶РґСЊ</text>
 	</string>
 	<string id="mp_with_backstab">
-		<text>зарезан!!!</text>
+		<text>Р·Р°СЂРµР·Р°РЅ!!!</text>
 	</string>
 	<string id="mp_with_headshot">
-		<text>в голову!!!</text>
+		<text>РІ РіРѕР»РѕРІСѓ!!!</text>
 	</string>
 	<string id="mp_your_rank">
-		<text>Ваш ранг теперь</text>
+		<text>Р’Р°С€ СЂР°РЅРі С‚РµРїРµСЂСЊ</text>
 	</string>
 	<string id="ui_st_description">
-		<text>Описание</text>
+		<text>РћРїРёСЃР°РЅРёРµ</text>
 	</string>
 	<string id="ui_st_team1_name">
-		<text>«Свобода»</text>
+		<text>В«РЎРІРѕР±РѕРґР°В»</text>
 	</string>
 	<string id="ui_st_team2_name">
-		<text>«Наёмники»</text>
+		<text>В«РќР°С‘РјРЅРёРєРёВ»</text>
 	</string>
 	<string id="af_neutral">
-		<text>Артефакт</text>
+		<text>РђСЂС‚РµС„Р°РєС‚</text>
 	</string>
 	<string id="self">
-		<text>Меченый</text>
+		<text>РњРµС‡РµРЅС‹Р№</text>
 	</string>
 	<string id="friend">
-		<text>Союзник</text>
+		<text>РЎРѕСЋР·РЅРёРє</text>
 	</string>
 	<string id="team_base_1">
-		<text>База «Свободы»</text>
+		<text>Р‘Р°Р·Р° В«РЎРІРѕР±РѕРґС‹В»</text>
 	</string>
 	<string id="team_base_2">
-		<text>База «Наёмников»</text>
+		<text>Р‘Р°Р·Р° В«РќР°С‘РјРЅРёРєРѕРІВ»</text>
 	</string>
 	<string id="mp_si_no">
-		<text>Нет</text>
+		<text>РќРµС‚</text>
 	</string>
 	<string id="mp_si_yes">
-		<text>Да</text>
+		<text>Р”Р°</text>
 	</string>
 	<string id="mp_si_min">
-		<text>мин.</text>
+		<text>РјРёРЅ.</text>
 	</string>
 	<string id="mp_si_sec">
-		<text>сек.</text>
+		<text>СЃРµРє.</text>
 	</string>
 	<string id="mp_si_maprotation">
-		<text>Поворот карты</text>
+		<text>РџРѕРІРѕСЂРѕС‚ РєР°СЂС‚С‹</text>
 	</string>
 	<string id="mp_si_voting">
-		<text>Голосование</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ</text>
 	</string>
 	<string id="mp_si_enabled">
-		<text>Вкл</text>
+		<text>Р’РєР»</text>
 	</string>
 	<string id="mp_si_disabled">
-		<text>Выкл</text>
+		<text>Р’С‹РєР»</text>
 	</string>
 	<string id="mp_si_spectatormodes">
-		<text>Режимы наблюдения:</text>
+		<text>Р РµР¶РёРјС‹ РЅР°Р±Р»СЋРґРµРЅРёСЏ:</text>
 	</string>
 	<string id="mp_si_servername">
-		<text>Имя сервера:</text>
+		<text>РРјСЏ СЃРµСЂРІРµСЂР°:</text>
 	</string>
 	<string id="mp_si_version">
-		<text>Версия:</text>
+		<text>Р’РµСЂСЃРёСЏ:</text>
 	</string>
 	<string id="mp_si_free_fly">
-		<text>- Свободный полёт</text>
+		<text>- РЎРІРѕР±РѕРґРЅС‹Р№ РїРѕР»С‘С‚</text>
 	</string>
 	<string id="mp_si_first_eye">
-		<text>- От первого лица</text>
+		<text>- РћС‚ РїРµСЂРІРѕРіРѕ Р»РёС†Р°</text>
 	</string>
 	<string id="mp_si_look_at">
-		<text>- От третьего лица</text>
+		<text>- РћС‚ С‚СЂРµС‚СЊРµРіРѕ Р»РёС†Р°</text>
 	</string>
 	<string id="mp_si_free_look">
-		<text>- Свободный обзор</text>
+		<text>- РЎРІРѕР±РѕРґРЅС‹Р№ РѕР±Р·РѕСЂ</text>
 	</string>
 	<string id="mp_si_team_only">
-		<text>- Только команда</text>
+		<text>- РўРѕР»СЊРєРѕ РєРѕРјР°РЅРґР°</text>
 	</string>
 	<string id="mp_si_fraglimit">
-		<text>Лимит фрагов</text>
+		<text>Р›РёРјРёС‚ С„СЂР°РіРѕРІ</text>
 	</string>
 	<string id="mp_si_time_limit">
-		<text>Лимит времени</text>
+		<text>Р›РёРјРёС‚ РІСЂРµРјРµРЅРё</text>
 	</string>
 	<string id="mp_si_invinsibility_indicators">
-		<text>- Индикаторы</text>
+		<text>- РРЅРґРёРєР°С‚РѕСЂС‹</text>
 	</string>
 	<string id="mp_si_invinsibility_time">
-		<text>- Время</text>
+		<text>- Р’СЂРµРјСЏ</text>
 	</string>
 	<string id="mp_si_invinsibility">
-		<text>Невидимость:</text>
+		<text>РќРµРІРёРґРёРјРѕСЃС‚СЊ:</text>
 	</string>
 	<string id="mp_si_anomalies">
-		<text>Аномалии</text>
+		<text>РђРЅРѕРјР°Р»РёРё</text>
 	</string>
 	<string id="mp_si_anomalies_period">
-		<text>Период аномалий</text>
+		<text>РџРµСЂРёРѕРґ Р°РЅРѕРјР°Р»РёР№</text>
 	</string>
 	<string id="mp_si_infinite">
-		<text>Бесконечный</text>
+		<text>Р‘РµСЃРєРѕРЅРµС‡РЅС‹Р№</text>
 	</string>
 	<string id="mp_si_forcerespawn">
-		<text>Принудительное рожд.</text>
+		<text>РџСЂРёРЅСѓРґРёС‚РµР»СЊРЅРѕРµ СЂРѕР¶Рґ.</text>
 	</string>
 	<string id="mp_si_warmuptime">
-		<text>Разминка</text>
+		<text>Р Р°Р·РјРёРЅРєР°</text>
 	</string>
 	<string id="mp_si_autoteam_balance">
-		<text>Автобаланс команд</text>
+		<text>РђРІС‚РѕР±Р°Р»Р°РЅСЃ РєРѕРјР°РЅРґ</text>
 	</string>
 	<string id="mp_si_autoteam_swap">
-		<text>Автосмена команд</text>
+		<text>РђРІС‚РѕСЃРјРµРЅР° РєРѕРјР°РЅРґ</text>
 	</string>
 	<string id="mp_si_friendly_indicators">
-		<text>Индикаторы союзников</text>
+		<text>РРЅРґРёРєР°С‚РѕСЂС‹ СЃРѕСЋР·РЅРёРєРѕРІ</text>
 	</string>
 	<string id="mp_si_friendly_names">
-		<text>Имена союзников</text>
+		<text>РРјРµРЅР° СЃРѕСЋР·РЅРёРєРѕРІ</text>
 	</string>
 	<string id="mp_si_friendly_fire">
-		<text>Огонь по союзникам</text>
+		<text>РћРіРѕРЅСЊ РїРѕ СЃРѕСЋР·РЅРёРєР°Рј</text>
 	</string>
 	<string id="mp_si_artefacts">
-		<text>Артефакты:</text>
+		<text>РђСЂС‚РµС„Р°РєС‚С‹:</text>
 	</string>
 	<string id="mp_si_afcount">
-		<text>- Количество</text>
+		<text>- РљРѕР»РёС‡РµСЃС‚РІРѕ</text>
 	</string>
 	<string id="mp_si_afstaytime">
-		<text>- Время</text>
+		<text>- Р’СЂРµРјСЏ</text>
 	</string>
 	<string id="mp_si_afrespawntime">
-		<text>- Появление</text>
+		<text>- РџРѕСЏРІР»РµРЅРёРµ</text>
 	</string>
 	<string id="mp_si_players_respawn">
-		<text>Рождение игроков</text>
+		<text>Р РѕР¶РґРµРЅРёРµ РёРіСЂРѕРєРѕРІ</text>
 	</string>
 	<string id="mp_si_artefact_captured">
-		<text>Артефакт захвачен</text>
+		<text>РђСЂС‚РµС„Р°РєС‚ Р·Р°С…РІР°С‡РµРЅ</text>
 	</string>
 	<string id="mp_si_any_time">
-		<text>Любое время</text>
+		<text>Р›СЋР±РѕРµ РІСЂРµРјСЏ</text>
 	</string>
 	<string id="mp_si_shielded_bases">
-		<text>Защищённые базы</text>
+		<text>Р—Р°С‰РёС‰С‘РЅРЅС‹Рµ Р±Р°Р·С‹</text>
 	</string>
 	<string id="mp_si_return_players">
-		<text>Возврат на базы</text>
+		<text>Р’РѕР·РІСЂР°С‚ РЅР° Р±Р°Р·С‹</text>
 	</string>
 	<string id="mp_si_afbearer_cant_sprint">
-		<text>Не бегать с артефактом</text>
+		<text>РќРµ Р±РµРіР°С‚СЊ СЃ Р°СЂС‚РµС„Р°РєС‚РѕРј</text>
 	</string>
 </string_table>
