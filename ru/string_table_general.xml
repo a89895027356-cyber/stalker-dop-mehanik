@@ -1,318 +1,318 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
 	<string id="st_alt_disabled">
-		<text>Режим прицеливания: основной</text>
+		<text>Р РµР¶РёРј РїСЂРёС†РµР»РёРІР°РЅРёСЏ: РѕСЃРЅРѕРІРЅРѕР№</text>
 	</string>
 	<string id="st_alt_enabled">
-		<text>Режим прицеливания: альтернативный</text>
+		<text>Р РµР¶РёРј РїСЂРёС†РµР»РёРІР°РЅРёСЏ: Р°Р»СЊС‚РµСЂРЅР°С‚РёРІРЅС‹Р№</text>
 	</string>
 	<string id="stalker_bandit">
-		<text>Бандит</text>
+		<text>Р‘Р°РЅРґРёС‚</text>
 	</string>
 	<string id="stalker_stalker">
-		<text>Одиночка</text>
+		<text>РћРґРёРЅРѕС‡РєР°</text>
 	</string>
 	<string id="stalker_army">
-		<text>Военный</text>
+		<text>Р’РѕРµРЅРЅС‹Р№</text>
 	</string>
 	<string id="legend">
-		<text>Легенда Зоны</text>
+		<text>Р›РµРіРµРЅРґР° Р—РѕРЅС‹</text>
 	</string>
 	<string id="sila">
-		<text>"Сила Монолита"</text>
+		<text>"РЎРёР»Р° РњРѕРЅРѕР»РёС‚Р°"</text>
 	</string>
 	<string id="stalker_killer">
-		<text>Наемник</text>
+		<text>РќР°РµРјРЅРёРє</text>
 	</string>
 	<string id="actor_prebandit">
-		<text>Одиночка</text>
+		<text>РћРґРёРЅРѕС‡РєР°</text>
 	</string>
 	<string id="csky">
-		<text>Чистое небо</text>
+		<text>Р§РёСЃС‚РѕРµ РЅРµР±Рѕ</text>
 	</string>
 	<string id="hunter">
-		<text>Охотник</text>
+		<text>РћС…РѕС‚РЅРёРє</text>
 	</string>
 	<string id="iskatel">
-		<text>Искатель</text>
+		<text>РСЃРєР°С‚РµР»СЊ</text>
 	</string>
 	<string id="actor">
-		<text>Одиночка</text>
+		<text>РћРґРёРЅРѕС‡РєР°</text>
 	</string>
 	<string id="actor_zombied">
-		<text>Зомби</text>
+		<text>Р—РѕРјР±Рё</text>
 	</string>
 	<string id="actor_dolg">
-		<text>«Долг»</text>
+		<text>В«Р”РѕР»РіВ»</text>
 	</string>
 	<string id="actor_freedom">
-		<text>«Свобода»</text>
+		<text>В«РЎРІРѕР±РѕРґР°В»</text>
 	</string>
 	<string id="arena_enemy">
-		<text>Наёмник</text>
+		<text>РќР°С‘РјРЅРёРє</text>
 	</string>
 	<string id="bad">
-		<text>плохо</text>
+		<text>РїР»РѕС…Рѕ</text>
 	</string>
 	<string id="bandit">
-		<text>Бандит</text>
+		<text>Р‘Р°РЅРґРёС‚</text>
 	</string>
 	<string id="dolg">
-		<text>«Долг»</text>
+		<text>В«Р”РѕР»РіВ»</text>
 	</string>
 	<string id="ecolog">
-		<text>Эколог</text>
+		<text>Р­РєРѕР»РѕРі</text>
 	</string>
 	<string id="enemy">
-		<text>враг</text>
+		<text>РІСЂР°Рі</text>
 	</string>
 	<string id="excellent">
-		<text>отлично</text>
+		<text>РѕС‚Р»РёС‡РЅРѕ</text>
 	</string>
 	<string id="experienced">
-		<text>опытный</text>
+		<text>РѕРїС‹С‚РЅС‹Р№</text>
 	</string>
 	<string id="Found_PDA">
-		<text>Найденная информация</text>
+		<text>РќР°Р№РґРµРЅРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ</text>
 	</string>
 	<string id="freedom">
-		<text>«Свобода»</text>
+		<text>В«РЎРІРѕР±РѕРґР°В»</text>
 	</string>
 	<string id="friendly">
-		<text>друг</text>
+		<text>РґСЂСѓРі</text>
 	</string>
 	<string id="good">
-		<text>хорошо</text>
+		<text>С…РѕСЂРѕС€Рѕ</text>
 	</string>
 	<string id="indifferent">
-		<text>нейтрал</text>
+		<text>РЅРµР№С‚СЂР°Р»</text>
 	</string>
 	<string id="killer">
-		<text>Наёмник</text>
+		<text>РќР°С‘РјРЅРёРє</text>
 	</string>
 	<string id="l01_escape">
-		<text>Кордон</text>
+		<text>РљРѕСЂРґРѕРЅ</text>
 	</string>
 	<string id="l02_garbage">
-		<text>Свалка</text>
+		<text>РЎРІР°Р»РєР°</text>
 	</string>
 	<string id="l03_agroprom">
-		<text>НИИ «Агропром»</text>
+		<text>РќРР В«РђРіСЂРѕРїСЂРѕРјВ»</text>
 	</string>
 	<string id="l04_darkvalley">
-		<text>Тёмная Долина</text>
+		<text>РўС‘РјРЅР°СЏ Р”РѕР»РёРЅР°</text>
 	</string>
 	<string id="l05_bar">
-		<text>Бар</text>
+		<text>Р‘Р°СЂ</text>
 	</string>
 	<string id="l06_rostok">
-		<text>Дикая территория</text>
+		<text>Р”РёРєР°СЏ С‚РµСЂСЂРёС‚РѕСЂРёСЏ</text>
 	</string>
 	<string id="l07_military">
-		<text>Армейские склады</text>
+		<text>РђСЂРјРµР№СЃРєРёРµ СЃРєР»Р°РґС‹</text>
 	</string>
 	<string id="l08_yantar">
-		<text>Янтарь</text>
+		<text>РЇРЅС‚Р°СЂСЊ</text>
 	</string>
 	<string id="l10_radar">
-		<text>Радар</text>
+		<text>Р Р°РґР°СЂ</text>
 	</string>
 	<string id="l11_pripyat">
-		<text>Припять</text>
+		<text>РџСЂРёРїСЏС‚СЊ</text>
 	</string>
 	<string id="l12_stancia">
-		<text>ЧАЭС</text>
+		<text>Р§РђР­РЎ</text>
 	</string>
 	<string id="l12_stancia_2">
-		<text>ЧАЭС</text>
+		<text>Р§РђР­РЎ</text>
 	</string>
 	<string id="master">
-		<text>мастер</text>
+		<text>РјР°СЃС‚РµСЂ</text>
 	</string>
 	<string id="military">
-		<text>Военный</text>
+		<text>Р’РѕРµРЅРЅС‹Р№</text>
 	</string>
 	<string id="monolith">
-		<text>«Монолит»</text>
+		<text>В«РњРѕРЅРѕР»РёС‚В»</text>
 	</string>
 	<string id="neutral">
-		<text>нейтрал</text>
+		<text>РЅРµР№С‚СЂР°Р»</text>
 	</string>
 	<string id="novice">
-		<text>новичок</text>
+		<text>РЅРѕРІРёС‡РѕРє</text>
 	</string>
 	<string id="st_no_active_task">
-		<text>Нет активного задания</text>
+		<text>РќРµС‚ Р°РєС‚РёРІРЅРѕРіРѕ Р·Р°РґР°РЅРёСЏ</text>
 	</string>
 	<string id="st_time_till_surge">
-		<text>Время до выброса:</text>
+		<text>Р’СЂРµРјСЏ РґРѕ РІС‹Р±СЂРѕСЃР°:</text>
 	</string>
 	<string id="stalker">
-		<text>Одиночка</text>
+		<text>РћРґРёРЅРѕС‡РєР°</text>
 	</string>
 	<string id="terrible">
-		<text>ужасно</text>
+		<text>СѓР¶Р°СЃРЅРѕ</text>
 	</string>
 	<string id="trader">
-		<text>Торговец</text>
+		<text>РўРѕСЂРіРѕРІРµС†</text>
 	</string>
 	<string id="ui_st_community">
-		<text>группа</text>
+		<text>РіСЂСѓРїРїР°</text>
 	</string>
 	<string id="ui_st_price">
-		<text>Цена</text>
+		<text>Р¦РµРЅР°</text>
 	</string>
 	<string id="ui_st_rank">
-		<text>ранг</text>
+		<text>СЂР°РЅРі</text>
 	</string>
 	<string id="ui_st_relation">
-		<text>отношение</text>
+		<text>РѕС‚РЅРѕС€РµРЅРёРµ</text>
 	</string>
 	<string id="ui_st_reputation">
-		<text>репутация</text>
+		<text>СЂРµРїСѓС‚Р°С†РёСЏ</text>
 	</string>
 	<string id="very_bad">
-		<text>оч. плохо</text>
+		<text>РѕС‡. РїР»РѕС…Рѕ</text>
 	</string>
 	<string id="very_good">
-		<text>оч. хорошо</text>
+		<text>РѕС‡. С…РѕСЂРѕС€Рѕ</text>
 	</string>
 	<string id="veteran">
-		<text>ветеран</text>
+		<text>РІРµС‚РµСЂР°РЅ</text>
 	</string>
 	<string id="zombied">
-		<text>Зомби</text>
+		<text>Р—РѕРјР±Рё</text>
 	</string>
 	<string id="Btn_Cancel">
-		<text>Отменить</text>
+		<text>РћС‚РјРµРЅРёС‚СЊ</text>
 	</string>
 	<string id="Btn_No">
-		<text>Нет</text>
+		<text>РќРµС‚</text>
 	</string>
 	<string id="Btn_OK">
 		<text>OK</text>
 	</string>
 	<string id="Btn_Yes">
-		<text>Да</text>
+		<text>Р”Р°</text>
 	</string>
 	<string id="global_map">
-		<text>Карта Зоны</text>
+		<text>РљР°СЂС‚Р° Р—РѕРЅС‹</text>
 	</string>
 	<string id="st_autosave">
-		<text>Автосохранение...</text>
+		<text>РђРІС‚РѕСЃРѕС…СЂР°РЅРµРЅРёРµ...</text>
 	</string>
 	<string id="st_game_over">
-		<text>Игра окончена.</text>
+		<text>РРіСЂР° РѕРєРѕРЅС‡РµРЅР°.</text>
 	</string>
 	<string id="st_item_used">
-		<text>Использовано</text>
+		<text>РСЃРїРѕР»СЊР·РѕРІР°РЅРѕ</text>
 	</string>
 	<string id="st_not_enough_money">
-		<text>Недостаточно денег.</text>
+		<text>РќРµРґРѕСЃС‚Р°С‚РѕС‡РЅРѕ РґРµРЅРµРі.</text>
 	</string>
 	<string id="st_not_enough_money_npc">
-		<text>У собеседника недостаточно денег.</text>
+		<text>РЈ СЃРѕР±РµСЃРµРґРЅРёРєР° РЅРµРґРѕСЃС‚Р°С‚РѕС‡РЅРѕ РґРµРЅРµРі.</text>
 	</string>
 	<string id="ui_st_opponent_items">
-		<text>Рюкзак</text>
+		<text>Р СЋРєР·Р°Рє</text>
 	</string>
 	<string id="st_search_treasure">
-		<text>Обыскать тайник ($$ACTION_USE$$).</text>
+		<text>РћР±С‹СЃРєР°С‚СЊ С‚Р°Р№РЅРёРє ($$ACTION_USE$$).</text>
 	</string>
 	<string id="inventory_item_use">
-		<text>Поднять предмет ($$ACTION_USE$$).</text>
+		<text>РџРѕРґРЅСЏС‚СЊ РїСЂРµРґРјРµС‚ ($$ACTION_USE$$).</text>
 	</string>
 	<string id="ui_mm_check_updates">
-		<text>Обновления</text>
+		<text>РћР±РЅРѕРІР»РµРЅРёСЏ</text>
 	</string>
 	<string id="ui_mm_alternative">
-		<text>Альтернатива</text>
+		<text>РђР»СЊС‚РµСЂРЅР°С‚РёРІР°</text>
 	</string>
 	<string id="ui_inv_health">
-		<text>Здоровье</text>
+		<text>Р—РґРѕСЂРѕРІСЊРµ</text>
 	</string>
 	<string id="ui_inv_thirst">
-		<text>Жажда</text>
+		<text>Р–Р°Р¶РґР°</text>
 	</string>
 	<string id="ui_inv_alcohol">
-		<text>Опьянение</text>
+		<text>РћРїСЊСЏРЅРµРЅРёРµ</text>
 	</string>
 
 	<string id="ui_inv_psy_health">
-		<text>Психическое здоровье</text>
+		<text>РџСЃРёС…РёС‡РµСЃРєРѕРµ Р·РґРѕСЂРѕРІСЊРµ</text>
 	</string>	
 	<string id="ui_inv_add_weight">
-		<text>Вес переноски</text>
+		<text>Р’РµСЃ РїРµСЂРµРЅРѕСЃРєРё</text>
 	</string>
 	<string id="ui_inv_kg">
-		<text>кг</text>
+		<text>РєРі</text>
 	</string>	
 	<string id="ui_inv_sec">
-		<text>сек</text>
+		<text>СЃРµРє</text>
 	</string>
 	<string id="ui_inv_duration">
-		<text>Длительность</text>
+		<text>Р”Р»РёС‚РµР»СЊРЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_nv">
-		<text>Ночное видение</text>
+		<text>РќРѕС‡РЅРѕРµ РІРёРґРµРЅРёРµ</text>
 	</string>
 	
 	<string id="ui_inv_belt_cont">
-		<text>Вместимость контейнеров</text>
+		<text>Р’РјРµСЃС‚РёРјРѕСЃС‚СЊ РєРѕРЅС‚РµР№РЅРµСЂРѕРІ</text>
 	</string>
 	
 	<string id="ui_inv_radiation">
-		<text>Радиация</text>
+		<text>Р Р°РґРёР°С†РёСЏ</text>
 	</string>
 	<string id="ui_inv_satiety">
-		<text>Сытость</text>
+		<text>РЎС‹С‚РѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_power">
-		<text>Выносливость</text>
+		<text>Р’С‹РЅРѕСЃР»РёРІРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_bleeding">
-		<text>Кровотечение</text>
+		<text>РљСЂРѕРІРѕС‚РµС‡РµРЅРёРµ</text>
 	</string>
 	<string id="st_mp_say_to_all">
-		<text>Всем</text>
+		<text>Р’СЃРµРј</text>
 	</string>
 	<string id="st_mp_say_to_team">
-		<text>Команде</text>
+		<text>РљРѕРјР°РЅРґРµ</text>
 	</string>
 	<string id="st_knife">
-		<text>Нож</text>
+		<text>РќРѕР¶</text>
 	</string>
 	<string id="st_mp_disabled_voting">
-		<text>Голосование недоступно на этом сервере.</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ РЅРµРґРѕСЃС‚СѓРїРЅРѕ РЅР° СЌС‚РѕРј СЃРµСЂРІРµСЂРµ.</text>
 	</string>
 	<string id="st_mp_no_current_voting">
-		<text>Сейчас нет активных голосований.</text>
+		<text>РЎРµР№С‡Р°СЃ РЅРµС‚ Р°РєС‚РёРІРЅС‹С… РіРѕР»РѕСЃРѕРІР°РЅРёР№.</text>
 	</string>
 	<string id="st_mp_ready">
-		<text>готов</text>
+		<text>РіРѕС‚РѕРІ</text>
 	</string>
 	<string id="st_mp_voting_succeed">
-		<text>Голосование прошло успешно!</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ РїСЂРѕС€Р»Рѕ СѓСЃРїРµС€РЅРѕ!</text>
 	</string>
 	<string id="st_mp_voting_failed">
-		<text>Голосование провалено!</text>
+		<text>Р“РѕР»РѕСЃРѕРІР°РЅРёРµ РїСЂРѕРІР°Р»РµРЅРѕ!</text>
 	</string>
 	<string id="l03u_agr_underground">
-		<text>Подземелье НИИ «Агропром»</text>
+		<text>РџРѕРґР·РµРјРµР»СЊРµ РќРР В«РђРіСЂРѕРїСЂРѕРјВ»</text>
 	</string>
 	<string id="l04u_labx18">
-		<text>Лаборатория X-18</text>
+		<text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ X-18</text>
 	</string>
 	<string id="l08u_brainlab">
-		<text>Лаборатория X-16</text>
+		<text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ X-16</text>
 	</string>
 	<string id="l10u_bunker">
-		<text>Лаборатория X-10</text>
+		<text>Р›Р°Р±РѕСЂР°С‚РѕСЂРёСЏ X-10</text>
 	</string>
 	<string id="l12u_sarcofag">
-		<text>Саркофаг</text>
+		<text>РЎР°СЂРєРѕС„Р°Рі</text>
 	</string>
 	<string id="l12u_control_monolith">
-		<text>Управление Монолитом</text>
+		<text>РЈРїСЂР°РІР»РµРЅРёРµ РњРѕРЅРѕР»РёС‚РѕРј</text>
 	</string>
 </string_table>
