@@ -41,7 +41,7 @@ $priorityNames = @(
     "ogse_signals.script","custom_storage.ltx","custom_storage.script"
 )
 $extensions = @(".ltx",".script",".xml",".ini",".txt",".json",".lua")
-$upgradePattern = '(?i)(^\s*\[(?:up_[^\]]+|upgrade_scheme_[^\]]+)\]|upgrade_scheme|installed_upgrades|precondition_functor|effect_functor|upgrade_mechanic|upgrade_allowed|available_upgrades|item_upgrade|upgrades\s*=|STATE_Write|STATE_Read|on_save|on_load|ogse_signals|custom_data)'
+$upgradePattern = '(?im)(^\s*\[(?:up_[^\]]+|upgrade_scheme_[^\]]+)\]|upgrade_scheme|installed_upgrades|precondition_functor|effect_functor|upgrade_mechanic|upgrade_allowed|available_upgrades|item_upgrade|upgrades\s*=|STATE_Write|STATE_Read|on_save|on_load|ogse_signals|custom_data)'
 $pathPattern = '(?i)(upgrade|inventory|save|load|outfit|weapon|trade|repair|signal|storage|persistent|custom|bind_stalker|id_cleaner|fake_outfit|xr_conditions|xr_effects|xr_logic|db\.script)'
 
 $allFiles = Get-ChildItem -LiteralPath $gameData -Recurse -File -ErrorAction SilentlyContinue |
