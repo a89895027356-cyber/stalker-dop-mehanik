@@ -1,27 +1,27 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="ecolog_default1_name">
-    <text>Неизвестный ученый</text>
+    <text>РќРµРёР·РІРµСЃС‚РЅС‹Р№ СѓС‡РµРЅС‹Р№</text>
   </string>
   <string id="ecolog_default1_bio">
-    <text>Научный работник. Детальная информация отсутствует.</text>
+    <text>РќР°СѓС‡РЅС‹Р№ СЂР°Р±РѕС‚РЅРёРє. Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
   </string>
   <string id="ecolog_default2_name">
-    <text>Неизвестный ученый</text>
+    <text>РќРµРёР·РІРµСЃС‚РЅС‹Р№ СѓС‡РµРЅС‹Р№</text>
   </string>
   <string id="ecolog_default2_bio">
-    <text>Научный работник. Детальная информация отсутствует.</text>
+    <text>РќР°СѓС‡РЅС‹Р№ СЂР°Р±РѕС‚РЅРёРє. Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
   </string>
   <string id="ecolog_guard_default1_name">
-    <text>Неизвестный ученый</text>
+    <text>РќРµРёР·РІРµСЃС‚РЅС‹Р№ СѓС‡РµРЅС‹Р№</text>
   </string>
   <string id="ecolog_guard_default1_bio">
-    <text>Охрана мобильного научного лагеря. Детальная информация отсутствует.</text>
+    <text>РћС…СЂР°РЅР° РјРѕР±РёР»СЊРЅРѕРіРѕ РЅР°СѓС‡РЅРѕРіРѕ Р»Р°РіРµСЂСЏ. Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
   </string>
   <string id="ecolog_guard_default2_name">
-    <text>Неизвестный ученый</text>
+    <text>РќРµРёР·РІРµСЃС‚РЅС‹Р№ СѓС‡РµРЅС‹Р№</text>
   </string>
   <string id="ecolog_guard_default2_bio">
-    <text>Научный работник. Детальная информация отсутствует.</text>
+    <text>РќР°СѓС‡РЅС‹Р№ СЂР°Р±РѕС‚РЅРёРє. Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
   </string>
 </string_table>
