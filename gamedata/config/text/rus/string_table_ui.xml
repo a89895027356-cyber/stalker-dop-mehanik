@@ -1,72 +1,72 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
 	<string id="ui_autosave_day">
-		<text>День</text>
+		<text>Р”РµРЅСЊ</text>
 	</string>
 	<string id="ui_autosave_trans">
-		<text>Переход</text>
+		<text>РџРµСЂРµС…РѕРґ</text>
 	</string>
 	<string id="cant_walk">
-		<text>Вы слишком истощены, чтобы двигаться.</text>
+		<text>Р’С‹ СЃР»РёС€РєРѕРј РёСЃС‚РѕС‰РµРЅС‹, С‡С‚РѕР±С‹ РґРІРёРіР°С‚СЊСЃСЏ.</text>
 	</string>
 	<string id="cant_walk_weight">
-		<text>Вы слишком перегружены, чтобы двигаться.</text>
+		<text>Р’С‹ СЃР»РёС€РєРѕРј РїРµСЂРµРіСЂСѓР¶РµРЅС‹, С‡С‚РѕР±С‹ РґРІРёРіР°С‚СЊСЃСЏ.</text>
 	</string>
 	<string id="dar_poltergeist_hold_the_door">
-		<text>Кто-то удерживает дверь.</text>
+		<text>РљС‚Рѕ-С‚Рѕ СѓРґРµСЂР¶РёРІР°РµС‚ РґРІРµСЂСЊ.</text>
 	</string>
 		<string id="tip_sleep">
-		<text>Вздремнуть ($$ACTION_USE$$)</text>
+		<text>Р’Р·РґСЂРµРјРЅСѓС‚СЊ ($$ACTION_USE$$)</text>
 	</string>
 	<string id="Global Map">
-		<text>Глобальная карта</text>
+		<text>Р“Р»РѕР±Р°Р»СЊРЅР°СЏ РєР°СЂС‚Р°</text>
 	</string>
 	<string id="gun_jammed">
-		<text>Оружие заклинило. Нужно перезарядить.</text>
+		<text>РћСЂСѓР¶РёРµ Р·Р°РєР»РёРЅРёР»Рѕ. РќСѓР¶РЅРѕ РїРµСЂРµР·Р°СЂСЏРґРёС‚СЊ.</text>
 	</string>
 	<string id="inventory_box_use">
-		<text>Обыскать ящик ($$ACTION_USE$$).</text>
+		<text>РћР±С‹СЃРєР°С‚СЊ СЏС‰РёРє ($$ACTION_USE$$).</text>
 	</string>
 	<string id="Local Map">
-		<text>Локальная карта</text>
+		<text>Р›РѕРєР°Р»СЊРЅР°СЏ РєР°СЂС‚Р°</text>
 	</string>
 	<string id="st_game_saved">
-		<text>игра сохранена</text>
+		<text>РёРіСЂР° СЃРѕС…СЂР°РЅРµРЅР°</text>
 	</string>
 	<string id="tip_car_locked">
-		<text>Заблокировано</text>
+		<text>Р—Р°Р±Р»РѕРєРёСЂРѕРІР°РЅРѕ</text>
 	</string>
 	<string id="tip_car_use">
-		<text>Открыть дверь ($$ACTION_USE$$).</text>
+		<text>РћС‚РєСЂС‹С‚СЊ РґРІРµСЂСЊ ($$ACTION_USE$$).</text>
 	</string>
 	<string id="tip_door_close">
-		<text>Нажмите ($$ACTION_USE$$), чтобы закрыть дверь.</text>
+		<text>РќР°Р¶РјРёС‚Рµ ($$ACTION_USE$$), С‡С‚РѕР±С‹ Р·Р°РєСЂС‹С‚СЊ РґРІРµСЂСЊ.</text>
 	</string>
 	<string id="tip_door_coded">
-		<text>Дверь закодирована.</text>
+		<text>Р”РІРµСЂСЊ Р·Р°РєРѕРґРёСЂРѕРІР°РЅР°.</text>
 	</string>
 	<string id="tip_door_decode">
-		<text>Нажмите ($$ACTION_USE$$), чтобы декодировать дверь.</text>
+		<text>РќР°Р¶РјРёС‚Рµ ($$ACTION_USE$$), С‡С‚РѕР±С‹ РґРµРєРѕРґРёСЂРѕРІР°С‚СЊ РґРІРµСЂСЊ.</text>
 	</string>
 	<string id="tip_door_decoding">
-		<text>Идёт процесс декодирования.</text>
+		<text>РРґС‘С‚ РїСЂРѕС†РµСЃСЃ РґРµРєРѕРґРёСЂРѕРІР°РЅРёСЏ.</text>
 	</string>
 	<string id="tip_door_locked">
-		<text>Дверь заперта.</text>
+		<text>Р”РІРµСЂСЊ Р·Р°РїРµСЂС‚Р°.</text>
 	</string>
 	<string id="tip_door_open">
-		<text>Нажмите ($$ACTION_USE$$), чтобы открыть дверь.</text>
+		<text>РќР°Р¶РјРёС‚Рµ ($$ACTION_USE$$), С‡С‚РѕР±С‹ РѕС‚РєСЂС‹С‚СЊ РґРІРµСЂСЊ.</text>
 	</string>
 	<string id="tip_gate_close">
-		<text>Нажмите ($$ACTION_USE$$) для того, чтобы закрыть ворота.</text>
+		<text>РќР°Р¶РјРёС‚Рµ ($$ACTION_USE$$) РґР»СЏ С‚РѕРіРѕ, С‡С‚РѕР±С‹ Р·Р°РєСЂС‹С‚СЊ РІРѕСЂРѕС‚Р°.</text>
 	</string>
 	<string id="tip_gate_locked">
-		<text>Ворота заблокированы.</text>
+		<text>Р’РѕСЂРѕС‚Р° Р·Р°Р±Р»РѕРєРёСЂРѕРІР°РЅС‹.</text>
 	</string>
 	<string id="tip_gate_open">
-		<text>Нажмите ($$ACTION_USE$$) для того, чтобы открыть ворота.</text>
+		<text>РќР°Р¶РјРёС‚Рµ ($$ACTION_USE$$) РґР»СЏ С‚РѕРіРѕ, С‡С‚РѕР±С‹ РѕС‚РєСЂС‹С‚СЊ РІРѕСЂРѕС‚Р°.</text>
 	</string>
 	<string id="tip_monolith">
-		<text>ЗАГАДАТЬ ЖЕЛАНИЕ ($$ACTION_USE$$).</text>
+		<text>Р—РђР“РђР”РђРўР¬ Р–Р•Р›РђРќРР• ($$ACTION_USE$$).</text>
 	</string>
 </string_table>
