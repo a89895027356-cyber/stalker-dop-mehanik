@@ -1,0 +1,1732 @@
+
+[11.12.26 18:11:47.824] [23212] ####################[+MIMALLOC+]####################
+[11.12.26 18:11:47.824] [23212] subproc 0
+[11.12.26 18:11:47.824] [23212]  pages           peak       total     current       block      total#
+[11.12.26 18:11:47.824] [23212]   touched   :     0           0           0                                ok
+[11.12.26 18:11:47.824] [23212]   pages     :    10          10          10
+[11.12.26 18:11:47.824] [23212]   abandoned :     0           0           0
+[11.12.26 18:11:47.824] [23212]   reclaima  :     0
+[11.12.26 18:11:47.824] [23212]   reclaimf  :     0
+[11.12.26 18:11:47.824] [23212]   reabandon :     0
+[11.12.26 18:11:47.824] [23212]   waits     :     0
+[11.12.26 18:11:47.824] [23212]   extended  :     0
+[11.12.26 18:11:47.824] [23212]   retire    :     1
+[11.12.26 18:11:47.824] [23212]   searches  :     0.0 avg
+[11.12.26 18:11:47.824] [23212]  arenas          peak       total     current       block      total#
+[11.12.26 18:11:47.824] [23212]   reserved  :     1.0 GiB     1.0 GiB     1.0 GiB
+[11.12.26 18:11:47.824] [23212]   committed :     2.0 MiB     2.0 MiB     2.0 MiB
+[11.12.26 18:11:47.824] [23212]   reset     :     0
+[11.12.26 18:11:47.824] [23212]   purged    :     0
+[11.12.26 18:11:47.824] [23212]   arenas    :     1
+[11.12.26 18:11:47.824] [23212]   rollback  :     0
+[11.12.26 18:11:47.824] [23212]   mmaps     :     3
+[11.12.26 18:11:47.824] [23212]   commits   :    14
+[11.12.26 18:11:47.824] [23212]   resets    :     0
+[11.12.26 18:11:47.824] [23212]   purges    :     0
+[11.12.26 18:11:47.824] [23212]   guarded   :     0
+[11.12.26 18:11:47.824] [23212]   theaps    :     1           1           1
+[11.12.26 18:11:47.824] [23212]   heaps     :     1           1           1
+[11.12.26 18:11:47.824] [23212]   heap waits:     0
+[11.12.26 18:11:47.824] [23212]  process         peak       total     current       block      total#
+[11.12.26 18:11:47.824] [23212]   threads   :     1           1           1
+[11.12.26 18:11:47.824] [23212]   numa nodes:     1
+[11.12.26 18:11:47.825] [23212]   elapsed   :     0.031 s
+[11.12.26 18:11:47.825] [23212]   process   : user: 0.000 s, system: 0.109 s, faults: 31806, peak rss: 20.3 MiB, peak commit: 14.5 MiB
+[11.12.26 18:11:47.825] [23212] ####################[-MIMALLOC-]####################
+[11.12.26 18:11:47.825] [23212] * Detected CPU: AMD Ryzen 5 5500                                [AuthenticAMD], F175/M80/S0
+[11.12.26 18:11:47.825] [23212] * CPU features: RDTSC, MMX, SSE, SSE2, SSE3, MONITOR/MWAIT, SSSE3, SSE4.1, SSE4.2, SSE4a, AVX, AVX2
+[11.12.26 18:11:47.825] [23212] * CPU cores: [6], threads: [12]
+[11.12.26 18:11:47.825] [23212] * CPU0 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU1 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU2 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU3 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU4 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU5 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU6 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU7 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU8 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU9 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU10 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] * CPU11 current freq: 4200 MHz, max freq: 4200 MHz
+[11.12.26 18:11:47.825] [23212] Initializing File System...
+[11.12.26 18:11:47.826] [23212] --Found base arch: [e:\cornevai papka\ogsr\radiophobia 3\gamedata.sq_base], size: [13393920]
+[11.12.26 18:11:47.867] [23212] --Found base arch: [e:\cornevai papka\ogsr\radiophobia 3\gamedata.sq_levels], size: [1259425792]
+[11.12.26 18:11:47.874] [23212] --Found base arch: [e:\cornevai papka\ogsr\radiophobia 3\gamedata.sq_meshes], size: [1251135488]
+[11.12.26 18:11:47.946] [23212] --Found base arch: [e:\cornevai papka\ogsr\radiophobia 3\gamedata.sq_sounds], size: [1606520832]
+[11.12.26 18:11:48.504] [23212] --Found base arch: [e:\cornevai papka\ogsr\radiophobia 3\gamedata.sq_textures], size: [4281896960]
+[11.12.26 18:11:48.771] [23212] --Found base arch: [e:\cornevai papka\ogsr\radiophobia 3\gamedata.sqzy_patch], size: [11784192]
+[11.12.26 18:11:48.771] [23212] using fs-ltx: [fsgame.ltx]
+[11.12.26 18:11:48.771] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\_appdata_\]
+[11.12.26 18:11:48.771] [23212]   items: [7]
+[11.12.26 18:11:48.788] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\]
+[11.12.26 18:11:48.788] [23212]   items: [13]
+[11.12.26 18:11:48.788] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\spawns\]
+[11.12.26 18:11:48.788] [23212]   items: [1]
+[11.12.26 18:11:48.788] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\anims\]
+[11.12.26 18:11:48.788] [23212]   items: [8]
+[11.12.26 18:11:48.802] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\levels\]
+[11.12.26 18:11:48.802] [23212]   items: [12]
+[11.12.26 18:11:48.803] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\meshes\]
+[11.12.26 18:11:48.803] [23212]   items: [8]
+[11.12.26 18:11:48.849] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\meshes\]
+[11.12.26 18:11:48.849] [23212]   items: [8]
+[11.12.26 18:11:48.887] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\shaders\]
+[11.12.26 18:11:48.887] [23212]   items: [5]
+[11.12.26 18:11:48.891] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\]
+[11.12.26 18:11:48.891] [23212]   items: [13]
+[11.12.26 18:11:49.101] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\textures\]
+[11.12.26 18:11:49.102] [23212]   items: [44]
+[11.12.26 18:11:49.193] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\scripts\]
+[11.12.26 18:11:49.194] [23212]   items: [379]
+[11.12.26 18:11:49.196] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\]
+[11.12.26 18:11:49.196] [23212]   items: [50]
+[11.12.26 18:11:49.207] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\environment\weathers\]
+[11.12.26 18:11:49.207] [23212]   items: [20]
+[11.12.26 18:11:49.207] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\environment\weather_effects\]
+[11.12.26 18:11:49.207] [23212]   items: [2]
+[11.12.26 18:11:49.207] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\levels\]
+[11.12.26 18:11:49.207] [23212]   items: [12]
+[11.12.26 18:11:49.207] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\]
+[11.12.26 18:11:49.207] [23212]   items: [3]
+[11.12.26 18:11:49.207] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\_appdata_\logs\]
+[11.12.26 18:11:49.207] [23212]   items: [5]
+[11.12.26 18:11:49.207] [23212] --Found FS dir: [e:\cornevai papka\ogsr\radiophobia 3\mods\]
+[11.12.26 18:11:49.207] [23212]   items: [1]
+[11.12.26 18:11:49.207] [23212] --Found external mod: [radiophobia_scope_texture_compat.xsq], size: [8192]
+[11.12.26 18:11:49.207] [23212] FS: 78714 files cached, 0Kb memory used.
+[11.12.26 18:11:49.207] [23212] Init FileSystem 1.381801 sec
+[11.12.26 18:11:49.207] [23212] [OGSR Engine (x64)] build date: [Sep 22 2026 22:14:01]
+[11.12.26 18:11:49.207] [23212] [_MSC_FULL_VER]: [194435225], [_MSVC_LANG]: [202002L]
+[11.12.26 18:11:49.207] [23212] Working Directory: []
+[11.12.26 18:11:49.208] [23212] CommandLine: ["E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe" ]
+[11.12.26 18:11:49.208] [15616] [TTAPI] Pool thread id=3
+[11.12.26 18:11:49.208] [23336] [TTAPI] Pool thread id=1
+[11.12.26 18:11:49.208] [22096] [TTAPI] Pool thread id=2
+[11.12.26 18:11:49.208] [22768] [TTAPI] Pool thread id=4
+[11.12.26 18:11:49.208] [22892] [TTAPI] Pool thread id=5
+[11.12.26 18:11:49.208] [23212] TTAPI number of threads: [12]
+[11.12.26 18:11:49.208] [22900] [TTAPI] Pool thread id=6
+[11.12.26 18:11:49.208] [22896] [TTAPI] Pool thread id=9
+[11.12.26 18:11:49.208] [22848] [TTAPI] Pool thread id=10
+[11.12.26 18:11:49.208] [22888] [TTAPI] Pool thread id=7
+[11.12.26 18:11:49.208] [22884] [TTAPI] Pool thread id=8
+[11.12.26 18:11:49.208] [22860] [TTAPI] Pool thread id=11
+[11.12.26 18:11:49.208] [22852] [TTAPI] Pool thread id=12
+[11.12.26 18:11:49.208] [23212] !![CInifile::Load] Skip line [max_item_mass			= 50.0] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\tuning\ogse_config.ltx]
+[11.12.26 18:11:49.375] [23212] [shader_params_export] section found!!!
+[11.12.26 18:11:49.375] [23212] --OS Version major: [10] minor: [0], build: [22631]. Server OS: [no]
+[11.12.26 18:11:49.375] [23212] Current drive space free: [119460]Mb total: [488381]Mb
+[11.12.26 18:11:49.375] [23212] Initializing Engine...
+[11.12.26 18:11:49.382] [23212] Starting INPUT device...
+[11.12.26 18:11:49.394] [23212] ! Unknown command: renderer
+[11.12.26 18:11:49.394] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:11:49.394] [23212] ####################[+MIMALLOC+]####################
+[11.12.26 18:11:49.394] [23212] subproc 0
+[11.12.26 18:11:49.394] [23212]  pages           peak       total     current       block      total#
+[11.12.26 18:11:49.394] [23212]   touched   :     0           0           0                                ok
+[11.12.26 18:11:49.394] [23212]   pages     :     1.6 K       1.8 K       1.6 K
+[11.12.26 18:11:49.394] [23212]   abandoned :     1.6 K       1.6 K       1.6 K
+[11.12.26 18:11:49.394] [23212]   reclaima  :     0
+[11.12.26 18:11:49.394] [23212]   reclaimf  :     4
+[11.12.26 18:11:49.394] [23212]   reabandon :     0
+[11.12.26 18:11:49.394] [23212]   waits     :     0
+[11.12.26 18:11:49.394] [23212]   extended  :     0
+[11.12.26 18:11:49.394] [23212]   retire    :   374
+[11.12.26 18:11:49.394] [23212]   searches  :     2.9 avg
+[11.12.26 18:11:49.394] [23212]  arenas          peak       total     current       block      total#
+[11.12.26 18:11:49.394] [23212]   reserved  :     1.0 GiB     1.0 GiB     1.0 GiB
+[11.12.26 18:11:49.394] [23212]   committed :   125.3 MiB   125.3 MiB   125.3 MiB
+[11.12.26 18:11:49.394] [23212]   reset     :     0
+[11.12.26 18:11:49.394] [23212]   purged    :     0
+[11.12.26 18:11:49.394] [23212]   arenas    :     1
+[11.12.26 18:11:49.394] [23212]   rollback  :     0
+[11.12.26 18:11:49.394] [23212]   mmaps     :     3
+[11.12.26 18:11:49.394] [23212]   commits   :     1.5 K
+[11.12.26 18:11:49.394] [23212]   resets    :     0
+[11.12.26 18:11:49.394] [23212]   purges    :     0
+[11.12.26 18:11:49.394] [23212]   guarded   :     0
+[11.12.26 18:11:49.394] [23212]   theaps    :    13          13          13
+[11.12.26 18:11:49.394] [23212]   heaps     :     1           1           1
+[11.12.26 18:11:49.394] [23212]   heap waits:     0
+[11.12.26 18:11:49.394] [23212]  process         peak       total     current       block      total#
+[11.12.26 18:11:49.394] [23212]   threads   :    13          13          13
+[11.12.26 18:11:49.394] [23212]   numa nodes:     1
+[11.12.26 18:11:49.395] [23212]   elapsed   :     1.601 s
+[11.12.26 18:11:49.395] [23212]   process   : user: 1.390 s, system: 0.406 s, faults: 63843, peak rss: 127.7 MiB, peak commit: 137.7 MiB
+[11.12.26 18:11:49.395] [23212] ####################[-MIMALLOC-]####################
+[11.12.26 18:11:49.395] [23212] [24367MB] physical memory installed, [13533MB] available, [44] percent of memory in use
+[11.12.26 18:11:49.395] [23212] PageFile total: [3925MB], free~ [13325MB]
+[11.12.26 18:11:49.395] [23212] Engine memory usage (Working Set): [127MB], peak: [127MB]
+[11.12.26 18:11:49.395] [23212] Engine memory usage (Commit Charge): [137MB], peak: [137MB]
+[11.12.26 18:11:49.395] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:11:49.396] [23212] * [ D3D ]: textures count [0]
+[11.12.26 18:11:49.396] [23212] * [ D3D ]: textures[0 K]
+[11.12.26 18:11:49.396] [23212] * [x-ray]: process heap[0 K], render[0 K]
+[11.12.26 18:11:49.396] [23212] * [x-ray]: economy: strings[50663 K], smem[0 K]
+[11.12.26 18:11:49.396] [23212] SOUND: OpenAL: enumerate devices...
+[11.12.26 18:11:49.552] [23212] ~~SOUND: OpenAL: Default sound device name is [Наушники (Vault)], device name size: [24]
+[11.12.26 18:11:49.552] [23212] SOUND: OpenAL: All available devices:
+[11.12.26 18:11:49.552] [23212] 1. Наушники (Vault) (full name [OpenAL Soft on Наушники (Vault)]). al_soft [1]
+[11.12.26 18:11:49.553] [23212] 2. Realtek Digital Output (Realtek High Definition Audio) (full name [OpenAL Soft on Realtek Digital Output (Realtek High Definition Audio)]). al_soft [1]
+[11.12.26 18:11:49.553] [23212] 3. Headphones (Vault ) (full name [OpenAL Soft on Headphones (Vault )]). al_soft [1]
+[11.12.26 18:11:49.553] [23212] Executing config-script "e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\default_controls.ltx"...
+[11.12.26 18:11:49.675] [23212] [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\default_controls.ltx] successfully loaded.
+[11.12.26 18:11:49.675] [23212] Executing config-script "user_ogsr.ltx"...
+[11.12.26 18:11:49.675] [23212] Executing config-script "e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\rspec_high.ltx"...
+[11.12.26 18:11:49.675] [23212] [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\rspec_high.ltx] successfully loaded.
+[11.12.26 18:11:49.675] [23212] Executing config-script "e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\default_controls.ltx"...
+[11.12.26 18:11:49.677] [23212] [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\default_controls.ltx] successfully loaded.
+[11.12.26 18:11:49.678] [23212] ~ Invalid syntax in call to 'r_pnv_washout_thresh'
+[11.12.26 18:11:49.678] [23212] ~ Valid arguments: float value in range [0.10000,0.90000]
+[11.12.26 18:11:49.679] [23212] [e:\cornevai papka\ogsr\radiophobia 3\_appdata_\user_ogsr.ltx] successfully loaded.
+[11.12.26 18:11:49.679] [23212] --SOUND: Selected device is [Наушники (Vault)]
+[11.12.26 18:11:49.694] [23212] ~[CSoundRender_CoreA::init_context] OpenAL version: 1.1 ALSOFT 1.25.1
+[11.12.26 18:11:49.694] [23212] ~ xrSound has supports_float_pcm!
+[11.12.26 18:11:49.694] [23212] [OpenAL] EFX: present
+[11.12.26 18:11:49.694] [23212] Loading of [senvironment.xr]
+[11.12.26 18:11:49.695] [23212] ~ env id=[0] name=[identity]
+[11.12.26 18:11:49.695] [23212] ~ env id=[1] name=[default]
+[11.12.26 18:11:49.695] [23212] ~ env id=[2] name=[bathroom]
+[11.12.26 18:11:49.695] [23212] ~ env id=[3] name=[mountains]
+[11.12.26 18:11:49.695] [23212] ~ env id=[4] name=[yard]
+[11.12.26 18:11:49.695] [23212] ~ env id=[5] name=[room]
+[11.12.26 18:11:49.695] [23212] ~ env id=[6] name=[plant]
+[11.12.26 18:11:49.695] [23212] ~ env id=[7] name=[long_corridor]
+[11.12.26 18:11:49.695] [23212] ~ env id=[8] name=[open_space]
+[11.12.26 18:11:49.695] [23212] ~ env id=[9] name=[house]
+[11.12.26 18:11:49.695] [23212] ~ env id=[10] name=[forest]
+[11.12.26 18:11:49.695] [23212] * sound : cache: 65547 kb, 3805 lines, 17640 bpl
+[11.12.26 18:11:49.695] [23212] Starting RENDER device...
+[11.12.26 18:11:49.705] [23212] * Avail GPU [vendor:10DE]-[device:2504]: NVIDIA GeForce RTX 3060
+[11.12.26 18:11:49.705] [23212] * Avail GPU [vendor:1414]-[device:8C]: Microsoft Basic Render Driver
+[11.12.26 18:11:49.705] [23212]  !CHW::CreateD3D() use DXGI_GPU_PREFERENCE_HIGH_PERFORMANCE
+[11.12.26 18:11:49.705] [23212] 
+	Dedicated VRAM: 12113 MB (12701401088 bytes)
+	Dedicated Memory: 0 MB (0 bytes)
+	Shared Memory: 12183 MB (12775458816 bytes)
+	CurrentUsage: 0 MB (0 bytes)
+	Budget: 11345 MB (11896094720 bytes)
+[11.12.26 18:11:49.705] [23212] * Selected GPU [vendor:10DE]-[device:2504]: NVIDIA GeForce RTX 3060
+[11.12.26 18:11:50.203] [23212] [CHW::CreateDevice] refCount of [pDevice]: [3]
+[11.12.26 18:11:50.210] [23212] *     Texture memory: 12113 M
+[11.12.26 18:11:50.213] [23212] * GPU shading: vs(0/4.0/40), ps(0/4.0/40)
+[11.12.26 18:11:50.213] [23212] * GPU vertex cache: unrecognized, 24
+[11.12.26 18:11:50.213] [23212] * DVB created: 4096K
+[11.12.26 18:11:50.213] [23212] * DIB created: 512K
+[11.12.26 18:11:50.228] [23212] Loading shader file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\shaders.xr]
+[11.12.26 18:11:50.228] [23212] ! Renderer doesn't support blender 'details\blend'
+[11.12.26 18:11:50.228] [23212] ! Renderer doesn't support blender 'details\set'
+[11.12.26 18:11:50.228] [23212] ! Renderer doesn't support blender 'effects\shadow_world'
+[11.12.26 18:11:50.230] [23212] [CTextureDescrMngr::LoadLTX] count of *textures*.ltx files: [1]
+[11.12.26 18:11:50.260] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [act\act_face_cich] chunk [2072] fixed, wrong size = [37], correct size = [31]
+[11.12.26 18:11:50.282] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [act\watch_uses_diff_2] chunk [2073] fixed, wrong size = [28], correct size = [20]
+[11.12.26 18:11:50.311] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [prop\prop_kitchen_krujka] chunk [2072] fixed, wrong size = [37], correct size = [38]
+[11.12.26 18:11:50.311] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [prop\prop_voda2] chunk [2072] fixed, wrong size = [36], correct size = [29]
+[11.12.26 18:11:50.380] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [wpn\wpn_addon_scope_lenses] chunk [2072] fixed, wrong size = [24], correct size = [40]
+[11.12.26 18:11:50.380] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [wpn\wpn_addon_scope_trijicon_acog] chunk [2072] fixed, wrong size = [52], correct size = [47]
+[11.12.26 18:11:50.380] [23212] !![IReaderBase<class IReader>::find_chunk_thm][0000025B9C130080] chunk [2072] has invalid size [49], return elapsed size [48]
+[11.12.26 18:11:50.380] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [wpn\wpn_addon_scope_trijicon_acog_bump] chunk [2073] fixed, wrong size = [49], correct size = [39]
+[11.12.26 18:11:50.380] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [wpn\wpn_addon_sil_556_bump] chunk [2073] fixed, wrong size = [22], correct size = [27]
+[11.12.26 18:11:50.403] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [wpn\wpn_ots14_addons_bump] chunk [2073] fixed, wrong size = [19], correct size = [26]
+[11.12.26 18:11:50.403] [23212] !![IReaderBase<class IReader>::find_chunk_thm] THM [wpn\wpn_ots14_scope_bump] chunk [2073] fixed, wrong size = [19], correct size = [25]
+[11.12.26 18:11:50.419] [23412] [MT_PARTICLES] Pool thread id=1
+[11.12.26 18:11:50.419] [23436] [MT_PARTICLES] Pool thread id=5
+[11.12.26 18:11:50.419] [23428] [MT_PARTICLES] Pool thread id=3
+[11.12.26 18:11:50.419] [23212] Export custom shader params...
+[11.12.26 18:11:50.419] [23212] Export custom shader param [breath_idx]
+[11.12.26 18:11:50.419] [23484] [MT_PARTICLES] Pool thread id=12
+[11.12.26 18:11:50.419] [23212] Export custom shader param [breath_size]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [device_inertia]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [gasmask_inertia]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [heat_fade_distance]
+[11.12.26 18:11:50.419] [23420] [MT_PARTICLES] Pool thread id=2
+[11.12.26 18:11:50.419] [23212] Export custom shader param [heat_vision_blurring]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [heat_vision_steps]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [mark_color]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [mark_number]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [mask_condition_control]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [pnv_color]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [pnv_color_old]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [pnv_params_old]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [s3ds_param_1]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [s3ds_param_2]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [s3ds_param_3]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [s3ds_param_4]
+[11.12.26 18:11:50.419] [23212] Export custom shader param [shader_param_5]
+[11.12.26 18:11:50.419] [23432] [MT_PARTICLES] Pool thread id=6
+[11.12.26 18:11:50.419] [23440] [MT_PARTICLES] Pool thread id=7
+[11.12.26 18:11:50.419] [23212] Export custom shader param [shader_param_grayscale]
+[11.12.26 18:11:50.419] [23212] Export custom shader done!!!
+[11.12.26 18:11:50.419] [23468] [MT_PARTICLES] Pool thread id=9
+[11.12.26 18:11:50.419] [23460] [MT_PARTICLES] Pool thread id=8
+[11.12.26 18:11:50.419] [23472] [MT_PARTICLES] Pool thread id=10
+[11.12.26 18:11:50.419] [23480] [MT_PARTICLES] Pool thread id=11
+[11.12.26 18:11:50.419] [23464] [MT_LIGHT] Pool thread id=1
+[11.12.26 18:11:50.419] [23424] [MT_PARTICLES] Pool thread id=4
+[11.12.26 18:11:50.419] [23456] [MT_LIGHT] Pool thread id=2
+[11.12.26 18:11:50.419] [23540] [MT_LIGHT] Pool thread id=3
+[11.12.26 18:11:50.420] [22712] [MT_LIGHT] Pool thread id=4
+[11.12.26 18:11:50.420] [22544] [MT_LIGHT] Pool thread id=5
+[11.12.26 18:11:50.420] [14084] [MT_LIGHT] Pool thread id=6
+[11.12.26 18:11:50.420] [22596] [MT_LIGHT] Pool thread id=7
+[11.12.26 18:11:50.420] [22624] [MT_LIGHT] Pool thread id=8
+[11.12.26 18:11:50.420] [22604] [MT_LIGHT] Pool thread id=9
+[11.12.26 18:11:50.420] [9776] [MT_SUN] Pool thread id=3
+[11.12.26 18:11:50.420] [19180] [MT_SUN] Pool thread id=1
+[11.12.26 18:11:50.420] [21488] [MT_SUN] Pool thread id=2
+[11.12.26 18:11:52.987] [23212] --[DLSS] loaded DLL version: [310.9.1]
+[11.12.26 18:11:52.987] [23212] --[DLSS] available presets for DLL [310.9.1]: Default/F/J/K/L/M
+[11.12.26 18:11:52.987] [23212] --[DLSS] quality: [5], output: [1920x1080], recommended render: [1920x1080], range: [1901x1069]-[1920x1080], sharpness: [0.350]
+[11.12.26 18:11:52.987] [23212] --[DLSS] physical render domain: [1920x1080] -> [1920x1080]
+[11.12.26 18:11:52.992] [23212] --[CRenderTarget::reset_3dss_rendertarget] 3D Scope render size: [1920, 1080]
+[11.12.26 18:11:52.992] [23212] --[NGXWrapper::Create] [DLSS.Hint.Render.Preset.DLAA] current preset: [6]
+[11.12.26 18:11:53.282] [23212] Load [e:\cornevai papka\ogsr\radiophobia 3\gamedata\particles.xr]
+[11.12.26 18:11:53.320] [23212] Loaded xr_particle files: [4044]
+[11.12.26 18:11:53.320] [23212] Load [e:\cornevai papka\ogsr\radiophobia 3\gamedata\particles_cop.xr]
+[11.12.26 18:11:53.320] [23212] ~~[CPSLibrary::Load] cs/cop format used for file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\particles_cop.xr]
+[11.12.26 18:11:53.352] [23212] Loaded xr_particle files: [3633]
+[11.12.26 18:11:53.391] [23212] ! ParticleEffect [alexmx\test1_00_old00] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.411] [23212] ! ParticleEffect [alexmx\amik_emti] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.412] [23212] ! ParticleEffect [alexmx\ps_00] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.412] [23212] ! ParticleEffect [alexmx\test1] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.412] [23212] ! ParticleEffect [alexmx\test1_00] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.412] [23212] ! ParticleEffect [alexmx\test1_old00] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.631] [23212] ! ParticleEffect [rezy\environment\effects\rain_test_04] with empty texture or shader. Cannot create shader for Visual!
+[11.12.26 18:11:53.693] [23212] [ELightAnimLibrary::Load] count of *lanims*.xr files: [1]
+[11.12.26 18:11:53.717] [23212] --LUA version: [LuaJIT 2.1.0-beta3]
+[11.12.26 18:11:53.717] [23212] get_current_kx()=0.75
+[11.12.26 18:11:53.743] [23212] --[ReShade]: Loaded compatibility addon
+[11.12.26 18:11:53.743] [23212] Starting engine...
+[11.12.26 18:11:53.743] [23212] Main thread id: [23212]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_1.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_1.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_2.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_2.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_3.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_3.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_4.ogg]
+[11.12.26 18:11:53.772] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_4.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_5.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_5.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_6.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_default_6.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_1.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_1.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_2.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_2.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_3.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_3.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_4.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_4.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_5.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_5.ogg]
+[11.12.26 18:11:53.773] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_6.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_wood_6.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_1.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_1.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_2.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_2.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_3.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_3.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_4.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_4.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_5.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_5.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_6.ogg]
+[11.12.26 18:11:53.774] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_earth_6.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_1.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_1.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_2.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_2.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_3.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_3.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_4.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_4.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_5.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_5.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_6.ogg]
+[11.12.26 18:11:53.775] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_gravel_6.ogg]
+[11.12.26 18:11:53.776] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_1.ogg]
+[11.12.26 18:11:53.776] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_1.ogg]
+[11.12.26 18:11:53.776] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_2.ogg]
+[11.12.26 18:11:53.776] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_2.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_3.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_3.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_4.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_4.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_5.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_5.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_6.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_metal_6.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_1.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_1.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_2.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_2.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_3.ogg]
+[11.12.26 18:11:53.777] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_3.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_4.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_4.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_5.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_5.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_6.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_grass_6.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_1.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_1.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_2.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_2.ogg]
+[11.12.26 18:11:53.778] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_3.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_3.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_4.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_4.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_5.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_5.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_6.ogg]
+[11.12.26 18:11:53.779] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\material\actor\step\n_tin_6.ogg]
+[11.12.26 18:11:53.779] [23212] * [CGameMtlLibrary::loadSounds]: sounds creating time: [0.019 s.]
+[11.12.26 18:11:53.779] [23212] * [CGameMtlLibrary::Load]: mtl pairs loading time (1247): [0.035 s.]
+[11.12.26 18:11:53.825] [23212] ! Skip BOM for file [gameplay\aem_profile.xml]
+[11.12.26 18:11:53.825] [23212] ! Skip BOM for file [gameplay\megadeath_mod_npc_profile.xml]
+[11.12.26 18:11:54.137] [23212] ! Skip BOM for file [ui\textures_descr\ui_ingame2_commonn.xml]
+[11.12.26 18:11:54.137] [23212] ! Skip BOM for file [ui\textures_descr\ui_ingame2_commonnn.xml]
+[11.12.26 18:11:54.157] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\main_menu_music.ogg]
+[11.12.26 18:11:57.806] [23212] Config loaded from file e:\cornevai papka\ogsr\radiophobia 3\_appdata_\rad3_cfg.ltx
+[11.12.26 18:12:07.669] [23212] * [R_occlusion::occq_destroy]: fids[0] used[0] pool[0]
+[11.12.26 18:12:07.669] [23212] * [R_occlusion::occq_destroy]: released [0] used and [0] pool queries
+[11.12.26 18:12:07.687] [23212] * DVB created: 4096K
+[11.12.26 18:12:07.687] [23212] * DIB created: 512K
+[11.12.26 18:12:07.693] [23212] --[CRenderTarget::reset_3dss_rendertarget] 3D Scope render size: [1920, 1080]
+[11.12.26 18:12:07.961] [23212] * RM_Dump: textures  : 943
+[11.12.26 18:12:07.961] [23212] * RM_Dump: rtargets  : 68
+[11.12.26 18:12:07.961] [23212] * RM_Dump: vs        : 35
+[11.12.26 18:12:07.961] [23212] * RM_Dump: ps        : 102
+[11.12.26 18:12:07.961] [23212] * RM_Dump: dcl       : 13
+[11.12.26 18:12:07.961] [23212] * RM_Dump: states    : 66
+[11.12.26 18:12:07.961] [23212] * RM_Dump: tex_list  : 1629
+[11.12.26 18:12:07.961] [23212] * RM_Dump: matrices  : 0
+[11.12.26 18:12:07.961] [23212] * RM_Dump: lst_constants: 0
+[11.12.26 18:12:07.961] [23212] * RM_Dump: v_passes  : 2032
+[11.12.26 18:12:07.961] [23212] * RM_Dump: v_elements: 2032
+[11.12.26 18:12:07.961] [23212] * RM_Dump: v_shaders : 1090
+[11.12.26 18:12:07.961] [23212] * GPU shading: vs(0/4.0/40), ps(0/4.0/40)
+[11.12.26 18:12:07.961] [23212] * GPU vertex cache: unrecognized, 24
+[11.12.26 18:12:07.961] [23212] *** RESET [0 ms]
+[11.12.26 18:12:10.304] [23212] Config-file [e:\cornevai papka\ogsr\radiophobia 3\_appdata_\user_ogsr.ltx] saved successfully
+[11.12.26 18:12:14.379] [23212] * MEMORY USAGE: 0 K
+[11.12.26 18:12:14.380] [23212] * End of synchronization A[1] R[1]
+[11.12.26 18:12:17.187] [23212] Starting server...
+[11.12.26 18:12:17.236] [23212] Loading user_data [anomaly_weapons\hands\wpn_hand_no_outfit.ltx] for anomaly_weapons\hands\wpn_hand_no_outfit...
+[11.12.26 18:12:17.782] [23212] !![IReaderBase<class IReader>::find_chunk] chunk [15] has invalid size [1283], return elapsed size [1151]
+[11.12.26 18:12:18.294] [23212] * phase time: 0 ms
+[11.12.26 18:12:18.294] [23212] * phase cmem: 0 K
+[11.12.26 18:12:18.318] [23212] * phase time: 23 ms
+[11.12.26 18:12:18.318] [23212] * phase cmem: 0 K
+[11.12.26 18:12:18.365] [23212] --LUA version: [LuaJIT 2.1.0-beta3]
+[11.12.26 18:12:18.365] [23212] get_current_kx()=0.75
+[11.12.26 18:12:18.380] [23212] * phase time: 62 ms
+[11.12.26 18:12:18.380] [23212] * phase cmem: 0 K
+[11.12.26 18:12:18.384] [23212] * Loading spawn registry...
+[11.12.26 18:12:18.389] [23212] CGameGraph load started...
+[11.12.26 18:12:18.724] [23212] build_story_spawns start...
+[11.12.26 18:12:18.728] [23212] * 8722 spawn points are successfully loaded
+[11.12.26 18:12:18.728] [23212] * Loading objects...
+[11.12.26 18:12:18.991] [23212] * 20625 objects are successfully loaded
+[11.12.26 18:12:19.030] [23212] --['ogse_signals'] ...Init Signals Manager...
+[11.12.26 18:12:19.054] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\item_usage\gasmask_swipe.ogg]
+[11.12.26 18:12:19.057] [23212] [ledge-grabbing] module attached to OGSE signals
+[11.12.26 18:12:19.062] [23212] Config loaded from file e:\cornevai papka\ogsr\radiophobia 3\_appdata_\rad3_cfg.ltx
+[11.12.26 18:12:19.067] [23212] !![CInifile::Load] Skip line [max_item_mass			= 50.0] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\tuning\ogse_config.ltx]
+[11.12.26 18:12:19.414] [23212] ~~[smart_terrain 'prof_petrov']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\prof_petrov.ltx']
+[11.12.26 18:12:19.416] [23212] ~~[smart_terrain 'albert']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\albert.ltx']
+[11.12.26 18:12:19.416] [23212] ~~[smart_terrain 'shaman']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\shaman.ltx']
+[11.12.26 18:12:19.421] [23212] ~~[smart_terrain 'mamay']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\bandits\mamay.ltx']
+[11.12.26 18:12:19.421] [23212] ~~[smart_terrain 'sufferot']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sufferot.ltx']
+[11.12.26 18:12:19.422] [23212] ~~[smart_terrain 'yuriy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\yuriy.ltx']
+[11.12.26 18:12:19.422] [23212] ~~[smart_terrain 'buiniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\buiniy.ltx']
+[11.12.26 18:12:19.429] [23212] ~~[smart_terrain 'pri_merc_1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_1.ltx']
+[11.12.26 18:12:19.430] [23212] ~~[smart_terrain 'pri_merc_2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_2.ltx']
+[11.12.26 18:12:19.430] [23212] ~~[smart_terrain 'pri_merc_3']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_3.ltx']
+[11.12.26 18:12:19.430] [23212] ~~[smart_terrain 'kandibober']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\kandibober.ltx']
+[11.12.26 18:12:19.433] [23212] ~~[smart_terrain 'lucky']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\lucky.ltx']
+[11.12.26 18:12:19.435] [23212] ~~[smart_terrain 'arheolog']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\arheolog.ltx']
+[11.12.26 18:12:19.438] [23212] ~~[smart_terrain 'troll']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\troll.ltx']
+[11.12.26 18:12:19.442] [23212] ~~[smart_terrain 'red_shuhart']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\red_shuhart.ltx']
+[11.12.26 18:12:19.450] [23212] ~~[smart_terrain 'opasniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\opasniy.ltx']
+[11.12.26 18:12:19.455] [23212] ~~[smart_terrain 'mahnowec']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\mahnowec.ltx']
+[11.12.26 18:12:19.455] [23212] ~~[smart_terrain 'military_trader']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\military_trader.ltx']
+[11.12.26 18:12:19.459] [23212] ~~[smart_terrain 'nikita']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\nikita.ltx']
+[11.12.26 18:12:19.460] [23212] ~~[smart_terrain 'basta_stalker']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\basta_stalker.ltx']
+[11.12.26 18:12:19.488] [23212] ~~[smart_terrain 'borch']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\borch.ltx']
+[11.12.26 18:12:19.489] [23212] ~~[smart_terrain 'grigor']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\grigor.ltx']
+[11.12.26 18:12:19.489] [23212] ~~[smart_terrain 'kaligula']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\kaligula.ltx']
+[11.12.26 18:12:19.489] [23212] ~~[smart_terrain 'neron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\neron.ltx']
+[11.12.26 18:12:19.493] [23212] ~~[smart_terrain 'hitruga']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hitruga.ltx']
+[11.12.26 18:12:19.495] [23212] ~~[smart_terrain 'cherv']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\cherv.ltx']
+[11.12.26 18:12:19.496] [23212] ~~[smart_terrain 'esc_blokpost_commander']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\blockpost_commander.ltx']
+[11.12.26 18:12:19.499] [23212] ~~[smart_terrain 'stas_chujoi']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\stas_chujoi.ltx']
+[11.12.26 18:12:19.499] [23212] ~~[smart_terrain 'leha_slon']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\leha_slon.ltx']
+[11.12.26 18:12:19.499] [23212] ~~[smart_terrain 'nastavnik']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\nastavnik.ltx']
+[11.12.26 18:12:19.501] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_1.ltx']
+[11.12.26 18:12:19.501] [23212] ~~[smart_terrain 'voron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\voron.ltx']
+[11.12.26 18:12:19.504] [23212] ~~[smart_terrain 'rad_prip_teleport_cache_quard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\ahill.ltx']
+[11.12.26 18:12:19.504] [23212] ~~[smart_terrain 'rad_prip_teleport_guard1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_1.ltx']
+[11.12.26 18:12:19.504] [23212] ~~[smart_terrain 'rad_prip_teleport_guard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_2.ltx']
+[11.12.26 18:12:19.504] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_3.ltx']
+[11.12.26 18:12:19.504] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_4.ltx']
+[11.12.26 18:12:19.505] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_2.ltx']
+[11.12.26 18:12:19.520] [23212] ~~[CVirtualFileReader::CVirtualFileReader] Found empty file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_general.ltx]
+[11.12.26 18:12:19.526] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 18:12:19.526] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 18:12:19.682] [23212] * Game all is successfully loaded from file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\all.sav' (1.301s)
+[11.12.26 18:12:19.682] [23212] * phase time: 1301 ms
+[11.12.26 18:12:19.682] [23212] * phase cmem: 0 K
+[11.12.26 18:12:19.749] [23212] # Player not found. New player created.
+[11.12.26 18:12:19.749] [23212] * client : connection accepted - <>
+[11.12.26 18:12:19.766] [23212] * phase time: 84 ms
+[11.12.26 18:12:19.766] [23212] * phase cmem: 0 K
+[11.12.26 18:12:19.784] [23212] * phase time: 17 ms
+[11.12.26 18:12:19.784] [23212] * phase cmem: 0 K
+[11.12.26 18:12:19.818] [23212] --[ISpatial_DB::initialize] bbc is [43.8, 36.6, 88.9], bbd is [722.7, 75.0, 722.7]
+[11.12.26 18:12:19.818] [23212] --[ISpatial_DB::initialize] bbc is [43.8, 36.6, 88.9], bbd is [722.7, 75.0, 722.7]
+[11.12.26 18:12:19.821] [23212] ~ LevelResources load...
+[11.12.26 18:12:19.821] [23212] ~ LevelResources - base: 956, 54869 K
+[11.12.26 18:12:19.821] [23212] ~ LevelResources - lmap: 0, 0 K
+[11.12.26 18:12:19.821] [23212] * phase time: 37 ms
+[11.12.26 18:12:19.821] [23212] * phase cmem: 0 K
+[11.12.26 18:12:19.830] [6140] OPCODE WARNING: found 4 degenerate faces in model! Collision might report wrong results!
+[11.12.26 18:12:20.032] [23212] * phase time: 210 ms
+[11.12.26 18:12:20.032] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.033] [23212] * [Loading VB] 65532 verts, 2047 Kb
+[11.12.26 18:12:20.034] [23212] * [Loading VB] 65530 verts, 2047 Kb
+[11.12.26 18:12:20.036] [23212] * [Loading VB] 65531 verts, 2047 Kb
+[11.12.26 18:12:20.037] [23212] * [Loading VB] 65532 verts, 2047 Kb
+[11.12.26 18:12:20.038] [23212] * [Loading VB] 60327 verts, 1885 Kb
+[11.12.26 18:12:20.039] [23212] * [Loading VB] 65531 verts, 2047 Kb
+[11.12.26 18:12:20.041] [23212] * [Loading VB] 65534 verts, 2047 Kb
+[11.12.26 18:12:20.042] [23212] * [Loading VB] 65535 verts, 2047 Kb
+[11.12.26 18:12:20.043] [23212] * [Loading VB] 65534 verts, 2047 Kb
+[11.12.26 18:12:20.044] [23212] * [Loading VB] 65534 verts, 2047 Kb
+[11.12.26 18:12:20.045] [23212] * [Loading VB] 65534 verts, 2047 Kb
+[11.12.26 18:12:20.046] [23212] * [Loading VB] 46354 verts, 1448 Kb
+[11.12.26 18:12:20.047] [23212] * [Loading VB] 65533 verts, 2047 Kb
+[11.12.26 18:12:20.048] [23212] * [Loading VB] 65535 verts, 2047 Kb
+[11.12.26 18:12:20.049] [23212] * [Loading VB] 65535 verts, 2047 Kb
+[11.12.26 18:12:20.050] [23212] * [Loading VB] 65530 verts, 2047 Kb
+[11.12.26 18:12:20.051] [23212] * [Loading VB] 65532 verts, 2047 Kb
+[11.12.26 18:12:20.052] [23212] * [Loading VB] 65535 verts, 2047 Kb
+[11.12.26 18:12:20.053] [23212] * [Loading VB] 53153 verts, 1661 Kb
+[11.12.26 18:12:20.054] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.055] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.056] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.057] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.058] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.059] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.060] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.061] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.063] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.064] [23212] * [Loading IB] 670515 indices, 1309 Kb
+[11.12.26 18:12:20.065] [23212] * [Loading VB] 65533 verts, 767 Kb
+[11.12.26 18:12:20.066] [23212] * [Loading VB] 65533 verts, 767 Kb
+[11.12.26 18:12:20.066] [23212] * [Loading VB] 65535 verts, 767 Kb
+[11.12.26 18:12:20.067] [23212] * [Loading VB] 65535 verts, 767 Kb
+[11.12.26 18:12:20.068] [23212] * [Loading VB] 65535 verts, 767 Kb
+[11.12.26 18:12:20.068] [23212] * [Loading VB] 65534 verts, 767 Kb
+[11.12.26 18:12:20.069] [23212] * [Loading VB] 65528 verts, 767 Kb
+[11.12.26 18:12:20.070] [23212] * [Loading VB] 16089 verts, 188 Kb
+[11.12.26 18:12:20.070] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.071] [23212] * [Loading IB] 1048575 indices, 2047 Kb
+[11.12.26 18:12:20.073] [23212] * [Loading IB] 1048572 indices, 2047 Kb
+[11.12.26 18:12:20.074] [23212] * [Loading IB] 784818 indices, 1532 Kb
+[11.12.26 18:12:20.075] [23212] * phase time: 43 ms
+[11.12.26 18:12:20.075] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.084] [23212] Loaded [17413] models from level.
+[11.12.26 18:12:20.084] [23212] * phase time: 9 ms
+[11.12.26 18:12:20.084] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.123] [23212] * phase time: 38 ms
+[11.12.26 18:12:20.123] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.124] [23212] Level sector data:
+[11.12.26 18:12:20.124] [23212] root_id=[12667] volume=[61.101212]
+[11.12.26 18:12:20.124] [23212] root_id=[12668] volume=[89.909447]
+[11.12.26 18:12:20.124] [23212] root_id=[12671] volume=[166.491745]
+[11.12.26 18:12:20.124] [23212] root_id=[12674] volume=[588.125366]
+[11.12.26 18:12:20.124] [23212] root_id=[12675] volume=[123.431618]
+[11.12.26 18:12:20.124] [23212] root_id=[12676] volume=[85.481133]
+[11.12.26 18:12:20.124] [23212] root_id=[12677] volume=[25.675394]
+[11.12.26 18:12:20.124] [23212] root_id=[12678] volume=[61.180058]
+[11.12.26 18:12:20.124] [23212] root_id=[12679] volume=[37.993057]
+[11.12.26 18:12:20.124] [23212] root_id=[12680] volume=[38.645302]
+[11.12.26 18:12:20.124] [23212] root_id=[12681] volume=[53.560326]
+[11.12.26 18:12:20.124] [23212] root_id=[12682] volume=[91.360374]
+[11.12.26 18:12:20.124] [23212] root_id=[12683] volume=[18.656820]
+[11.12.26 18:12:20.124] [23212] root_id=[12684] volume=[35.580486]
+[11.12.26 18:12:20.124] [23212] root_id=[12685] volume=[31.475653]
+[11.12.26 18:12:20.124] [23212] root_id=[12686] volume=[22.649954]
+[11.12.26 18:12:20.124] [23212] root_id=[12690] volume=[230.925949]
+[11.12.26 18:12:20.124] [23212] root_id=[12691] volume=[22.656343]
+[11.12.26 18:12:20.124] [23212] root_id=[12692] volume=[29.914873]
+[11.12.26 18:12:20.124] [23212] root_id=[12695] volume=[689.957153]
+[11.12.26 18:12:20.124] [23212] root_id=[12699] volume=[479.441101]
+[11.12.26 18:12:20.124] [23212] root_id=[12705] volume=[10690.393555]
+[11.12.26 18:12:20.124] [23212] root_id=[12707] volume=[744.491272]
+[11.12.26 18:12:20.124] [23212] root_id=[17412] volume=[769486848.000000]
+[11.12.26 18:12:20.124] [23212] * Loading HOM: e:\cornevai papka\ogsr\radiophobia 3\gamedata\levels\l01_escape\level.hom
+[11.12.26 18:12:20.125] [23212] ~ LevelResources load completed!
+[11.12.26 18:12:20.125] [23212] ~ LevelResources - base: 1641, 54869 K
+[11.12.26 18:12:20.125] [23212] ~ LevelResources - lmap: 5, 0 K
+[11.12.26 18:12:20.144] [23212] * phase time: 20 ms
+[11.12.26 18:12:20.144] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.161] [23212] * phase time: 17 ms
+[11.12.26 18:12:20.161] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.186] [23212] - Game configuring : Started 
+[11.12.26 18:12:20.186] [23212] - Loading music tracks from 'l01_escape_musics'...
+[11.12.26 18:12:20.187] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\56.ogg]
+[11.12.26 18:12:20.187] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\27.ogg]
+[11.12.26 18:12:20.187] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\1.ogg]
+[11.12.26 18:12:20.187] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\55.ogg]
+[11.12.26 18:12:20.187] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\24.ogg]
+[11.12.26 18:12:20.188] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\19.ogg]
+[11.12.26 18:12:20.188] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\2.ogg]
+[11.12.26 18:12:20.188] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\54.ogg]
+[11.12.26 18:12:20.188] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\25.ogg]
+[11.12.26 18:12:20.188] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\18.ogg]
+[11.12.26 18:12:20.189] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\3.ogg]
+[11.12.26 18:12:20.189] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\53.ogg]
+[11.12.26 18:12:20.189] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\39.ogg]
+[11.12.26 18:12:20.189] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\22.ogg]
+[11.12.26 18:12:20.190] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\4.ogg]
+[11.12.26 18:12:20.190] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\52.ogg]
+[11.12.26 18:12:20.190] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\38.ogg]
+[11.12.26 18:12:20.190] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\23.ogg]
+[11.12.26 18:12:20.190] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\5.ogg]
+[11.12.26 18:12:20.191] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\51.ogg]
+[11.12.26 18:12:20.191] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\20.ogg]
+[11.12.26 18:12:20.191] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\6.ogg]
+[11.12.26 18:12:20.191] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\50.ogg]
+[11.12.26 18:12:20.191] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\21.ogg]
+[11.12.26 18:12:20.192] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\7.ogg]
+[11.12.26 18:12:20.192] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\13.ogg]
+[11.12.26 18:12:20.192] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\8.ogg]
+[11.12.26 18:12:20.192] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\12.ogg]
+[11.12.26 18:12:20.193] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\9.ogg]
+[11.12.26 18:12:20.193] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\10.ogg]
+[11.12.26 18:12:20.193] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\11.ogg]
+[11.12.26 18:12:20.193] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\58.ogg]
+[11.12.26 18:12:20.193] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\32.ogg]
+[11.12.26 18:12:20.194] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\29.ogg]
+[11.12.26 18:12:20.194] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\14.ogg]
+[11.12.26 18:12:20.194] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\59.ogg]
+[11.12.26 18:12:20.194] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\33.ogg]
+[11.12.26 18:12:20.195] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\28.ogg]
+[11.12.26 18:12:20.195] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\15.ogg]
+[11.12.26 18:12:20.195] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\16.ogg]
+[11.12.26 18:12:20.195] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\17.ogg]
+[11.12.26 18:12:20.195] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\57.ogg]
+[11.12.26 18:12:20.196] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\26.ogg]
+[11.12.26 18:12:20.196] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\63.ogg]
+[11.12.26 18:12:20.196] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\49.ogg]
+[11.12.26 18:12:20.196] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\30.ogg]
+[11.12.26 18:12:20.197] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\62.ogg]
+[11.12.26 18:12:20.197] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\48.ogg]
+[11.12.26 18:12:20.197] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\31.ogg]
+[11.12.26 18:12:20.197] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\61.ogg]
+[11.12.26 18:12:20.198] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\32.ogg]
+[11.12.26 18:12:20.198] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\60.ogg]
+[11.12.26 18:12:20.198] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\33.ogg]
+[11.12.26 18:12:20.198] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\34.ogg]
+[11.12.26 18:12:20.199] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\35.ogg]
+[11.12.26 18:12:20.199] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\36.ogg]
+[11.12.26 18:12:20.199] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\64.ogg]
+[11.12.26 18:12:20.199] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\37.ogg]
+[11.12.26 18:12:20.200] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\41.ogg]
+[11.12.26 18:12:20.200] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\38.ogg]
+[11.12.26 18:12:20.200] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\40.ogg]
+[11.12.26 18:12:20.201] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\39.ogg]
+[11.12.26 18:12:20.201] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\40.ogg]
+[11.12.26 18:12:20.201] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\41.ogg]
+[11.12.26 18:12:20.201] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\42.ogg]
+[11.12.26 18:12:20.202] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\43.ogg]
+[11.12.26 18:12:20.202] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\44.ogg]
+[11.12.26 18:12:20.202] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\45.ogg]
+[11.12.26 18:12:20.202] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\46.ogg]
+[11.12.26 18:12:20.203] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\47.ogg]
+[11.12.26 18:12:20.203] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\48.ogg]
+[11.12.26 18:12:20.203] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\49.ogg]
+[11.12.26 18:12:20.204] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\65.ogg]
+[11.12.26 18:12:20.204] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\66.ogg]
+[11.12.26 18:12:20.204] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\67.ogg]
+[11.12.26 18:12:20.204] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\68.ogg]
+[11.12.26 18:12:20.205] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\69.ogg]
+[11.12.26 18:12:20.205] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\70.ogg]
+[11.12.26 18:12:20.205] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\71.ogg]
+[11.12.26 18:12:20.205] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\72.ogg]
+[11.12.26 18:12:20.206] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\73.ogg]
+[11.12.26 18:12:20.206] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\74.ogg]
+[11.12.26 18:12:20.206] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\75.ogg]
+[11.12.26 18:12:20.207] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\day_music\76.ogg]
+[11.12.26 18:12:20.207] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\1.ogg]
+[11.12.26 18:12:20.207] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\2.ogg]
+[11.12.26 18:12:20.208] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\3.ogg]
+[11.12.26 18:12:20.208] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\4.ogg]
+[11.12.26 18:12:20.208] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\5.ogg]
+[11.12.26 18:12:20.209] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\6.ogg]
+[11.12.26 18:12:20.209] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\7.ogg]
+[11.12.26 18:12:20.209] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\8.ogg]
+[11.12.26 18:12:20.210] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\9.ogg]
+[11.12.26 18:12:20.210] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\10.ogg]
+[11.12.26 18:12:20.210] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\11.ogg]
+[11.12.26 18:12:20.211] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\12.ogg]
+[11.12.26 18:12:20.211] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\13.ogg]
+[11.12.26 18:12:20.211] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\14.ogg]
+[11.12.26 18:12:20.212] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\15.ogg]
+[11.12.26 18:12:20.212] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\16.ogg]
+[11.12.26 18:12:20.212] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\17.ogg]
+[11.12.26 18:12:20.213] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\18.ogg]
+[11.12.26 18:12:20.213] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\19.ogg]
+[11.12.26 18:12:20.213] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\20.ogg]
+[11.12.26 18:12:20.214] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\21.ogg]
+[11.12.26 18:12:20.214] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\22.ogg]
+[11.12.26 18:12:20.214] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\23.ogg]
+[11.12.26 18:12:20.214] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\24.ogg]
+[11.12.26 18:12:20.215] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\25.ogg]
+[11.12.26 18:12:20.215] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\26.ogg]
+[11.12.26 18:12:20.215] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\27.ogg]
+[11.12.26 18:12:20.216] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\28.ogg]
+[11.12.26 18:12:20.216] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\29.ogg]
+[11.12.26 18:12:20.216] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\30.ogg]
+[11.12.26 18:12:20.216] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\31.ogg]
+[11.12.26 18:12:20.217] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\34.ogg]
+[11.12.26 18:12:20.217] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\35.ogg]
+[11.12.26 18:12:20.217] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\36.ogg]
+[11.12.26 18:12:20.217] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\37.ogg]
+[11.12.26 18:12:20.218] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\42.ogg]
+[11.12.26 18:12:20.218] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\43.ogg]
+[11.12.26 18:12:20.218] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\44.ogg]
+[11.12.26 18:12:20.218] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\45.ogg]
+[11.12.26 18:12:20.219] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\46.ogg]
+[11.12.26 18:12:20.219] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\47.ogg]
+[11.12.26 18:12:20.219] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\50.ogg]
+[11.12.26 18:12:20.220] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\51.ogg]
+[11.12.26 18:12:20.220] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\52.ogg]
+[11.12.26 18:12:20.220] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\53.ogg]
+[11.12.26 18:12:20.220] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\54.ogg]
+[11.12.26 18:12:20.221] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\55.ogg]
+[11.12.26 18:12:20.221] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\56.ogg]
+[11.12.26 18:12:20.221] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\57.ogg]
+[11.12.26 18:12:20.221] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\58.ogg]
+[11.12.26 18:12:20.222] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\59.ogg]
+[11.12.26 18:12:20.222] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\60.ogg]
+[11.12.26 18:12:20.222] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\61.ogg]
+[11.12.26 18:12:20.222] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\62.ogg]
+[11.12.26 18:12:20.222] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\63.ogg]
+[11.12.26 18:12:20.223] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\64.ogg]
+[11.12.26 18:12:20.223] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\65.ogg]
+[11.12.26 18:12:20.223] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\66.ogg]
+[11.12.26 18:12:20.223] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\67.ogg]
+[11.12.26 18:12:20.223] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\68.ogg]
+[11.12.26 18:12:20.224] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\69.ogg]
+[11.12.26 18:12:20.224] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\70.ogg]
+[11.12.26 18:12:20.224] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\71.ogg]
+[11.12.26 18:12:20.224] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\72.ogg]
+[11.12.26 18:12:20.224] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\73.ogg]
+[11.12.26 18:12:20.225] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\74.ogg]
+[11.12.26 18:12:20.225] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\75.ogg]
+[11.12.26 18:12:20.225] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\music\deadsky_level_music\night_music\76.ogg]
+[11.12.26 18:12:20.225] [23212] - Game configuring : Finished 
+[11.12.26 18:12:20.248] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_open.ogg]
+[11.12.26 18:12:20.248] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_close.ogg]
+[11.12.26 18:12:20.248] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_slot.ogg]
+[11.12.26 18:12:20.248] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_ruck.ogg]
+[11.12.26 18:12:20.249] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_properties.ogg]
+[11.12.26 18:12:20.249] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_drop.ogg]
+[11.12.26 18:12:20.249] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_attach_addon.ogg]
+[11.12.26 18:12:20.249] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\inv_detach_addon.ogg]
+[11.12.26 18:12:20.286] [23212] * phase time: 124 ms
+[11.12.26 18:12:20.286] [23212] * phase cmem: 0 K
+[11.12.26 18:12:20.286] [23212] CResourceManager::DeferredUpload [MT] -> START, texture count = [1696], number_of_threads = 12
+[11.12.26 18:12:20.286] [23212] CResourceManager::DeferredUpload VRAM usage before:
+[11.12.26 18:12:20.287] [23212] textures loaded size 53.583328 MB (56186192.000000 bytes)
+[11.12.26 18:12:20.287] [23212] 
+	Dedicated VRAM: 12113 MB (12701401088 bytes)
+	Dedicated Memory: 0 MB (0 bytes)
+	Shared Memory: 12183 MB (12775458816 bytes)
+	CurrentUsage: 706 MB (740872192 bytes)
+	Budget: 11345 MB (11896094720 bytes)
+[11.12.26 18:12:20.517] [22852] ! Can't find texture [fozest\fire_spark_04]
+[11.12.26 18:12:20.517] [23336] ! Can't find texture [fozest\small_fire_looped10x4]
+[11.12.26 18:12:20.517] [22852] ! Can't find texture [fozest\smoke02]
+[11.12.26 18:12:20.517] [23336] ! Can't find texture [fozest\small_fire_looped10x4_dist]
+[11.12.26 18:12:20.525] [22852] ! Can't find texture [ghost_particles\amik_explosions\boom_0_2]
+[11.12.26 18:12:20.526] [22096] ! Can't find texture [ghost_particles\amik_explosions\explosion_dynamite\explosion_din]
+[11.12.26 18:12:20.526] [22852] ! Can't find texture [ghost_particles\amik_explosions\explosion_dynamite\flashlight_2]
+[11.12.26 18:12:20.526] [23336] ! Can't find texture [ghost_particles\amik_explosions\explosion_dynamite\flashlight_particles]
+[11.12.26 18:12:20.527] [22096] ! Can't find texture [ghost_particles\amik_explosions\explosion_dynamite\smoke]
+[11.12.26 18:12:20.527] [23336] ! Can't find texture [ghost_particles\amik_explosions\flamerflametexture]
+[11.12.26 18:12:20.527] [22852] ! Can't find texture [ghost_particles\amik_hit_fx\water_splash\water_splash_amik]
+[11.12.26 18:12:20.527] [22096] ! Can't find texture [ghost_particles\amik_shells\7.62x25]
+[11.12.26 18:12:20.527] [22888] ! Can't find texture [ghost_particles\cod\spark_atlas]
+[11.12.26 18:12:20.529] [22884] ! Can't find texture [ghost_particles\fallout_nv\explosionflash01]
+[11.12.26 18:12:20.529] [22860] ! Can't find texture [ghost_particles\fallout_nv\fxsmokewispsthin01]
+[11.12.26 18:12:20.529] [22096] ! Can't find texture [ghost_particles\farcry\fc_gfx_fire_nl_10x5]
+[11.12.26 18:12:20.529] [23336] ! Can't find texture [ghost_particles\fallout_nv\fxsmokewispsthin03]
+[11.12.26 18:12:20.529] [22860] ! Can't find texture [ghost_particles\farcry\fc_gfx_fireball02_9x9]
+[11.12.26 18:12:20.529] [22892] ! Can't find texture [ghost_particles\farcry\fc_gfx_fire_nl_10x5_new]
+[11.12.26 18:12:20.529] [22848] ! Can't find texture [ghost_particles\farcry\fc_gfx_fireball01_9x9]
+[11.12.26 18:12:20.530] [23336] ! Can't find texture [ghost_particles\farcry\fc_gfx_ng_arrowssmoke_9x9]
+[11.12.26 18:12:20.530] [22096] ! Can't find texture [ghost_particles\farcry\fc_gfx_ng_explomud_9x9]
+[11.12.26 18:12:20.530] [22892] ! Can't find texture [ghost_particles\farcry\fc_gfx_smoke01_9x9]
+[11.12.26 18:12:20.530] [22848] ! Can't find texture [ghost_particles\farcry\fc_gfx_smoke02_9x9]
+[11.12.26 18:12:20.530] [22860] ! Can't find texture [ghost_particles\fc3_gfx_impactliquid_3x6]
+[11.12.26 18:12:20.530] [22852] ! Can't find texture [ghost_particles\fc3_gfx_impactsmoke03_dxt5_5x5]
+[11.12.26 18:12:20.530] [22884] ! Can't find texture [ghost_particles\fc3_gfx_smokeloop_6x5]
+[11.12.26 18:12:20.530] [22892] ! Can't find texture [ghost_particles\ghost_shells\shell_762x39]
+[11.12.26 18:12:20.530] [22096] ! Can't find texture [ghost_particles\fire_fc3]
+[11.12.26 18:12:20.530] [23336] ! Can't find texture [ghost_particles\ghost_shells\shell_9x18]
+[11.12.26 18:12:20.530] [22848] ! Can't find texture [ghost_particles\glow\glow_ghost]
+[11.12.26 18:12:20.530] [22884] ! Can't find texture [ghost_particles\metro\flame_1]
+[11.12.26 18:12:20.530] [22892] ! Can't find texture [ghost_particles\metro\flame_2]
+[11.12.26 18:12:20.530] [22860] ! Can't find texture [ghost_particles\metro\flame_4]
+[11.12.26 18:12:20.530] [22096] ! Can't find texture [ghost_particles\metro\flame_3]
+[11.12.26 18:12:20.530] [22892] ! Can't find texture [ghost_particles\metro\part_dist]
+[11.12.26 18:12:20.530] [23336] ! Can't find texture [ghost_particles\metro\part_gl]
+[11.12.26 18:12:20.530] [22848] ! Can't find texture [ghost_particles\metro\part_iskry]
+[11.12.26 18:12:20.530] [22884] ! Can't find texture [ghost_particles\metro\part_super_dym_anim]
+[11.12.26 18:12:20.531] [22852] ! Can't find texture [ghost_particles\metro\part_super_dym_anim_low]
+[11.12.26 18:12:20.531] [22860] ! Can't find texture [ghost_particles\metro\part_super_dym_dark]
+[11.12.26 18:12:20.531] [22848] ! Can't find texture [ghost_particles\muzzle_04]
+[11.12.26 18:12:20.531] [22096] ! Can't find texture [ghost_particles\muzzle_05]
+[11.12.26 18:12:20.531] [22884] ! Can't find texture [ghost_particles\muzzles\akmsl_svd_side]
+[11.12.26 18:12:20.531] [22892] ! Can't find texture [ghost_particles\muzzle_rpg]
+[11.12.26 18:12:20.531] [22888] ! Can't find texture [ghost_particles\muzzle_fc3]
+[11.12.26 18:12:20.531] [23336] ! Can't find texture [ghost_particles\muzzles\bf3_pistol]
+[11.12.26 18:12:20.531] [22852] ! Can't find texture [ghost_particles\muzzles\cinematic\automatic_1_side]
+[11.12.26 18:12:20.531] [22848] ! Can't find texture [ghost_particles\muzzles\cinematic\automatic_2_side]
+[11.12.26 18:12:20.531] [22096] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\a1_type_ar15_six_sides]
+[11.12.26 18:12:20.531] [22768] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\a2_type_ar15_five_sides_v1]
+[11.12.26 18:12:20.531] [22860] ! Can't find texture [ghost_particles\muzzles\cinematic\automatic_5_side]
+[11.12.26 18:12:20.531] [22892] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\ak_dtk_two_sides]
+[11.12.26 18:12:20.531] [23336] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\akmsl_dtk]
+[11.12.26 18:12:20.531] [22852] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\fn2000_four_sides_v2]
+[11.12.26 18:12:20.531] [22884] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\akm_lepestok]
+[11.12.26 18:12:20.531] [22848] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\dtk_l85_five_sides]
+[11.12.26 18:12:20.531] [22096] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\dtk_galil_five_sides]
+[11.12.26 18:12:20.531] [22768] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\fal_four_sides_holes_small]
+[11.12.26 18:12:20.531] [22888] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\dtk_g36_sg552_three_sides]
+[11.12.26 18:12:20.531] [22860] ! Can't find texture [ghost_particles\muzzles\cinematic\edit_types\p90_4_holes_up]
+[11.12.26 18:12:20.532] [22884] ! Can't find texture [ghost_particles\muzzles\cinematic\muzzle_flash_straight_front]
+[11.12.26 18:12:20.532] [22768] ! Can't find texture [ghost_particles\muzzles\cinematic\muzzle_large_side]
+[11.12.26 18:12:20.532] [23336] ! Can't find texture [ghost_particles\muzzles\cinematic\shotgun_large_side]
+[11.12.26 18:12:20.532] [22852] ! Can't find texture [ghost_particles\muzzles\cinematic\shotgun_sparks_front]
+[11.12.26 18:12:20.532] [22096] ! Can't find texture [ghost_particles\muzzles\glow\glow_weapon_1]
+[11.12.26 18:12:20.532] [22848] ! Can't find texture [ghost_particles\muzzles\large_caliber_muzzle_side]
+[11.12.26 18:12:20.532] [22884] ! Can't find texture [ghost_particles\muzzles\muzzle_no_dtk_side]
+[11.12.26 18:12:20.532] [22892] ! Can't find texture [ghost_particles\muzzles\muzzle_no_dtk_front]
+[11.12.26 18:12:20.532] [22096] ! Can't find texture [ghost_particles\other\expl_source]
+[11.12.26 18:12:20.532] [22768] ! Can't find texture [ghost_particles\other\explosion_1]
+[11.12.26 18:12:20.532] [22848] ! Can't find texture [ghost_particles\other\ground_exploded]
+[11.12.26 18:12:20.532] [22860] ! Can't find texture [ghost_particles\muzzles\muzzle_fc3]
+[11.12.26 18:12:20.532] [22852] ! Can't find texture [ghost_particles\other\smoke_01]
+[11.12.26 18:12:20.532] [23336] ! Can't find texture [ghost_particles\other\debris]
+[11.12.26 18:12:20.532] [22888] ! Can't find texture [ghost_particles\muzzles\machinegun_side]
+[11.12.26 18:12:20.532] [22884] ! Can't find texture [ghost_particles\other\smoke_02]
+[11.12.26 18:12:20.532] [22768] ! Can't find texture [ghost_particles\other\trail_1]
+[11.12.26 18:12:20.532] [22888] ! Can't find texture [ghost_particles\part_fitil]
+[11.12.26 18:12:20.532] [22852] ! Can't find texture [ghost_particles\part_distortion]
+[11.12.26 18:12:20.532] [22884] ! Can't find texture [ghost_particles\part_flame_1]
+[11.12.26 18:12:20.532] [22096] ! Can't find texture [ghost_particles\part_flame_m2]
+[11.12.26 18:12:20.532] [23336] ! Can't find texture [ghost_particles\part_gilza_dshk]
+[11.12.26 18:12:20.532] [22860] ! Can't find texture [ghost_particles\r_pop\pfx\shells\357]
+[11.12.26 18:12:20.532] [22768] ! Can't find texture [ghost_particles\part_gilza_shot_green]
+[11.12.26 18:12:20.533] [22848] ! Can't find texture [ghost_particles\part_gilza_shot_red]
+[11.12.26 18:12:20.533] [22888] ! Can't find texture [ghost_particles\r_pop\pfx\shells\50ae]
+[11.12.26 18:12:20.533] [22852] ! Can't find texture [ghost_particles\r_pop\pfx\shells\45acp]
+[11.12.26 18:12:20.533] [22892] ! Can't find texture [ghost_particles\part_gilza_shot_blue]
+[11.12.26 18:12:20.533] [22860] ! Can't find texture [ghost_particles\r_pop\pfx\shells\556x45]
+[11.12.26 18:12:20.533] [22096] ! Can't find texture [ghost_particles\r_pop\pfx\shells\545x39]
+[11.12.26 18:12:20.533] [22884] ! Can't find texture [ghost_particles\r_pop\pfx\shells\762x51]
+[11.12.26 18:12:20.533] [22848] ! Can't find texture [ghost_particles\r_pop\pfx\shells\762x54]
+[11.12.26 18:12:20.533] [22768] ! Can't find texture [ghost_particles\r_pop\pfx\shells\9x19]
+[11.12.26 18:12:20.533] [23336] ! Can't find texture [ghost_particles\r_pop\pfx\shells\9x39]
+[11.12.26 18:12:20.548] [22884] ! Can't find texture [ghost_particles\smoke_01]
+[11.12.26 18:12:20.548] [22888] ! Can't find texture [ghost_particles\sparks\pfx_spark_01]
+[11.12.26 18:12:20.548] [22096] ! Can't find texture [ghost_particles\spark_blue]
+[11.12.26 18:12:20.548] [22848] ! Can't find texture [ghost_particles\smoke_03]
+[11.12.26 18:12:20.548] [22768] ! Can't find texture [ghost_particles\sparks\pfx_spark_01_1]
+[11.12.26 18:12:20.549] [22884] ! Can't find texture [ghost_particles\sparks\pfx_speck_puzh]
+[11.12.26 18:12:20.549] [22888] ! Can't find texture [ghost_particles\sparks\pfx_specks_muzzle]
+[11.12.26 18:12:20.787] [22852] ! Can't find texture [pfx\pfx_anomaly_16_1]
+[11.12.26 18:12:20.787] [23336] ! Can't find texture [pfx\pfx_anomaly_16_blue]
+[11.12.26 18:12:20.788] [23336] ! Can't find texture [pfx\pfx_anomaly_19_1]
+[11.12.26 18:12:20.789] [22860] ! Can't find texture [pfx\pfx_anomaly_2_blue]
+[11.12.26 18:12:20.790] [22896] ! Can't find texture [pfx\pfx_anomaly_2_green_1]
+[11.12.26 18:12:20.792] [22852] ! Can't find texture [pfx\pfx_anomaly_888]
+[11.12.26 18:12:20.793] [22900] ! Can't find texture [pfx\pfx_bloodsplash1_1]
+[11.12.26 18:12:20.794] [22896] ! Can't find texture [pfx\pfx_bloodsplash2_1]
+[11.12.26 18:12:20.795] [15616] ! Can't find texture [pfx\pfx_dik1]
+[11.12.26 18:12:20.806] [22896] ! Can't find texture [pfx\pfx_flies]
+[11.12.26 18:12:20.806] [22848] ! Can't find texture [pfx\pfx_flies_01]
+[11.12.26 18:12:20.808] [22900] ! Can't find texture [pfx\pfx_light33]
+[11.12.26 18:12:20.810] [22896] ! Can't find texture [pfx\pfx_mercury_bal2]
+[11.12.26 18:12:20.811] [22848] ! Can't find texture [pfx\pfx_ringfire]
+[11.12.26 18:12:20.816] [22848] ! Can't find texture [pfx\pfx_shells_ns_12g]
+[11.12.26 18:12:20.816] [22896] ! Can't find texture [pfx\pfx_shells_ns_338]
+[11.12.26 18:12:20.817] [15616] ! Can't find texture [pfx\pfx_shells_ns_556]
+[11.12.26 18:12:20.817] [22896] ! Can't find texture [pfx\pfx_shells_ns_57m]
+[11.12.26 18:12:20.817] [22892] ! Can't find texture [pfx\pfx_shells_ns_762]
+[11.12.26 18:12:20.817] [22848] ! Can't find texture [pfx\pfx_shells_ns_9mm]
+[11.12.26 18:12:20.822] [22860] ! Can't find texture [pfx\pfx_snow4]
+[11.12.26 18:12:20.823] [15616] ! Can't find texture [pfx\pfx_sopla22]
+[11.12.26 18:12:20.823] [22892] ! Can't find texture [pfx\pfx_spark_01_1]
+[11.12.26 18:12:20.824] [22892] ! Can't find texture [pfx\pfx_specks2]
+[11.12.26 18:12:20.824] [15616] ! Can't find texture [pfx\pfx_specks_snow]
+[11.12.26 18:12:20.826] [22860] ! Can't find texture [pfx\pfx_spikey_star2]
+[11.12.26 18:12:20.828] [22852] ! Can't find texture [pfx\pfx_yawm_flake_grid]
+[11.12.26 18:12:20.828] [22896] ! Can't find texture [pfx\pfx_yawm_snowflakes_light]
+[11.12.26 18:12:20.828] [22892] ! Can't find texture [pfx\pfx_zv3]
+[11.12.26 18:12:20.828] [22900] ! Can't find texture [pfx\pfx_yawm_snowflakes_light_02]
+[11.12.26 18:12:20.828] [22852] ! Can't find texture [pfx\pfx_zvezda3]
+[11.12.26 18:12:20.828] [22852] ! Can't find texture [pfx\pfx_zvezda5]
+[11.12.26 18:12:20.828] [22896] ! Can't find texture [pfx\psy_burer]
+[11.12.26 18:12:20.897] [22884] ! Can't find texture [shoker_mod\explosions\final_expl]
+[11.12.26 18:12:20.897] [22888] ! Can't find texture [shoker_mod\explosions\explosion_smoke01]
+[11.12.26 18:12:20.897] [22896] ! Can't find texture [shoker_mod\pfx\pfx_ak_shells_1]
+[11.12.26 18:12:20.897] [22892] ! Can't find texture [shoker_mod\explosions\firesmokeparticle]
+[11.12.26 18:12:20.898] [22888] ! Can't find texture [shoker_mod\pfx\pfx_shells1]
+[11.12.26 18:12:20.898] [22892] ! Can't find texture [shoker_mod\pfx\pfx_shells2]
+[11.12.26 18:12:20.898] [22884] ! Can't find texture [shoker_mod\pfx\pfx_shells3]
+[11.12.26 18:12:20.898] [22860] ! Can't find texture [shoker_mod\pfx\pfx_smoke_1]
+[11.12.26 18:12:20.971] [22884] ! Can't find texture [terrain\terrain_escape_puddles_mask]
+[11.12.26 18:12:21.013] [23336] ! Can't find texture [ui\dont_watch\7777]
+[11.12.26 18:12:21.028] [22900] ! Can't find texture [ui_am_prop_chem]
+[11.12.26 18:12:21.028] [15616] ! Can't find texture [ui_am_prop_damage]
+[11.12.26 18:12:21.028] [22900] ! Can't find texture [ui_am_prop_electro]
+[11.12.26 18:12:21.028] [15616] ! Can't find texture [ui_am_prop_thermo]
+[11.12.26 18:12:21.028] [22900] ! Can't find texture [ui_am_prop_vibros]
+[11.12.26 18:12:21.028] [15616] ! Can't find texture [ui_am_pulistoicost]
+[11.12.26 18:12:21.028] [22848] ! Can't find texture [ui_amk_yellow]
+[11.12.26 18:12:21.028] [22900] ! Can't find texture [ui_wp_prop_damage]
+[11.12.26 18:12:21.028] [15616] ! Can't find texture [ui_wp_prop_ergonomics]
+[11.12.26 18:12:21.029] [15616] ! Can't find texture [ui_wp_prop_skorostrelnost]
+[11.12.26 18:12:21.029] [15616] ! Can't find texture [ui_wp_prop_tochnost]
+[11.12.26 18:12:21.063] [22892] ! Can't find texture [unrealengine\explosions_new\expl_air_01_var1]
+[11.12.26 18:12:21.063] [22892] ! Can't find texture [unrealengine\explosions_new\expl_air_02_var1]
+[11.12.26 18:12:21.064] [22892] ! Can't find texture [unrealengine\explosions_new\expl_air_03_var1]
+[11.12.26 18:12:21.318] [23212] CResourceManager::DeferredUpload VRAM usage after:
+[11.12.26 18:12:21.318] [23212] textures loaded size 2412.780273 MB (2529983488.000000 bytes)
+[11.12.26 18:12:21.318] [23212] 
+	Dedicated VRAM: 12113 MB (12701401088 bytes)
+	Dedicated Memory: 0 MB (0 bytes)
+	Shared Memory: 12183 MB (12775458816 bytes)
+	CurrentUsage: 3119 MB (3270709248 bytes)
+	Budget: 11345 MB (11896094720 bytes)
+[11.12.26 18:12:21.318] [23212] CResourceManager::DeferredUpload -> END
+[11.12.26 18:12:21.318] [23212] * t-report - base: 1691, 2465566 K
+[11.12.26 18:12:21.318] [23212] * t-report - lmap: 5, 5120 K
+[11.12.26 18:12:21.319] [23212] * phase time: 1033 ms
+[11.12.26 18:12:21.319] [23212] * phase cmem: 0 K
+[11.12.26 18:12:21.370] [23212] * phase time: 51 ms
+[11.12.26 18:12:21.370] [23212] * phase cmem: 0 K
+[11.12.26 18:12:21.370] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:12:21.370] [23212] ####################[+MIMALLOC+]####################
+[11.12.26 18:12:21.370] [23212] subproc 0
+[11.12.26 18:12:21.370] [23212]  pages           peak       total     current       block      total#
+[11.12.26 18:12:21.370] [23212]   touched   :     0           0           0                                ok
+[11.12.26 18:12:21.370] [23212]   pages     :    11.9 K      14.0 K      10.5 K
+[11.12.26 18:12:21.370] [23212]   abandoned :    11.8 K      14.1 K      10.3 K
+[11.12.26 18:12:21.370] [23212]   reclaima  :     0
+[11.12.26 18:12:21.370] [23212]   reclaimf  :     2.1 K
+[11.12.26 18:12:21.370] [23212]   reabandon :     0
+[11.12.26 18:12:21.370] [23212]   waits     :     0
+[11.12.26 18:12:21.370] [23212]   extended  :     0
+[11.12.26 18:12:21.370] [23212]   retire    :     6.1 K
+[11.12.26 18:12:21.370] [23212]   searches  :     2.9 avg
+[11.12.26 18:12:21.370] [23212]  arenas          peak       total     current       block      total#
+[11.12.26 18:12:21.370] [23212]   reserved  :     7.0 GiB     7.0 GiB     7.0 GiB
+[11.12.26 18:12:21.370] [23212]   committed :     6.4 GiB     6.4 GiB     6.4 GiB
+[11.12.26 18:12:21.370] [23212]   reset     :     0
+[11.12.26 18:12:21.370] [23212]   purged    :    10.0 MiB
+[11.12.26 18:12:21.370] [23212]   arenas    :     7
+[11.12.26 18:12:21.370] [23212]   rollback  :     0
+[11.12.26 18:12:21.370] [23212]   mmaps     :    25
+[11.12.26 18:12:21.370] [23212]   commits   :    11.3 K
+[11.12.26 18:12:21.370] [23212]   resets    :     0
+[11.12.26 18:12:21.370] [23212]   purges    :    35
+[11.12.26 18:12:21.370] [23212]   guarded   :     0
+[11.12.26 18:12:21.370] [23212]   theaps    :    38          38          38
+[11.12.26 18:12:21.370] [23212]   heaps     :     1           1           1
+[11.12.26 18:12:21.370] [23212]   heap waits:     0
+[11.12.26 18:12:21.370] [23212]  process         peak       total     current       block      total#
+[11.12.26 18:12:21.370] [23212]   threads   :    38          38          38
+[11.12.26 18:12:21.370] [23212]   numa nodes:     1
+[11.12.26 18:12:21.370] [23212]   elapsed   :    33.577 s
+[11.12.26 18:12:21.370] [23212]   process   : user: 39.343 s, system: 7.750 s, faults: 1615871, peak rss: 1.8 GiB, peak commit: 11.8 GiB
+[11.12.26 18:12:21.370] [23212] ####################[-MIMALLOC-]####################
+[11.12.26 18:12:21.370] [23212] [24367MB] physical memory installed, [12091MB] available, [50] percent of memory in use
+[11.12.26 18:12:21.370] [23212] PageFile total: [6010MB], free~ [3604MB]
+[11.12.26 18:12:21.370] [23212] Engine memory usage (Working Set): [1622MB], peak: [1893MB]
+[11.12.26 18:12:21.370] [23212] Engine memory usage (Commit Charge): [11970MB], peak: [12108MB]
+[11.12.26 18:12:21.370] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:12:21.374] [23212] * [ D3D ]: textures count [1696]
+[11.12.26 18:12:21.374] [23212] * [ D3D ]: textures[2470687 K]
+[11.12.26 18:12:21.374] [23212] * [x-ray]: process heap[0 K], render[0 K]
+[11.12.26 18:12:21.374] [23212] * [x-ray]: economy: strings[55741 K], smem[47488 K]
+[11.12.26 18:12:21.374] [22848] ! WARNING: syncronized CDB::query
+[11.12.26 18:12:21.377] [23212] ! WARNING: syncronized CDB::query
+[11.12.26 18:12:22.532] [23212] ----==<| Printing storage usage information |>==--
+[11.12.26 18:12:22.532] [23212] ~~[1]: total space = [8000], free space = [7949], items count = [1]
+[11.12.26 18:12:22.532] [23212] ----==<| Printing storage usage information - END |>==--
+[11.12.26 18:12:22.561] [23212] [bind_stalker]: new game detected, clear all
+[11.12.26 18:12:22.567] [23212] g_game_difficulty gd_veteran
+[11.12.26 18:12:22.567] [23212] g_hit_pwr_modif 1
+[11.12.26 18:12:22.567] [23212] g_dispersion_base 2
+[11.12.26 18:12:22.567] [23212] g_dispersion_factor 3.5
+[11.12.26 18:12:22.567] [23212] --['ogse_fixes']: Fixed logic in restrictor ['gar_boars_territory2']!
+[11.12.26 18:12:22.567] [23212] ~~['ogse_fixes']: fix 'gar_sniper_in_restrictor'.m_space_restrictor_type: [2] -> [3]
+[11.12.26 18:12:22.627] [23212] ! Skip BOM for file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\ai_additions\corpse_detection.ltx]
+[11.12.26 18:12:23.208] [23212] ~~'rad_respawn': Initial periodic spawn schedule.
+[11.12.26 18:12:23.208] [23212] ~~'rad_respawn': Scheduling next respawn...
+[11.12.26 18:12:23.219] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_news.ogg]
+[11.12.26 18:12:23.219] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_tip.ogg]
+[11.12.26 18:12:23.220] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_objective.ogg]
+[11.12.26 18:12:23.220] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_beep_1.ogg]
+[11.12.26 18:12:23.221] [23212] ~~['ogse_signals']: signal ['on_spawn'] is too slow: [0.66 s.]
+[11.12.26 18:12:23.221] [23212] ~~  slot: ['dsh_respawn.32'], time: [0.30 s.]
+[11.12.26 18:12:23.221] [23212] ~~  slot: ['rad_respawn.518'], time: [0.36 s.]
+[11.12.26 18:12:23.498] [23212] ! Unknown command: :INFO: There is an 21049 ID's in use at that moment
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [medkit = 1, prob=0.30 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [medkit_army = 1, prob=0.15 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [medkit_scientic = 1, prob=0.1 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [stimpack = 1, prob=0.06 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [stimpack_army = 1, prob=0.04 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [stimpack_scientic = 1, prob=0.05 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.503] [23212] !![CInifile::Load] Skip line [bandage = 2, prob=1 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [medkit = 1, prob=0.30 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [medkit_army = 1, prob=0.15 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [medkit_scientic = 1, prob=0.1 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [stimpack = 1, prob=0.06 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [stimpack_army = 1, prob=0.04 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [stimpack_scientic = 1, prob=0.05 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [bandage = 2, prob=1 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [medkit = 1, prob=0.30 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [medkit_army = 1, prob=0.15 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [medkit_scientic = 1, prob=0.1 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [stimpack = 1, prob=0.06 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [stimpack_army = 1, prob=0.04 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [stimpack_scientic = 1, prob=0.05 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:23.504] [23212] !![CInifile::Load] Skip line [bandage = 2, prob=1 \n] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\gameplay\character_drugs.xml]
+[11.12.26 18:12:24.431] [23212] ! Unknown command: r3_dynamic_wet_surfaces_sm_res
+[11.12.26 18:12:24.431] [23212] ! Unknown command: r2_exp_donttest_shad
+[11.12.26 18:12:24.431] [23212] ! Unknown command: ssfx_wind_bugged_trees_enable
+[11.12.26 18:12:24.438] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_draw.ogg]
+[11.12.26 18:12:24.438] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_holster.ogg]
+[11.12.26 18:12:24.438] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\device\pda\pda_holster.ogg]
+[11.12.26 18:12:24.510] [23212] ! Fallback to default bump map: [gscfokya\free\merc_mil_up_low_1_bump#]
+[11.12.26 18:12:24.521] [23212] ! Fallback to default bump map: [act\act_face_23_bump#]
+[11.12.26 18:12:24.521] [23212] ! Fallback to default bump map: [act\act_face_23_bump]
+[11.12.26 18:12:24.535] [23212] ! Fallback to default bump map: [act\new5443\h2_airborne_head_balaclava_bump#]
+[11.12.26 18:12:24.535] [23212] ! Fallback to default bump map: [act\new5443\h2_airborne_head_balaclava_bump]
+[11.12.26 18:12:24.740] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bm16\toz66_reload_empty.ogg]
+[11.12.26 18:12:24.740] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bm16\toz66_reload_empty.ogg]
+[11.12.26 18:12:24.740] [23212] ! Can't find sound [weapons\vss\vss_firemode.ogg]
+[11.12.26 18:12:24.740] [23212] ! Can't find sound [$silent.ogg]
+[11.12.26 18:12:24.740] [23212] ! Can't find sound [wpn_mp153_snd_shoot.ogg]
+[11.12.26 18:12:24.741] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bm16\toz66_reload.ogg]
+[11.12.26 18:12:24.846] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\anomaly\bfuzz_blowout.ogg]
+[11.12.26 18:12:24.846] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\anomaly\bfuzz_blowout.ogg]
+[11.12.26 18:12:24.850] [23212] !!['xr_gulag'] smart_terrain not found in ['escape_trader']
+[11.12.26 18:12:24.876] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_attack1.ogg]
+[11.12.26 18:12:24.876] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_attack1.ogg]
+[11.12.26 18:12:24.877] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_attack2.ogg]
+[11.12.26 18:12:24.877] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_attack2.ogg]
+[11.12.26 18:12:24.877] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_attack3.ogg]
+[11.12.26 18:12:24.877] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_attack3.ogg]
+[11.12.26 18:12:25.017] [23212] ! Can't find texture [wpn\groza\pbs]
+[11.12.26 18:12:25.254] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\ak_family\ak_family_re.ogg]
+[11.12.26 18:12:25.254] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\ak_family\ak_family_re.ogg]
+[11.12.26 18:12:25.254] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\ak_family\ak_family_mis.ogg]
+[11.12.26 18:12:25.254] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\ak_family\ak_family_mis.ogg]
+[11.12.26 18:12:25.255] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\ak_family\ak_family_r.ogg]
+[11.12.26 18:12:25.255] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\ak_family\ak_family_r.ogg]
+[11.12.26 18:12:25.255] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\_sd\mono\545\sd_close_3.ogg]
+[11.12.26 18:12:25.255] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\_sd\mono\545\sd_close_3.ogg]
+[11.12.26 18:12:25.261] [23212] ! Fallback to default bump map: [wpn_pm_eft\world_pm_bump#]
+[11.12.26 18:12:25.265] [23212] ! Can't find texture [wpn_pm_eft\world_mag_pm]
+[11.12.26 18:12:25.711] [23212] ! Can't find sound [weapons\mp153\mp133_shoot.ogg]
+[11.12.26 18:12:25.800] [23212] ! Can't find sound [wpn_bm16_snd_shoot.ogg]
+[11.12.26 18:12:25.831] [23212] ! Can't find sound [weapons\toz34\mono\toz34_teivaz_very_mono_close1.ogg]
+[11.12.26 18:12:25.831] [23212] ! Can't find sound [weapons\toz34\mono\toz34_teivaz_very_mono_close2.ogg]
+[11.12.26 18:12:25.831] [23212] ! Can't find sound [weapons\toz34\mono\toz34_teivaz_very_mono_close3.ogg]
+[11.12.26 18:12:25.831] [23212] ! Can't find sound [weapons\toz34\mono\toz34_teivaz_very_mono_close4.ogg]
+[11.12.26 18:12:25.832] [23212] ! Can't find sound [weapons\_shared\mono\reflectors\shotgun\reflector_1.ogg]
+[11.12.26 18:12:25.832] [23212] ! Can't find sound [weapons\_shared\mono\reflectors\shotgun\reflector_2.ogg]
+[11.12.26 18:12:25.832] [23212] ! Can't find sound [weapons\_shared\mono\reflectors\shotgun\reflector_3.ogg]
+[11.12.26 18:12:25.832] [23212] ! Can't find sound [weapons\_shared\mono\reflectors\shotgun\reflector_4.ogg]
+[11.12.26 18:12:25.834] [23212] ! Can't find sound [wpn_toz34_snd_shoot.ogg]
+[11.12.26 18:12:25.882] [23212] ! Fallback to default bump map: [wpn_sr1mp_eft\world_sr1mp_bump#]
+[11.12.26 18:12:25.882] [23212] ! Fallback to default bump map: [wpn_sr1mp_eft\world_sr1mp_bump]
+[11.12.26 18:12:25.887] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\eft_tt33\eft_tt33_new_reload_empty.ogg]
+[11.12.26 18:12:25.887] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\eft_tt33\eft_tt33_new_reload_empty.ogg]
+[11.12.26 18:12:25.887] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\eft_tt33\eft_tt33_new_reload.ogg]
+[11.12.26 18:12:25.887] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\eft_tt33\eft_tt33_new_reload.ogg]
+[11.12.26 18:12:25.913] [23212] ! Fallback to default bump map: [ACT\duty\act_berill_helm_bump#]
+[11.12.26 18:12:25.913] [23212] ! Fallback to default bump map: [ACT\duty\act_berill_helm_bump]
+[11.12.26 18:12:25.994] [23212] ! Fallback to default bump map: [item\item_flyaga_bump#]
+[11.12.26 18:12:26.977] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [24793 KB]
+[11.12.26 18:12:27.029] [23212] [ledge-grabbing] initialized: actor='0' camera_height=1.680 input='both' debug='false'
+[11.12.26 18:12:27.029] [23212] [ledge-grabbing] first controller update
+[11.12.26 18:12:27.090] [23212] ~~'rad_respawn': Initial spawn.
+[11.12.26 18:12:27.090] [23212] ~~'rad_respawn': Spawning...
+[11.12.26 18:12:27.090] [23212] ~~'rad_respawn': Spawning mutant ['zombie_weak'], spawn id ['rad_respawn_l04_darkvalley_2'], coord index [1].
+[11.12.26 18:12:27.091] [23212] ~~'rad_respawn': Spawning mutant ['zombie_immortal'], spawn id ['rad_respawn_l04_darkvalley_2'], coord index [1].
+[11.12.26 18:12:27.093] [23212] ~~'rad_respawn': Spawning mutant ['tushkano_weak'], spawn id ['rad_respawn_l04_darkvalley_5'], coord index [1].
+[11.12.26 18:12:27.094] [23212] ~~'rad_respawn': Spawning mutant ['tushkano_weak'], spawn id ['rad_respawn_l04_darkvalley_5'], coord index [1].
+[11.12.26 18:12:27.095] [23212] ~~'rad_respawn': Spawning mutant ['burer_v_strong'], spawn id ['rad_respawn_l10u_bunker_1'], coord index [1].
+[11.12.26 18:12:27.095] [23212] ~~'rad_respawn': Spawning mutant ['zombie_strong'], spawn id ['rad_respawn_l10u_bunker_2'], coord index [1].
+[11.12.26 18:12:27.095] [23212] ~~'rad_respawn': Spawning mutant ['zombie_strong'], spawn id ['rad_respawn_l10u_bunker_3'], coord index [1].
+[11.12.26 18:12:27.095] [23212] ~~'rad_respawn': Spawning mutant ['zombie_strong'], spawn id ['rad_respawn_l10u_bunker_4'], coord index [1].
+[11.12.26 18:12:27.096] [23212] ~~'rad_respawn': Spawning mutant ['cat_v_strong'], spawn id ['rad_respawn_l05_bar_1'], coord index [1].
+[11.12.26 18:12:27.097] [23212] ~~'rad_respawn': Spawning mutant ['cat_weak'], spawn id ['rad_respawn_l05_bar_2'], coord index [1].
+[11.12.26 18:12:27.097] [23212] ~~'rad_respawn': Spawning mutant ['cat_weak'], spawn id ['rad_respawn_l05_bar_2'], coord index [1].
+[11.12.26 18:12:27.098] [23212] ~~'rad_respawn': Spawning mutant ['burer_weak'], spawn id ['rad_respawn_l04u_labx18_1'], coord index [2].
+[11.12.26 18:12:27.099] [23212] ~~'rad_respawn': Spawning mutant ['carlic'], spawn id ['rad_respawn_l04u_labx18_2'], coord index [1].
+[11.12.26 18:12:27.099] [23212] ~~'rad_respawn': Spawning mutant ['zombie_old'], spawn id ['rad_respawn_l04u_labx18_3'], coord index [1].
+[11.12.26 18:12:27.099] [23212] ~~'rad_respawn': Spawning mutant ['cat_weak'], spawn id ['rad_respawn_l01_escape_1'], coord index [2].
+[11.12.26 18:12:27.100] [23212] ~~'rad_respawn': Spawning mutant ['cat_weak'], spawn id ['rad_respawn_l01_escape_1'], coord index [2].
+[11.12.26 18:12:27.101] [23212] ~~'rad_respawn': Spawning mutant ['cat_v_normal'], spawn id ['rad_respawn_l01_escape_1'], coord index [2].
+[11.12.26 18:12:27.102] [23212] ~~'rad_respawn': Spawning mutant ['zombie_weak'], spawn id ['rad_respawn_l01_escape_2'], coord index [1].
+[11.12.26 18:12:27.103] [23212] ~~'rad_respawn': Spawning mutant ['tushkano_weak'], spawn id ['rad_respawn_l01_escape_2'], coord index [1].
+[11.12.26 18:12:27.103] [23212] ~~'rad_respawn': Spawning mutant ['zombie_weak'], spawn id ['rad_respawn_l01_escape_2'], coord index [1].
+[11.12.26 18:12:27.104] [23212] ~~'rad_respawn': Spawning mutant ['psy_dog'], spawn id ['rad_respawn_l11_pripyat_1'], coord index [1].
+[11.12.26 18:12:27.105] [23212] ~~'rad_respawn': Spawning mutant ['zombie_ghost'], spawn id ['rad_respawn_l11_pripyat_2'], coord index [1].
+[11.12.26 18:12:27.106] [23212] ~~'rad_respawn': Spawning mutant ['zombie_immortal'], spawn id ['rad_respawn_l11_pripyat_2'], coord index [1].
+[11.12.26 18:12:27.107] [23212] ~~'rad_respawn': Spawning mutant ['fracture_normal'], spawn id ['rad_respawn_l03_agroprom_1'], coord index [1].
+[11.12.26 18:12:27.108] [23212] ~~'rad_respawn': Spawning mutant ['zombie_ghost'], spawn id ['rad_respawn_l07_military_3'], coord index [1].
+[11.12.26 18:12:27.109] [23212] ~~'rad_respawn': Spawning mutant ['m_poltergeist_strong_flame'], spawn id ['rad_respawn_l08u_brainlab_1'], coord index [1].
+[11.12.26 18:12:27.110] [23212] ~~'rad_respawn': Spawning mutant ['carlic_weak'], spawn id ['rad_respawn_l08u_brainlab_2'], coord index [1].
+[11.12.26 18:12:27.110] [23212] ~~'rad_respawn': Spawning mutant ['burer_v_strong'], spawn id ['rad_respawn_l08u_brainlab_3'], coord index [1].
+[11.12.26 18:12:27.111] [23212] ~~'rad_respawn': Spawning mutant ['carlic'], spawn id ['rad_respawn_l08u_brainlab_4'], coord index [1].
+[11.12.26 18:12:27.111] [23212] ~~'rad_respawn': Spawning mutant ['burer_strong'], spawn id ['rad_respawn_l10_radar_2'], coord index [1].
+[11.12.26 18:12:27.113] [23212] ~~'rad_respawn': Spawning mutant ['rad_zombie_rusty'], spawn id ['rad_respawn_l10_radar_3'], coord index [1].
+[11.12.26 18:12:27.125] [23212] [dsh_cop_weather]: time diff on first update is 33.912002563477
+[11.12.26 18:12:27.142] [23212] --['dsh_cop_weather']['clear2'] wind_velocity: [149], wind_direction: [0.4886921942234], m_fSunShaftsIntensity: [0.044799998402596]
+[11.12.26 18:12:27.142] [23212] --['dsh_cop_weather']['clear2'] wind_velocity: [279], wind_direction: [2.5830872058868], m_fSunShaftsIntensity: [0.086099997162819]
+[11.12.26 18:12:27.218] [23212] * [CPatrolPathStorage::safe_path]: path[heli_idle_move] pp[wp00] level_vertex_id[4294967295] -> 3499
+[11.12.26 18:12:27.486] [23212] ! [CSpaceRestrictor::net_Spawn]: zone_particles_dust has no shapes
+[11.12.26 18:12:28.542] [23212] ! Fallback to default bump map: [wpn\eft_ak74u\ak74u_grip_bump#]
+[11.12.26 18:12:28.876] [23212] * MEMORY USAGE: 0 K
+[11.12.26 18:12:28.876] [23212] * End of synchronization A[1] R[1]
+[11.12.26 18:12:28.887] [23212] * phase time: 7568 ms
+[11.12.26 18:12:28.887] [23212] * phase cmem: 0 K
+[11.12.26 18:12:37.434] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\beep_gilka.ogg]
+[11.12.26 18:12:41.842] [23212] CGameGraph load started...
+[11.12.26 18:12:45.222] [23212] CGameGraph load started...
+[11.12.26 18:12:45.253] [23212] ~ ObjectResources unload...
+[11.12.26 18:12:45.253] [23212] ~ ObjectResources - base: 2278, 3528257 K
+[11.12.26 18:12:45.253] [23212] ~ ObjectResources - lmap: 5, 5120 K
+[11.12.26 18:12:46.017] [23212] ~ ObjectResources unload completed!
+[11.12.26 18:12:46.017] [23212] ~ ObjectResources - base: 2278, 3528257 K
+[11.12.26 18:12:46.017] [23212] ~ ObjectResources - lmap: 5, 5120 K
+[11.12.26 18:12:46.173] [23212] --LUA version: [LuaJIT 2.1.0-beta3]
+[11.12.26 18:12:46.174] [23212] get_current_kx()=0.75
+[11.12.26 18:12:46.189] [23212] * phase time: 58 ms
+[11.12.26 18:12:46.189] [23212] * phase cmem: 0 K
+[11.12.26 18:12:46.193] [23212] * Loading spawn registry...
+[11.12.26 18:12:46.196] [23212] CGameGraph load started...
+[11.12.26 18:12:46.518] [23212] build_story_spawns start...
+[11.12.26 18:12:46.523] [23212] * 8722 spawn points are successfully loaded
+[11.12.26 18:12:46.523] [23212] * Loading objects...
+[11.12.26 18:12:46.823] [23212] * 21487 objects are successfully loaded
+[11.12.26 18:12:46.855] [23212] --['ogse_signals'] ...Init Signals Manager...
+[11.12.26 18:12:46.881] [23212] [ledge-grabbing] module attached to OGSE signals
+[11.12.26 18:12:46.886] [23212] Config loaded from file e:\cornevai papka\ogsr\radiophobia 3\_appdata_\rad3_cfg.ltx
+[11.12.26 18:12:46.891] [23212] !![CInifile::Load] Skip line [max_item_mass			= 50.0] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\tuning\ogse_config.ltx]
+[11.12.26 18:12:47.230] [23212] ~~[smart_terrain 'prof_petrov']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\prof_petrov.ltx']
+[11.12.26 18:12:47.235] [23212] ~~[smart_terrain 'albert']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\albert.ltx']
+[11.12.26 18:12:47.236] [23212] ~~[smart_terrain 'shaman']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\shaman.ltx']
+[11.12.26 18:12:47.240] [23212] ~~[smart_terrain 'mamay']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\bandits\mamay.ltx']
+[11.12.26 18:12:47.240] [23212] ~~[smart_terrain 'sufferot']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sufferot.ltx']
+[11.12.26 18:12:47.241] [23212] ~~[smart_terrain 'yuriy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\yuriy.ltx']
+[11.12.26 18:12:47.241] [23212] ~~[smart_terrain 'buiniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\buiniy.ltx']
+[11.12.26 18:12:47.246] [23212] ~~[smart_terrain 'pri_merc_1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_1.ltx']
+[11.12.26 18:12:47.246] [23212] ~~[smart_terrain 'pri_merc_2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_2.ltx']
+[11.12.26 18:12:47.246] [23212] ~~[smart_terrain 'pri_merc_3']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_3.ltx']
+[11.12.26 18:12:47.247] [23212] ~~[smart_terrain 'kandibober']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\kandibober.ltx']
+[11.12.26 18:12:47.250] [23212] ~~[smart_terrain 'lucky']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\lucky.ltx']
+[11.12.26 18:12:47.252] [23212] ~~[smart_terrain 'arheolog']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\arheolog.ltx']
+[11.12.26 18:12:47.254] [23212] ~~[smart_terrain 'troll']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\troll.ltx']
+[11.12.26 18:12:47.258] [23212] ~~[smart_terrain 'red_shuhart']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\red_shuhart.ltx']
+[11.12.26 18:12:47.269] [23212] ~~[smart_terrain 'opasniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\opasniy.ltx']
+[11.12.26 18:12:47.300] [23212] ~~[smart_terrain 'mahnowec']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\mahnowec.ltx']
+[11.12.26 18:12:47.301] [23212] ~~[smart_terrain 'military_trader']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\military_trader.ltx']
+[11.12.26 18:12:47.303] [23212] ~~[smart_terrain 'nikita']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\nikita.ltx']
+[11.12.26 18:12:47.304] [23212] ~~[smart_terrain 'basta_stalker']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\basta_stalker.ltx']
+[11.12.26 18:12:47.306] [23212] ~~[smart_terrain 'borch']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\borch.ltx']
+[11.12.26 18:12:47.307] [23212] ~~[smart_terrain 'grigor']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\grigor.ltx']
+[11.12.26 18:12:47.308] [23212] ~~[smart_terrain 'kaligula']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\kaligula.ltx']
+[11.12.26 18:12:47.308] [23212] ~~[smart_terrain 'neron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\neron.ltx']
+[11.12.26 18:12:47.311] [23212] ~~[smart_terrain 'hitruga']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hitruga.ltx']
+[11.12.26 18:12:47.313] [23212] ~~[smart_terrain 'cherv']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\cherv.ltx']
+[11.12.26 18:12:47.315] [23212] ~~[smart_terrain 'esc_blokpost_commander']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\blockpost_commander.ltx']
+[11.12.26 18:12:47.317] [23212] ~~[smart_terrain 'stas_chujoi']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\stas_chujoi.ltx']
+[11.12.26 18:12:47.317] [23212] ~~[smart_terrain 'leha_slon']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\leha_slon.ltx']
+[11.12.26 18:12:47.317] [23212] ~~[smart_terrain 'nastavnik']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\nastavnik.ltx']
+[11.12.26 18:12:47.319] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_1.ltx']
+[11.12.26 18:12:47.320] [23212] ~~[smart_terrain 'voron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\voron.ltx']
+[11.12.26 18:12:47.324] [23212] ~~[smart_terrain 'rad_prip_teleport_cache_quard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\ahill.ltx']
+[11.12.26 18:12:47.325] [23212] ~~[smart_terrain 'rad_prip_teleport_guard1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_1.ltx']
+[11.12.26 18:12:47.325] [23212] ~~[smart_terrain 'rad_prip_teleport_guard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_2.ltx']
+[11.12.26 18:12:47.325] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_3.ltx']
+[11.12.26 18:12:47.325] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_4.ltx']
+[11.12.26 18:12:47.325] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_2.ltx']
+[11.12.26 18:12:47.333] [23212] * 6 script vars are successfully loaded
+[11.12.26 18:12:47.342] [23212] ~~[CVirtualFileReader::CVirtualFileReader] Found empty file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_general.ltx]
+[11.12.26 18:12:47.348] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 18:12:47.348] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 18:12:47.536] [23212] * Game solaf_quicksave_1 is successfully loaded from file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\solaf_quicksave_1.sav' (1.346s)
+[11.12.26 18:12:47.536] [23212] * phase time: 1347 ms
+[11.12.26 18:12:47.536] [23212] * phase cmem: 0 K
+[11.12.26 18:12:47.537] [23212] * phase time: 0 ms
+[11.12.26 18:12:47.537] [23212] * phase cmem: 0 K
+[11.12.26 18:12:47.553] [23212] * phase time: 16 ms
+[11.12.26 18:12:47.553] [23212] * phase cmem: 0 K
+[11.12.26 18:12:47.554] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:12:47.554] [23212] ####################[+MIMALLOC+]####################
+[11.12.26 18:12:47.554] [23212] subproc 0
+[11.12.26 18:12:47.554] [23212]  pages           peak       total     current       block      total#
+[11.12.26 18:12:47.554] [23212]   touched   :     0           0           0                                ok
+[11.12.26 18:12:47.554] [23212]   pages     :    13.6 K      25.3 K      12.3 K
+[11.12.26 18:12:47.554] [23212]   abandoned :    13.1 K      26.4 K      11.7 K
+[11.12.26 18:12:47.554] [23212]   reclaima  :    13
+[11.12.26 18:12:47.554] [23212]   reclaimf  :    12.6 K
+[11.12.26 18:12:47.554] [23212]   reabandon :    11
+[11.12.26 18:12:47.554] [23212]   waits     :     0
+[11.12.26 18:12:47.554] [23212]   extended  :     0
+[11.12.26 18:12:47.554] [23212]   retire    :    25.9 K
+[11.12.26 18:12:47.554] [23212]   searches  :     2.9 avg
+[11.12.26 18:12:47.554] [23212]  arenas          peak       total     current       block      total#
+[11.12.26 18:12:47.554] [23212]   reserved  :     7.0 GiB     7.0 GiB     7.0 GiB
+[11.12.26 18:12:47.554] [23212]   committed :     6.4 GiB     6.8 GiB     6.3 GiB
+[11.12.26 18:12:47.554] [23212]   reset     :     0
+[11.12.26 18:12:47.554] [23212]   purged    :   483.8 MiB
+[11.12.26 18:12:47.554] [23212]   arenas    :     7
+[11.12.26 18:12:47.554] [23212]   rollback  :     0
+[11.12.26 18:12:47.554] [23212]   mmaps     :    25
+[11.12.26 18:12:47.554] [23212]   commits   :    13.9 K
+[11.12.26 18:12:47.554] [23212]   resets    :     0
+[11.12.26 18:12:47.554] [23212]   purges    :     1.0 K
+[11.12.26 18:12:47.554] [23212]   guarded   :     0
+[11.12.26 18:12:47.554] [23212]   theaps    :    38          38          37
+[11.12.26 18:12:47.554] [23212]   heaps     :     1           1           1
+[11.12.26 18:12:47.554] [23212]   heap waits:     0
+[11.12.26 18:12:47.554] [23212]  process         peak       total     current       block      total#
+[11.12.26 18:12:47.554] [23212]   threads   :    38          38          37
+[11.12.26 18:12:47.554] [23212]   numa nodes:     1
+[11.12.26 18:12:47.554] [23212]   elapsed   :    59.760 s
+[11.12.26 18:12:47.554] [23212]   process   : user: 75.203 s, system: 9.281 s, faults: 2069805, peak rss: 1.8 GiB, peak commit: 12.8 GiB
+[11.12.26 18:12:47.554] [23212] ####################[-MIMALLOC-]####################
+[11.12.26 18:12:47.554] [23212] [24367MB] physical memory installed, [12134MB] available, [50] percent of memory in use
+[11.12.26 18:12:47.554] [23212] PageFile total: [7042MB], free~ [3538MB]
+[11.12.26 18:12:47.554] [23212] Engine memory usage (Working Set): [1491MB], peak: [1893MB]
+[11.12.26 18:12:47.554] [23212] Engine memory usage (Commit Charge): [13036MB], peak: [13161MB]
+[11.12.26 18:12:47.554] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:12:47.558] [23212] * [ D3D ]: textures count [2282]
+[11.12.26 18:12:47.558] [23212] * [ D3D ]: textures[3532802 K]
+[11.12.26 18:12:47.558] [23212] * [x-ray]: process heap[0 K], render[0 K]
+[11.12.26 18:12:47.558] [23212] * [x-ray]: economy: strings[56088 K], smem[80737 K]
+[11.12.26 18:12:47.613] [23212] ----==<| Printing storage usage information |>==--
+[11.12.26 18:12:47.613] [23212] ~~[1]: total space = [8000], free space = [1], items count = [5]
+[11.12.26 18:12:47.613] [23212] ~~[2]: total space = [8000], free space = [6], items count = [7]
+[11.12.26 18:12:47.613] [23212] ~~[3]: total space = [8000], free space = [2396], items count = [42]
+[11.12.26 18:12:47.613] [23212] ----==<| Printing storage usage information - END |>==--
+[11.12.26 18:12:47.641] [23212] ['ogse_st_mgr']: 'ogse_st_mgr.delayed_fun_start': 73 timers loaded
+[11.12.26 18:12:47.641] [23212] ['ogse_st_mgr']: 73 all timers loaded
+[11.12.26 18:12:47.650] [23212] [dsh_cop_weather]: DynamicForecast: default loaded: 16 items
+[11.12.26 18:12:47.650] [23212] [dsh_cop_weather]: StaticForecast: default loaded: 43 items
+[11.12.26 18:12:47.652] [23212] g_game_difficulty gd_veteran
+[11.12.26 18:12:47.652] [23212] g_hit_pwr_modif 1
+[11.12.26 18:12:47.653] [23212] g_dispersion_base 2
+[11.12.26 18:12:47.653] [23212] g_dispersion_factor 3.5
+[11.12.26 18:12:48.065] [23212] ~~['ogse_signals']: signal ['on_spawn'] is too slow: [0.41 s.]
+[11.12.26 18:12:48.065] [23212] ~~  slot: ['rad_respawn.518'], time: [0.39 s.]
+[11.12.26 18:12:48.344] [23212] ! Unknown command: :INFO: There is an 21486 ID's in use at that moment
+[11.12.26 18:12:49.172] [23212] ! Skip BOM for file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\ai_additions\corpse_detection.ltx]
+[11.12.26 18:12:49.192] [23212] ! Unknown command: r3_dynamic_wet_surfaces_sm_res
+[11.12.26 18:12:49.192] [23212] ! Unknown command: r2_exp_donttest_shad
+[11.12.26 18:12:49.267] [23212] !!['xr_gulag'] smart_terrain not found in ['escape_trader']
+[11.12.26 18:12:50.156] [23212] ! [CSpaceRestrictor::net_Spawn]: zone_particles_dust has no shapes
+[11.12.26 18:12:50.240] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [25125 KB]
+[11.12.26 18:12:50.264] [23212] [ledge-grabbing] initialized: actor='0' camera_height=1.680 input='both' debug='false'
+[11.12.26 18:12:50.264] [23212] [ledge-grabbing] first controller update
+[11.12.26 18:12:50.281] [23212] [dsh_cop_weather]: restore time_factor: 0 -> 6
+[11.12.26 18:12:50.281] [23212] [dsh_cop_weather]: time diff on first update is -0
+[11.12.26 18:12:50.292] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [113], wind_direction: [3.019419670105], m_fSunShaftsIntensity: [0.12290000170469]
+[11.12.26 18:12:50.292] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [248], wind_direction: [4.0317106246948], m_fSunShaftsIntensity: [0.16269999742508]
+[11.12.26 18:12:50.337] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bolt\bolt_draw.ogg]
+[11.12.26 18:12:51.121] [23212] !![CSkeletonX::_Render] Can't get/create some bone array for model [physics\decor\sleeping_decor_inviz] with [5] bones. Most likely, an incorrect shader is assigned there.
+[11.12.26 18:12:51.536] [23212] * MEMORY USAGE: 0 K
+[11.12.26 18:12:51.536] [23212] * End of synchronization A[1] R[1]
+[11.12.26 18:12:51.548] [23212] * phase time: 4011 ms
+[11.12.26 18:12:51.548] [23212] * phase cmem: 0 K
+[11.12.26 18:12:59.448] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bolt\bolt_hide.ogg]
+[11.12.26 18:13:18.549] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [25715 KB]
+[11.12.26 18:13:48.549] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [25841 KB]
+[11.12.26 18:14:15.939] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [265], wind_direction: [5.2185344696045], m_fSunShaftsIntensity: [0.0074999998323619]
+[11.12.26 18:14:18.555] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26950 KB]
+[11.12.26 18:14:20.961] [22896] !!['xr_gulag'] smart_terrain not found in ['esc_stalker_respawn_120738']
+[11.12.26 18:14:21.174] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name00] level_vertex_id[4294967295] -> 8328
+[11.12.26 18:14:21.197] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name01] level_vertex_id[4294967295] -> 91690
+[11.12.26 18:14:21.220] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name14|sig=fly_end] level_vertex_id[4294967295] -> 182083
+[11.12.26 18:14:29.010] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\heart_of_chernobyl\hoc_backpack_in.ogg]
+[11.12.26 18:14:29.114] [23212] ~~['ogse_signals']: signal ['on_inventory_open'] is too slow: [0.11 s.]
+[11.12.26 18:14:29.114] [23212] ~~  slot: ['hoc_backpack_inventory_anim.368'], time: [0.10 s.]
+[11.12.26 18:14:31.381] [22860] !!['xr_gulag'] smart_terrain not found in ['esc_stalker_respawn_121003']
+[11.12.26 18:14:31.607] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_1.ogg]
+[11.12.26 18:14:31.612] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_2.ogg]
+[11.12.26 18:14:31.617] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_3.ogg]
+[11.12.26 18:14:31.622] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_4.ogg]
+[11.12.26 18:14:31.627] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_5.ogg]
+[11.12.26 18:14:31.632] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_6.ogg]
+[11.12.26 18:14:31.637] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_7.ogg]
+[11.12.26 18:14:31.642] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_8.ogg]
+[11.12.26 18:14:31.647] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_9.ogg]
+[11.12.26 18:14:31.652] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_10.ogg]
+[11.12.26 18:14:31.656] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_11.ogg]
+[11.12.26 18:14:31.661] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_12.ogg]
+[11.12.26 18:14:31.666] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_13.ogg]
+[11.12.26 18:14:31.670] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_14.ogg]
+[11.12.26 18:14:31.675] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_15.ogg]
+[11.12.26 18:14:31.680] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_16.ogg]
+[11.12.26 18:14:31.684] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_17.ogg]
+[11.12.26 18:14:31.711] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_18.ogg]
+[11.12.26 18:14:31.716] [22900] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\characters_voice\human_03\stalker\fight\death\death_19.ogg]
+[11.12.26 18:14:32.071] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\interface\heart_of_chernobyl\hoc_backpack_out.ogg]
+[11.12.26 18:14:33.894] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\echo_draw.ogg]
+[11.12.26 18:14:33.894] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\echo_draw.ogg]
+[11.12.26 18:14:42.595] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\actor\jump_snd.ogg]
+[11.12.26 18:14:42.595] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\actor\jump_snd.ogg]
+[11.12.26 18:14:46.462] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\actor\land_snd.ogg]
+[11.12.26 18:14:46.462] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\actor\land_snd.ogg]
+[11.12.26 18:14:47.893] [23212] ['ogse_st_mgr']: 'ogse_st_mgr.delayed_fun_start': 73 timers saved
+[11.12.26 18:14:47.893] [23212] ['ogse_st_mgr']: 73 all timers saved
+[11.12.26 18:14:47.895] [23212] [dsh_cop_weather]: DynamicForecast: default saved: 16 items
+[11.12.26 18:14:47.895] [23212] [dsh_cop_weather]: StaticForecast: default saved: 45 items
+[11.12.26 18:14:47.902] [23212] * Saving spawns...
+[11.12.26 18:14:47.902] [23212] * Saving objects...
+[11.12.26 18:14:47.942] [23212] * 21503 objects are successfully saved
+[11.12.26 18:14:47.942] [23212] * 6 script vars are successfully saved
+[11.12.26 18:14:47.949] [23212] * Game solaf_quicksave_2.sav is successfully saved to file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\solaf_quicksave_2.sav'
+[11.12.26 18:14:47.950] [23212] ~~['ogse_signals']: signal ['on_key_down'] is too slow: [0.06 s.]
+[11.12.26 18:14:47.950] [23212] ~~  slot: ['ogsr_quick_saveload.12'], time: [0.06 s.]
+[11.12.26 18:14:47.960] [23212] [dsh_cop_weather]: time diff after save is -0
+[11.12.26 18:14:48.554] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26390 KB]
+[11.12.26 18:14:52.353] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bolt\bolt_throw_begin.ogg]
+[11.12.26 18:14:52.987] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\bolt\bolt_throw.ogg]
+[11.12.26 18:14:59.881] [22896] !!['xr_gulag'] smart_terrain not found in ['esc_stalker_respawn_121782']
+[11.12.26 18:15:00.061] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\echo_quickhide.ogg]
+[11.12.26 18:15:00.061] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\echo_quickhide.ogg]
+[11.12.26 18:15:01.559] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\echo_quickdraw.ogg]
+[11.12.26 18:15:01.559] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\detectors\echo_quickdraw.ogg]
+[11.12.26 18:15:10.474] [23212] * [CPatrolPathStorage::safe_path]: path[heli_sleep] pp[wp00|sig=heli_sig] level_vertex_id[4294967295] -> 160718
+[11.12.26 18:15:10.474] [23212] ! Single item [esc_heli] took whole update frame!!!
+[11.12.26 18:15:18.565] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [27103 KB]
+[11.12.26 18:15:19.388] [22768] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\kiparis_blindside\kiparis_reload_empty.ogg]
+[11.12.26 18:15:19.388] [22768] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\kiparis_blindside\kiparis_reload_empty.ogg]
+[11.12.26 18:15:19.389] [22768] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\kiparis_blindside\kiparis_reload.ogg]
+[11.12.26 18:15:19.389] [22768] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\kiparis_blindside\kiparis_reload.ogg]
+[11.12.26 18:15:27.734] [23212] * [CPatrolPathStorage::safe_path]: path[heli_sleep2] pp[wp00] level_vertex_id[4294967295] -> 188056
+[11.12.26 18:15:27.734] [23212] ! Single item [esc_heli] took whole update frame!!!
+[11.12.26 18:15:33.742] [22768] --Compiling shader [shadow_direct_model_aref_2] [vs_5_0] [main]
+[11.12.26 18:15:57.343] [23212] ! [R_occlusion::cleanup_lost]: FULL cleanup [26] queries
+[11.12.26 18:15:57.392] [23212] * [R_occlusion::occq_destroy]: fids[43] used[43] pool[43]
+[11.12.26 18:15:57.392] [23212] * [R_occlusion::occq_destroy]: released [0] used and [43] pool queries
+[11.12.26 18:15:57.411] [23212] * DVB created: 4096K
+[11.12.26 18:15:57.411] [23212] * DIB created: 512K
+[11.12.26 18:15:59.742] [23212] --[DLSS] quality: [0], output: [1920x1080], recommended render: [960x540], range: [960x540]-[1920x1080], sharpness: [0.350]
+[11.12.26 18:15:59.742] [23212] --[DLSS] physical render domain: [960x540] -> [1920x1080]
+[11.12.26 18:15:59.747] [23212] --[CRenderTarget::reset_3dss_rendertarget] 3D Scope render size: [1920, 1080]
+[11.12.26 18:15:59.747] [23212] --[NGXWrapper::Create] [DLSS.Hint.Render.Preset.Performance] current preset: [11]
+[11.12.26 18:16:00.106] [23212] * RM_Dump: textures  : 2330
+[11.12.26 18:16:00.106] [23212] * RM_Dump: rtargets  : 68
+[11.12.26 18:16:00.106] [23212] * RM_Dump: vs        : 109
+[11.12.26 18:16:00.106] [23212] * RM_Dump: ps        : 142
+[11.12.26 18:16:00.106] [23212] * RM_Dump: dcl       : 19
+[11.12.26 18:16:00.106] [23212] * RM_Dump: states    : 92
+[11.12.26 18:16:00.106] [23212] * RM_Dump: tex_list  : 2980
+[11.12.26 18:16:00.106] [23212] * RM_Dump: matrices  : 0
+[11.12.26 18:16:00.106] [23212] * RM_Dump: lst_constants: 0
+[11.12.26 18:16:00.106] [23212] * RM_Dump: v_passes  : 3528
+[11.12.26 18:16:00.106] [23212] * RM_Dump: v_elements: 3533
+[11.12.26 18:16:00.106] [23212] * RM_Dump: v_shaders : 1931
+[11.12.26 18:16:00.106] [23212] * GPU shading: vs(0/4.0/40), ps(0/4.0/40)
+[11.12.26 18:16:00.106] [23212] * GPU vertex cache: unrecognized, 24
+[11.12.26 18:16:00.106] [23212] *** RESET [0 ms]
+[11.12.26 18:16:00.118] [23212] Config-file [e:\cornevai papka\ogsr\radiophobia 3\_appdata_\user_ogsr.ltx] saved successfully
+[11.12.26 18:16:02.091] [23212] * MEMORY USAGE: 0 K
+[11.12.26 18:16:02.091] [23212] * End of synchronization A[1] R[1]
+[11.12.26 18:16:07.129] [23212] CGameGraph load started...
+[11.12.26 18:16:08.573] [23212] CGameGraph load started...
+[11.12.26 18:16:08.613] [23212] ~ ObjectResources unload...
+[11.12.26 18:16:08.613] [23212] ~ ObjectResources - base: 2326, 4089900 K
+[11.12.26 18:16:08.613] [23212] ~ ObjectResources - lmap: 5, 5120 K
+[11.12.26 18:16:09.453] [23212] ~ ObjectResources unload completed!
+[11.12.26 18:16:09.453] [23212] ~ ObjectResources - base: 2326, 4089900 K
+[11.12.26 18:16:09.453] [23212] ~ ObjectResources - lmap: 5, 5120 K
+[11.12.26 18:16:09.630] [23212] --LUA version: [LuaJIT 2.1.0-beta3]
+[11.12.26 18:16:09.631] [23212] get_current_kx()=0.75
+[11.12.26 18:16:09.647] [23212] * phase time: 66 ms
+[11.12.26 18:16:09.647] [23212] * phase cmem: 0 K
+[11.12.26 18:16:09.652] [23212] * Loading spawn registry...
+[11.12.26 18:16:09.655] [23212] CGameGraph load started...
+[11.12.26 18:16:09.978] [23212] build_story_spawns start...
+[11.12.26 18:16:09.983] [23212] * 8722 spawn points are successfully loaded
+[11.12.26 18:16:09.983] [23212] * Loading objects...
+[11.12.26 18:16:10.276] [23212] * 21503 objects are successfully loaded
+[11.12.26 18:16:10.306] [23212] --['ogse_signals'] ...Init Signals Manager...
+[11.12.26 18:16:10.329] [23212] [ledge-grabbing] module attached to OGSE signals
+[11.12.26 18:16:10.334] [23212] Config loaded from file e:\cornevai papka\ogsr\radiophobia 3\_appdata_\rad3_cfg.ltx
+[11.12.26 18:16:10.340] [23212] !![CInifile::Load] Skip line [max_item_mass			= 50.0] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\tuning\ogse_config.ltx]
+[11.12.26 18:16:10.699] [23212] ~~[smart_terrain 'prof_petrov']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\prof_petrov.ltx']
+[11.12.26 18:16:10.703] [23212] ~~[smart_terrain 'albert']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\albert.ltx']
+[11.12.26 18:16:10.704] [23212] ~~[smart_terrain 'shaman']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\shaman.ltx']
+[11.12.26 18:16:10.708] [23212] ~~[smart_terrain 'mamay']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\bandits\mamay.ltx']
+[11.12.26 18:16:10.709] [23212] ~~[smart_terrain 'sufferot']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sufferot.ltx']
+[11.12.26 18:16:10.709] [23212] ~~[smart_terrain 'yuriy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\yuriy.ltx']
+[11.12.26 18:16:10.709] [23212] ~~[smart_terrain 'buiniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\buiniy.ltx']
+[11.12.26 18:16:10.714] [23212] ~~[smart_terrain 'pri_merc_1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_1.ltx']
+[11.12.26 18:16:10.714] [23212] ~~[smart_terrain 'pri_merc_2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_2.ltx']
+[11.12.26 18:16:10.714] [23212] ~~[smart_terrain 'pri_merc_3']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_3.ltx']
+[11.12.26 18:16:10.715] [23212] ~~[smart_terrain 'kandibober']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\kandibober.ltx']
+[11.12.26 18:16:10.718] [23212] ~~[smart_terrain 'lucky']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\lucky.ltx']
+[11.12.26 18:16:10.720] [23212] ~~[smart_terrain 'arheolog']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\arheolog.ltx']
+[11.12.26 18:16:10.722] [23212] ~~[smart_terrain 'troll']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\troll.ltx']
+[11.12.26 18:16:10.727] [23212] ~~[smart_terrain 'red_shuhart']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\red_shuhart.ltx']
+[11.12.26 18:16:10.738] [23212] ~~[smart_terrain 'opasniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\opasniy.ltx']
+[11.12.26 18:16:10.772] [23212] ~~[smart_terrain 'mahnowec']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\mahnowec.ltx']
+[11.12.26 18:16:10.772] [23212] ~~[smart_terrain 'military_trader']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\military_trader.ltx']
+[11.12.26 18:16:10.775] [23212] ~~[smart_terrain 'nikita']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\nikita.ltx']
+[11.12.26 18:16:10.776] [23212] ~~[smart_terrain 'basta_stalker']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\basta_stalker.ltx']
+[11.12.26 18:16:10.778] [23212] ~~[smart_terrain 'borch']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\borch.ltx']
+[11.12.26 18:16:10.779] [23212] ~~[smart_terrain 'grigor']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\grigor.ltx']
+[11.12.26 18:16:10.779] [23212] ~~[smart_terrain 'kaligula']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\kaligula.ltx']
+[11.12.26 18:16:10.779] [23212] ~~[smart_terrain 'neron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\neron.ltx']
+[11.12.26 18:16:10.783] [23212] ~~[smart_terrain 'hitruga']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hitruga.ltx']
+[11.12.26 18:16:10.784] [23212] ~~[smart_terrain 'cherv']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\cherv.ltx']
+[11.12.26 18:16:10.786] [23212] ~~[smart_terrain 'esc_blokpost_commander']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\blockpost_commander.ltx']
+[11.12.26 18:16:10.788] [23212] ~~[smart_terrain 'stas_chujoi']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\stas_chujoi.ltx']
+[11.12.26 18:16:10.789] [23212] ~~[smart_terrain 'leha_slon']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\leha_slon.ltx']
+[11.12.26 18:16:10.789] [23212] ~~[smart_terrain 'nastavnik']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\nastavnik.ltx']
+[11.12.26 18:16:10.790] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_1.ltx']
+[11.12.26 18:16:10.793] [23212] ~~[smart_terrain 'voron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\voron.ltx']
+[11.12.26 18:16:10.797] [23212] ~~[smart_terrain 'rad_prip_teleport_cache_quard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\ahill.ltx']
+[11.12.26 18:16:10.797] [23212] ~~[smart_terrain 'rad_prip_teleport_guard1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_1.ltx']
+[11.12.26 18:16:10.797] [23212] ~~[smart_terrain 'rad_prip_teleport_guard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_2.ltx']
+[11.12.26 18:16:10.797] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_3.ltx']
+[11.12.26 18:16:10.798] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_4.ltx']
+[11.12.26 18:16:10.798] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_2.ltx']
+[11.12.26 18:16:10.806] [23212] * 6 script vars are successfully loaded
+[11.12.26 18:16:10.814] [23212] ~~[CVirtualFileReader::CVirtualFileReader] Found empty file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_general.ltx]
+[11.12.26 18:16:10.821] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 18:16:10.821] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 18:16:11.028] [23212] * Game solaf_quicksave_2 is successfully loaded from file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\solaf_quicksave_2.sav' (1.380s)
+[11.12.26 18:16:11.028] [23212] * phase time: 1381 ms
+[11.12.26 18:16:11.028] [23212] * phase cmem: 0 K
+[11.12.26 18:16:11.029] [23212] * phase time: 0 ms
+[11.12.26 18:16:11.029] [23212] * phase cmem: 0 K
+[11.12.26 18:16:11.045] [23212] * phase time: 16 ms
+[11.12.26 18:16:11.045] [23212] * phase cmem: 0 K
+[11.12.26 18:16:11.045] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:16:11.045] [23212] ####################[+MIMALLOC+]####################
+[11.12.26 18:16:11.045] [23212] subproc 0
+[11.12.26 18:16:11.045] [23212]  pages           peak       total     current       block      total#
+[11.12.26 18:16:11.045] [23212]   touched   :     0           0           0                                ok
+[11.12.26 18:16:11.045] [23212]   pages     :    15.0 K      38.9 K      13.7 K
+[11.12.26 18:16:11.045] [23212]   abandoned :    13.6 K      39.0 K      12.2 K
+[11.12.26 18:16:11.045] [23212]   reclaima  :    83
+[11.12.26 18:16:11.045] [23212]   reclaimf  :    24.4 K
+[11.12.26 18:16:11.045] [23212]   reabandon :   284
+[11.12.26 18:16:11.045] [23212]   waits     :     0
+[11.12.26 18:16:11.045] [23212]   extended  :     0
+[11.12.26 18:16:11.045] [23212]   retire    :   179.4 K
+[11.12.26 18:16:11.045] [23212]   searches  :     2.2 avg
+[11.12.26 18:16:11.045] [23212]  arenas          peak       total     current       block      total#
+[11.12.26 18:16:11.045] [23212]   reserved  :     7.0 GiB     7.0 GiB     7.0 GiB
+[11.12.26 18:16:11.045] [23212]   committed :     6.4 GiB     7.2 GiB     6.4 GiB
+[11.12.26 18:16:11.045] [23212]   reset     :     0
+[11.12.26 18:16:11.045] [23212]   purged    :   831.4 MiB
+[11.12.26 18:16:11.045] [23212]   arenas    :     7
+[11.12.26 18:16:11.045] [23212]   rollback  :     0
+[11.12.26 18:16:11.045] [23212]   mmaps     :    25
+[11.12.26 18:16:11.045] [23212]   commits   :    16.3 K
+[11.12.26 18:16:11.045] [23212]   resets    :     0
+[11.12.26 18:16:11.045] [23212]   purges    :     2.1 K
+[11.12.26 18:16:11.045] [23212]   guarded   :     0
+[11.12.26 18:16:11.045] [23212]   theaps    :    38          38          37
+[11.12.26 18:16:11.045] [23212]   heaps     :     1           1           1
+[11.12.26 18:16:11.045] [23212]   heap waits:     0
+[11.12.26 18:16:11.045] [23212]  process         peak       total     current       block      total#
+[11.12.26 18:16:11.045] [23212]   threads   :    38          38          37
+[11.12.26 18:16:11.045] [23212]   numa nodes:     1
+[11.12.26 18:16:11.045] [23212]   elapsed   :   263.252 s
+[11.12.26 18:16:11.045] [23212]   process   : user: 408.437 s, system: 16.578 s, faults: 2752666, peak rss: 1.8 GiB, peak commit: 13.7 GiB
+[11.12.26 18:16:11.045] [23212] ####################[-MIMALLOC-]####################
+[11.12.26 18:16:11.045] [23212] [24367MB] physical memory installed, [12081MB] available, [50] percent of memory in use
+[11.12.26 18:16:11.045] [23212] PageFile total: [8087MB], free~ [4045MB]
+[11.12.26 18:16:11.046] [23212] Engine memory usage (Working Set): [1630MB], peak: [1893MB]
+[11.12.26 18:16:11.046] [23212] Engine memory usage (Commit Charge): [13511MB], peak: [14057MB]
+[11.12.26 18:16:11.046] [23212] --------------------------------------------------------------------------------
+[11.12.26 18:16:11.050] [23212] * [ D3D ]: textures count [2330]
+[11.12.26 18:16:11.050] [23212] * [ D3D ]: textures[4094445 K]
+[11.12.26 18:16:11.050] [23212] * [x-ray]: process heap[0 K], render[0 K]
+[11.12.26 18:16:11.050] [23212] * [x-ray]: economy: strings[56204 K], smem[85464 K]
+[11.12.26 18:16:11.099] [23212] ----==<| Printing storage usage information |>==--
+[11.12.26 18:16:11.099] [23212] ~~[1]: total space = [8000], free space = [1], items count = [5]
+[11.12.26 18:16:11.099] [23212] ~~[2]: total space = [8000], free space = [0], items count = [6]
+[11.12.26 18:16:11.099] [23212] ~~[3]: total space = [8000], free space = [2256], items count = [47]
+[11.12.26 18:16:11.099] [23212] ----==<| Printing storage usage information - END |>==--
+[11.12.26 18:16:11.124] [23212] ['ogse_st_mgr']: 'ogse_st_mgr.delayed_fun_start': 73 timers loaded
+[11.12.26 18:16:11.124] [23212] ['ogse_st_mgr']: 73 all timers loaded
+[11.12.26 18:16:11.132] [23212] [dsh_cop_weather]: DynamicForecast: default loaded: 16 items
+[11.12.26 18:16:11.133] [23212] [dsh_cop_weather]: StaticForecast: default loaded: 45 items
+[11.12.26 18:16:11.135] [23212] g_game_difficulty gd_veteran
+[11.12.26 18:16:11.135] [23212] g_hit_pwr_modif 1
+[11.12.26 18:16:11.135] [23212] g_dispersion_base 2
+[11.12.26 18:16:11.135] [23212] g_dispersion_factor 3.5
+[11.12.26 18:16:11.545] [23212] ~~['ogse_signals']: signal ['on_spawn'] is too slow: [0.41 s.]
+[11.12.26 18:16:11.545] [23212] ~~  slot: ['rad_respawn.518'], time: [0.39 s.]
+[11.12.26 18:16:11.837] [23212] ! Unknown command: :INFO: There is an 21502 ID's in use at that moment
+[11.12.26 18:16:12.670] [23212] ! Skip BOM for file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\ai_additions\corpse_detection.ltx]
+[11.12.26 18:16:12.686] [23212] ! Unknown command: r3_dynamic_wet_surfaces_sm_res
+[11.12.26 18:16:12.686] [23212] ! Unknown command: r2_exp_donttest_shad
+[11.12.26 18:16:12.781] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name00] level_vertex_id[4294967295] -> 8328
+[11.12.26 18:16:12.804] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name01] level_vertex_id[4294967295] -> 91690
+[11.12.26 18:16:12.827] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name14|sig=fly_end] level_vertex_id[4294967295] -> 182083
+[11.12.26 18:16:12.842] [23212] !!['xr_gulag'] smart_terrain not found in ['escape_trader']
+[11.12.26 18:16:13.739] [23212] ! [CSpaceRestrictor::net_Spawn]: zone_particles_dust has no shapes
+[11.12.26 18:16:13.769] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [25015 KB]
+[11.12.26 18:16:13.791] [23212] [ledge-grabbing] initialized: actor='0' camera_height=1.680 input='both' debug='false'
+[11.12.26 18:16:13.791] [23212] [ledge-grabbing] first controller update
+[11.12.26 18:16:13.809] [23212] [dsh_cop_weather]: restore time_factor: 0 -> 6
+[11.12.26 18:16:13.809] [23212] [dsh_cop_weather]: time diff on first update is -0
+[11.12.26 18:16:13.816] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [310], wind_direction: [4.1887903213501], m_fSunShaftsIntensity: [0.27790001034737]
+[11.12.26 18:16:13.816] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [194], wind_direction: [1.9547687768936], m_fSunShaftsIntensity: [0.28090000152588]
+[11.12.26 18:16:14.965] [23212] * MEMORY USAGE: 0 K
+[11.12.26 18:16:14.965] [23212] * End of synchronization A[1] R[1]
+[11.12.26 18:16:14.975] [23212] * phase time: 3946 ms
+[11.12.26 18:16:14.975] [23212] * phase cmem: 0 K
+[11.12.26 18:16:32.392] [22768] !!['xr_gulag'] smart_terrain not found in ['esc_stalker_respawn_121517']
+[11.12.26 18:16:39.940] [23212] ['ogse_st_mgr']: 'ogse_st_mgr.delayed_fun_start': 74 timers saved
+[11.12.26 18:16:39.940] [23212] ['ogse_st_mgr']: 74 all timers saved
+[11.12.26 18:16:39.942] [23212] [dsh_cop_weather]: DynamicForecast: default saved: 16 items
+[11.12.26 18:16:39.943] [23212] [dsh_cop_weather]: StaticForecast: default saved: 45 items
+[11.12.26 18:16:39.949] [23212] * Saving spawns...
+[11.12.26 18:16:39.949] [23212] * Saving objects...
+[11.12.26 18:16:39.988] [23212] * 21514 objects are successfully saved
+[11.12.26 18:16:39.988] [23212] * 6 script vars are successfully saved
+[11.12.26 18:16:40.000] [23212] * Game                               -          .sav is successfully saved to file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\                              -          .sav'
+[11.12.26 18:16:40.000] [23212] ~~['ogse_signals']: signal ['on_update'] is too slow: [0.06 s.]
+[11.12.26 18:16:40.000] [23212] ~~  slot: ['ogsr_quick_saveload.56'], time: [0.06 s.]
+[11.12.26 18:16:40.011] [23212] [dsh_cop_weather]: time diff after save is -0
+[11.12.26 18:16:42.485] [23212] * [CPatrolPathStorage::safe_path]: path[heli_sleep] pp[wp00|sig=heli_sig] level_vertex_id[4294967295] -> 160718
+[11.12.26 18:16:45.026] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26050 KB]
+[11.12.26 18:16:50.431] [23212] * [CPatrolPathStorage::safe_path]: path[heli_sleep2] pp[wp00] level_vertex_id[4294967295] -> 188056
+[11.12.26 18:16:50.431] [23212] ! Single item [esc_heli] took whole update frame!!!
+[11.12.26 19:02:08.009] [23212] CGameGraph load started...
+[11.12.26 19:02:08.739] [23212] CGameGraph load started...
+[11.12.26 19:02:13.006] [23212] CGameGraph load started...
+[11.12.26 19:02:13.035] [23212] ~ ObjectResources unload...
+[11.12.26 19:02:13.035] [23212] ~ ObjectResources - base: 2338, 4179758 K
+[11.12.26 19:02:13.035] [23212] ~ ObjectResources - lmap: 5, 5120 K
+[11.12.26 19:02:13.913] [23212] ~ ObjectResources unload completed!
+[11.12.26 19:02:13.913] [23212] ~ ObjectResources - base: 2338, 4179758 K
+[11.12.26 19:02:13.913] [23212] ~ ObjectResources - lmap: 5, 5120 K
+[11.12.26 19:02:14.085] [23212] --LUA version: [LuaJIT 2.1.0-beta3]
+[11.12.26 19:02:14.085] [23212] get_current_kx()=0.75
+[11.12.26 19:02:14.101] [23212] * phase time: 59 ms
+[11.12.26 19:02:14.101] [23212] * phase cmem: 0 K
+[11.12.26 19:02:14.106] [23212] * Loading spawn registry...
+[11.12.26 19:02:14.109] [23212] CGameGraph load started...
+[11.12.26 19:02:14.441] [23212] build_story_spawns start...
+[11.12.26 19:02:14.446] [23212] * 8722 spawn points are successfully loaded
+[11.12.26 19:02:14.447] [23212] * Loading objects...
+[11.12.26 19:02:14.751] [23212] * 21503 objects are successfully loaded
+[11.12.26 19:02:14.784] [23212] --['ogse_signals'] ...Init Signals Manager...
+[11.12.26 19:02:14.808] [23212] [ledge-grabbing] module attached to OGSE signals
+[11.12.26 19:02:14.814] [23212] Config loaded from file e:\cornevai papka\ogsr\radiophobia 3\_appdata_\rad3_cfg.ltx
+[11.12.26 19:02:14.819] [23212] !![CInifile::Load] Skip line [max_item_mass			= 50.0] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\tuning\ogse_config.ltx]
+[11.12.26 19:02:15.167] [23212] ~~[smart_terrain 'prof_petrov']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\prof_petrov.ltx']
+[11.12.26 19:02:15.172] [23212] ~~[smart_terrain 'albert']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\albert.ltx']
+[11.12.26 19:02:15.173] [23212] ~~[smart_terrain 'shaman']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\shaman.ltx']
+[11.12.26 19:02:15.178] [23212] ~~[smart_terrain 'mamay']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\bandits\mamay.ltx']
+[11.12.26 19:02:15.178] [23212] ~~[smart_terrain 'sufferot']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sufferot.ltx']
+[11.12.26 19:02:15.178] [23212] ~~[smart_terrain 'yuriy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\yuriy.ltx']
+[11.12.26 19:02:15.179] [23212] ~~[smart_terrain 'buiniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\buiniy.ltx']
+[11.12.26 19:02:15.183] [23212] ~~[smart_terrain 'pri_merc_1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_1.ltx']
+[11.12.26 19:02:15.184] [23212] ~~[smart_terrain 'pri_merc_2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_2.ltx']
+[11.12.26 19:02:15.184] [23212] ~~[smart_terrain 'pri_merc_3']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\pri_mercs\pri_merc_3.ltx']
+[11.12.26 19:02:15.184] [23212] ~~[smart_terrain 'kandibober']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\kandibober.ltx']
+[11.12.26 19:02:15.188] [23212] ~~[smart_terrain 'lucky']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\lucky.ltx']
+[11.12.26 19:02:15.190] [23212] ~~[smart_terrain 'arheolog']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\arheolog.ltx']
+[11.12.26 19:02:15.192] [23212] ~~[smart_terrain 'troll']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\troll.ltx']
+[11.12.26 19:02:15.196] [23212] ~~[smart_terrain 'red_shuhart']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\red_shuhart.ltx']
+[11.12.26 19:02:15.207] [23212] ~~[smart_terrain 'opasniy']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\opasniy.ltx']
+[11.12.26 19:02:15.241] [23212] ~~[smart_terrain 'mahnowec']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\mahnowec.ltx']
+[11.12.26 19:02:15.242] [23212] ~~[smart_terrain 'military_trader']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\military_trader.ltx']
+[11.12.26 19:02:15.244] [23212] ~~[smart_terrain 'nikita']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\nikita.ltx']
+[11.12.26 19:02:15.245] [23212] ~~[smart_terrain 'basta_stalker']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\basta_stalker.ltx']
+[11.12.26 19:02:15.248] [23212] ~~[smart_terrain 'borch']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\borch.ltx']
+[11.12.26 19:02:15.248] [23212] ~~[smart_terrain 'grigor']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\grigor.ltx']
+[11.12.26 19:02:15.249] [23212] ~~[smart_terrain 'kaligula']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\kaligula.ltx']
+[11.12.26 19:02:15.249] [23212] ~~[smart_terrain 'neron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\strelka_quest\neron.ltx']
+[11.12.26 19:02:15.253] [23212] ~~[smart_terrain 'hitruga']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hitruga.ltx']
+[11.12.26 19:02:15.254] [23212] ~~[smart_terrain 'cherv']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\hunters\cherv.ltx']
+[11.12.26 19:02:15.256] [23212] ~~[smart_terrain 'esc_blokpost_commander']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\blockpost_commander.ltx']
+[11.12.26 19:02:15.258] [23212] ~~[smart_terrain 'stas_chujoi']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\stas_chujoi.ltx']
+[11.12.26 19:02:15.258] [23212] ~~[smart_terrain 'leha_slon']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\leha_slon.ltx']
+[11.12.26 19:02:15.259] [23212] ~~[smart_terrain 'nastavnik']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\nastavnik.ltx']
+[11.12.26 19:02:15.260] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_1.ltx']
+[11.12.26 19:02:15.261] [23212] ~~[smart_terrain 'voron']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\voron.ltx']
+[11.12.26 19:02:15.266] [23212] ~~[smart_terrain 'rad_prip_teleport_cache_quard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\ahill.ltx']
+[11.12.26 19:02:15.266] [23212] ~~[smart_terrain 'rad_prip_teleport_guard1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_1.ltx']
+[11.12.26 19:02:15.267] [23212] ~~[smart_terrain 'rad_prip_teleport_guard2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_2.ltx']
+[11.12.26 19:02:15.267] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper1']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_3.ltx']
+[11.12.26 19:02:15.267] [23212] ~~[smart_terrain 'rad_prip_teleport_kamper2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\paladin_sila_4.ltx']
+[11.12.26 19:02:15.267] [23212] ~~[smart_terrain 'rad_prip_teleport_patroler2']: Smart section not found in spawn_ini(). Will be used logic file: ['scripts\sila\razved_sila_2.ltx']
+[11.12.26 19:02:15.275] [23212] * 6 script vars are successfully loaded
+[11.12.26 19:02:15.284] [23212] ~~[CVirtualFileReader::CVirtualFileReader] Found empty file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_general.ltx]
+[11.12.26 19:02:15.290] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 19:02:15.290] [23212] !![CInifile::Load] Skip line [-------------------------] in file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\gulag_mil_dolg.ltx]
+[11.12.26 19:02:15.488] [23212] * Game solaf_quicksave_2 is successfully loaded from file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\solaf_quicksave_2.sav' (1.386s)
+[11.12.26 19:02:15.488] [23212] * phase time: 1386 ms
+[11.12.26 19:02:15.488] [23212] * phase cmem: 0 K
+[11.12.26 19:02:15.489] [23212] * phase time: 0 ms
+[11.12.26 19:02:15.489] [23212] * phase cmem: 0 K
+[11.12.26 19:02:15.505] [23212] * phase time: 16 ms
+[11.12.26 19:02:15.505] [23212] * phase cmem: 0 K
+[11.12.26 19:02:15.505] [23212] --------------------------------------------------------------------------------
+[11.12.26 19:02:15.505] [23212] ####################[+MIMALLOC+]####################
+[11.12.26 19:02:15.505] [23212] subproc 0
+[11.12.26 19:02:15.505] [23212]  pages           peak       total     current       block      total#
+[11.12.26 19:02:15.505] [23212]   touched   :     0           0           0                                ok
+[11.12.26 19:02:15.505] [23212]   pages     :    15.1 K      48.1 K      13.8 K
+[11.12.26 19:02:15.505] [23212]   abandoned :    13.7 K      50.0 K      12.3 K
+[11.12.26 19:02:15.505] [23212]   reclaima  :   166
+[11.12.26 19:02:15.505] [23212]   reclaimf  :    35.1 K
+[11.12.26 19:02:15.505] [23212]   reabandon :   378
+[11.12.26 19:02:15.505] [23212]   waits     :     0
+[11.12.26 19:02:15.505] [23212]   extended  :     0
+[11.12.26 19:02:15.505] [23212]   retire    :   215.1 K
+[11.12.26 19:02:15.505] [23212]   searches  :     2.2 avg
+[11.12.26 19:02:15.505] [23212]  arenas          peak       total     current       block      total#
+[11.12.26 19:02:15.505] [23212]   reserved  :     7.0 GiB     7.0 GiB     7.0 GiB
+[11.12.26 19:02:15.505] [23212]   committed :     6.4 GiB     7.4 GiB     6.4 GiB
+[11.12.26 19:02:15.506] [23212]   reset     :     0
+[11.12.26 19:02:15.506] [23212]   purged    :  1010.3 MiB
+[11.12.26 19:02:15.506] [23212]   arenas    :     7
+[11.12.26 19:02:15.506] [23212]   rollback  :     0
+[11.12.26 19:02:15.506] [23212]   mmaps     :    25
+[11.12.26 19:02:15.506] [23212]   commits   :    17.9 K
+[11.12.26 19:02:15.506] [23212]   resets    :     0
+[11.12.26 19:02:15.506] [23212]   purges    :     2.7 K
+[11.12.26 19:02:15.506] [23212]   guarded   :     0
+[11.12.26 19:02:15.506] [23212]   theaps    :    38          38          37
+[11.12.26 19:02:15.506] [23212]   heaps     :     1           1           1
+[11.12.26 19:02:15.506] [23212]   heap waits:     0
+[11.12.26 19:02:15.506] [23212]  process         peak       total     current       block      total#
+[11.12.26 19:02:15.506] [23212]   threads   :    38          38          37
+[11.12.26 19:02:15.506] [23212]   numa nodes:     1
+[11.12.26 19:02:15.506] [23212]   elapsed   :  3027.712 s
+[11.12.26 19:02:15.506] [23212]   process   : user: 4265.421 s, system: 28.234 s, faults: 2984407, peak rss: 1.8 GiB, peak commit: 13.7 GiB
+[11.12.26 19:02:15.506] [23212] ####################[-MIMALLOC-]####################
+[11.12.26 19:02:15.506] [23212] [24367MB] physical memory installed, [13236MB] available, [45] percent of memory in use
+[11.12.26 19:02:15.506] [23212] PageFile total: [8087MB], free~ [4102MB]
+[11.12.26 19:02:15.506] [23212] Engine memory usage (Working Set): [1619MB], peak: [1893MB]
+[11.12.26 19:02:15.506] [23212] Engine memory usage (Commit Charge): [13695MB], peak: [14057MB]
+[11.12.26 19:02:15.506] [23212] --------------------------------------------------------------------------------
+[11.12.26 19:02:15.510] [23212] * [ D3D ]: textures count [2342]
+[11.12.26 19:02:15.510] [23212] * [ D3D ]: textures[4184302 K]
+[11.12.26 19:02:15.510] [23212] * [x-ray]: process heap[0 K], render[0 K]
+[11.12.26 19:02:15.510] [23212] * [x-ray]: economy: strings[56229 K], smem[89233 K]
+[11.12.26 19:02:15.564] [23212] ----==<| Printing storage usage information |>==--
+[11.12.26 19:02:15.564] [23212] ~~[1]: total space = [8000], free space = [1], items count = [5]
+[11.12.26 19:02:15.564] [23212] ~~[2]: total space = [8000], free space = [0], items count = [6]
+[11.12.26 19:02:15.564] [23212] ~~[3]: total space = [8000], free space = [2256], items count = [47]
+[11.12.26 19:02:15.564] [23212] ----==<| Printing storage usage information - END |>==--
+[11.12.26 19:02:15.589] [23212] ['ogse_st_mgr']: 'ogse_st_mgr.delayed_fun_start': 73 timers loaded
+[11.12.26 19:02:15.589] [23212] ['ogse_st_mgr']: 73 all timers loaded
+[11.12.26 19:02:15.597] [23212] [dsh_cop_weather]: DynamicForecast: default loaded: 16 items
+[11.12.26 19:02:15.598] [23212] [dsh_cop_weather]: StaticForecast: default loaded: 45 items
+[11.12.26 19:02:15.600] [23212] g_game_difficulty gd_veteran
+[11.12.26 19:02:15.600] [23212] g_hit_pwr_modif 1
+[11.12.26 19:02:15.600] [23212] g_dispersion_base 2
+[11.12.26 19:02:15.600] [23212] g_dispersion_factor 3.5
+[11.12.26 19:02:16.032] [23212] ~~['ogse_signals']: signal ['on_spawn'] is too slow: [0.43 s.]
+[11.12.26 19:02:16.032] [23212] ~~  slot: ['rad_respawn.518'], time: [0.41 s.]
+[11.12.26 19:02:16.333] [23212] ! Unknown command: :INFO: There is an 21502 ID's in use at that moment
+[11.12.26 19:02:17.185] [23212] ! Skip BOM for file [e:\cornevai papka\ogsr\radiophobia 3\gamedata\config\misc\ai_additions\corpse_detection.ltx]
+[11.12.26 19:02:17.200] [23212] ! Unknown command: r3_dynamic_wet_surfaces_sm_res
+[11.12.26 19:02:17.200] [23212] ! Unknown command: r2_exp_donttest_shad
+[11.12.26 19:02:17.296] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name00] level_vertex_id[4294967295] -> 8328
+[11.12.26 19:02:17.318] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name01] level_vertex_id[4294967295] -> 91690
+[11.12.26 19:02:17.341] [23212] * [CPatrolPathStorage::safe_path]: path[heli_fly] pp[name14|sig=fly_end] level_vertex_id[4294967295] -> 182083
+[11.12.26 19:02:17.357] [23212] !!['xr_gulag'] smart_terrain not found in ['escape_trader']
+[11.12.26 19:02:18.279] [23212] ! [CSpaceRestrictor::net_Spawn]: zone_particles_dust has no shapes
+[11.12.26 19:02:18.304] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26008 KB]
+[11.12.26 19:02:18.320] [23212] [ledge-grabbing] initialized: actor='0' camera_height=1.680 input='both' debug='false'
+[11.12.26 19:02:18.320] [23212] [ledge-grabbing] first controller update
+[11.12.26 19:02:18.337] [23212] [dsh_cop_weather]: restore time_factor: 0 -> 6
+[11.12.26 19:02:18.337] [23212] [dsh_cop_weather]: time diff on first update is -0
+[11.12.26 19:02:18.344] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [159], wind_direction: [5.9864792823792], m_fSunShaftsIntensity: [0.19140000641346]
+[11.12.26 19:02:18.344] [23212] --['dsh_cop_weather']['clear3'] wind_velocity: [209], wind_direction: [0.034906584769487], m_fSunShaftsIntensity: [0.059999998658895]
+[11.12.26 19:02:19.493] [23212] * MEMORY USAGE: 0 K
+[11.12.26 19:02:19.493] [23212] * End of synchronization A[1] R[1]
+[11.12.26 19:02:19.504] [23212] * phase time: 4015 ms
+[11.12.26 19:02:19.504] [23212] * phase cmem: 0 K
+[11.12.26 19:02:31.504] [22900] !!['xr_gulag'] smart_terrain not found in ['esc_stalker_respawn_121509']
+[11.12.26 19:02:41.652] [23212] * [CPatrolPathStorage::safe_path]: path[heli_sleep] pp[wp00|sig=heli_sig] level_vertex_id[4294967295] -> 160718
+[11.12.26 19:02:44.049] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26591 KB]
+[11.12.26 19:02:44.966] [23212] ['ogse_st_mgr']: 'ogse_st_mgr.delayed_fun_start': 73 timers saved
+[11.12.26 19:02:44.966] [23212] ['ogse_st_mgr']: 73 all timers saved
+[11.12.26 19:02:44.969] [23212] [dsh_cop_weather]: DynamicForecast: default saved: 16 items
+[11.12.26 19:02:44.969] [23212] [dsh_cop_weather]: StaticForecast: default saved: 45 items
+[11.12.26 19:02:44.976] [23212] * Saving spawns...
+[11.12.26 19:02:44.976] [23212] * Saving objects...
+[11.12.26 19:02:45.015] [23212] * 21500 objects are successfully saved
+[11.12.26 19:02:45.015] [23212] * 6 script vars are successfully saved
+[11.12.26 19:02:45.023] [23212] * Game                               -          .sav is successfully saved to file 'e:\cornevai papka\ogsr\radiophobia 3\_appdata_\savedgames\                              -          .sav'
+[11.12.26 19:02:45.023] [23212] ~~['ogse_signals']: signal ['on_update'] is too slow: [0.06 s.]
+[11.12.26 19:02:45.023] [23212] ~~  slot: ['ogsr_quick_saveload.56'], time: [0.06 s.]
+[11.12.26 19:02:45.033] [23212] [dsh_cop_weather]: time diff after save is -0
+[11.12.26 19:02:50.967] [23212] * [CPatrolPathStorage::safe_path]: path[heli_sleep2] pp[wp00] level_vertex_id[4294967295] -> 188056
+[11.12.26 19:02:50.967] [23212] ! Single item [esc_heli] took whole update frame!!!
+[11.12.26 19:03:14.058] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26971 KB]
+[11.12.26 19:03:35.224] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\wot_sounds\shotgun_take_1.ogg]
+[11.12.26 19:03:42.172] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\wot_sounds\rifle_take_2.ogg]
+[11.12.26 19:03:44.065] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26255 KB]
+[11.12.26 19:03:56.711] [23212] --Compiling shader [deffer_model_hud_flat_2] [vs_5_0] [main]
+[11.12.26 19:04:08.315] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_show.ogg]
+[11.12.26 19:04:08.315] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_show.ogg]
+[11.12.26 19:04:08.769] [23212] ! Invalid ogg-comment, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_hide.ogg]
+[11.12.26 19:04:08.769] [23212] ! Invalid ogg-comment version, file: [e:\cornevai papka\ogsr\radiophobia 3\gamedata\sounds\weapons\liz_knife_hide.ogg]
+[11.12.26 19:04:14.066] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26320 KB]
+[11.12.26 19:04:44.067] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26645 KB]
+[11.12.26 19:05:01.095] [23212] ! Single item [trader_pribor_0002] took whole update frame!!!
+[11.12.26 19:05:14.080] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26319 KB]
+[11.12.26 19:05:52.057] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26832 KB]
+[11.12.26 19:06:22.063] [23212] ##['ogsr_memory_control'] MEMORY USAGE: [26108 KB]
+[11.12.26 19:06:22.227] [22892] ********************************************************************************
+[11.12.26 19:06:22.227] [22892] !![LogStackTrace] Thread: [TTAPI thread id5], ExceptionCode: [c0000005], ExceptionAddress: [00007FF767CBCB53]
+[11.12.26 19:06:22.227] [22892] !! Memory operation: [0] (0=read, 1=write, 8=execute), Address: [0000000000000808]
+[11.12.26 19:06:22.236] [22892] TTAPI stack trace:
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF767CBCB53], Fun: [snscanf_s()] + [36499 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF767CBD0ED], Fun: [snscanf_s()] + [37933 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF767CBE342], Fun: [snscanf_s()] + [42626 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF7672FC8B1], Fun: [vsnprintf()] + [2534177 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF767017154], Fun: [vsprintf_s()] + [11156 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF766FEC557], Fun: [sprintf()] + [5383 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF766FEC557], Fun: [sprintf()] + [5383 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF76704E398], Fun: [vsnprintf()] + [7320 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF76704DD55], Fun: [vsnprintf()] + [5717 byte(s)]
+Module: [E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe], AddrPC.Offset: [00007FF767E6DC53], Fun: [snscanf_s()] + [1810323 byte(s)]
+Module: [C:\Windows\System32\KERNEL32.DLL], AddrPC.Offset: [00007FF9E3B0259D], Fun: [BaseThreadInitThunk()] + [29 byte(s)]
+Module: [C:\Windows\SYSTEM32\ntdll.dll], AddrPC.Offset: [00007FF9E51AAF78], Fun: [RtlUserThreadStart()] + [40 byte(s)]
+
+[11.12.26 19:06:22.236] [22892] !! Lua diagnostics skipped after native exception: VM state may be invalid.
+[11.12.26 19:06:22.236] [22892] ********************************************************************************
