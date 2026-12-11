@@ -1,49 +1,49 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
 	<string id="sleep_title_1">
-		<text>Спать до...</text>
+		<text>РЎРїР°С‚СЊ РґРѕ...</text>
 	</string>
 	<string id="sleep_warning_radiation">
-		<text>Вы не можете спать, когда у вас облучение.</text>
+		<text>Р’С‹ РЅРµ РјРѕР¶РµС‚Рµ СЃРїР°С‚СЊ, РєРѕРіРґР° Сѓ РІР°СЃ РѕР±Р»СѓС‡РµРЅРёРµ.</text>
 	</string>
 	<string id="sleep_warning_surge">
-		<text>Ты не можешь спать во время выброса.</text>
+		<text>РўС‹ РЅРµ РјРѕР¶РµС€СЊ СЃРїР°С‚СЊ РІРѕ РІСЂРµРјСЏ РІС‹Р±СЂРѕСЃР°.</text>
 	</string>
 	<string id="sleep_warning_enemy">
-		<text>Ты не можешь спать, когда вокруг враги.</text>
+		<text>РўС‹ РЅРµ РјРѕР¶РµС€СЊ СЃРїР°С‚СЊ, РєРѕРіРґР° РІРѕРєСЂСѓРі РІСЂР°РіРё.</text>
 	</string>
 	<string id="sleep_warning_satiety_or_bleeding">
-		<text>Ты не можешь спать, когда умираешь от голода или сильно истекаешь кровью.</text>
+		<text>РўС‹ РЅРµ РјРѕР¶РµС€СЊ СЃРїР°С‚СЊ, РєРѕРіРґР° СѓРјРёСЂР°РµС€СЊ РѕС‚ РіРѕР»РѕРґР° РёР»Рё СЃРёР»СЊРЅРѕ РёСЃС‚РµРєР°РµС€СЊ РєСЂРѕРІСЊСЋ.</text>
 	</string>
 	<string id="st_sleep_hours">
-		<text>ч</text>
+		<text>С‡</text>
 	</string>
 	<string id="barman_sleep_dialog_1">
-		<text>У тебя найдется свободная кровать для меня?</text>
+		<text>РЈ С‚РµР±СЏ РЅР°Р№РґРµС‚СЃСЏ СЃРІРѕР±РѕРґРЅР°СЏ РєСЂРѕРІР°С‚СЊ РґР»СЏ РјРµРЅСЏ?</text>
 	</string>
 	<string id="barman_sleep_dialog_2">
-		<text>Ну, в задней части есть место для сна, скажи охраннику, что я дал тебе разрешение. Вы можете использовать его в любое время, когда захотите.</text>
+		<text>РќСѓ, РІ Р·Р°РґРЅРµР№ С‡Р°СЃС‚Рё РµСЃС‚СЊ РјРµСЃС‚Рѕ РґР»СЏ СЃРЅР°, СЃРєР°Р¶Рё РѕС…СЂР°РЅРЅРёРєСѓ, С‡С‚Рѕ СЏ РґР°Р» С‚РµР±Рµ СЂР°Р·СЂРµС€РµРЅРёРµ. Р’С‹ РјРѕР¶РµС‚Рµ РёСЃРїРѕР»СЊР·РѕРІР°С‚СЊ РµРіРѕ РІ Р»СЋР±РѕРµ РІСЂРµРјСЏ, РєРѕРіРґР° Р·Р°С…РѕС‚РёС‚Рµ.</text>
 	</string>
 	<string id="barman_sleep_dialog_3">
-		<text>Спасибо.</text>
+		<text>РЎРїР°СЃРёР±Рѕ.</text>
 	</string>
 	<string id="guard_sleep_dialog_1_1">
-		<text>Здравствуйте, бармен разрешил мне войти.</text>
+		<text>Р—РґСЂР°РІСЃС‚РІСѓР№С‚Рµ, Р±Р°СЂРјРµРЅ СЂР°Р·СЂРµС€РёР» РјРЅРµ РІРѕР№С‚Рё.</text>
 	</string>
 	<string id="guard_sleep_dialog_1_2">
-		<text>Мне все равно. Никто туда не войдет. Конец разговора.</text>
+		<text>РњРЅРµ РІСЃРµ СЂР°РІРЅРѕ. РќРёРєС‚Рѕ С‚СѓРґР° РЅРµ РІРѕР№РґРµС‚. РљРѕРЅРµС† СЂР°Р·РіРѕРІРѕСЂР°.</text>
 	</string>
 	<string id="guard_sleep_dialog_1_3">
-		<text>Ты ведь шутишь, да?</text>
+		<text>РўС‹ РІРµРґСЊ С€СѓС‚РёС€СЊ, РґР°?</text>
 	</string>
 	<string id="guard_sleep_dialog_2_1">
-		<text>Впусти меня.</text>
+		<text>Р’РїСѓСЃС‚Рё РјРµРЅСЏ.</text>
 	</string>
 	<string id="guard_sleep_dialog_2_2">
-		<text>Опять ты?</text>
+		<text>РћРїСЏС‚СЊ С‚С‹?</text>
 	</string>
 	<string id="guard_sleep_dialog_2_3">
-		<text>Ага...</text>
+		<text>РђРіР°...</text>
 	</string>
 	
 </string_table>
