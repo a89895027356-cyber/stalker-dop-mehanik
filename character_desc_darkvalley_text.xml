@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="new_mamay_name">
+    <text>Мамай</text>
+  </string>
+  <string id="kaligula_name">
+    <text>Калигула</text>
+  </string>
+  <string id="neron_name">
+    <text>Нерон</text>
+  </string>
+  <string id="grigor_name">
+    <text>Григорович</text>
+  </string>
+  <string id="yava_name">
+    <text>Яворский</text>
+  </string>
+  <string id="ochkarik_name">
+    <text>Очкарик</text>
+  </string>
+  <string id="prohor_name">
+    <text>Прохор</text>
+  </string>
+  <string id="razved_sila_0_name">
+    <text>Разведчик</text>
+  </string>
+  <string id="hitruga_name">
+    <text>Хитрюга</text>
+  </string>
+  <string id="borch_name">
+    <text>Борщ</text>
+  </string>
+  <string id="iskatel_7_name">
+    <text>Болт</text>
+  </string>
+  <string id="iskatel_8_name">
+    <text>Козырь</text>
+  </string>
+  <string id="val_stalker_vovan_name">
+    <text>Вован</text>
+  </string>
+</string_table>

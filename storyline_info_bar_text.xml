@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="descr_bar_resque_information_1_name">
+    <text>resque information</text>
+  </string>
+  <string id="descr_bar_kill_professor_name">
+    <text>kill professor</text>
+  </string>
+  <string id="descr_bar_hunter_rifle_name">
+    <text>hunter rifle</text>
+  </string>
+  <string id="descr_bar_crazy_veterans_quest_name">
+    <text>crazy veterans quest</text>
+  </string>
+  <string id="descr_bar_dolg_community_quest_name">
+    <text>dolg test quest</text>
+  </string>
+  <string id="descr_bar_dolg_test_quest_name">
+    <text>dolg test quest</text>
+  </string>
+  <string id="descr_bar_dolg_svoboda_ambush_quest_name">
+    <text>dolg svoboda ambush quest</text>
+  </string>
+  <string id="descr_bar_dolg_svoboda_leader_kill_quest_name">
+    <text>dolg svoboda leader kill quest</text>
+  </string>
+  <string id="descr_bar_x16_documents_name">
+    <text>radar deactivate</text>
+  </string>
+  <string id="journal_after_agroprom_documents_name">
+    <text>Даные из ПДА Круглова</text>
+  </string>
+  <string id="kruglov_infa_name">
+    <text>Даные из ПДА Волкодава</text>
+  </string>
+  <string id="volkodav_infa_name">
+    <text>Даные из ПДА Арни</text>
+  </string>
+  <string id="ubit_bastu_name">
+    <text>Записная книжка Зеленого. Иногда надо быть жестоким.</text>
+  </string>
+  <string id="zeleniy_infa_name">
+    <text>Блокнот Романтика. Дайте мне понять.</text>
+  </string>
+  <string id="romantik_infa_name">
+    <text>Рукопись Сказочника. Нервы.</text>
+  </string>
+  <string id="skazochnik_infa_name">
+    <text>Заметки Сухого. По имени смерть.</text>
+  </string>
+  <string id="new_krot_shron_1_name">
+    <text>Крот. Наводка №1</text>
+  </string>
+  <string id="new_krot_shron_2_name">
+    <text>Крот. Наводка №2</text>
+  </string>
+  <string id="new_krot_shron_3_name">
+    <text>Крот. Наводка №3</text>
+  </string>
+  <string id="new_krot_shron_4_name">
+    <text>Крот. Наводка №4</text>
+  </string>
+  <string id="new_krot_shron_5_name">
+    <text>Крот. Наводка №5</text>
+  </string>
+  <string id="shaman_navodka_1_name">
+    <text>Шаман. Наводка 1</text>
+  </string>
+  <string id="shaman_navodka_2_name">
+    <text>Шаман. Наводка 2</text>
+  </string>
+  <string id="shaman_navodka_3_name">
+    <text>Шаман. Наводка 3</text>
+  </string>
+  <string id="shaman_navodka_4_name">
+    <text>Шаман. Наводка 4</text>
+  </string>
+  <string id="shaman_navodka_5_name">
+    <text>Шаман. Наводка 5</text>
+  </string>
+</string_table>

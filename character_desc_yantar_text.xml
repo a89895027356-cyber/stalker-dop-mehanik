@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="prof_petrov_name">
+    <text>Доктор Петров</text>
+  </string>
+  <string id="assistent_name">
+    <text>Ассистент Ванюшкин</text>
+  </string>
+  <string id="bacha_name">
+    <text>Майор Бачинский</text>
+  </string>
+  <string id="nikita_name">
+    <text>Никита Л.</text>
+  </string>
+  <string id="trofim_name">
+    <text>Трофим</text>
+  </string>
+  <string id="iskatel_13_name">
+    <text>Абориген</text>
+  </string>
+  <string id="iskatel_14_name">
+    <text>Боцман</text>
+  </string>
+  <string id="basta_stalker_name">
+    <text>Баста</text>
+  </string>
+  <string id="tompson_name">
+    <text>Томпсон</text>
+  </string>
+</string_table>

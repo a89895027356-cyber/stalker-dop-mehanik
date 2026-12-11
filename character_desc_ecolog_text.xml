@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="ecolog_default1_name">
+    <text>Неизвестный ученый</text>
+  </string>
+  <string id="ecolog_default1_bio">
+    <text>Научный работник. Детальная информация отсутствует.</text>
+  </string>
+  <string id="ecolog_default2_name">
+    <text>Неизвестный ученый</text>
+  </string>
+  <string id="ecolog_default2_bio">
+    <text>Научный работник. Детальная информация отсутствует.</text>
+  </string>
+  <string id="ecolog_guard_default1_name">
+    <text>Неизвестный ученый</text>
+  </string>
+  <string id="ecolog_guard_default1_bio">
+    <text>Охрана мобильного научного лагеря. Детальная информация отсутствует.</text>
+  </string>
+  <string id="ecolog_guard_default2_name">
+    <text>Неизвестный ученый</text>
+  </string>
+  <string id="ecolog_guard_default2_bio">
+    <text>Научный работник. Детальная информация отсутствует.</text>
+  </string>
+</string_table>

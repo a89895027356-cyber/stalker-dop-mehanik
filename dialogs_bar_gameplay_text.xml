@@ -1,0 +1,354 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="dialogs_bar_0">
+  <text>Давай что-нибудь про реальных пацанов.</text>
+  </string>
+ <string id="dialogs_bar_1">
+  <text>Боб Марли есть?</text>
+  </string>
+ <string id="dialogs_bar_2">
+  <text>Давай-ка "Металлику".</text>
+  </string>
+ <string id="dialogs_bar_3">
+  <text>Русский рок поставь.</text>
+  </string>
+ <string id="dialogs_bar_4">
+  <text>Давай что-нибудь под водочку.</text>
+  </string>
+ <string id="dialogs_bar_5">
+  <text>Что-нибудь про сталкеров и Зону.</text>
+  </string>
+ <string id="dialogs_bar_6">
+  <text>Старый добрый Хэви-металл...</text>
+  </string>
+ <string id="dialogs_bar_7">
+  <text>А что еще есть?</text>
+  </string>
+ <string id="dialogs_bar_8">
+  <text>Вот все что есть:</text>
+  </string>
+ <string id="dialogs_bar_9">
+  <text>Просто радио вруби. Надо погоду послушать, блин.</text>
+  </string>
+ <string id="dialogs_bar_10">
+  <text>Поставь-ка группу "acdc".</text>
+  </string>
+ <string id="dialogs_bar_11">
+  <text>А давай-ка классическую музыку.</text>
+  </string>
+ <string id="dialogs_bar_12">
+  <text>Вот я тут диск нашел, "Аномальный альбом" называеться.</text>
+  </string>
+ <string id="dialogs_bar_13">
+  <text>Группу "Black Sabbath"</text>
+  </string>
+ <string id="dialogs_bar_14">
+  <text>Техно-музыку поставь.</text>
+  </string>
+ <string id="dialogs_bar_15">
+  <text>Дискотеку 80-х.</text>
+  </string>
+ <string id="dialogs_bar_16">
+  <text>Да выбери бармен сам, что хочешь.</text>
+  </string>
+ <string id="dialogs_bar_17">
+  <text>Плати 500 рублей и заказывай:</text>
+  </string>
+ <string id="dialogs_bar_18">
+  <text>Бармен, хочу музыку заказать.</text>
+  </string>
+ <string id="dialogs_bar_19">
+  <text>Эй, Бармен, а у тебя выпить не найдется?</text>
+  </string>
+ <string id="dialogs_bar_20">
+  <text>Найдется, и сегодня за счет заведения. Только учти, первый тост за Светлого</text>
+  </string>
+ <string id="dialogs_bar_21">
+  <text>За кого?</text>
+  </string>
+ <string id="dialogs_bar_22">
+  <text>Ты что, никогда не слышал о Светлом?</text>
+  </string>
+ <string id="dialogs_bar_23">
+  <text>Нет, никогда... Кто он?</text>
+  </string>
+ <string id="dialogs_bar_24">
+  <text>Слышал, слышал...Давай пиво!</text>
+  </string>
+ <string id="dialogs_bar_25">
+  <text>Да, уважаю. Давай пиво!</text>
+  </string>
+ <string id="dialogs_bar_26">
+  <text>Вот, держи</text>
+  </string>
+ <string id="dialogs_bar_27">
+  <text>Угощаю за счёт заведения, благодари Светлого.</text>
+  </string>
+ <string id="dialogs_bar_28">
+  <text>Бармен, а что сейчас на большой земле происходит?</text>
+  </string>
+ <string id="dialogs_bar_29">
+  <text>Ничего хорошего там нет и не было.</text>
+  </string>
+ <string id="dialogs_bar_30">
+  <text>А что так? Не сложилась там у тебя судьба?</text>
+  </string>
+ <string id="bar_barmen_call home_phr_0">
+  <text>Может тебе ещё и позвонить дать?</text>
+  </string>
+ <string id="bar_barmen_call home_phr_1">
+  <text>В смысле позвонить? На большую землю что-ли? Ну давай.</text>
+  </string>
+ <string id="bar_barmen_call home_phr_2">
+  <text>Лезь на крышу, оттуда по мостикам на соседнюю, оттуда по лестнице на башню. Только колокол не разбей!</text>
+  </string>
+ <string id="bar_barmen_call home_phr_3">
+  <text>Ну ты ... даёшь.</text>
+  </string>
+ <string id="bar_barmen_call home_phr_4">
+  <text>Ладно, я пошутил. Угощайся пивом.</text>
+  </string>
+ <string id="dialogs_bar_31">
+  <text>Я передумал.</text>
+  </string>
+ <string id="dialogs_bar_32">
+  <text>Мне нужна медицинская помощь.</text>
+  </string>
+ <string id="dialogs_bar_33">
+  <text>Тааак, щас посмотрим... Ага, вот так... Да не дергайся ты, все будет нормально... Все, свободен!</text>
+  </string>
+ <string id="dialogs_bar_34">
+  <text>Спасибо, мне уже лучше.</text>
+  </string>
+ <string id="dialogs_bar_35">
+  <text>Ну, будь здоров.</text>
+  </string>
+ <string id="dialogs_bar_36">
+  <text>Я за комбезом.</text>
+  </string>
+ <string id="dialogs_bar_37">
+  <text>Забирай</text>
+  </string>
+ <string id="dialogs_bar_38">
+  <text>Я передумал</text>
+  </string>
+ <string id="dialogs_bar_39">
+  <text>Привет!</text>
+  </string>
+ <string id="dialogs_bar_40">
+  <text>Здорово. Что скажешь?</text>
+  </string>
+ <string id="dialogs_bar_41">
+  <text>Мало в Зону войти, из нее еще выйти нужно.</text>
+  </string>
+ <string id="dialogs_bar_42">
+  <text>Согласен.</text>
+  </string>
+ <string id="dialogs_bar_43">
+  <text>Как насчет хабара?</text>
+  </string>
+ <string id="dialogs_bar_44">
+  <text>Желаешь крутых тайников? Их есть у меня. Накопилось за годы сталкерства, могу скинуть наводочку, тем более, что я из Зоны уходить надумал в ближайшее время. Но и ты не оплошай - подсоби в плане артефактов.</text>
+  </string>
+ <string id="dialogs_bar_45">
+  <text>Это можно. Чего ты хочешь?</text>
+  </string>
+ <string id="dialogs_bar_46">
+  <text>Принесешь мне три "Куска мяса" - получишь наводку на схрон.</text>
+  </string>
+ <string id="dialogs_bar_47">
+  <text>Вот три "Куска мяса".</text>
+  </string>
+ <string id="dialogs_bar_48">
+  <text>У меня их нет.</text>
+  </string>
+ <string id="dialogs_bar_49">
+  <text>Отлично, слушай меня: пойдешь на Свалку, в депо. Там найдешь фундамент от старого рельсового крана, осмотри его хорошенько.</text>
+  </string>
+ <string id="dialogs_bar_50">
+  <text>Ладно.</text>
+  </string>
+ <string id="dialogs_bar_51">
+  <text>Может, еще что-то есть в плане тайников?</text>
+  </string>
+ <string id="dialogs_bar_52">
+  <text>Конечно есть. Принесешь мне две "Души" - будет и у тебя.</text>
+  </string>
+ <string id="dialogs_bar_53">
+  <text>Вот тебе две "Души".</text>
+  </string>
+ <string id="dialogs_bar_54">
+  <text>Принесу, но не сейчас.</text>
+  </string>
+ <string id="dialogs_bar_55">
+  <text>Неплохо, сталкер, артефакты ты ищешь хорошо, посмотрим, сможешь ли отыскать мой личный схрон. Он находиться в Темной долине. Там есть болотце, на нем островок, на островке дерево. Под деревом тем - схрон.</text>
+  </string>
+ <string id="dialogs_bar_56">
+  <text>Неплохо.</text>
+  </string>
+ <string id="dialogs_bar_57">
+  <text>Больше ничего нету интерестного?</text>
+  </string>
+ <string id="dialogs_bar_58">
+  <text>Есть. Дашь мне два "Кристалла" - дам тебе еще одну наводку.</text>
+  </string>
+ <string id="dialogs_bar_59">
+  <text>Держи два "Кристалла".</text>
+  </string>
+ <string id="dialogs_bar_60">
+  <text>Их еще надо найти.</text>
+  </string>
+ <string id="dialogs_bar_61">
+  <text>Так, что ж тебе дать-то такого, интерестного... Ага, вспомнил. Значит так: на Янтаре, на подходе к заводу есть старые гаражи-"ракушки". Поищи там между ними, найдешь кое-что.</text>
+  </string>
+ <string id="dialogs_bar_62">
+  <text>Надеюсь, это "кое-что" оправдает мои поиски.</text>
+  </string>
+ <string id="dialogs_bar_63">
+  <text>Ну что, наверное, уже все свое имущество мне распродал, да?</text>
+  </string>
+ <string id="dialogs_bar_64">
+  <text>Как бы не так. Самое "вкусное" я по привычке всегда оставляю напоследок, так что неси-ка ты мне "Мамины бусы" - тогда поделюсь.</text>
+  </string>
+ <string id="dialogs_bar_65">
+  <text>Вот тебе "Бусы".</text>
+  </string>
+ <string id="dialogs_bar_66">
+  <text>Нет.</text>
+  </string>
+ <string id="dialogs_bar_67">
+  <text>Если надо, я мог бы и деревню всю перерыть.</text>
+  </string>
+ <string id="dialogs_bar_68">
+  <text>Обобрал я тебя, как липку, Шаман. Признавайся.</text>
+  </string>
+ <string id="dialogs_bar_69">
+  <text>"Батарейки", говоришь? Две? Да вот они, забирай.</text>
+  </string>
+ <string id="dialogs_bar_70">
+  <text>Не могу.</text>
+  </string>
+ <string id="dialogs_bar_71">
+  <text>Понял. Бывай, Шаман.</text>
+  </string>
+ <string id="dialogs_bar_72">
+  <text>Я хочу улучшить оружие.</text>
+  </string>
+ <string id="dialogs_bar_73">
+  <text>Какое именно?</text>
+  </string>
+ <string id="dialogs_bar_74">
+  <text>Да вот, есть тут у меня один ствол...</text>
+  </string>
+ <string id="dialogs_bar_75">
+  <text>Показывай.</text>
+  </string>
+ <string id="dialogs_bar_76">
+  <text>АН-94 "Абакан"</text>
+  </string>
+ <string id="dialogs_bar_77">
+  <text>АК-74</text>
+  </string>
+ <string id="dialogs_bar_78">
+  <text>АК-47</text>
+  </string>
+ <string id="dialogs_bar_79">
+  <text>Карабин Сайга-12К</text>
+  </string>
+ <string id="dialogs_bar_80">
+  <text>Сецавтомат ВСК</text>
+  </string>
+ <string id="dialogs_bar_81">
+  <text>РПК-74</text>
+  </string>
+ <string id="dialogs_bar_82">
+  <text>АК-107</text>
+  </string>
+ <string id="dialogs_bar_83">
+  <text>СР-3 "Вихрь"</text>
+  </string>
+ <string id="dialogs_bar_84">
+  <text>ПП "Бизон"</text>
+  </string>
+ <string id="dialogs_bar_85">
+  <text>АГК "Гроза"</text>
+  </string>
+ <string id="dialogs_bar_86">
+  <text>АКСУ</text>
+  </string>
+ <string id="dialogs_bar_87">
+  <text>ТОЗ-34</text>
+  </string>
+ <string id="dialogs_bar_88">
+  <text>Карабин Сайга-12С</text>
+  </string>
+ <string id="dialogs_bar_89">
+  <text>Пулемет ПКМ</text>
+  </string>
+ <string id="dialogs_bar_90">
+  <text>СВУ</text>
+  </string>
+ <string id="dialogs_bar_91">
+  <text>Винчестер-1300</text>
+  </string>
+ <string id="dialogs_bar_92">
+  <text>МР-5</text>
+  </string>
+ <string id="dialogs_bar_93">
+  <text>Винтовка ХМ-8</text>
+  </string>
+ <string id="dialogs_bar_94">
+  <text>Пулемет М-249</text>
+  </string>
+ <string id="dialogs_bar_95">
+  <text>ФН-2000</text>
+  </string>
+ <string id="dialogs_bar_96">
+  <text>Винтовка G-36</text>
+  </string>
+ <string id="dialogs_bar_97">
+  <text>Ружье Remington</text>
+  </string>
+ <string id="dialogs_bar_98">
+  <text>Ружье SPAS-12</text>
+  </string>
+ <string id="dialogs_bar_99">
+  <text>Винтовка L-85</text>
+  </string>
+ <string id="dialogs_bar_100">
+  <text>ПП Scorpion</text>
+  </string>
+ <string id="dialogs_bar_101">
+  <text>Винтовка G-36C</text>
+  </string>
+ <string id="dialogs_bar_102">
+  <text>Автомат UZI</text>
+  </string>
+ <string id="dialogs_bar_103">
+  <text>Винтовка G-3</text>
+  </string>
+ <string id="dialogs_bar_104">
+  <text>Винтовка SIG-550</text>
+  </string>
+ <string id="dialogs_bar_105">
+  <text>Винтовка LR-300</text>
+  </string>
+ <string id="dialogs_bar_106">
+  <text>ВСС Винторез</text>
+  </string>
+ <string id="dialogs_bar_107">
+  <text>Хорошо, теперь подожди несколько часов, пока я его сделаю.</text>
+  </string>
+ <string id="dialogs_bar_108">
+  <text>Хорошо.</text>
+  </string>
+ <string id="dialogs_bar_109">
+  <text>Пока не надо.</text>
+  </string>
+ <string id="dialogs_bar_110">
+  <text>Я за стволом.</text>
+  </string>
+ <string id="dialogs_bar_111">
+  <text>Оружие готово, забирай.</text>
+  </string>
+ </string_table>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="dar_stalker_explorer_name">
+    <text>Джек</text>
+  </string>
+  <string id="dar_corpse_default_name">
+    <text>Неизвестно</text>
+  </string>
+  <string id="dar_stalker_explorer_bio">
+    <text>Опытный сталкер. Всегда начеку.</text>
+  </string>
+  <string id="dar_corpse_default_bio">
+    <text>Информация отсутствует.</text>
+  </string>
+</string_table>

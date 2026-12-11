@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="dialogs_darkvalley_0">
+  <text>Ну тогда считай, что ты один из нас. Добро пожаловать в воровскую жизнь.</text>
+  </string>
+ <string id="dialogs_darkvalley_1">
+  <text>Что-ж. Раз ты помог нам, мы тебя сейчас не тронем. Но в будущем нам лучше не встречаться.</text>
+  </string>
+ <string id="dialogs_darkvalley_2">
+  <text>Знаю. Ты же уже сказал, что ты помог ему и помог Пуле, в смысле скорее умереть, хе-хе. Ты теперь наш человек.</text>
+  </string>
+ </string_table>

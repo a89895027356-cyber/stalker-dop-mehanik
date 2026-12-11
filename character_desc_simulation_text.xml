@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="sim_ecolog_default1_bio">
+    <text>Охрана мобильного научного лагеря. Детальная информация отсутствует.</text>
+  </string>
+  <string id="sim_ecolog_default2_bio">
+    <text>Научный работник. Детальная информация отсутствует.</text>
+  </string>
+  <string id="sim_soldier_sniper_default1_bio">
+    <text>Рядовой солдат. Детальная информация отсутствует.</text>
+  </string>
+</string_table>

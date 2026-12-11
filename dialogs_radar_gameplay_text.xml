@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="dialogs_radar_0">
+  <text>Что мне делать?</text>
+  </string>
+ <string id="dialogs_radar_1">
+  <text>Не знаю. Ты выбрал свою судьбу.</text>
+  </string>
+ </string_table>

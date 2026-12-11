@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+	<string id="st_eft_tourniquet">
+		<text>Tourniquet</text>
+	</string>
+	<string id="st_eft_tourniquet_descr">
+		<text>The hemostatic tourniquet is used to rapidly stop severe bleeding in field conditions.</text>
+	</string>
+
+</string_table>
