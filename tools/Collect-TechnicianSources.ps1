@@ -156,9 +156,9 @@ No game files were changed. No executables, DLLs, saves, logs, credentials or bi
 "@ | Set-Content -LiteralPath $summaryPath -Encoding UTF8
 
 Write-Host ""
-Write-Host "ГОТОВО. Файлы созданы:" -ForegroundColor Green
+Write-Host "DONE. Files created:" -ForegroundColor Green
 Write-Host $reportPath
 Write-Host $zipPath
 Write-Host $summaryPath
 Write-Host ""
-Write-Host "Загрузи technician_source_report.md и technician_source_bundle.zip в GitHub."
+Write-Host "Upload technician_source_report.md and technician_source_bundle.zip to GitHub."
