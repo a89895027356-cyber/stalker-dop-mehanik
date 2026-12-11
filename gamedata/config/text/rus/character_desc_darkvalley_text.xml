@@ -1,42 +1,42 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
   <string id="new_mamay_name">
-    <text>РњР°РјР°Р№</text>
+    <text>Мамай</text>
   </string>
   <string id="kaligula_name">
-    <text>РљР°Р»РёРіСѓР»Р°</text>
+    <text>Калигула</text>
   </string>
   <string id="neron_name">
-    <text>РќРµСЂРѕРЅ</text>
+    <text>Нерон</text>
   </string>
   <string id="grigor_name">
-    <text>Р“СЂРёРіРѕСЂРѕРІРёС‡</text>
+    <text>Григорович</text>
   </string>
   <string id="yava_name">
-    <text>РЇРІРѕСЂСЃРєРёР№</text>
+    <text>Яворский</text>
   </string>
   <string id="ochkarik_name">
-    <text>РћС‡РєР°СЂРёРє</text>
+    <text>Очкарик</text>
   </string>
   <string id="prohor_name">
-    <text>РџСЂРѕС…РѕСЂ</text>
+    <text>Прохор</text>
   </string>
   <string id="razved_sila_0_name">
-    <text>Р Р°Р·РІРµРґС‡РёРє</text>
+    <text>Разведчик</text>
   </string>
   <string id="hitruga_name">
-    <text>РҐРёС‚СЂСЋРіР°</text>
+    <text>Хитрюга</text>
   </string>
   <string id="borch_name">
-    <text>Р‘РѕСЂС‰</text>
+    <text>Борщ</text>
   </string>
   <string id="iskatel_7_name">
-    <text>Р‘РѕР»С‚</text>
+    <text>Болт</text>
   </string>
   <string id="iskatel_8_name">
-    <text>РљРѕР·С‹СЂСЊ</text>
+    <text>Козырь</text>
   </string>
   <string id="val_stalker_vovan_name">
-    <text>Р’РѕРІР°РЅ</text>
+    <text>Вован</text>
   </string>
 </string_table>

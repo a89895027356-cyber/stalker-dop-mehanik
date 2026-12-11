@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
   <string id="dar_stalker_explorer_name">
-    <text>Р”Р¶РµРє</text>
+    <text>Джек</text>
   </string>
   <string id="dar_corpse_default_name">
-    <text>РќРµРёР·РІРµСЃС‚РЅРѕ</text>
+    <text>Неизвестно</text>
   </string>
   <string id="dar_stalker_explorer_bio">
-    <text>РћРїС‹С‚РЅС‹Р№ СЃС‚Р°Р»РєРµСЂ. Р’СЃРµРіРґР° РЅР°С‡РµРєСѓ.</text>
+    <text>Опытный сталкер. Всегда начеку.</text>
   </string>
   <string id="dar_corpse_default_bio">
-    <text>РРЅС„РѕСЂРјР°С†РёСЏ РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
+    <text>Информация отсутствует.</text>
   </string>
 </string_table>
