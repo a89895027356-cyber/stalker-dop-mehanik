@@ -1,201 +1,201 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
 	<string id="st_activate_artefact">
-		<text>активировать артефакт</text>
+		<text>Р°РєС‚РёРІРёСЂРѕРІР°С‚СЊ Р°СЂС‚РµС„Р°РєС‚</text>
 	</string>
 	<string id="st_attach_gl_to_rifle">
-		<text>прицепить к основному оружию</text>
+		<text>РїСЂРёС†РµРїРёС‚СЊ Рє РѕСЃРЅРѕРІРЅРѕРјСѓ РѕСЂСѓР¶РёСЋ</text>
 	</string>
 	<string id="st_attach_scope_to_pistol">
-		<text>прицепить к вспомогательному оружию</text>
+		<text>РїСЂРёС†РµРїРёС‚СЊ Рє РІСЃРїРѕРјРѕРіР°С‚РµР»СЊРЅРѕРјСѓ РѕСЂСѓР¶РёСЋ</text>
 	</string>
 	<string id="st_attach_scope_to_rifle">
-		<text>прицепить к основному оружию</text>
+		<text>РїСЂРёС†РµРїРёС‚СЊ Рє РѕСЃРЅРѕРІРЅРѕРјСѓ РѕСЂСѓР¶РёСЋ</text>
 	</string>
 	<string id="st_attach_silencer_to_pistol">
-		<text>прицепить к вспомогательному оружию</text>
+		<text>РїСЂРёС†РµРїРёС‚СЊ Рє РІСЃРїРѕРјРѕРіР°С‚РµР»СЊРЅРѕРјСѓ РѕСЂСѓР¶РёСЋ</text>
 	</string>
 	<string id="st_attach_silencer_to_rifle">
-		<text>прицепить к основному оружию</text>
+		<text>РїСЂРёС†РµРїРёС‚СЊ Рє РѕСЃРЅРѕРІРЅРѕРјСѓ РѕСЂСѓР¶РёСЋ</text>
 	</string>
 	<string id="st_base_cost">
-		<text>цена</text>
+		<text>С†РµРЅР°</text>
 	</string>
 	<string id="st_condition">
-		<text>Состояние</text>
+		<text>РЎРѕСЃС‚РѕСЏРЅРёРµ</text>
 	</string>
 	<string id="st_detach_gl">
-		<text>снять подствольное устройство</text>
+		<text>СЃРЅСЏС‚СЊ РїРѕРґСЃС‚РІРѕР»СЊРЅРѕРµ СѓСЃС‚СЂРѕР№СЃС‚РІРѕ</text>
 	</string>
 	<string id="st_detach_scope">
-		<text>снять прицел</text>
+		<text>СЃРЅСЏС‚СЊ РїСЂРёС†РµР»</text>
 	</string>
 	<string id="st_detach_silencer">
-		<text>снять глушитель</text>
+		<text>СЃРЅСЏС‚СЊ РіР»СѓС€РёС‚РµР»СЊ</text>
 	</string>
 	<string id="st_dress_outfit">
-		<text>Надеть костюм</text>
+		<text>РќР°РґРµС‚СЊ РєРѕСЃС‚СЋРј</text>
 	</string>
 	<string id="st_drop">
-		<text>выбросить</text>
+		<text>РІС‹Р±СЂРѕСЃРёС‚СЊ</text>
 	</string>
 	<string id="st_drop_all">
-		<text>выбросить все</text>
+		<text>РІС‹Р±СЂРѕСЃРёС‚СЊ РІСЃРµ</text>
 	</string>
 	<string id="st_eat">
-		<text>съесть</text>
+		<text>СЃСЉРµСЃС‚СЊ</text>
 	</string>
 	<string id="st_move_on_belt">
-		<text>повесить на пояс</text>
+		<text>РїРѕРІРµСЃРёС‚СЊ РЅР° РїРѕСЏСЃ</text>
 	</string>
 	<string id="st_move_to_bag">
-		<text>убрать в рюкзак</text>
+		<text>СѓР±СЂР°С‚СЊ РІ СЂСЋРєР·Р°Рє</text>
 	</string>
 	<string id="st_move_to_slot">
-		<text>переместить в слот</text>
+		<text>РїРµСЂРµРјРµСЃС‚РёС‚СЊ РІ СЃР»РѕС‚</text>
 	</string>
 	<string id="st_move_to_slot_1">
-		<text>переместить в первый слот</text>
+		<text>РїРµСЂРµРјРµСЃС‚РёС‚СЊ РІ РїРµСЂРІС‹Р№ СЃР»РѕС‚</text>
 	</string>
 	<string id="st_move_to_slot_2">
-		<text>переместить во второй слот</text>
+		<text>РїРµСЂРµРјРµСЃС‚РёС‚СЊ РІРѕ РІС‚РѕСЂРѕР№ СЃР»РѕС‚</text>
 	</string>
 	<string id="st_sell_item">
-		<text>продать предмет</text>
+		<text>РїСЂРѕРґР°С‚СЊ РїСЂРµРґРјРµС‚</text>
 	</string>
 	<string id="st_undress_outfit">
-		<text>снять костюм</text>
+		<text>СЃРЅСЏС‚СЊ РєРѕСЃС‚СЋРј</text>
 	</string>
 	<string id="st_unload_magazine">
-		<text>разрядить</text>
+		<text>СЂР°Р·СЂСЏРґРёС‚СЊ</text>
 	</string>
 	<string id="st_use">
-		<text>использовать</text>
+		<text>РёСЃРїРѕР»СЊР·РѕРІР°С‚СЊ</text>
 	</string>
 	<string id="st_weight">
-		<text>вес</text>
+		<text>РІРµСЃ</text>
 	</string>
 	<string id="ui_inv_accuracy">
-		<text>Точность</text>
+		<text>РўРѕС‡РЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_bag">
-		<text>Рюкзак</text>
+		<text>Р СЋРєР·Р°Рє</text>
 	</string>
 	<string id="ui_inv_belt">
-		<text>Пояс</text>
+		<text>РџРѕСЏСЃ</text>
 	</string>
 	<string id="ui_inv_cancel">
-		<text>Отмена</text>
+		<text>РћС‚РјРµРЅР°</text>
 	</string>
 	<string id="ui_inv_clear">
-		<text>Очистить</text>
+		<text>РћС‡РёСЃС‚РёС‚СЊ</text>
 	</string>
 	<string id="ui_inv_damage">
-		<text>Убойность</text>
+		<text>РЈР±РѕР№РЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_distance">
-		<text>Дальность</text>
+		<text>Р”Р°Р»СЊРЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_mag_size">
-		<text>Емкость магазина</text>
+		<text>Р•РјРєРѕСЃС‚СЊ РјР°РіР°Р·РёРЅР°</text>
 	</string>
 	<string id="ui_inv_description">
-		<text>Описание</text>
+		<text>РћРїРёСЃР°РЅРёРµ</text>
 	</string>
 	<string id="ui_inv_drop">
-		<text>Выложить</text>
+		<text>Р’С‹Р»РѕР¶РёС‚СЊ</text>
 	</string>
 	<string id="ui_inv_equipment">
-		<text>Оборудование</text>
+		<text>РћР±РѕСЂСѓРґРѕРІР°РЅРёРµ</text>
 	</string>
 	<string id="ui_inv_exit">
-		<text>Выход</text>
+		<text>Р’С‹С…РѕРґ</text>
 	</string>
 	<string id="ui_inv_granades_rifle">
-		<text>Купить гранаты для подствольника (E)</text>
+		<text>РљСѓРїРёС‚СЊ РіСЂР°РЅР°С‚С‹ РґР»СЏ РїРѕРґСЃС‚РІРѕР»СЊРЅРёРєР° (E)</text>
 	</string>
 	<string id="ui_inv_handling">
-		<text>Надёжность</text>
+		<text>РќР°РґС‘Р¶РЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_heavy_weapons">
-		<text>Тяжёлое</text>
+		<text>РўСЏР¶С‘Р»РѕРµ</text>
 	</string>
 	<string id="ui_inv_items_list">
-		<text>Список вещей</text>
+		<text>РЎРїРёСЃРѕРє РІРµС‰РµР№</text>
 	</string>
 	<string id="ui_inv_money">
-		<text>Деньги</text>
+		<text>Р”РµРЅСЊРіРё</text>
 	</string>
 	<string id="ui_inv_ok">
 		<text>OK</text>
 	</string>
 	<string id="ui_inv_outfit_burn_protection">
-		<text>Ожог</text>
+		<text>РћР¶РѕРі</text>
 	</string>
 	<string id="ui_inv_outfit_chemical_burn_protection">
-		<text>Химический ожог</text>
+		<text>РҐРёРјРёС‡РµСЃРєРёР№ РѕР¶РѕРі</text>
 	</string>
 	<string id="ui_inv_outfit_explosion_protection">
-		<text>Взрыв</text>
+		<text>Р’Р·СЂС‹РІ</text>
 	</string>
 	<string id="ui_inv_outfit_fire_wound_protection">
-		<text>Пулестойкость</text>
+		<text>РџСѓР»РµСЃС‚РѕР№РєРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_outfit_params">
-		<text>Параметры</text>
+		<text>РџР°СЂР°РјРµС‚СЂС‹</text>
 	</string>
 	<string id="ui_inv_outfit_radiation_protection">
-		<text>Радиация</text>
+		<text>Р Р°РґРёР°С†РёСЏ</text>
 	</string>
 	<string id="ui_inv_outfit_shock_protection">
-		<text>Электрошок</text>
+		<text>Р­Р»РµРєС‚СЂРѕС€РѕРє</text>
 	</string>
 	<string id="ui_inv_outfit_strike_protection">
-		<text>Удар</text>
+		<text>РЈРґР°СЂ</text>
 	</string>
 	<string id="ui_inv_outfit_telepatic_protection">
-		<text>Телепатия</text>
+		<text>РўРµР»РµРїР°С‚РёСЏ</text>
 	</string>
 	<string id="ui_inv_outfit_wound_protection">
-		<text>Разрыв</text>
+		<text>Р Р°Р·СЂС‹РІ</text>
 	</string>
 	<string id="ui_inv_outfits">
-		<text>Костюмы</text>
+		<text>РљРѕСЃС‚СЋРјС‹</text>
 	</string>
 	<string id="ui_inv_personal">
-		<text>Костюм</text>
+		<text>РљРѕСЃС‚СЋРј</text>
 	</string>
 	<string id="ui_inv_pistols">
-		<text>Пистолеты</text>
+		<text>РџРёСЃС‚РѕР»РµС‚С‹</text>
 	</string>
 	<string id="ui_inv_primary_weapons">
-		<text>Основное</text>
+		<text>РћСЃРЅРѕРІРЅРѕРµ</text>
 	</string>
 	<string id="ui_inv_rate_of_fire">
-		<text>Скорострельность</text>
+		<text>РЎРєРѕСЂРѕСЃС‚СЂРµР»СЊРЅРѕСЃС‚СЊ</text>
 	</string>
 	<string id="ui_inv_rest">
-		<text>Отдохнуть</text>
+		<text>РћС‚РґРѕС…РЅСѓС‚СЊ</text>
 	</string>
 	<string id="ui_inv_rifles">
-		<text>Автоматы</text>
+		<text>РђРІС‚РѕРјР°С‚С‹</text>
 	</string>
 	<string id="ui_inv_shop">
-		<text>Магазин</text>
+		<text>РњР°РіР°Р·РёРЅ</text>
 	</string>
 	<string id="ui_inv_shotguns">
-		<text>Ружья</text>
+		<text>Р СѓР¶СЊСЏ</text>
 	</string>
 	<string id="ui_inv_sniper_rifles">
-		<text>Снайперское</text>
+		<text>РЎРЅР°Р№РїРµСЂСЃРєРѕРµ</text>
 	</string>
 	<string id="ui_inv_time">
-		<text>Время</text>
+		<text>Р’СЂРµРјСЏ</text>
 	</string>
 	<string id="ui_inv_total_money">
-		<text>Всего денег</text>
+		<text>Р’СЃРµРіРѕ РґРµРЅРµРі</text>
 	</string>
 	<string id="ui_inv_weight">
-		<text>Вес</text>
+		<text>Р’РµСЃ</text>
 	</string>
 </string_table>
