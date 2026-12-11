@@ -1,57 +1,57 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="dm_general_action_info">
-		<text>Р§РµРј С‚С‹ Р·РґРµСЃСЊ Р·Р°РЅРёРјР°РµС€СЊСЃСЏ?</text>
+		<text>Чем ты здесь занимаешься?</text>
 	</string>
 	<string id="dm_general_cool_info">
-		<text>Р§С‚Рѕ РјРѕР¶РµС€СЊ РёРЅС‚РµСЂРµСЃРЅРѕРіРѕ СЂР°СЃСЃРєР°Р·Р°С‚СЊ?</text>
+		<text>Что можешь интересного рассказать?</text>
 	</string>
 	<string id="dm_general_sleep_request">
-		<text>РЎР»СѓС€Р°Р№, РІС‹РјРѕС‚Р°Р»СЃСЏ СЏ РІРєРѕРЅРµС†. РќРѕРіРё РЅРµ РґРµСЂР¶Р°С‚ СЃРѕРІСЃРµРј. РџРѕСЃРїР°С‚СЊ Р±С‹ РјРЅРµ...</text>
+		<text>Слушай, вымотался я вконец. Ноги не держат совсем. Поспать бы мне...</text>
 	</string>
 	<string id="dm_general_sleep_1">
-		<text>(РЎРїР°С‚СЊ 1 С‡Р°СЃ)</text>
+		<text>(Спать 1 час)</text>
 	</string>
 	<string id="dm_general_sleep_3">
-		<text>(РЎРїР°С‚СЊ 3 С‡Р°СЃР°)</text>
+		<text>(Спать 3 часа)</text>
 	</string>
 	<string id="dm_general_sleep_5">
-		<text>(РЎРїР°С‚СЊ 5 С‡Р°СЃРѕРІ)</text>
+		<text>(Спать 5 часов)</text>
 	</string>
 	<string id="dm_general_sleep_7">
-		<text>(РЎРїР°С‚СЊ 7 С‡Р°СЃРѕРІ)</text>
+		<text>(Спать 7 часов)</text>
 	</string>
 	<string id="dm_general_sleep_9">
-		<text>(РЎРїР°С‚СЊ 9 С‡Р°СЃРѕРІ)</text>
+		<text>(Спать 9 часов)</text>
 	</string>
 	<string id="dm_general_sleep_unlim">
-		<text>(РЎРїР°С‚СЊ РґРѕ РїРѕР»РЅРѕРіРѕ РІРѕСЃСЃС‚Р°РЅРѕРІР»РµРЅРёСЏ Р·РґРѕСЂРѕРІСЊСЏ)</text>
+		<text>(Спать до полного восстановления здоровья)</text>
 	</string>
 	<string id="dm_general_sleep_whatever">
-		<text>РљР°Рє Р·РЅР°РµС€СЊ, РґРµР»Рѕ С‚РІРѕРµ.</text>
+		<text>Как знаешь, дело твое.</text>
 	</string>
 	<string id="dm_general_sleep_no">
-		<text>Р§С‚Рѕ-С‚Рѕ РїРµСЂРµС…РѕС‚РµР»РѕСЃСЊ РјРЅРµ.</text>
+		<text>Что-то перехотелось мне.</text>
 	</string>
 	<string id="dm_general_cool_info_no_more">
-		<text>Р‘РѕР»СЊС€Рµ РЅРёС‡РµРіРѕ РЅРµ Р·РЅР°СЋ</text>
+		<text>Больше ничего не знаю</text>
 	</string>
 	<string id="dm_general_help_bandage">
-		<text>Р”РµСЂР¶Рё Р±РёРЅС‚.</text>
+		<text>Держи бинт.</text>
 	</string>
 	<string id="dm_general_help_medkit">
-		<text>Р”РµСЂР¶Рё Р°РїС‚РµС‡РєСѓ.</text>
+		<text>Держи аптечку.</text>
 	</string>
 	<string id="dm_general_trade_info">
-		<text>РРЅС‚РµСЂРµСЃСѓРµС‚ РёРЅС„РѕСЂРјР°С†РёСЏ. Р—Р° РґРµРЅСЊРіРё.</text>
+		<text>Интересует информация. За деньги.</text>
 	</string>
 	<string id="dm_general_trade_info_caption">
-		<text>РњРѕРіСѓ РїСЂРµРґР»РѕР¶РёС‚СЊ СЃР»РµРґСѓСЋС‰РµРµ:</text>
+		<text>Могу предложить следующее:</text>
 	</string>
 	<string id="dm_general_trade_info_hasno">
-		<text>РќРёС‡РµРіРѕ РїСЂРµРґР»РѕР¶РёС‚СЊ РЅРµ РјРѕРіСѓ.</text>
+		<text>Ничего предложить не могу.</text>
 	</string>
 	<string id="dm_general_trade_info_nothing">
-		<text>РљР°Рє-РЅРёР±СѓРґСЊ РІ РґСЂСѓРіРѕР№ СЂР°Р·.</text>
+		<text>Как-нибудь в другой раз.</text>
 	</string>
 </string_table>
