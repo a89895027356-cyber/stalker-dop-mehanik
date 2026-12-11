@@ -1,30 +1,30 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="voron_name">
-    <text>Ворон</text>
+    <text>Р’РѕСЂРѕРЅ</text>
   </string>
   <string id="rad_sila_ahill_name">
-    <text>Хранитель Ахилл</text>
+    <text>РҐСЂР°РЅРёС‚РµР»СЊ РђС…РёР»Р»</text>
   </string>
   <string id="rad_sila_paladin_1_name">
-    <text>Паладин Тесей</text>
+    <text>РџР°Р»Р°РґРёРЅ РўРµСЃРµР№</text>
   </string>
   <string id="rad_sila_paladin_2_name">
-    <text>Паладин Асклепий</text>
+    <text>РџР°Р»Р°РґРёРЅ РђСЃРєР»РµРїРёР№</text>
   </string>
   <string id="rad_sila_paladin_3_name">
-    <text>Паладин Бронт</text>
+    <text>РџР°Р»Р°РґРёРЅ Р‘СЂРѕРЅС‚</text>
   </string>
   <string id="rad_sila_paladin_4_name">
-    <text>Паладин Арг</text>
+    <text>РџР°Р»Р°РґРёРЅ РђСЂРі</text>
   </string>
   <string id="razved_sila_1_name">
-    <text>Разведчик</text>
+    <text>Р Р°Р·РІРµРґС‡РёРє</text>
   </string>
   <string id="razved_sila_2_name">
-    <text>Разведчик</text>
+    <text>Р Р°Р·РІРµРґС‡РёРє</text>
   </string>
   <string id="mikluha_name">
-    <text>Миклуха</text>
+    <text>РњРёРєР»СѓС…Р°</text>
   </string>
 </string_table>
