@@ -1,39 +1,39 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="tasks_agroprom_0">
-  <text>Найти Крысолова</text>
+  <text>РќР°Р№С‚Рё РљСЂС‹СЃРѕР»РѕРІР°</text>
   </string>
  <string id="tasks_agroprom_1">
-  <text>Найти крысолова и поговорить с ним насчет группы сталкеров, которым нужен Стрелок.</text>
+  <text>РќР°Р№С‚Рё РєСЂС‹СЃРѕР»РѕРІР° Рё РїРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РЅРёРј РЅР°СЃС‡РµС‚ РіСЂСѓРїРїС‹ СЃС‚Р°Р»РєРµСЂРѕРІ, РєРѕС‚РѕСЂС‹Рј РЅСѓР¶РµРЅ РЎС‚СЂРµР»РѕРє.</text>
   </string>
  <string id="tasks_agroprom_2">
-  <text>Найти крысолова и поговорить с ним насчет группы сталкеров, которым нужен Стрелок.</text>
+  <text>РќР°Р№С‚Рё РєСЂС‹СЃРѕР»РѕРІР° Рё РїРѕРіРѕРІРѕСЂРёС‚СЊ СЃ РЅРёРј РЅР°СЃС‡РµС‚ РіСЂСѓРїРїС‹ СЃС‚Р°Р»РєРµСЂРѕРІ, РєРѕС‚РѕСЂС‹Рј РЅСѓР¶РµРЅ РЎС‚СЂРµР»РѕРє.</text>
   </string>
  <string id="tasks_agroprom_3">
-  <text>Крысолов</text>
+  <text>РљСЂС‹СЃРѕР»РѕРІ</text>
   </string>
  <string id="tasks_agroprom_4">
-  <text>Найти агента группы неизвестных.</text>
+  <text>РќР°Р№С‚Рё Р°РіРµРЅС‚Р° РіСЂСѓРїРїС‹ РЅРµРёР·РІРµСЃС‚РЅС‹С….</text>
   </string>
  <string id="tasks_agroprom_5">
-  <text>Найти агента группы неизвестных.</text>
+  <text>РќР°Р№С‚Рё Р°РіРµРЅС‚Р° РіСЂСѓРїРїС‹ РЅРµРёР·РІРµСЃС‚РЅС‹С….</text>
   </string>
  <string id="tasks_agroprom_6">
-  <text>Найти "Ружжо" и ватник</text>
+  <text>РќР°Р№С‚Рё "Р СѓР¶Р¶Рѕ" Рё РІР°С‚РЅРёРє</text>
   </string>
  <string id="tasks_agroprom_7">
-  <text>Найти "Ружжо" и ватник</text>
+  <text>РќР°Р№С‚Рё "Р СѓР¶Р¶Рѕ" Рё РІР°С‚РЅРёРє</text>
   </string>
  <string id="tasks_agroprom_8">
-  <text>Найти "Ружжо" и ватник</text>
+  <text>РќР°Р№С‚Рё "Р СѓР¶Р¶Рѕ" Рё РІР°С‚РЅРёРє</text>
   </string>
  <string id="tasks_agroprom_9">
-  <text>Задов</text>
+  <text>Р—Р°РґРѕРІ</text>
   </string>
  <string id="tasks_agroprom_10">
-  <text>Отдать "Ружжо" и ватник Махновцу</text>
+  <text>РћС‚РґР°С‚СЊ "Р СѓР¶Р¶Рѕ" Рё РІР°С‚РЅРёРє РњР°С…РЅРѕРІС†Сѓ</text>
   </string>
  <string id="tasks_agroprom_11">
-  <text>Махновец</text>
+  <text>РњР°С…РЅРѕРІРµС†</text>
   </string>
  </string_table>
