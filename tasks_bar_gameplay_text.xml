@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_bar_0">
+  <text>Водонапорная башня</text>
+  </string>
+ <string id="tasks_bar_1">
+  <text>Встретить агента на пути с Армейских складов.</text>
+  </string>
+ <string id="tasks_bar_2">
+  <text>Встретить агента на пути с Армейских складов.</text>
+  </string>
+ <string id="tasks_bar_3">
+  <text>Спасти агнета от рук наемных убийц.</text>
+  </string>
+ <string id="tasks_bar_4">
+  <text>Спасти агнета</text>
+  </string>
+ <string id="tasks_bar_5">
+  <text>Спасти агнета</text>
+  </string>
+ <string id="tasks_bar_6">
+  <text>Агент</text>
+  </string>
+ <string id="tasks_bar_7">
+  <text>Убить сталкера по кличке Баста.</text>
+  </string>
+ <string id="tasks_bar_8">
+  <text>Найти и убить Басту.</text>
+  </string>
+ <string id="tasks_bar_9">
+  <text>Найти и убить Басту.</text>
+  </string>
+ <string id="tasks_bar_10">
+  <text>Баста</text>
+  </string>
+ <string id="tasks_bar_11">
+  <text>Принести доказательства смерти Басты Осведомителю.</text>
+  </string>
+ <string id="tasks_bar_12">
+  <text>Осведомитель</text>
+  </string>
+ <string id="tasks_bar_13">
+  <text>Найти "Цветок папоротника"</text>
+  </string>
+ <string id="tasks_bar_14">
+  <text>Найти "Цветок папоротника"</text>
+  </string>
+ <string id="tasks_bar_15">
+  <text>Найти "Цветок папоротника"</text>
+  </string>
+ <string id="tasks_bar_16">
+  <text>Цветок папоротника</text>
+  </string>
+ <string id="tasks_bar_17">
+  <text>Принести "Цветок папоротника" Вардоку</text>
+  </string>
+ <string id="tasks_bar_18">
+  <text>Вардок</text>
+  </string>
+ <string id="tasks_bar_19">
+  <text>Найти связного Искателей.</text>
+  </string>
+ <string id="tasks_bar_20">
+  <text>Найти связного Искателей.</text>
+  </string>
+ <string id="tasks_bar_21">
+  <text>Распросить у ученых на Янтаре о связном.</text>
+  </string>
+ <string id="tasks_bar_22">
+  <text>Найти связного по кличке Трофим и поговорить с ним о экспедиции искателей.</text>
+  </string>
+ <string id="tasks_bar_23">
+  <text>Трофим</text>
+  </string>
+ <string id="tasks_bar_24">
+  <text>Обыскать убежище Ворона</text>
+  </string>
+ <string id="tasks_bar_25">
+  <text>Обыскать убежище Ворона</text>
+  </string>
+ <string id="tasks_bar_26">
+  <text>Найти в убежище доказательства причастности Ворона к гибели искателей</text>
+  </string>
+ <string id="tasks_bar_27">
+  <text>Убежище Ворона</text>
+  </string>
+ <string id="tasks_bar_28">
+  <text>Показать доказательства Юрию.</text>
+  </string>
+ <string id="tasks_bar_29">
+  <text>Лидер Искателей</text>
+  </string>
+ <string id="tasks_bar_30">
+  <text>Поговорить с Барменом о расшифровке данных с ноутбука</text>
+  </string>
+ <string id="tasks_bar_31">
+  <text>Поговорить с Барменом о расшифровке данных с ноутбука</text>
+  </string>
+ <string id="tasks_bar_32">
+  <text>Поговорить с Барменом о расшифровке данных с ноутбука</text>
+  </string>
+ <string id="tasks_bar_33">
+  <text>Поговорить с Барменом о расшифровке данных</text>
+  </string>
+ <string id="tasks_bar_34">
+  <text>Отнести ноутбук человеку, который сможет взломать его</text>
+  </string>
+ <string id="tasks_bar_35">
+  <text>Отнести ноутбук человеку, который сможет взломать его</text>
+  </string>
+ <string id="tasks_bar_36">
+  <text>Отнести ноутбук человеку, который сможет взломать его</text>
+  </string>
+ <string id="tasks_bar_37">
+  <text>Счастливчик</text>
+  </string>
+ <string id="tasks_bar_38">
+  <text>Достать Синяку ящик водки</text>
+  </string>
+ <string id="tasks_bar_39">
+  <text>Достать Синяку ящик водки</text>
+  </string>
+ <string id="tasks_bar_40">
+  <text>Найти 20 бутылок водки</text>
+  </string>
+ <string id="tasks_bar_41">
+  <text>Принести 20 бутылок водки Синяку</text>
+  </string>
+ <string id="tasks_bar_42">
+  <text>Синяк</text>
+  </string>
+ <string id="tasks_bar_43">
+  <text>Получить доступ в подсобку Бармена</text>
+  </string>
+ <string id="tasks_bar_44">
+  <text>Получить доступ в подсобку Бармена</text>
+  </string>
+ <string id="tasks_bar_45">
+  <text>Найти артефакт "Флэш".</text>
+  </string>
+ <string id="tasks_bar_46">
+  <text>Отдать артефакт Бармену для получения доступа</text>
+  </string>
+ <string id="tasks_bar_47">
+  <text>Достать артнабор для Осведомителя</text>
+  </string>
+ <string id="tasks_bar_48">
+  <text>Достать артнабор для Осведомителя</text>
+  </string>
+ <string id="tasks_bar_49">
+  <text>Найти "Морского ежа", "Кристалл" и "Душу"</text>
+  </string>
+ <string id="tasks_bar_50">
+  <text>Отдать артефакты Осведомителю и получить данные о нужном человеке</text>
+  </string>
+ <string id="tasks_bar_51">
+  <text>Найти нападавшего, угрожающего взорвать Бар</text>
+  </string>
+ <string id="tasks_bar_52">
+  <text>Найти нападавшего</text>
+  </string>
+ <string id="tasks_bar_53">
+  <text>Поговорить с Иванцовым</text>
+  </string>
+ <string id="tasks_bar_54">
+  <text>Иванцов</text>
+  </string>
+ <string id="tasks_bar_55">
+  <text>Разузнать в Баре</text>
+  </string>
+ <string id="tasks_bar_56">
+  <text>Найти нападавшего</text>
+  </string>
+ <string id="tasks_bar_57">
+  <text>Нападавший, угрожающий взорвать Бар</text>
+  </string>
+ <string id="tasks_bar_58">
+  <text>Предотвратить теракт</text>
+  </string>
+ </string_table>
