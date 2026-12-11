@@ -57,8 +57,8 @@ Add-ReportLine $report ""
 
 $priorityNames = @(
     "system.ltx","actor.ltx","outfit.ltx","item_upgrades.ltx",
-    "stalkers_upgrade_info.ltx","inventory_upgrades.ltx",
-    "trade_manager.script","trade_barman.ltx","trade_trader.ltx",
+    "stalkers_upgrade_info.ltx","inventory_upgrades.ltx","inventory_upgrades.script",
+    "trade_manager.script","xr_effects.script","xr_conditions.script","xr_logic.script","trade_barman.ltx","trade_trader.ltx",
     "trade_generic.ltx","trade_military.ltx","trade_dolg.ltx",
     "trade_freedom.ltx","trade_bandit.ltx","trade_ecolog.ltx",
     "trade_stalker.ltx","trade_monolith.ltx","trade_nebo.ltx",
