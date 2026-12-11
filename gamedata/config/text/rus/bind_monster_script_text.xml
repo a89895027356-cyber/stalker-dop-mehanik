@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <string_table>
  <string id="part_harvested">
   <text>%c[255,0,255,0]Отделена часть мутанта:\n%c[default]</text>
