@@ -1,0 +1,87 @@
+name: Russian localization package audit
+on:
+  push:
+    branches:
+      - automation/rus-localization-package
+    paths:
+      - .github/workflows/rus-localization-package.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout localization source
+        uses: actions/checkout@v4
+        with:
+          ref: radiophobia3-rus-installable-cp1251
+          path: source
+      - name: Convert, validate and package
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import codecs, xml.etree.ElementTree as ET, zipfile, json, re, sys
+          src=Path("source/gamedata/config/text/rus")
+          out=Path("package/gamedata/config/text/rus")
+          out.mkdir(parents=True, exist_ok=True)
+          files=sorted(src.glob("*.xml"))
+          report={"source": "radiophobia3-rus-installable-cp1251", "file_count":len(files), "files":[], "errors":[], "warnings":[]}
+          if len(files)!=183:
+              report["errors"].append(f"Expected 183 XML files, found {len(files)}")
+          for p in files:
+              raw=p.read_bytes()
+              try:
+                  text=raw.decode("utf-8-sig")
+              except UnicodeDecodeError as e:
+                  report["errors"].append(f"{p.name}: source is not valid UTF-8: {e}")
+                  continue
+              if "\ufffd" in text or "\u0000" in text:
+                  report["errors"].append(f"{p.name}: replacement or NUL character in source")
+                  continue
+              text=text.replace("\u200b","").replace("\u200c","").replace("\u200d","").replace("\ufeff","")
+              text=re.sub(r'encoding=["\\']UTF-8["\\']', 'encoding="windows-1251"', text, count=1, flags=re.I)
+              try:
+                  encoded=text.encode("cp1251", errors="strict")
+              except UnicodeEncodeError as e:
+                  report["errors"].append(f"{p.name}: character not representable in CP1251 at {e.start}: U+{ord(text[e.start]):04X}")
+                  continue
+              target=out/p.name
+              target.write_bytes(encoded)
+              try:
+                  decoded=encoded.decode("cp1251")
+                  ET.fromstring(decoded)
+              except Exception as e:
+                  report["errors"].append(f"{p.name}: XML parse/decode failure: {e}")
+                  continue
+              ids=re.findall(r'<string\s+id=["\\']([^"\\']+)', decoded, flags=re.I)
+              duplicates=sorted({x for x in ids if ids.count(x)>1})
+              if duplicates:
+                  report["warnings"].append({"file":p.name,"duplicate_ids":duplicates})
+              report["files"].append({"name":p.name,"bytes":len(encoded),"string_ids":len(ids),"duplicate_ids":duplicates})
+          Path("localization-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          Path("localization-audit.txt").write_text(
+              "Russian localization CP1251 audit\\nFiles: "+str(len(report["files"]))+
+              "\\nErrors: "+str(len(report["errors"]))+"\\nDuplicate-ID warnings: "+str(len(report["warnings"]))+
+              "\\n\\nERRORS\\n"+"\\n".join(report["errors"])+
+              "\\n\\nWARNINGS\\n"+json.dumps(report["warnings"],ensure_ascii=False,indent=2),
+              encoding="utf-8")
+          if report["errors"]:
+              print(json.dumps(report,ensure_ascii=False,indent=2))
+              sys.exit(1)
+          with zipfile.ZipFile("radiophobia3-russian-localization-cp1251.zip","w",zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in sorted(out.rglob("*")):
+                  if p.is_file(): z.write(p,p.relative_to("package"))
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+      - name: Upload audit and package
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radiophobia3-russian-localization-audit
+          path: |
+            radiophobia3-russian-localization-cp1251.zip
+            localization-audit.json
+            localization-audit.txt
+          if-no-files-found: warn
+          retention-days: 14
