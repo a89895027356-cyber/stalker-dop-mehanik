@@ -1,638 +1,638 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 #include "text\rus\stable_closecaption.xml"
 	<string id="st_stuff">
 		<text>GSC:</text>
 	</string>
 	<string id="st_producer">
-		<text>РџСЂРѕРґСЋСЃРµСЂ</text>
+		<text>Продюсер</text>
 	</string>
 	<string id="st_gsc">
-		<text>РЎРµСЂРіРµР№ "-GSC-" Р“СЂРёРіРѕСЂРѕРІРёС‡</text>
+		<text>Сергей "-GSC-" Григорович</text>
 	</string>
 	<string id="st_project_lead">
-		<text>Р›РёРґРµСЂ РїСЂРѕРµРєС‚Р°</text>
+		<text>Лидер проекта</text>
 	</string>
 	<string id="st_bolshakov">
-		<text>РђРЅС‚РѕРЅ Р‘РѕР»СЊС€Р°РєРѕРІ</text>
+		<text>Антон Большаков</text>
 	</string>
 	<string id="st_lead_designer">
-		<text>Р’РµРґСѓС‰РёРµ РґРёР·Р°Р№РЅРµСЂС‹</text>
+		<text>Ведущие дизайнеры</text>
 	</string>
 	<string id="st_prokhorov">
-		<text>РђРЅРґСЂРµР№ "Prof" РџСЂРѕС…РѕСЂРѕРІ</text>
+		<text>Андрей "Prof" Прохоров</text>
 	</string>
 	<string id="st_yuriy_negrobov">
-		<text>Р®СЂРёР№ РќРµРіСЂРѕР±РѕРІ</text>
+		<text>Юрий Негробов</text>
 	</string>
 	<string id="st_lead_programmers">
-		<text>Р’РµРґСѓС‰РёРµ РїСЂРѕРіСЂР°РјРјРёСЃС‚С‹</text>
+		<text>Ведущие программисты</text>
 	</string>
 	<string id="st_shyshkovtsov">
-		<text>РћР»РµСЃСЊ РЁРёС€РєРѕРІС†РѕРІ</text>
+		<text>Олесь Шишковцов</text>
 	</string>
 	<string id="st_maksymchuk">
-		<text>РђР»РµРєСЃР°РЅРґСЂ РњР°РєСЃРёРјС‡СѓРє</text>
+		<text>Александр Максимчук</text>
 	</string>
 	<string id="st_iassenev">
-		<text>Р”РјРёС‚СЂРёР№ РЇСЃРµРЅРµРІ</text>
+		<text>Дмитрий Ясенев</text>
 	</string>
 	<string id="st_kolomiets">
-		<text>РђРЅРґСЂРµР№ РљРѕР»РѕРјРёРµС†</text>
+		<text>Андрей Коломиец</text>
 	</string>
 	<string id="st_art_department">
-		<text>РћРўР”Р•Р› Р“Р РђР¤РРљР</text>
+		<text>ОТДЕЛ ГРАФИКИ</text>
 	</string>
 	<string id="st_level_design">
-		<text>Р”РёР·Р°Р№РЅ</text>
+		<text>Дизайн</text>
 	</string>
 	<string id="st_level_design2">
-		<text>СѓСЂРѕРІРЅРµР№</text>
+		<text>уровней</text>
 	</string>
 	<string id="st_tkachenko">
-		<text>РђРЅРґСЂРµР№ "Rainbow"</text>
+		<text>Андрей "Rainbow"</text>
 	</string>
 	<string id="st_tkachenko2">
-		<text>РўРєР°С‡РµРЅРєРѕ</text>
+		<text>Ткаченко</text>
 	</string>
 	<string id="st_kurbatov">
-		<text>РЎРµСЂРіРµР№ "Mike"</text>
+		<text>Сергей "Mike"</text>
 	</string>
 	<string id="st_kurbatov2">
-		<text>РљСѓСЂР±Р°С‚РѕРІ</text>
+		<text>Курбатов</text>
 	</string>
 	<string id="st_tuz">
-		<text>Р’РµРЅРёР°РјРёРЅ</text>
+		<text>Вениамин</text>
 	</string>
 	<string id="st_tuz2">
-		<text>РўСѓР·</text>
+		<text>Туз</text>
 	</string>
 	<string id="st_demidenko">
-		<text>РљРёРј</text>
+		<text>Ким</text>
 	</string>
 	<string id="st_demidenko2">
-		<text>Р”РµРјРёРґРµРЅРєРѕ</text>
+		<text>Демиденко</text>
 	</string>
 	<string id="st_zaitsev">
-		<text>Р•РІРіРµРЅРёР№ </text>
+		<text>Евгений </text>
 	</string>
 	<string id="st_zaitsev2">
-		<text>Р—Р°Р№С†РµРІ</text>
+		<text>Зайцев</text>
 	</string>
 	<string id="st_pavlenko">
-		<text>РђР»РµРєСЃР°РЅРґСЂ "SU-27"</text>
+		<text>Александр "SU-27"</text>
 	</string>
 	<string id="st_pavlenko2">
-		<text>РџР°РІР»РµРЅРєРѕ</text>
+		<text>Павленко</text>
 	</string>
 	<string id="st_efimov">
-		<text>Р’Р»Р°РґРёРјРёСЂ Рђ.</text>
+		<text>Владимир А.</text>
 	</string>
 	<string id="st_efimov2">
-		<text>Р•С„РёРјРѕРІ </text>
+		<text>Ефимов </text>
 	</string>
 	<string id="st_shpilevoy">
-		<text>Р”РјРёС‚СЂРёР№ </text>
+		<text>Дмитрий </text>
 	</string>
 	<string id="st_shpilevoy2">
-		<text>РЁРїРёР»РµРІРѕР№ </text>
+		<text>Шпилевой </text>
 	</string>
 	<string id="st_suprun">
-		<text>Р‘РѕРіРґР°РЅ </text>
+		<text>Богдан </text>
 	</string>
 	<string id="st_suprun2">
-		<text>РЎСѓРїСЂСѓРЅ</text>
+		<text>Супрун</text>
 	</string>
 	<string id="st_karmalskiy">
-		<text>РЎРµСЂРіРµР№ "Karma"</text>
+		<text>Сергей "Karma"</text>
 	</string>
 	<string id="st_karmalskiy2">
-		<text>РљР°СЂРјР°Р»СЊСЃРєРёР№</text>
+		<text>Кармальский</text>
 	</string>
 	<string id="st_petrovskiy">
-		<text>Р®СЂРёР№ "Jip"</text>
+		<text>Юрий "Jip"</text>
 	</string>
 	<string id="st_petrovskiy2">
-		<text>РџРµС‚СЂРѕРІСЃРєРёР№</text>
+		<text>Петровский</text>
 	</string>
 	<string id="st_shelekhov">
-		<text>РњР°РєСЃРёРј "ghouL"</text>
+		<text>Максим "ghouL"</text>
 	</string>
 	<string id="st_shelekhov2">
-		<text>РЁРµР»РµС…РѕРІ</text>
+		<text>Шелехов</text>
 	</string>
 	<string id="st_pshenichniy">
-		<text>РђР»РµРєСЃР°РЅРґСЂ "LEX"</text>
+		<text>Александр "LEX"</text>
 	</string>
 	<string id="st_pshenichniy2">
-		<text>РџС€РµРЅРёС‡РЅС‹Р№</text>
+		<text>Пшеничный</text>
 	</string>
 	<string id="st_grabovskiy">
-		<text>РЇСЂРѕСЃР»Р°РІ </text>
+		<text>Ярослав </text>
 	</string>
 	<string id="st_grabovskiy2">
-		<text>Р“СЂР°Р±РѕРІСЃРєРёР№</text>
+		<text>Грабовский</text>
 	</string>
 	<string id="st_karpenko">
-		<text>Р•РІРіРµРЅРёР№ "Frodo"</text>
+		<text>Евгений "Frodo"</text>
 	</string>
 	<string id="st_karpenko2">
-		<text>РљР°СЂРїРµРЅРєРѕ</text>
+		<text>Карпенко</text>
 	</string>
 	<string id="st_animation">
-		<text>РђРЅРёРјР°С†РёСЏ</text>
+		<text>Анимация</text>
 	</string>
 	<string id="st_lead_animator">
-		<text>Р’РµРґСѓС‰РёР№ Р°РЅРёРјР°С‚РѕСЂ</text>
+		<text>Ведущий аниматор</text>
 	</string>
 	<string id="st_animators">
-		<text>РђРЅРёРјР°С‚РѕСЂС‹</text>
+		<text>Аниматоры</text>
 	</string>
 	<string id="st_vladimir_korunchak">
-		<text>Р’Р»Р°РґРёРјРёСЂ </text>
+		<text>Владимир </text>
 	</string>
 	<string id="st_vladimir_korunchak2">
-		<text>РљРѕСЂСѓРЅС‡Р°Рє</text>
+		<text>Корунчак</text>
 	</string>
 	<string id="st_kravcova">
-		<text>Р’Р°Р»РµСЂРёСЏ </text>
+		<text>Валерия </text>
 	</string>
 	<string id="st_kravcova2">
-		<text>РљСЂР°РІС†РѕРІР°</text>
+		<text>Кравцова</text>
 	</string>
 	<string id="st_sergiy_volchanov">
-		<text>РЎРµСЂРіРµР№ </text>
+		<text>Сергей </text>
 	</string>
 	<string id="st_sergiy_volchanov2">
-		<text>Р’РѕР»С‡Р°РЅРѕРІ</text>
+		<text>Волчанов</text>
 	</string>
 	<string id="st_olga_volchanova">
-		<text>РћР»СЊРіР° </text>
+		<text>Ольга </text>
 	</string>
 	<string id="st_olga_volchanova2">
-		<text>Р’РѕР»С‡Р°РЅРѕРІР° </text>
+		<text>Волчанова </text>
 	</string>
 	<string id="st_character_models">
-		<text>РњРѕРґРµР»Рё РїРµСЂСЃРѕРЅР°Р¶РµР№</text>
+		<text>Модели персонажей</text>
 	</string>
 	<string id="st_character_models2">
 		<text>Models</text>
 	</string>
 	<string id="st_goncharenko">
-		<text>РЎР»Р°РІР° "Glory"</text>
+		<text>Слава "Glory"</text>
 	</string>
 	<string id="st_goncharenko2">
-		<text>Р“РѕРЅС‡Р°СЂРµРЅРєРѕ</text>
+		<text>Гончаренко</text>
 	</string>
 	<string id="st_konovalchuk">
-		<text>Р СѓСЃР»Р°РЅ </text>
+		<text>Руслан </text>
 	</string>
 	<string id="st_konovalchuk2">
-		<text>РљРѕРЅРѕРІР°Р»СЊС‡СѓРє</text>
+		<text>Коновальчук</text>
 	</string>
 	<string id="st_textures">
-		<text>РўРµРєСЃС‚СѓСЂС‹</text>
+		<text>Текстуры</text>
 	</string>
 	<string id="st_podorvaniy">
-		<text>РђРЅР°С‚РѕР»РёР№ </text>
+		<text>Анатолий </text>
 	</string>
 	<string id="st_podorvaniy2">
-		<text>РџРѕРґРѕСЂРІР°РЅС‹Р№ </text>
+		<text>Подорваный </text>
 	</string>
 	<string id="st_kovach">
-		<text>РђР»РµРєСЃР°РЅРґСЂ </text>
+		<text>Александр </text>
 	</string>
 	<string id="st_kovach2">
-		<text>РљРѕРІР°С‡</text>
+		<text>Ковач</text>
 	</string>
 	<string id="st_art">
-		<text>РРЅС‚РµСЂС„РµР№СЃ Рё РіСЂР°С„РёРєР°</text>
+		<text>Интерфейс и графика</text>
 	</string>
 	<string id="st_lukash">
-		<text>Р’РёРєС‚РѕСЂ </text>
+		<text>Виктор </text>
 	</string>
 	<string id="st_lukash2">
-		<text>Р›СѓРєР°С€</text>
+		<text>Лукаш</text>
 	</string>
 	<string id="st_khivrenko">
-		<text>РРІР°РЅ </text>
+		<text>Иван </text>
 	</string>
 	<string id="st_khivrenko2">
-		<text>РҐРёРІСЂРµРЅРєРѕ </text>
+		<text>Хивренко </text>
 	</string>
         <string id="st_ui_art">
-		<text>РРЅС‚РµСЂС„РµР№СЃ</text>
+		<text>Интерфейс</text>
 	</string>
 	<string id="st_ui_art2">
-		<text>РїРѕР»СЊР·РѕРІР°С‚РµР»СЏ</text>
+		<text>пользователя</text>
 	</string>
 	<string id="st_nesin">
-		<text>Р РѕРјР°РЅ </text>
+		<text>Роман </text>
 	</string>
 	<string id="st_nesin2">
-		<text>РќРµСЃРёРЅ</text>
+		<text>Несин</text>
 	</string>
 	<string id="st_troekurova">
-		<text>РћР»СЊРіР° </text>
+		<text>Ольга </text>
 	</string>
 	<string id="st_troekurova2">
-		<text>РўСЂРѕРµРєСѓСЂРѕРІР°</text>
+		<text>Троекурова</text>
 	</string>
 	<string id="st_kotov">
-		<text>Р’Р»Р°РґРёРјРёСЂ </text>
+		<text>Владимир </text>
 	</string>
 	<string id="st_kotov2">
-		<text>РљРѕС‚РѕРІ</text>
+		<text>Котов</text>
 	</string>
 
 	<string id="st_programming_department">
-		<text>РћРўР”Р•Р› РџР РћР“Р РђРњРњРР РћР’РђРќРРЇ</text>
+		<text>ОТДЕЛ ПРОГРАММИРОВАНИЯ</text>
 	</string>
 	<string id="st_programming_department_full">
-		<text>РћРўР”Р•Р› РџР РћР“Р РђРњРњРР РћР’РђРќРРЇ</text>
+		<text>ОТДЕЛ ПРОГРАММИРОВАНИЯ</text>
 	</string>
 	<string id="st_engine">
-		<text>Р”РІРёР¶РѕРє</text>
+		<text>Движок</text>
 	</string>
 	<string id="st_shyshkovtsov_render">
-		<text>РћР»РµСЃСЊ РЁРёС€РєРѕРІС†РѕРІ</text>
+		<text>Олесь Шишковцов</text>
 	</string>
 	<string id="st_shyshkovtsov_render2">
-		<text>- Р РµРЅРґРµСЂ</text>
+		<text>- Рендер</text>
 	</string>
 	<string id="st_maksymchuk_editors">
-		<text>РђР»РµРєСЃР°РЅРґСЂ РњР°РєСЃРёРјС‡СѓРє</text>
+		<text>Александр Максимчук</text>
 	</string>
 	<string id="st_maksymchuk_editors2">
-		<text>- Р РµРґР°РєС‚РѕСЂС‹</text>
+		<text>- Редакторы</text>
 	</string>
 	<string id="st_iassenev_ai">
-		<text>Р”РјРёС‚СЂРёР№ РЇСЃРµРЅРµРІ</text>
+		<text>Дмитрий Ясенев</text>
 	</string>
 	<string id="st_iassenev_ai2">
-		<text>- РР/РЎРёРјСѓР»СЏС†РёСЏ</text>
+		<text>- ИИ/Симуляция</text>
 	</string>
 	<string id="st_kolomiets_gameplay">
-		<text>РђРЅРґСЂРµР№ РљРѕР»РѕРјРёРµС†</text>
+		<text>Андрей Коломиец</text>
 	</string>
 	<string id="st_kolomiets_gameplay2">
-		<text>- РќР°РїРѕР»РЅРµРЅРёРµ</text>
+		<text>- Наполнение</text>
 	</string>
 	<string id="st_maximov">
-		<text>Р’РёС‚Р°Р»РёР№ РњР°РєСЃРёРјРѕРІ</text>
+		<text>Виталий Максимов</text>
 	</string>
 	<string id="st_maximov2">
-		<text>- РЎРµС‚РµРІР°СЏ РёРіСЂР°</text>
+		<text>- Сетевая игра</text>
 	</string>
 	<string id="st_slipchenko">
-		<text>РљРѕРЅСЃС‚Р°РЅС‚РёРЅ РЎР»РёРїС‡РµРЅРєРѕ</text>
+		<text>Константин Слипченко</text>
 	</string>
 	<string id="st_slipchenko2">
-		<text>- Р¤РёР·РёРєР°</text>
+		<text>- Физика</text>
 	</string>
 	<string id="st_gemeitsev">
-		<text>РЎРµСЂРіРµР№ Р–РµРјРµР№С†РµРІ</text>
+		<text>Сергей Жемейцев</text>
 	</string>
 	<string id="st_gemeitsev2">
-		<text>- РР РјРѕРЅСЃС‚СЂРѕРІ</text>
+		<text>- ИИ монстров</text>
 	</string>
 	<string id="st_ivantsov_optimization">
-		<text>РЎРµСЂРіРµР№ РРІР°РЅС†РѕРІ</text>
+		<text>Сергей Иванцов</text>
 	</string>
 	<string id="st_ivantsov_optimization2">
-		<text>- РћРїС‚РёРјРёР·Р°С†РёСЏ</text>
+		<text>- Оптимизация</text>
 	</string>
 	<string id="st_dobronravin">
-		<text>Р®СЂРёР№ Р”РѕР±СЂРѕРЅСЂР°РІРёРЅ</text>
+		<text>Юрий Добронравин</text>
 	</string>
 	<string id="st_dobronravin2">
-		<text>- РќР°РїРѕР»РЅРµРЅРёРµ, РРЅС‚РµСЂС„РµР№СЃ</text>
+		<text>- Наполнение, Интерфейс</text>
 	</string>
 	<string id="st_gameplay_tools">
-		<text>РРЅСЃС‚СЂСѓРјРµРЅС‚Р°СЂРёР№</text>
+		<text>Инструментарий</text>
 	</string>
 	<string id="st_gameplay_tools2">
-		<text>РЅР°РїРѕР»РЅРµРЅРёСЏ РёРіСЂС‹ Рё СЃРєСЂРёРїС‚С‹</text>
+		<text>наполнения игры и скрипты</text>
 	</string>
 	<string id="st_didenko">
-		<text>Р СѓСЃР»Р°РЅ </text>
+		<text>Руслан </text>
 	</string>
 	<string id="st_didenko2">
-		<text>Р”РёРґРµРЅРєРѕ</text>
+		<text>Диденко</text>
 	</string>
 	<string id="st_chugai">
-		<text>РђР»РµРєСЃР°РЅРґСЂ </text>
+		<text>Александр </text>
 	</string>
 	<string id="st_chugai2">
-		<text>Р§СѓРіР°Р№</text>
+		<text>Чугай</text>
 	</string>
 	<string id="st_fidrya">
-		<text>РђРЅРґСЂРµР№ </text>
+		<text>Андрей </text>
 	</string>
 	<string id="st_fidrya2">
-		<text>Р¤РёРґСЂСЏ</text>
+		<text>Фидря</text>
 	</string>
 	<string id="st_khryptul">
-		<text>РћР»РµРі </text>
+		<text>Олег </text>
 	</string>
 	<string id="st_khryptul2">
-		<text>РҐСЂРёРїС‚СѓР»</text>
+		<text>Хриптул</text>
 	</string>
 	<string id="st_eugene_negrobov">
-		<text>Р•РІРіРµРЅРёР№ </text>
+		<text>Евгений </text>
 	</string>
 	<string id="st_eugene_negrobov2">
-		<text>РќРµРіСЂРѕР±РѕРІ</text>
+		<text>Негробов</text>
 	</string>
 	<string id="st_plichko">
-		<text>РђР»РµРєСЃР°РЅРґСЂ </text>
+		<text>Александр </text>
 	</string>
 	<string id="st_plichko2">
-		<text>РџР»РёС‡РєРѕ</text>
+		<text>Пличко</text>
 	</string>
 	<string id="st_tunduk">
-		<text>Р’Р»Р°РґРёРјРёСЂ </text>
+		<text>Владимир </text>
 	</string>
 	<string id="st_tunduk2">
-		<text>РўСѓРЅРґСѓРє</text>
+		<text>Тундук</text>
 	</string>
 	<string id="st_additional_programming">
-		<text>Р”РѕРїРѕР»РЅРёС‚РµР»СЊРЅРѕРµ РїСЂРѕРіСЂР°РјРјРёСЂРѕРІР°РЅРёРµ </text>
+		<text>Дополнительное программирование </text>
 	</string>
 	<string id="st_nikolaev">
-		<text>РђРЅРґСЂРµР№ </text>
+		<text>Андрей </text>
 	</string>
 	<string id="st_nikolaev2">
-		<text>РќРёРєРѕР»Р°РµРІ </text>
+		<text>Николаев </text>
 	</string>
 	<string id="st_vinnichenko">
-		<text>РЎРµСЂРіРµР№ </text>
+		<text>Сергей </text>
 	</string>
 	<string id="st_vinnichenko2">
-		<text>Р’РёРЅРЅРёС‡РµРЅРєРѕ</text>
+		<text>Винниченко</text>
 	</string>
 	<string id="st_reutsky">
-		<text>Р’РёРєС‚РѕСЂ </text>
+		<text>Виктор </text>
 	</string>
 	<string id="st_reutsky2">
-		<text>Р РµСѓС‚СЃРєРёР№</text>
+		<text>Реутский</text>
 	</string>
 	<string id="st_marchenko">
-		<text>Р РѕРјР°РЅ </text>
+		<text>Роман </text>
 	</string>
 	<string id="st_marchenko2">
-		<text>РњР°СЂС‡РµРЅРєРѕ </text>
+		<text>Марченко </text>
 	</string>
 
 	<string id="st_gamedesign_department">
-		<text>РћРўР”Р•Р›</text>
+		<text>ОТДЕЛ</text>
 	</string>
 	<string id="st_gamedesign_department2">
-		<text>Р“Р•Р™Рњ-Р”РР—РђР™РќРђ</text>
+		<text>ГЕЙМ-ДИЗАЙНА</text>
 	</string>
 	<string id="st_sityanov">
-		<text>РђР»РµРєСЃРµР№ </text>
+		<text>Алексей </text>
 	</string>
 	<string id="st_sityanov2">
-		<text>РЎС‹С‚СЊСЏРЅРѕРІ</text>
+		<text>Сытьянов</text>
 	</string>
 	<string id="st_aristov">
-		<text>Р’СЏС‡РµСЃР»Р°РІ "must_die"</text>
+		<text>Вячеслав "must_die"</text>
 	</string>
 	<string id="st_aristov2">
-		<text>РђСЂРёСЃС‚РѕРІ</text>
+		<text>Аристов</text>
 	</string>
 	<string id="st_veretiannikov">
-		<text>РРІР°РЅ "E1"</text>
+		<text>Иван "E1"</text>
 	</string>
 	<string id="st_veretiannikov2">
-		<text>Р’РµСЂРµС‚СЏРЅРЅРёРєРѕРІ</text>
+		<text>Веретянников</text>
 	</string>
 	<string id="st_verpahovskiy">
-		<text>РђРЅРґСЂРµР№ </text>
+		<text>Андрей </text>
 	</string>
 	<string id="st_verpahovskiy2">
-		<text>Р’РµСЂРїР°С…РѕРІСЃРєРёР№</text>
+		<text>Верпаховский</text>
 	</string>
 	<string id="st_volvach">
-		<text>Р”РµРЅРёСЃ </text>
+		<text>Денис </text>
 	</string>
 	<string id="st_volvach2">
-		<text>Р’РѕР»РІР°С‡</text>
+		<text>Волвач</text>
 	</string>
 	<string id="st_dushynsky">
-		<text>РџРµС‚СЂ </text>
+		<text>Петр </text>
 	</string>
 	<string id="st_dushynsky2">
-		<text>Р”СѓС€РёРЅСЃРєРёР№</text>
+		<text>Душинский</text>
 	</string>
 	<string id="st_konstantinov">
-		<text>Р®СЂРёР№ </text>
+		<text>Юрий </text>
 	</string>
 	<string id="st_konstantinov2">
-		<text>РљРѕРЅСЃС‚Р°РЅС‚РёРЅРѕРІ</text>
+		<text>Константинов</text>
 	</string>
 	<string id="st_kuzmin">
-		<text>РљРѕРЅСЃС‚Р°РЅС‚РёРЅ </text>
+		<text>Константин </text>
 	</string>
 	<string id="st_kuzmin2">
-		<text>РљСѓР·СЊРјРёРЅ</text>
+		<text>Кузьмин</text>
 	</string>
 	<string id="st_lekhno">
-		<text>Р”РјРёС‚СЂРёР№ "Krondor"</text>
+		<text>Дмитрий "Krondor"</text>
 	</string>
 	<string id="st_lekhno2">
-		<text>Р›РµС…РЅРѕ</text>
+		<text>Лехно</text>
 	</string>
 	<string id="st_nekhaychuk">
-		<text>РљРѕРЅСЃС‚Р°РЅС‚РёРЅ </text>
+		<text>Константин </text>
 	</string>
 	<string id="st_nekhaychuk2">
-		<text>РќРµС…Р°Р№С‡СѓРє</text>
+		<text>Нехайчук</text>
 	</string>
 	<string id="st_shyshkin">
-		<text>Р РѕРјР°РЅ </text>
+		<text>Роман </text>
 	</string>
 	<string id="st_shyshkin2">
-		<text>РЁРёС€РєРёРЅ</text>
+		<text>Шишкин</text>
 	</string>
 	<string id="st_sound_producer">
-		<text>Р—РІСѓРєРѕСЂРµР¶РёСЃСЃРµСЂ</text>
+		<text>Звукорежиссер</text>
 	</string>
 	<string id="st_kuzmenko">
-		<text>Р”РјРёС‚СЂРёР№ РљСѓР·СЊРјРµРЅРєРѕ</text>
+		<text>Дмитрий Кузьменко</text>
 	</string>
 	<string id="st_original_music">
-		<text>РњСѓР·С‹РєР°</text>
+		<text>Музыка</text>
 	</string>
 	<string id="st_mooze">
 		<text>MoozE</text>
 	</string>
 	<string id="st_additional_music">
-		<text>Р”РѕРїРѕР»РЅРёС‚РµР»СЊРЅР°СЏ РјСѓР·С‹РєР°</text>
+		<text>Дополнительная музыка</text>
 	</string>
 	<string id="st_firelake">
 		<text>FireLake</text>
 	</string>
 	<string id="st_holler">
-		<text>РњР°СЂРєСѓСЃ РҐРѕР»Р»РµСЂ</text>
+		<text>Маркус Холлер</text>
 	</string>
 	<string id="st_addaraya">
 		<text>Addaraya</text>
 	</string>
 	<string id="st_localization_department">
-		<text>Р›РѕРєР°Р»РёР·Р°С†РёСЏ</text>
+		<text>Локализация</text>
 	</string>
 	<string id="st_kuchma">
-		<text>Р•РІРіРµРЅРёР№ 'Smile' РљСѓС‡РјР°</text>
+		<text>Евгений 'Smile' Кучма</text>
 	</string>
 	<string id="st_textwork">
-		<text>Р Р°Р±РѕС‚Р° СЃ С‚РµРєСЃС‚Р°РјРё</text>
+		<text>Работа с текстами</text>
 	</string>
 	<string id="st_litvinenko">
-		<text>Р’Р»Р°РґРёРјРёСЂ Р›РёС‚РІРёРЅРµРЅРєРѕ</text>
+		<text>Владимир Литвиненко</text>
 	</string>
 	<string id="st_qa_department">
-		<text>РћРўР”Р•Р› РљРћРќРўР РћР›РЇ РљРђР§Р•РЎРўР’Рђ</text>
+		<text>ОТДЕЛ КОНТРОЛЯ КАЧЕСТВА</text>
 	</string>
 	<string id="st_dyukov">
-		<text>РџРµС‚СЂ </text>
+		<text>Петр </text>
 	</string>
 	<string id="st_dyukov2">
-		<text>Р”СЋРєРѕРІ</text>
+		<text>Дюков</text>
 	</string>
 	<string id="st_krivets">
-		<text>Р”РјРёС‚СЂРёР№ </text>
+		<text>Дмитрий </text>
 	</string>
 	<string id="st_krivets2">
-		<text>РљСЂРёРІРµС†</text>
+		<text>Кривец</text>
 	</string>
 	<string id="st_scripal">
-		<text>Р®СЂРёР№ </text>
+		<text>Юрий </text>
 	</string>
 	<string id="st_scripal2">
-		<text>РЎРєСЂРёРїР°Р»СЊ</text>
+		<text>Скрипаль</text>
 	</string>
 	<string id="st_bragin">
-		<text>РљРёСЂРёР»Р» </text>
+		<text>Кирилл </text>
 	</string>
 	<string id="st_bragin2">
-		<text>Р‘СЂР°РіРёРЅ </text>
+		<text>Брагин </text>
 	</string>
 	<string id="st_naprasniy">
-		<text>Р”РµРЅРёСЃ </text>
+		<text>Денис </text>
 	</string>
 	<string id="st_naprasniy2">
-		<text>РќР°РїСЂР°СЃРЅС‹Р№ </text>
+		<text>Напрасный </text>
 	</string>
 	<string id="st_pr_department">
-		<text>PR РћРўР”Р•Р›</text>
+		<text>PR ОТДЕЛ</text>
 	</string>
 	<string id="st_yavorsky">
-		<text>РћР»РµРі 'Yava' РЇРІРѕСЂСЃРєРёР№</text>
+		<text>Олег 'Yava' Яворский</text>
 	</string>
 	<string id="st_yeltyshev">
-		<text>Р’Р°Р»РµРЅС‚РёРЅ 'Atem' Р•Р»С‚С‹С€РµРІ</text>
+		<text>Валентин 'Atem' Елтышев</text>
 	</string>
 	<string id="st_ananyev">
-		<text>Р”РµРЅРёСЃ 'Blackbird' РђРЅР°РЅСЊРµРІ</text>
+		<text>Денис 'Blackbird' Ананьев</text>
 	</string>
 	<string id="st_besarab">
-		<text>Р®СЂРёР№ 'Gagarin' Р‘РµСЃР°СЂР°Р±</text>
+		<text>Юрий 'Gagarin' Бесараб</text>
 	</string>
 	<string id="st_terlyuk">
-		<text>РЎРµСЂРіРµР№ РўРµСЂР»СЋРє</text>
+		<text>Сергей Терлюк</text>
 	</string>
 	<string id="st_reclama">
-		<text>Р РµРєР»Р°РјРЅС‹Рµ РјР°С‚РµСЂРёР°Р»С‹</text>
+		<text>Рекламные материалы</text>
 	</string>
 	<string id="st_nesin_reclama">
-		<text>Р РѕРјР°РЅ РќРµСЃРёРЅ</text>
+		<text>Роман Несин</text>
 	</string>
 	<string id="st_troekurova_reclama">
-		<text>РћР»СЊРіР° РўСЂРѕРµРєСѓСЂРѕРІР°</text>
+		<text>Ольга Троекурова</text>
 	</string>
 	<string id="st_khivrenko_reclama">
-		<text>РРІР°РЅ РҐРёРІСЂРµРЅРєРѕ</text>
+		<text>Иван Хивренко</text>
 	</string>
 	<string id="st_sales_department">
-		<text>РћРўР”Р•Р› РџР РћР”РђР–</text>
+		<text>ОТДЕЛ ПРОДАЖ</text>
 	</string>
 	<string id="st_grushko">
-		<text>РЎРµСЂРіРµР№ Р“СЂСѓС€РєРѕ</text>
+		<text>Сергей Грушко</text>
 	</string>
 	<string id="st_boyko">
-		<text>Р’РёРєС‚РѕСЂРёСЏ Р‘РѕР№РєРѕ</text>
+		<text>Виктория Бойко</text>
 	</string>
 
 	<string id="st_russian_voice">
-		<text>РђРєС‚РµСЂС‹</text>
+		<text>Актеры</text>
 	</string>
 	<string id="st_vilkov">
-		<text>РђР»РµРєСЃР°РЅРґСЂ  </text>
+		<text>Александр  </text>
 	</string>
 	<string id="st_vilkov2">
-		<text>Р’РёР»РєРѕРІ</text>
+		<text>Вилков</text>
 	</string>
 	<string id="st_bogush">
-		<text>РђРЅР°С‚РѕР»РёР№ </text>
+		<text>Анатолий </text>
 	</string>
 	<string id="st_bogush2">
-		<text> Р‘РѕРіСѓС€</text>
+		<text> Богуш</text>
 	</string>
 	<string id="st_podubinskiy">
-		<text>РђРЅРґСЂРµР№  </text>
+		<text>Андрей  </text>
 	</string>
 	<string id="st_podubinskiy2">
-		<text>РџРѕРґСѓР±РёРЅСЃРєРёР№</text>
+		<text>Подубинский</text>
 	</string>
 	<string id="st_girich">
-		<text>РђРЅР¶РµР»РёРєР°  </text>
+		<text>Анжелика  </text>
 	</string>
 	<string id="st_girich2">
-		<text>Р“РёСЂРёС‡</text>
+		<text>Гирич</text>
 	</string>
 	<string id="st_malukha">
-		<text>Р•РІРіРµРЅРёР№  </text>
+		<text>Евгений  </text>
 	</string>
 	<string id="st_malukha2">
-		<text>РњР°Р»СѓС…Р°</text>
+		<text>Малуха</text>
 	</string>
 	<string id="st_german">
-		<text>Р“СЂРёРіРѕСЂРёР№  </text>
+		<text>Григорий  </text>
 	</string>
 	<string id="st_german2">
-		<text>Р“РµСЂРјР°РЅ</text>
+		<text>Герман</text>
 	</string>
 	<string id="st_rozin">
-		<text>РРІР°РЅ  </text>
+		<text>Иван  </text>
 	</string>
 	<string id="st_rozin2">
-		<text>Р РѕР·РёРЅ</text>
+		<text>Розин</text>
 	</string>
 	<string id="st_borisenok">
-		<text>Р®СЂРёР№  </text>
+		<text>Юрий  </text>
 	</string>
 	<string id="st_borisenok2">
-		<text> Р‘РѕСЂРёСЃРµРЅРѕРє</text>
+		<text> Борисенок</text>
 	</string>
 	<string id="st_stalchuk">
-		<text>РћР»РµРі  </text>
+		<text>Олег  </text>
 	</string>
 	<string id="st_stalchuk2">
-		<text>РЎС‚Р°Р»СЊС‡СѓРє</text>
+		<text>Стальчук</text>
 	</string>
 	<string id="st_gofurov">
-		<text>Р СѓСЃР»Р°РЅ  </text>
+		<text>Руслан  </text>
 	</string>
 	<string id="st_gofurov2">
-		<text>Р“РѕС„СѓСЂРѕРІ</text>
+		<text>Гофуров</text>
 	</string>
 	<string id="st_tereschuk">
-		<text>Р’Р»Р°РґРёРјРёСЂ  </text>
+		<text>Владимир  </text>
 	</string>
 	<string id="st_tereschuk2">
-		<text>РўРµСЂРµС‰СѓРє</text>
+		<text>Терещук</text>
 	</string>
 
 
@@ -1973,16 +1973,16 @@
 	<!-- SPECIAL THANKS -->
 
 	<string id="st_special_thanks">
-		<text>РћС‚РґРµР»СЊРЅР°СЏ Р±Р»Р°РіРѕРґР°СЂРЅРѕСЃС‚СЊ:</text>
+		<text>Отдельная благодарность:</text>
 	</string>
 	<string id="st_thanks_avdeev">
-		<text>Р’Р»Р°РґРёРјРёСЂСѓ РђРІРґРµРµРІСѓ</text>
+		<text>Владимиру Авдееву</text>
 	</string>
 	<string id="st_special_thanks_1">
 		<text>Sveta</text>
 	</string>
 	<string id="st_special_thanks_2">
-		<text>Р›Р°РґРёРјРёСЂ</text>
+		<text>Ладимир</text>
 	</string>
 	<string id="st_special_thanks_3">
 		<text>Menno Wittebrood</text>
@@ -1992,31 +1992,31 @@
 	</string>
 
 	<string id="st_thanks_chernobyl">
-		<text>Р“РµРЅРµСЂР°Р»СЊРЅРѕРјСѓ РґРёСЂРµРєС‚РѕСЂСѓ Р§РђР­РЎ РРіРѕСЂСЋ Р“СЂР°РјРѕС‚РєРёРЅСѓ,</text>
+		<text>Генеральному директору ЧАЭС Игорю Грамоткину,</text>
 	</string>
 	<string id="st_thanks_chernobyl2">
-		<text>Р·Р°РјРµСЃС‚РёС‚РµР»СЋ С‚РµС…РЅРёС‡РµСЃРєРѕРіРѕ РґРёСЂРµРєС‚РѕСЂР° РїРѕ Р±РµР·РѕРїР°СЃРЅРѕСЃС‚Рё Р§РђР­РЎ РђР»РµРєСЃР°РЅРґСЂСѓ РќРѕРІРёРєРѕРІСѓ</text>
+		<text>заместителю технического директора по безопасности ЧАЭС Александру Новикову</text>
 	</string>
 	<string id="st_thanks_chernobyl3">">
-		<text>Р° С‚Р°РєР¶Рµ РѕСЃС‚Р°Р»СЊРЅРѕРјСѓ РїРµСЂСЃРѕРЅР°Р»Сѓ Рё Р°РґРјРёРЅРёСЃС‚СЂР°С†РёРё Р§РµСЂРЅРѕР±С‹Р»СЊСЃРєРѕР№ Р­Р»РµРєС‚СЂРѕСЃС‚Р°РЅС†РёРё Р·Р° РїРѕРґРґРµСЂР¶РєСѓ</text>
+		<text>а также остальному персоналу и администрации Чернобыльской Электростанции за поддержку</text>
 	</string>
 	<string id="st_thanks_administration">
-		<text>РђРґРјРёРЅРёСЃС‚СЂР°С†РёРё Р—РѕРЅС‹ РѕС‚С‡СѓР¶РґРµРЅРёСЏ Р·Р° СЂР°Р·СЂРµС€РµРЅРёРµ</text>
+		<text>Администрации Зоны отчуждения за разрешение</text>
 	</string>
 	<string id="st_thanks_administration2">
-		<text>РїСЂРѕРІРѕРґРёС‚СЊ РЅР°С€Рё СЃСѓРјР°СЃС€РµРґС€РёРµ РёСЃСЃР»РµРґРѕРІР°РЅРёСЏ</text>
+		<text>проводить наши сумасшедшие исследования</text>
 	</string>
 	<string id="st_thanks_chernobylinterinform">
-		<text>Р РёРјРјРµ РљРёСЃРµР»РёС†Рµ  , РњР°СЂРёРЅРµ РџРѕР»СЏРєРѕРІРѕР№</text>
+		<text>Римме Киселице  , Марине Поляковой</text>
 	</string>
 	<string id="st_thanks_chernobylinterinform2">
-		<text>Рё РѕСЃС‚Р°Р»СЊРЅРѕРјСѓ РїРµСЂСЃРѕРЅР°Р»Сѓ Р°РіРµРЅС‚СЃС‚РІР° </text>
+		<text>и остальному персоналу агентства </text>
 	</string>
 	<string id="st_thanks_chernobylinterinform3">
-		<text>Р§РµСЂРЅРѕР±С‹Р»СЊРёРЅС‚РµСЂРёРЅС„РѕСЂРј Р·Р° Р·Р°Р±РѕС‚Сѓ,</text>
+		<text>Чернобыльинтеринформ за заботу,</text>
 	</string>
 	<string id="st_thanks_chernobylinterinform4">
-		<text>РѕР±РёР»РёРµ РёРЅС„РѕСЂРјР°С†РёРё Рё Р·Р° СЃС‹С‚РЅС‹Рµ РѕР±РµРґС‹</text>
+		<text>обилие информации и за сытные обеды</text>
 	</string>
 
 	<string id="st_line_horiz">
@@ -2026,87 +2026,87 @@
 		<text>|</text>
 	</string>
  	<string id="st_thanks_naumov">
-		<text>РђР»РµРєСЃР°РЅРґСЂСѓ РќР°СѓРјРѕРІСѓ Р·Р° РѕРіСЂРѕРјРЅС‹Р№ РёРЅС„РѕСЂРјР°С†РёРѕРЅРЅС‹Р№  </text>
+		<text>Александру Наумову за огромный информационный  </text>
 	</string>
 	<string id="st_thanks_naumov2">
-		<text>РІРєР»Р°Рґ Рё Р·Р° РµРіРѕ Р±Р»Р°РіРѕСЂРѕРґРЅСѓСЋ РјРёСЃСЃРёСЋ</text>
+		<text>вклад и за его благородную миссию</text>
 	</string>
 
 	<string id="st_thanks_merregnon">
-		<text>РўРѕРјР°СЃСѓ Р‘РѕСЌРєРµСЂСѓ, РњР°СЂРєСѓСЃСѓ РҐРѕР»Р»РµСЂСѓ</text>
+		<text>Томасу Боэкеру, Маркусу Холлеру</text>
 	</string>
 	<string id="st_thanks_merregnon2">
-		<text>Рё СЃС‚СѓРґРёРё MerregnonВ® Studios</text>
+		<text>и студии Merregnon® Studios</text>
 	</string>
 	<string id="st_thanks_merregnon3">
 		<text>(http://merregnon-studios.com/)</text>
 	</string>
 	<string id="st_thanks_merregnon4">
-		<text>РІ С†РµР»РѕРј Р·Р° РёС… СЂР°Р±РѕС‚Сѓ РїРѕ СЃРѕР·РґР°РЅРёСЋ</text>
+		<text>в целом за их работу по созданию</text>
 	</string>
 	<string id="st_thanks_merregnon5">
-		<text>РІРµР»РёРєРѕР»РµРїРЅРѕР№ РѕСЂРєРµСЃС‚СЂРѕРІРѕР№ РјСѓР·С‹РєРё РґР»СЏ РЅР°СЃ</text>
+		<text>великолепной оркестровой музыки для нас</text>
 	</string>
 	<string id="st_thanks_firelake">
-		<text>Р“СЂСѓРїРїРµ FIRELAKE (www.firelake.kiev.ua)</text>
+		<text>Группе FIRELAKE (www.firelake.kiev.ua)</text>
 	</string>
 	<string id="st_thanks_firelake2">
-		<text>Рё РёС… РґСЂСѓР·СЊСЏРј Addaraya Р·Р° СЂРѕРєРѕРІС‹Рµ С‚РµРјС‹</text>
+		<text>и их друзьям Addaraya за роковые темы</text>
 	</string>
 	<string id="st_thanks_firelake3">
-		<text>Рё Р·Р° РїРѕРґРґРµСЂР¶РєСѓ РІ СЂР°Р·СЂР°Р±РѕС‚РєРµ</text>
+		<text>и за поддержку в разработке</text>
 	</string>
 	<string id="st_thanks_fanbase">
-		<text>-= Р¤РђРќРђРўРђРњ! =-</text>
+		<text>-= ФАНАТАМ! =-</text>
 	</string>
 	<string id="st_thanks_fanbase2">
-		<text>РћС‚ РІСЃРµРіРѕ СЃРµСЂРґС†Р° Р±Р»Р°РіРѕРґР°СЂРёРј Р’Р°РєСѓР°СЂР° "HeadHunter" РўР°СЂРёРєР°,</text>
+		<text>От всего сердца благодарим Вакуара "HeadHunter" Тарика,</text>
 	</string>
 	<string id="st_thanks_fanbase3">
-		<text>РђР»РµРєСЃРµСЏ "Don Reba" Р‘Р°РґР°Р»РѕРІР°, Р­РјРёР»СЊ aka Redrick,</text>
+		<text>Алексея "Don Reba" Бадалова, Эмиль aka Redrick,</text>
 	</string>
 	<string id="st_thanks_fanbase4">
-		<text>РџРµС‚РµСЂР° РЎСЉРѕР±РµСЂР°, Pixel, Michi, nasa800, LPKorn3324,</text>
+		<text>Петера Съобера, Pixel, Michi, nasa800, LPKorn3324,</text>
 	</string>
 	<string id="st_thanks_fanbase5">
 		<text>Leks, Cpcat, Rad-X, Sosed, Amoki, Claws,</text>
 	</string>
 	<string id="st_thanks_fanbase6">
-		<text>Siro/Dennis, РќРёРєР»Р°СЃР° Р РёРґРµРІРёРЅРіР°, РћС‚С‚Рѕ Р‘Р°Р°РјР°РЅРЅР°</text>
+		<text>Siro/Dennis, Никласа Ридевинга, Отто Бааманна</text>
 	</string>
 	<string id="st_thanks_fanbase7">
-		<text>Рё РњР°Р№РєР° Р‘СЂРµС€РЅР°Р№РґРµСЂР°, cractus01, РњР°СЂСЃРµР»СЏ РљР»РµС„С„РјР°РЅРЅР°,</text>
+		<text>и Майка Брешнайдера, cractus01, Марселя Клеффманна,</text>
 	</string>
 	<string id="st_thanks_fanbase8">
-		<text>РќРёРєРѕР»Р°СЏ Р”Р°С€РµРІСЃРєРѕРіРѕ, Abe, РђРЅС‚РѕРЅР° Р‘СЂРѕРІРєРѕ, Mario, fen1x,</text>
+		<text>Николая Дашевского, Abe, Антона Бровко, Mario, fen1x,</text>
 	</string>
 
 	<string id="st_thanks_fanbase9">
-		<text>Р”РёРјСѓ РљСѓРґСЂСЏРІС†РµРІР°, Р СѓР±РµРЅР° РљРѕСЃР°, Р›РµРІР° РЎРѕРєРѕР»РѕРІР° aka Davinci,</text>
+		<text>Диму Кудрявцева, Рубена Коса, Лева Соколова aka Davinci,</text>
 	</string>
 	<string id="st_thanks_fanbase10">
-		<text>РњР°РєСЃРёРјР° РџРѕРїРµРЅРєРµСЂР°, РђР»РµРєСЃРµР№ РЁРѕР»РµРЅР±РµСЂРі, DEICIDE[NBF],</text>
+		<text>Максима Попенкера, Алексей Шоленберг, DEICIDE[NBF],</text>
 	</string>
 	<string id="st_thanks_fanbase11">
-		<text>РљСЂСѓРіР»РѕРІ РџР°РІРµР» aka BuHHu-nyx, РњР°Р»С‹С…РёРЅ РђР»РµРєСЃРµР№, Holoduk,</text>
+		<text>Круглов Павел aka BuHHu-nyx, Малыхин Алексей, Holoduk,</text>
 	</string>
 	<string id="st_thanks_fanbase12">
-		<text>Р’СЏС‡РµСЃР»Р°РІ Р РѕРјР°РЅС‡РµРЅРєРѕ, РЇРЅ РћР»РµС€РєРѕРІСЃРєРёР№ aka Mad Dog,</text>
+		<text>Вячеслав Романченко, Ян Олешковский aka Mad Dog,</text>
 	</string>
 	<string id="st_thanks_fanbase13">
-		<text>Samael aka РђСЂРёРјР°РЅРѕРІ, RVCool, Lestat, РЎРµСЂРіРµР№ РџРёРІРёРЅ, Gall,</text>
+		<text>Samael aka Ариманов, RVCool, Lestat, Сергей Пивин, Gall,</text>
 	</string>
 	<string id="st_thanks_fanbase14">
-		<text>Critic, Р”РјРёС‚СЂРёР№ В“DoN RumataВ” РљРѕР·Р»РѕРІ, РљРѕРЅРґСЂР°С‚СЊРµРІ РЎ.Рђ.,</text>
+		<text>Critic, Дмитрий “DoN Rumata” Козлов, Кондратьев С.А.,</text>
 	</string>
 	<string id="st_thanks_fanbase15">
-		<text>Р”РјРёС‚СЂРёР№ РљР°Р»РёРЅРёРЅ, РњР°РєСЃ РўР°СЂР°СЃРѕРІ, РђРЅРґСЂРµР№ Р РѕРіРѕР·РёРЅ aka Raga,</text>
+		<text>Дмитрий Калинин, Макс Тарасов, Андрей Рогозин aka Raga,</text>
 	</string>
 	<string id="st_thanks_fanbase16">
-		<text>РњРёС…Р°РёР» РђР»РµСЃРёС‡, РџСЉРµРґРёРјРѕРЅ РђР»РµСЃСЃР°РЅРґСЂРѕ, Bad, Marf, Vantala,</text>
+		<text>Михаил Алесич, Пъедимон Алессандро, Bad, Marf, Vantala,</text>
 	</string>
 	<string id="st_thanks_fanbase17">
-		<text>Behringer, DA_Star, STALKER Sanek, Р”РµР№РІ РњРёР»Р»РµСЂ (P R E Y),</text>
+		<text>Behringer, DA_Star, STALKER Sanek, Дейв Миллер (P R E Y),</text>
 	</string>
 
 	<string id="st_thanks_fanbase18">
@@ -2117,71 +2117,71 @@
 	</string>
 
 	<string id="st_thanks_fanbase20">
-		<text>РђР»Р°РЅР° РќРѕРіСѓРµР№СЂР° РґР° Р“Р°РјСѓ Рё РІСЃРµС… РѕСЃС‚Р°Р»СЊРЅС‹С… РјРЅРѕРіРѕС‡РёСЃР»РµРЅРЅС‹С…</text>
+		<text>Алана Ногуейра да Гаму и всех остальных многочисленных</text>
 	</string>
 	<string id="st_thanks_fanbase21">
-		<text>РїРѕРєР»РѕРЅРЅРёРєРѕРІ РїРѕ РІСЃРµРјСѓ РјРёСЂСѓ, РєРѕС‚РѕСЂС‹Рµ СЃС‚СЂР°СЃС‚РЅРѕ РїРѕРґРґРµСЂР¶РёРІР°Р»Рё </text>
+		<text>поклонников по всему миру, которые страстно поддерживали </text>
 	</string>
 	<string id="st_thanks_fanbase22">
-		<text>S.T.A.L.K.E.R. РЅР° РїСЂРѕС‚СЏР¶РµРЅРёРё РІСЃРµС… СЌС‚РёС… Р»РµС‚</text>
+		<text>S.T.A.L.K.E.R. на протяжении всех этих лет</text>
 	</string>
 	<string id="st_thanks_all">
-		<text>РћС‚ РІСЃРµР№ РєРѕРјР°РЅРґС‹ РћР“Р РћРњРќРћР• РЎРџРђРЎРР‘Рћ РІСЃРµРј С‚РµРј,</text>
+		<text>От всей команды ОГРОМНОЕ СПАСИБО всем тем,</text>
 	</string>
 	<string id="st_thanks_all2">
-		<text>РєС‚Рѕ РїРѕРјРѕРіР°Р» РїРѕСЏРІРёС‚СЊСЃСЏ РЅР° СЃРІРµС‚ РїСЂРѕРµРєС‚Сѓ S.T.A.L.K.E.R.</text>
+		<text>кто помогал появиться на свет проекту S.T.A.L.K.E.R.</text>
 	</string>
 	<string id="st_thanks_all3">
-		<text>Рё РїРѕРґРґРµСЂР¶РёРІР°Р» РЅР°СЃ, РЅРµСЃРјРѕС‚СЂСЏ РЅРё РЅР° С‡С‚Рѕ!</text>
+		<text>и поддерживал нас, несмотря ни на что!</text>
 	</string>
 	<string id="st_thanks_all4">
-		<text>Р’Р°С€Рё Р±Р»Р°РіРёРµ РґРµР»Р° РЅРµ Р±СѓРґСѓС‚ Р·Р°Р±С‹С‚С‹!</text>
+		<text>Ваши благие дела не будут забыты!</text>
 	</string>
 
 	<string id="st_thanks_license1">
-		<text>РњС‹ С…РѕС‚РµР»Рё Р±С‹ РІС‹СЂР°Р·РёС‚СЊ РѕРіСЂРѕРјРЅСѓСЋ РїСЂРёР·РЅР°С‚РµР»СЊРЅРѕСЃС‚СЊ СЃР»РµРґСѓСЋС‰РёРј Open-source РїСЂРѕРµРєС‚Р°Рј:</text>
+		<text>Мы хотели бы выразить огромную признательность следующим Open-source проектам:</text>
 	</string>
 
 	<string id="st_thanks_license2">
-		<text>ode.org Р·Р° С„РёР·РёС‡РµСЃРєРёР№ РґРІРёР¶РѕРє (Open Dynamic Engine, ODE)</text>
+		<text>ode.org за физический движок (Open Dynamic Engine, ODE)</text>
 	</string>
 	<string id="st_thanks_license3">
-		<text>lua.org Р·Р° СЏР·С‹Рє СЃРєСЂРёРїС‚РѕРІР°РЅРёСЏ (Lua)</text>
+		<text>lua.org за язык скриптования (Lua)</text>
 	</string>
 	<string id="st_thanks_license4">
-		<text>luajit.luaforge.net Р·Р° РѕРїС‚РёРјРёР·РёСЂСѓСЋС‰РёР№ РЅР° Р»РµС‚Сѓ РєРѕРјРїРёР»СЏС‚РѕСЂ Lua (LuaJIT)</text>
+		<text>luajit.luaforge.net за оптимизирующий на лету компилятор Lua (LuaJIT)</text>
 	</string>
 	<string id="st_thanks_license5">
-		<text>www.rasterbar.com/products/luabind.html Р·Р° РєРѕРјРїРѕРЅРѕРІРѕС‡РЅСѓСЋ Р±РёР±Р»РёРѕС‚РµРєСѓ Lua (Luabind)</text>
+		<text>www.rasterbar.com/products/luabind.html за компоновочную библиотеку Lua (Luabind)</text>
 	</string>
 	<string id="st_thanks_license6">
-		<text>xiph.org Р·Р° РІРёРґРµРѕ (Theora) Рё Р°СѓРґРёРѕ (Vorbis) РєРѕРґРµРєРё</text>
+		<text>xiph.org за видео (Theora) и аудио (Vorbis) кодеки</text>
 	</string>
 	<string id="st_thanks_license7">
-		<text>jrsoftware.org Р·Р° РёРЅСЃС‚Р°Р»Р»СЏС‚РѕСЂ (Inno Setup)</text>
+		<text>jrsoftware.org за инсталлятор (Inno Setup)</text>
 	</string>
 	<string id="st_thanks_license8">
-		<text>openal.org Р·Р° Р°СѓРґРёРѕ Р±РёР±Р»РёРѕС‚РµРєСѓ (OpenAL)</text>
+		<text>openal.org за аудио библиотеку (OpenAL)</text>
 	</string>
 	<string id="st_thanks_license9">
-		<text>boost.org Р·Р° Р±РёР±Р»РёРѕС‚РµРєСѓ С€Р°Р±Р»РѕРЅРѕРІ (Boost)</text>
+		<text>boost.org за библиотеку шаблонов (Boost)</text>
 	</string>
 	<string id="st_thanks_license10">
-		<text>sourceforge.net/projects/loki-lib Р·Р° Р±РёР±Р»РёРѕС‚РµРєСѓ С€Р°Р±Р»РѕРЅРѕРІ (Loki)</text>
+		<text>sourceforge.net/projects/loki-lib за библиотеку шаблонов (Loki)</text>
 	</string>
 	<string id="st_thanks_license11">
 		<text>Don Clugston (codeproject.com/cpp/FastDelegate.asp http://www.codeproject.com/cpp/FastDelegate.asp)</text>
 	</string>
 	<string id="st_thanks_license12">
-		<text>Р·Р° РµРіРѕ Р±РёР±Р»РёРѕС‚РµРєСѓ fastdelegate (fastdelegate)</text>
+		<text>за его библиотеку fastdelegate (fastdelegate)</text>
 	</string>
 
 	<string id="st_thanks_license13">
-		<text>intelle-soft.com Р·Р° Р±РµСЃРїР»Р°С‚РЅСѓСЋ Р±РёР±Р»РёРѕС‚РµРєСѓ РѕС‚Р»Р°РІР»РёРІР°РЅРёСЏ РіР»СЋРєРѕРІ BugTrap</text>
+		<text>intelle-soft.com за бесплатную библиотеку отлавливания глюков BugTrap</text>
 	</string>
 
 	<string id="st_thanks_license14">
-		<text>РћС‚РґРµР»СЊРЅР°СЏ Р±Р»Р°РіРѕРґР°СЂРЅРѕСЃС‚СЊ РєРѕРјРїР°РЅРёСЏРј, РєРѕС‚РѕСЂС‹Рµ РїРѕРјРѕРіР°Р»Рё РЅР°Рј СЃ РѕРїС‚РёРјРёР·Р°С†РёРµР№ РёРіСЂС‹:</text>
+		<text>Отдельная благодарность компаниям, которые помогали нам с оптимизацией игры:</text>
 	</string>
 
 	<string id="st_thanks_license15">
