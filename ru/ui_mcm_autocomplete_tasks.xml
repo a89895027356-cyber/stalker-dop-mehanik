@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="windows-1251"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <string_table>
 
 	<string id="ui_mcm_menu_autocomplete_tasks">
@@ -6,133 +6,133 @@
 	</string>
 
 	<string id="ui_mcm_menu_at_general">
-		<text>Общие настройки</text>
+		<text>РћР±С‰РёРµ РЅР°СЃС‚СЂРѕР№РєРё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_enable">
-		<text>Включить автоматическое завершение</text>
+		<text>Р’РєР»СЋС‡РёС‚СЊ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРѕРµ Р·Р°РІРµСЂС€РµРЅРёРµ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_enable_desc">
-		<text>Включает логику автоматическое завершение</text>
+		<text>Р’РєР»СЋС‡Р°РµС‚ Р»РѕРіРёРєСѓ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРѕРµ Р·Р°РІРµСЂС€РµРЅРёРµ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_pda_check">
-		<text>Включить проверку КПК</text>
+		<text>Р’РєР»СЋС‡РёС‚СЊ РїСЂРѕРІРµСЂРєСѓ РљРџРљ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_pda_check_desc">
-		<text>Авто-выполнение заданий только в том случае, если у игрока есть КПК</text>
+		<text>РђРІС‚Рѕ-РІС‹РїРѕР»РЅРµРЅРёРµ Р·Р°РґР°РЅРёР№ С‚РѕР»СЊРєРѕ РІ С‚РѕРј СЃР»СѓС‡Р°Рµ, РµСЃР»Рё Сѓ РёРіСЂРѕРєР° РµСЃС‚СЊ РљРџРљ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_compensate_item_rewards">
-		<text>Компенсировать предметы награды деньгами</text>
+		<text>РљРѕРјРїРµРЅСЃРёСЂРѕРІР°С‚СЊ РїСЂРµРґРјРµС‚С‹ РЅР°РіСЂР°РґС‹ РґРµРЅСЊРіР°РјРё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_compensate_item_rewards_desc">
-		<text>Заменить полученные предметы на их денежный эквивалент</text>
+		<text>Р—Р°РјРµРЅРёС‚СЊ РїРѕР»СѓС‡РµРЅРЅС‹Рµ РїСЂРµРґРјРµС‚С‹ РЅР° РёС… РґРµРЅРµР¶РЅС‹Р№ СЌРєРІРёРІР°Р»РµРЅС‚</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_compensation_coefficient">
-		<text>Коэффициент компенсации</text>
+		<text>РљРѕСЌС„С„РёС†РёРµРЅС‚ РєРѕРјРїРµРЅСЃР°С†РёРё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_compensation_coefficient_desc">
-		<text>1.0 - Базовая стоимость предметы</text>
+		<text>1.0 - Р‘Р°Р·РѕРІР°СЏ СЃС‚РѕРёРјРѕСЃС‚СЊ РїСЂРµРґРјРµС‚С‹</text>
 	</string>
 	
 	<string id="ui_mcm_menu_at_general_tasks">
-		<text>Общие задачи</text>
+		<text>РћР±С‰РёРµ Р·Р°РґР°С‡Рё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_assault">
-		<text>Задачи зачистка лагеря</text>
+		<text>Р—Р°РґР°С‡Рё Р·Р°С‡РёСЃС‚РєР° Р»Р°РіРµСЂСЏ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_assault_desc">
-		<text>Уничтожайте мутантов или вражеских сталкеры</text>
+		<text>РЈРЅРёС‡С‚РѕР¶Р°Р№С‚Рµ РјСѓС‚Р°РЅС‚РѕРІ РёР»Рё РІСЂР°Р¶РµСЃРєРёС… СЃС‚Р°Р»РєРµСЂС‹</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_bounty">
-		<text>Задачи награда за голову</text>
+		<text>Р—Р°РґР°С‡Рё РЅР°РіСЂР°РґР° Р·Р° РіРѕР»РѕРІСѓ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_bounty_desc">
-		<text>Устраните конкретного сталкер</text>
+		<text>РЈСЃС‚СЂР°РЅРёС‚Рµ РєРѕРЅРєСЂРµС‚РЅРѕРіРѕ СЃС‚Р°Р»РєРµСЂ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_hostage">
-		<text>Задачи заложников</text>
+		<text>Р—Р°РґР°С‡Рё Р·Р°Р»РѕР¶РЅРёРєРѕРІ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_hostage_desc">
-		<text>Уничтожьте вражеских сталкеры и спасите заложницу</text>
+		<text>РЈРЅРёС‡С‚РѕР¶СЊС‚Рµ РІСЂР°Р¶РµСЃРєРёС… СЃС‚Р°Р»РєРµСЂС‹ Рё СЃРїР°СЃРёС‚Рµ Р·Р°Р»РѕР¶РЅРёС†Сѓ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_spy_extract">
-		<text>Задачи по извлечению шпиона</text>
+		<text>Р—Р°РґР°С‡Рё РїРѕ РёР·РІР»РµС‡РµРЅРёСЋ С€РїРёРѕРЅР°</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_spy_extract_desc">
-		<text>Уничтожьте вражеский отряд и извлеките шпиона</text>
+		<text>РЈРЅРёС‡С‚РѕР¶СЊС‚Рµ РІСЂР°Р¶РµСЃРєРёР№ РѕС‚СЂСЏРґ Рё РёР·РІР»РµРєРёС‚Рµ С€РїРёРѕРЅР°</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_fate">
-		<text>Задачи судьбы</text>
+		<text>Р—Р°РґР°С‡Рё СЃСѓРґСЊР±С‹</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_fate_desc">
-		<text>Задание "Радиомолчание", "Общее бремя" и "Отследить сигнал SOS"</text>
+		<text>Р—Р°РґР°РЅРёРµ "Р Р°РґРёРѕРјРѕР»С‡Р°РЅРёРµ", "РћР±С‰РµРµ Р±СЂРµРјСЏ" Рё "РћС‚СЃР»РµРґРёС‚СЊ СЃРёРіРЅР°Р» SOS"</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_scripted">
-		<text>Сюжетные задачи</text>
+		<text>РЎСЋР¶РµС‚РЅС‹Рµ Р·Р°РґР°С‡Рё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_scripted_desc">
-		<text>Задание "Вернуть товар Сидоровича", "Найти пропавшего бойца «Долга»" и "Вернуть прототип детектора"</text>
+		<text>Р—Р°РґР°РЅРёРµ "Р’РµСЂРЅСѓС‚СЊ С‚РѕРІР°СЂ РЎРёРґРѕСЂРѕРІРёС‡Р°", "РќР°Р№С‚Рё РїСЂРѕРїР°РІС€РµРіРѕ Р±РѕР№С†Р° В«Р”РѕР»РіР°В»" Рё "Р’РµСЂРЅСѓС‚СЊ РїСЂРѕС‚РѕС‚РёРї РґРµС‚РµРєС‚РѕСЂР°"</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_fetch">
-		<text>Задачи сбор предметов</text>
+		<text>Р—Р°РґР°С‡Рё СЃР±РѕСЂ РїСЂРµРґРјРµС‚РѕРІ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_fetch_desc">
-		<text>Найдите несколько специфических предметов и верните их тому, кто дает задание</text>
+		<text>РќР°Р№РґРёС‚Рµ РЅРµСЃРєРѕР»СЊРєРѕ СЃРїРµС†РёС„РёС‡РµСЃРєРёС… РїСЂРµРґРјРµС‚РѕРІ Рё РІРµСЂРЅРёС‚Рµ РёС… С‚РѕРјСѓ, РєС‚Рѕ РґР°РµС‚ Р·Р°РґР°РЅРёРµ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_retrieve">
-		<text>Задачи возврата</text>
+		<text>Р—Р°РґР°С‡Рё РІРѕР·РІСЂР°С‚Р°</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_retrieve_desc">
-		<text>Поиск заданного тайника и возврат определенного предмета из него выдавшему задание</text>
+		<text>РџРѕРёСЃРє Р·Р°РґР°РЅРЅРѕРіРѕ С‚Р°Р№РЅРёРєР° Рё РІРѕР·РІСЂР°С‚ РѕРїСЂРµРґРµР»РµРЅРЅРѕРіРѕ РїСЂРµРґРјРµС‚Р° РёР· РЅРµРіРѕ РІС‹РґР°РІС€РµРјСѓ Р·Р°РґР°РЅРёРµ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_measurements">
-		<text>Замеры задачи</text>
+		<text>Р—Р°РјРµСЂС‹ Р·Р°РґР°С‡Рё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_measurements_desc">
-		<text>Проведите замеры в аномальном поле</text>
+		<text>РџСЂРѕРІРµРґРёС‚Рµ Р·Р°РјРµСЂС‹ РІ Р°РЅРѕРјР°Р»СЊРЅРѕРј РїРѕР»Рµ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_scanner">
-		<text>Разместить задачи сканера</text>
+		<text>Р Р°Р·РјРµСЃС‚РёС‚СЊ Р·Р°РґР°С‡Рё СЃРєР°РЅРµСЂР°</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_general_tasks_scanner_desc">
-		<text>Задание "Исследование аномалий" и "Жажда знаний: установить сканер рядом с аномалией «Симбионт»"</text>
+		<text>Р—Р°РґР°РЅРёРµ "РСЃСЃР»РµРґРѕРІР°РЅРёРµ Р°РЅРѕРјР°Р»РёР№" Рё "Р–Р°Р¶РґР° Р·РЅР°РЅРёР№: СѓСЃС‚Р°РЅРѕРІРёС‚СЊ СЃРєР°РЅРµСЂ СЂСЏРґРѕРј СЃ Р°РЅРѕРјР°Р»РёРµР№ В«РЎРёРјР±РёРѕРЅС‚В»"</text>
 	</string>
 
 	<string id="ui_mcm_menu_at_special_tasks">
-		<text>Специальные задачи</text>
+		<text>РЎРїРµС†РёР°Р»СЊРЅС‹Рµ Р·Р°РґР°С‡Рё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_special_tasks_snitch">
-		<text>Задание "Топ-10"</text>
+		<text>Р—Р°РґР°РЅРёРµ "РўРѕРї-10"</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_special_tasks_spring_clean">
-		<text>Задание "Сафари"</text>
+		<text>Р—Р°РґР°РЅРёРµ "РЎР°С„Р°СЂРё"</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_special_tasks_defend_pump_station">
-		<text>Задание "А топи здесь тихие..."</text>
+		<text>Р—Р°РґР°РЅРёРµ "Рђ С‚РѕРїРё Р·РґРµСЃСЊ С‚РёС…РёРµ..."</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_special_tasks_destroy_btrs">
-		<text>Задание "Страйкер"</text>
+		<text>Р—Р°РґР°РЅРёРµ "РЎС‚СЂР°Р№РєРµСЂ"</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_special_tasks_research_hunt">
-		<text>Задание "Охотники за знаниями"</text>
+		<text>Р—Р°РґР°РЅРёРµ "РћС…РѕС‚РЅРёРєРё Р·Р° Р·РЅР°РЅРёСЏРјРё"</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_special_tasks_recover_tracker">
-		<text>Задание "В мире животных-мутантов"</text>
+		<text>Р—Р°РґР°РЅРёРµ "Р’ РјРёСЂРµ Р¶РёРІРѕС‚РЅС‹С…-РјСѓС‚Р°РЅС‚РѕРІ"</text>
 	</string>
 
 	<string id="ui_mcm_menu_at_other">
-		<text>Другие настройки</text>
+		<text>Р”СЂСѓРіРёРµ РЅР°СЃС‚СЂРѕР№РєРё</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_other_whitelist">
-		<text>белый список</text>
+		<text>Р±РµР»С‹Р№ СЃРїРёСЃРѕРє</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_other_blacklist">
-		<text>Черный список</text>
+		<text>Р§РµСЂРЅС‹Р№ СЃРїРёСЃРѕРє</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_other_debug">
-		<text>Включить отладочного журналов</text>
+		<text>Р’РєР»СЋС‡РёС‚СЊ РѕС‚Р»Р°РґРѕС‡РЅРѕРіРѕ Р¶СѓСЂРЅР°Р»РѕРІ</text>
 	</string>
 	<string id="ui_mcm_autocomplete_tasks_at_other_debug_desc">
-		<text>Полезно только для моддеров</text>
+		<text>РџРѕР»РµР·РЅРѕ С‚РѕР»СЊРєРѕ РґР»СЏ РјРѕРґРґРµСЂРѕРІ</text>
 	</string>
 
 </string_table>
