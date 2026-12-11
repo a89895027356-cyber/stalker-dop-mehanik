@@ -1,31 +1,31 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="tasks_darkvalley_0">
-  <text>Убить Фраера</text>
+  <text>РЈР±РёС‚СЊ Р¤СЂР°РµСЂР°</text>
   </string>
  <string id="tasks_darkvalley_1">
-  <text>Убить Фраера</text>
+  <text>РЈР±РёС‚СЊ Р¤СЂР°РµСЂР°</text>
   </string>
  <string id="tasks_darkvalley_2">
-  <text>Убить Фраера.</text>
+  <text>РЈР±РёС‚СЊ Р¤СЂР°РµСЂР°.</text>
   </string>
  <string id="tasks_darkvalley_3">
-  <text>Фраер</text>
+  <text>Р¤СЂР°РµСЂ</text>
   </string>
  <string id="tasks_darkvalley_4">
-  <text>Вернуться к главарю бандитов за наградой</text>
+  <text>Р’РµСЂРЅСѓС‚СЊСЃСЏ Рє РіР»Р°РІР°СЂСЋ Р±Р°РЅРґРёС‚РѕРІ Р·Р° РЅР°РіСЂР°РґРѕР№</text>
   </string>
  <string id="tasks_darkvalley_5">
-  <text>Боров</text>
+  <text>Р‘РѕСЂРѕРІ</text>
   </string>
  <string id="tasks_darkvalley_6">
-  <text>Найти тайник Пули</text>
+  <text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє РџСѓР»Рё</text>
   </string>
  <string id="tasks_darkvalley_7">
-  <text>Найти тайник Пули</text>
+  <text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє РџСѓР»Рё</text>
   </string>
  <string id="tasks_darkvalley_8">
-  <text>Найти тайник Пули</text>
+  <text>РќР°Р№С‚Рё С‚Р°Р№РЅРёРє РџСѓР»Рё</text>
   </string>
  <string id="tasks_darkvalley_9">
   <text>Find Skull's SVD</text>
@@ -34,111 +34,111 @@
   <text>Skull's SVD</text>
   </string>
  <string id="tasks_darkvalley_11">
-  <text>Убить долговца Пулю.</text>
+  <text>РЈР±РёС‚СЊ РґРѕР»РіРѕРІС†Р° РџСѓР»СЋ.</text>
   </string>
  <string id="tasks_darkvalley_12">
-  <text>Убить долговца Пулю</text>
+  <text>РЈР±РёС‚СЊ РґРѕР»РіРѕРІС†Р° РџСѓР»СЋ</text>
   </string>
  <string id="tasks_darkvalley_13">
-  <text>Убить долговца Пулю.</text>
+  <text>РЈР±РёС‚СЊ РґРѕР»РіРѕРІС†Р° РџСѓР»СЋ.</text>
   </string>
  <string id="tasks_darkvalley_14">
-  <text>Убить долговца Пулю.</text>
+  <text>РЈР±РёС‚СЊ РґРѕР»РіРѕРІС†Р° РџСѓР»СЋ.</text>
   </string>
  <string id="tasks_darkvalley_15">
-  <text>Пуля</text>
+  <text>РџСѓР»СЏ</text>
   </string>
  <string id="tasks_darkvalley_16">
-  <text>Принести документы Бармена главарю бандитов</text>
+  <text>РџСЂРёРЅРµСЃС‚Рё РґРѕРєСѓРјРµРЅС‚С‹ Р‘Р°СЂРјРµРЅР° РіР»Р°РІР°СЂСЋ Р±Р°РЅРґРёС‚РѕРІ</text>
   </string>
  <string id="tasks_darkvalley_17">
-  <text>Найти документы в охраняемой комнате у бармена</text>
+  <text>РќР°Р№С‚Рё РґРѕРєСѓРјРµРЅС‚С‹ РІ РѕС…СЂР°РЅСЏРµРјРѕР№ РєРѕРјРЅР°С‚Рµ Сѓ Р±Р°СЂРјРµРЅР°</text>
   </string>
  <string id="tasks_darkvalley_18">
-  <text>Найти документы в охраняемой комнате у Бармена</text>
+  <text>РќР°Р№С‚Рё РґРѕРєСѓРјРµРЅС‚С‹ РІ РѕС…СЂР°РЅСЏРµРјРѕР№ РєРѕРјРЅР°С‚Рµ Сѓ Р‘Р°СЂРјРµРЅР°</text>
   </string>
  <string id="tasks_darkvalley_19">
-  <text>Принести украденные у бармена документы главарю бандитов</text>
+  <text>РџСЂРёРЅРµСЃС‚Рё СѓРєСЂР°РґРµРЅРЅС‹Рµ Сѓ Р±Р°СЂРјРµРЅР° РґРѕРєСѓРјРµРЅС‚С‹ РіР»Р°РІР°СЂСЋ Р±Р°РЅРґРёС‚РѕРІ</text>
   </string>
  <string id="tasks_darkvalley_20">
-  <text>Пличко</text>
+  <text>РџР»РёС‡РєРѕ</text>
   </string>
  <string id="tasks_darkvalley_21">
-  <text>Найти КПК Вована</text>
+  <text>РќР°Р№С‚Рё РљРџРљ Р’РѕРІР°РЅР°</text>
   </string>
  <string id="tasks_darkvalley_22">
-  <text>Найти КПК Вована</text>
+  <text>РќР°Р№С‚Рё РљРџРљ Р’РѕРІР°РЅР°</text>
   </string>
  <string id="tasks_darkvalley_23">
-  <text>Найти КПК Вована</text>
+  <text>РќР°Р№С‚Рё РљРџРљ Р’РѕРІР°РЅР°</text>
   </string>
  <string id="tasks_darkvalley_24">
-  <text>КПК Вована</text>
+  <text>РљРџРљ Р’РѕРІР°РЅР°</text>
   </string>
  <string id="tasks_darkvalley_25">
-  <text>Принести КПК Вовану</text>
+  <text>РџСЂРёРЅРµСЃС‚Рё РљРџРљ Р’РѕРІР°РЅСѓ</text>
   </string>
  <string id="tasks_darkvalley_26">
-  <text>Вован</text>
+  <text>Р’РѕРІР°РЅ</text>
   </string>
  <string id="tasks_darkvalley_27">
-  <text>Убить "Черного археолога"</text>
+  <text>РЈР±РёС‚СЊ "Р§РµСЂРЅРѕРіРѕ Р°СЂС…РµРѕР»РѕРіР°"</text>
   </string>
  <string id="tasks_darkvalley_28">
-  <text>Убить "Черного археолога"</text>
+  <text>РЈР±РёС‚СЊ "Р§РµСЂРЅРѕРіРѕ Р°СЂС…РµРѕР»РѕРіР°"</text>
   </string>
  <string id="tasks_darkvalley_29">
-  <text>Убить диггера по кличке "Черный археолог"</text>
+  <text>РЈР±РёС‚СЊ РґРёРіРіРµСЂР° РїРѕ РєР»РёС‡РєРµ "Р§РµСЂРЅС‹Р№ Р°СЂС…РµРѕР»РѕРі"</text>
   </string>
  <string id="tasks_darkvalley_30">
   <text>Dark Archaeologist</text>
   </string>
  <string id="tasks_darkvalley_31">
-  <text>Доложить Хитрюге о выполнении заказа.</text>
+  <text>Р”РѕР»РѕР¶РёС‚СЊ РҐРёС‚СЂСЋРіРµ Рѕ РІС‹РїРѕР»РЅРµРЅРёРё Р·Р°РєР°Р·Р°.</text>
   </string>
  <string id="tasks_darkvalley_32">
-  <text>Хитрюга</text>
+  <text>РҐРёС‚СЂСЋРіР°</text>
   </string>
  <string id="tasks_darkvalley_33">
-  <text>Пойти на "стрелку" с бандитами Борова</text>
+  <text>РџРѕР№С‚Рё РЅР° "СЃС‚СЂРµР»РєСѓ" СЃ Р±Р°РЅРґРёС‚Р°РјРё Р‘РѕСЂРѕРІР°</text>
   </string>
  <string id="tasks_darkvalley_34">
-  <text>Пойти на "стрелку" с бандитами Борова</text>
+  <text>РџРѕР№С‚Рё РЅР° "СЃС‚СЂРµР»РєСѓ" СЃ Р±Р°РЅРґРёС‚Р°РјРё Р‘РѕСЂРѕРІР°</text>
   </string>
  <string id="tasks_darkvalley_35">
-  <text>Встретиться с людьми Борова</text>
+  <text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃ Р»СЋРґСЊРјРё Р‘РѕСЂРѕРІР°</text>
   </string>
  <string id="tasks_darkvalley_36">
-  <text>Калигула</text>
+  <text>РљР°Р»РёРіСѓР»Р°</text>
   </string>
  <string id="tasks_darkvalley_37">
-  <text>Отправиться с ними на место встречи со сталкерами</text>
+  <text>РћС‚РїСЂР°РІРёС‚СЊСЃСЏ СЃ РЅРёРјРё РЅР° РјРµСЃС‚Рѕ РІСЃС‚СЂРµС‡Рё СЃРѕ СЃС‚Р°Р»РєРµСЂР°РјРё</text>
   </string>
  <string id="tasks_darkvalley_38">
-  <text>Прикрыть бандитов во время стрелки</text>
+  <text>РџСЂРёРєСЂС‹С‚СЊ Р±Р°РЅРґРёС‚РѕРІ РІРѕ РІСЂРµРјСЏ СЃС‚СЂРµР»РєРё</text>
   </string>
  <string id="tasks_darkvalley_39">
-  <text>Калигула</text>
+  <text>РљР°Р»РёРіСѓР»Р°</text>
   </string>
  <string id="tasks_darkvalley_40">
-  <text>Ликвидировать Борова</text>
+  <text>Р›РёРєРІРёРґРёСЂРѕРІР°С‚СЊ Р‘РѕСЂРѕРІР°</text>
   </string>
  <string id="tasks_darkvalley_41">
-  <text>Ликвидировать Борова</text>
+  <text>Р›РёРєРІРёРґРёСЂРѕРІР°С‚СЊ Р‘РѕСЂРѕРІР°</text>
   </string>
  <string id="tasks_darkvalley_42">
-  <text>Занять снайперскую позицию возле базы бандитов</text>
+  <text>Р—Р°РЅСЏС‚СЊ СЃРЅР°Р№РїРµСЂСЃРєСѓСЋ РїРѕР·РёС†РёСЋ РІРѕР·Р»Рµ Р±Р°Р·С‹ Р±Р°РЅРґРёС‚РѕРІ</text>
   </string>
  <string id="tasks_darkvalley_43">
-  <text>Снайперская позиция</text>
+  <text>РЎРЅР°Р№РїРµСЂСЃРєР°СЏ РїРѕР·РёС†РёСЏ</text>
   </string>
  <string id="tasks_darkvalley_44">
-  <text>Убить Борова</text>
+  <text>РЈР±РёС‚СЊ Р‘РѕСЂРѕРІР°</text>
   </string>
  <string id="tasks_darkvalley_45">
-  <text>Доложить о выполнении Мамаю</text>
+  <text>Р”РѕР»РѕР¶РёС‚СЊ Рѕ РІС‹РїРѕР»РЅРµРЅРёРё РњР°РјР°СЋ</text>
   </string>
  <string id="tasks_darkvalley_46">
-  <text>Мамай</text>
+  <text>РњР°РјР°Р№</text>
   </string>
  </string_table>
