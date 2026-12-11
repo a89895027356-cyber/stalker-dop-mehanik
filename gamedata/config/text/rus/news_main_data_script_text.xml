@@ -1,28 +1,28 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
  <string id="news_main_data_0">
-  <text>РЎРІСЏР·СЊ РІРѕСЃСЃС‚Р°РЅРѕРІР»РµРЅР°.</text>
+  <text>Связь восстановлена.</text>
   </string>
  <string id="news_main_data_1">
-  <text>РџСЂРёС‘Рј СЃРёРіРЅР°Р»Р° РІРѕР·РѕР±РЅРѕРІР»С‘РЅ.</text>
+  <text>Приём сигнала возобновлён.</text>
   </string>
  <string id="news_main_data_2">
-  <text>РџРѕРґРєР»СЋС‡РµРЅРёРµ Рє СЃРµС‚Рё...</text>
+  <text>Подключение к сети...</text>
   </string>
  <string id="news_main_data_3">
-  <text>РџРѕРґРєР»СЋС‡РµРЅРёРµ Рє СЃРµСЂРІРµСЂСѓ...</text>
+  <text>Подключение к серверу...</text>
   </string>
  <string id="news_main_data_4">
-  <text>РќРµС‚ РїРѕРґРєР»СЋС‡РµРЅРёСЏ Рє СЃРµСЂРІРµСЂСѓ.</text>
+  <text>Нет подключения к серверу.</text>
   </string>
  <string id="news_main_data_5">
-  <text>РЎРІСЏР·СЊ РїСЂРµСЂРІР°РЅР°.</text>
+  <text>Связь прервана.</text>
   </string>
  <string id="news_main_data_6">
-  <text>РџСЂРёРµРј РЅРµРІРѕР·РјРѕР¶РµРЅ, СЃРІСЏР·СЊ РїРѕС‚РµСЂСЏРЅР°.</text>
+  <text>Прием невозможен, связь потеряна.</text>
   </string>
  <string id="news_main_data_7">
-  <text>РЎРёРіРЅР°Р» РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
+  <text>Сигнал отсутствует.</text>
   </string>
  <string id="news_main_data_8">
   <text>%c[255,0,255,0]PDA\n%c[default]</text>
