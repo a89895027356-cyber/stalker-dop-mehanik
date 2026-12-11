@@ -1,204 +1,204 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="mini_secret_1_on_escape">
-		<text>РњРµР¶РґСѓ РєСѓСЃС‚Р°РјРё</text>
+		<text>Между кустами</text>
 	</string>
 	<string id="mini_secret_2_on_escape">
-		<text>Р СЏРґРѕРј СЃ РјР°С€РёРЅРѕР№</text>
+		<text>Рядом с машиной</text>
 	</string>
 	<string id="mini_secret_3_on_escape">
-		<text>Р СЏРґРѕРј СЃ РґРѕСЂРѕРіРѕР№</text>
+		<text>Рядом с дорогой</text>
 	</string>
 	<string id="mini_secret_4_on_escape">
-		<text>РЎР»РµРІР° РѕС‚ РјРѕР»РѕРєРѕРІРѕР·Р°</text>
+		<text>Слева от молоковоза</text>
 	</string>
 	<string id="mini_secret_5_on_escape">
-		<text>РџРѕРґ РґРµСЂРµРІРѕРј</text>
+		<text>Под деревом</text>
 	</string>
 	<string id="mini_secret_6_on_escape">
-		<text>РЈ Р±СЂРµРІРЅР°, СЂСЏРґРѕРј СЃ РєРѕРЅС‚СЂРѕР»СЊРЅРѕ-РїСЂРѕРїСѓСЃРєРЅС‹Рј РїСѓРЅРєС‚РѕРј</text>
+		<text>У бревна, рядом с контрольно-пропускным пунктом</text>
 	</string>
 	<string id="mini_secret_7_on_escape">
-		<text>Р’РѕСЂРѕС‚Р° Р·Р° РєРѕРЅС‚СЂРѕР»СЊРЅРѕ-РїСЂРѕРїСѓСЃРєРЅС‹Рј РїСѓРЅРєС‚РѕРј</text>
+		<text>Ворота за контрольно-пропускным пунктом</text>
 	</string>
 	<string id="mini_secret_8_on_escape">
-		<text>Р СЏРґРѕРј СЃ Р±Р»РѕРєРїРѕСЃС‚РѕРј</text>
+		<text>Рядом с блокпостом</text>
 	</string>
 	<string id="mini_secret_9_on_escape">
-		<text>РђРЅРѕРјР°Р»СЊРЅР°СЏ Р·РѕРЅР°</text>
+		<text>Аномальная зона</text>
 	</string>
 	<string id="mini_secret_10_on_escape">
-		<text>РўСѓРЅРЅРµР»СЊ РїРѕРґ Р¶РµР»РµР·РЅРѕР№ РґРѕСЂРѕРіРѕР№</text>
+		<text>Туннель под железной дорогой</text>
 	</string>
 	<string id="mini_secret_11_on_escape">
-		<text>РњРµР¶РґСѓ РґРµСЂРµРІСЊСЏРјРё</text>
+		<text>Между деревьями</text>
 	</string>
 	<string id="mini_secret_12_on_escape">
-		<text>Р Р°РґРёРѕР°РєС‚РёРІРЅС‹Р№ РіСЂСѓР·РѕРІРёРє</text>
+		<text>Радиоактивный грузовик</text>
 	</string>
 	<string id="mini_secret_13_on_escape">
-		<text>РЈ РІС‹С…РѕРґР° РЅР° РЎРІР°Р»РєСѓ</text>
+		<text>У выхода на Свалку</text>
 	</string>
 	<string id="mini_secret_1_on_garbage">
-		<text>РќР° РїРѕРІРµСЂС…РЅРѕСЃС‚Рё</text>
+		<text>На поверхности</text>
 	</string>
 	<string id="mini_secret_2_on_garbage">
-		<text>Р СЏРґРѕРј СЃ РјРµСЂС‚РІС‹Рј РґРµСЂРµРІРѕРј</text>
+		<text>Рядом с мертвым деревом</text>
 	</string>
 	<string id="mini_secret_3_on_garbage">
-		<text>Р’ С‚РµРјРЅРѕРј Р»РµСЃСѓ</text>
+		<text>В темном лесу</text>
 	</string>
 	<string id="mini_secret_4_on_garbage">
-		<text>Р›РµСЃРЅРѕР№ СЃРїСѓСЃРє</text>
+		<text>Лесной спуск</text>
 	</string>
 	<string id="mini_secret_5_on_garbage">
-		<text>РџСЂРѕС…РѕРґ СЂСЏРґРѕРј СЃ Р»РµСЃРѕРј</text>
+		<text>Проход рядом с лесом</text>
 	</string>
 	<string id="mini_secret_6_on_garbage">
-		<text>Р’ РєСѓСЃС‚Р°С…</text>
+		<text>В кустах</text>
 	</string>
 	<string id="mini_secret_7_on_garbage">
-		<text>РњРµР¶РґСѓ С…РѕР»РјР°РјРё</text>
+		<text>Между холмами</text>
 	</string>
 	<string id="mini_secret_8_on_garbage">
-		<text>РќР° СЂР°Р·РІР°Р»РёРЅР°С…</text>
+		<text>На развалинах</text>
 	</string>
 	<string id="mini_secret_9_on_garbage">
-		<text>Р‘Р»РѕРєРїРѕСЃС‚ Р”РѕР»РіР°</text>
+		<text>Блокпост Долга</text>
 	</string>
 	<string id="mini_secret_10_on_garbage">
-		<text>Р СЏРґРѕРј СЃРѕ СЃРєР»Р°РґРѕРј</text>
+		<text>Рядом со складом</text>
 	</string>
 	<string id="mini_secret_11_on_garbage">
-		<text>РЈ СЃС‚РµРЅС‹</text>
+		<text>У стены</text>
 	</string>
 	<string id="mini_secret_12_on_garbage">
-		<text>Р СЏРґРѕРј СЃРѕ СЃС‚СЂРѕРёС‚РµР»СЊРЅРѕР№ РїР»РѕС‰Р°РґРєРѕР№</text>
+		<text>Рядом со строительной площадкой</text>
 	</string>
 	<string id="mini_secret_13_on_garbage">
-		<text>РќР° СЂР°РґРёРѕР°РєС‚РёРІРЅРѕРј С…РѕР»РјРµ</text>
+		<text>На радиоактивном холме</text>
 	</string>
 	<string id="mini_secret_1_on_agroprom">
-		<text>Р СЏРґРѕРј СЃ</text>
+		<text>Рядом с</text>
 	</string>
 	<string id="mini_secret_2_on_agroprom">
-		<text>РњРµР¶РґСѓ РєСѓСЃС‚Р°РјРё</text>
+		<text>Между кустами</text>
 	</string>
 	<string id="mini_secret_3_on_agroprom">
-		<text>РџРѕ РґРµР»Сѓ</text>
+		<text>По делу</text>
 	</string>
 	<string id="mini_secret_4_on_agroprom">
-		<text>Р Р°РґРёРѕР°РєС‚РёРІРЅР°СЏ Р·РѕРЅР°</text>
+		<text>Радиоактивная зона</text>
 	</string>
 	<string id="mini_secret_5_on_agroprom">
-		<text>РќР° РІРµСЂС€РёРЅРµ</text>
+		<text>На вершине</text>
 	</string>
 	<string id="mini_secret_1_on_bar">
-		<text>РќР° РєСЂС‹С€Рµ</text>
+		<text>На крыше</text>
 	</string>
 	<string id="mini_secret_2_on_bar">
-		<text>Р СЏРґРѕРј СЃ Р±Р°Р·РѕР№ Р”РѕР»РіР°</text>
+		<text>Рядом с базой Долга</text>
 	</string>
 	<string id="mini_secret_3_on_bar">
-		<text>РќР° РіСЂСѓР·РѕРІРёРєРµ</text>
+		<text>На грузовике</text>
 	</string>
 	<string id="mini_secret_1_on_valley">
-		<text>Р СЏРґРѕРј СЃ С‚СѓРЅРЅРµР»РµРј РјРѕСЃС‚Р°</text>
+		<text>Рядом с туннелем моста</text>
 	</string>
 	<string id="mini_secret_2_on_valley">
-		<text>РџРѕРґ РјРѕСЃС‚РѕРј С‚СѓРЅРЅРµР»СЊ</text>
+		<text>Под мостом туннель</text>
 	</string>
 	<string id="mini_secret_3_on_valley">
-		<text>Р СЏРґРѕРј СЃ СЃРµР№С„РѕРј</text>
+		<text>Рядом с сейфом</text>
 	</string>
 	<string id="mini_secret_4_on_valley">
-		<text>Р’ Р·Р°Р±СЂРѕС€РµРЅРЅРѕРј Р·РґР°РЅРёРё</text>
+		<text>В заброшенном здании</text>
 	</string>
 	<string id="mini_secret_5_on_valley">
-		<text>Р СЏРґРѕРј СЃРѕ СЃС‚РѕСЂРѕР¶РµРІРѕР№ Р±Р°С€РЅРµР№</text>
+		<text>Рядом со сторожевой башней</text>
 	</string>
 	<string id="mini_secret_6_on_valley">
-		<text>РџРѕРґ РєСѓСЃС‚РѕРј</text>
+		<text>Под кустом</text>
 	</string>
 	<string id="mini_secret_7_on_valley">
-		<text>Р Р°РґРёРѕР°РєС‚РёРІРЅС‹Р№ РѕСЃС‚СЂРѕРІ</text>
+		<text>Радиоактивный остров</text>
 	</string>
 	<string id="mini_secret_8_on_valley">
-		<text>Р СЏРґРѕРј СЃ СЌР»РµРєС‚СЂРѕР№</text>
+		<text>Рядом с электрой</text>
 	</string>
 	<string id="mini_secret_9_on_valley">
-		<text>РќР° С„РµСЂРјРµ</text>
+		<text>На ферме</text>
 	</string>
 	<string id="mini_secret_1_on_rostok">
-		<text>РџСЂРѕС…РѕРґРёС‚СЊ</text>
+		<text>Проходить</text>
 	</string>
 	<string id="mini_secret_2_on_rostok">
-		<text>Р СЏРґРѕРј СЃ РјР°С€РёРЅРѕР№</text>
+		<text>Рядом с машиной</text>
 	</string>
 	<string id="mini_secret_1_on_yantar">
-		<text>Р СЏРґРѕРј СЃ Р·Р°РІРѕРґРѕРј</text>
+		<text>Рядом с заводом</text>
 	</string>
 	<string id="mini_secret_2_on_yantar">
-		<text>Р СЏРґРѕРј СЃ РІРѕСЂРѕС‚Р°РјРё</text>
+		<text>Рядом с воротами</text>
 	</string>
 	<string id="mini_secret_3_on_yantar">
-		<text>РџРѕРґ РІРµРґСЂРѕРј</text>
+		<text>Под ведром</text>
 	</string>
 	<string id="mini_secret_4_on_yantar">
-		<text>РќР° Р·Р°РІРѕРґРµ</text>
+		<text>На заводе</text>
 	</string>
 	<string id="mini_secret_5_on_yantar">
-		<text>Р Р°РґРёРѕР°РєС‚РёРІРЅС‹Р№ Р—Р°РїРѕСЂРѕР¶РµС†</text>
+		<text>Радиоактивный Запорожец</text>
 	</string>
 	<string id="mini_secret_6_on_yantar">
-		<text>Р—Р° Р·Р°Р±РѕСЂР°РјРё</text>
+		<text>За заборами</text>
 	</string>
 	<string id="mini_secret_7_on_yantar">
-		<text>Р СЏРґРѕРј СЃ РјСѓСЃРѕСЂРЅС‹Рј РІРµРґСЂРѕРј</text>
+		<text>Рядом с мусорным ведром</text>
 	</string>
 	<string id="mini_secret_8_on_yantar">
-		<text>Р СЏРґРѕРј СЃ Р±РѕР»РѕС‚РѕРј</text>
+		<text>Рядом с болотом</text>
 	</string>
 	<string id="mini_secret_9_on_yantar">
-		<text>Р Р°РґРёРѕР°РєС‚РёРІРЅС‹Р№ СЃР»Р°Р№Рґ</text>
+		<text>Радиоактивный слайд</text>
 	</string>
 	<string id="mini_secret_1_on_military">
-		<text>Р Р°РґРёРѕР»РѕРєР°С†РёРѕРЅРЅС‹Р№ Р±Р»РѕРєРїРѕСЃС‚</text>
+		<text>Радиолокационный блокпост</text>
 	</string>
 	<string id="mini_secret_2_on_military">
-		<text>РџРѕРґ РґРµСЂРµРІРѕРј</text>
+		<text>Под деревом</text>
 	</string>
 	<string id="mini_secret_3_on_military">
-		<text>Р СЏРґРѕРј СЃ РјРёРЅРЅС‹Рј РїРѕР»РµРј</text>
+		<text>Рядом с минным полем</text>
 	</string>
 	<string id="mini_secret_4_on_military">
-		<text>РџРѕРґ РјРѕСЃС‚РѕРј</text>
+		<text>Под мостом</text>
 	</string>
 	<string id="mini_secret_5_on_military">
-		<text>РЅР° РєСЂС‹С€Рµ</text>
+		<text>на крыше</text>
 	</string>
 	<string id="mini_secret_6_on_military">
-		<text>Р СЏРґРѕРј СЃ РїР»РёС‚РєРѕР№</text>
+		<text>Рядом с плиткой</text>
 	</string>
 	<string id="mini_secret_7_on_military">
-		<text>РџРѕРґ РєСѓСЃС‚РѕРј</text>
+		<text>Под кустом</text>
 	</string>
 	<string id="mini_secret_8_on_military">
-		<text>Р’ РєСѓСЃС‚Р°С…</text>
+		<text>В кустах</text>
 	</string>
 	<string id="mini_secret_9_on_military">
-		<text>РќР° С„РµСЂРјРµ</text>
+		<text>На ферме</text>
 	</string>
 	<string id="mini_secret_10_on_military">
-		<text>Р СЏРґРѕРј СЃ СЂР°Р·РІР°Р»РёРЅР°РјРё</text>
+		<text>Рядом с развалинами</text>
 	</string>
 	<string id="mini_secret_11_on_military">
-		<text>Р СЏРґРѕРј СЃ Р±Р°С€РЅРµР№</text>
+		<text>Рядом с башней</text>
 	</string>
 	<string id="mini_secret_12_on_military">
-		<text>Р СЏРґРѕРј СЃ РЈРђР—РѕРј</text>
+		<text>Рядом с УАЗом</text>
 	</string>
 	<string id="mini_secret_13_on_military">
-		<text>РќР° РІС‚РѕСЂРѕРј СЏСЂСѓСЃРµ</text>
+		<text>На втором ярусе</text>
 	</string>
 </string_table>
