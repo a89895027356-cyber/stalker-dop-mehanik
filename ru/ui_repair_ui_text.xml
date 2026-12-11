@@ -1,30 +1,30 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="ui_repair_0">
-  <text>Ремонт предметов</text>
+  <text>Р РµРјРѕРЅС‚ РїСЂРµРґРјРµС‚РѕРІ</text>
   </string>
  <string id="ui_repair_1">
-  <text>Цена</text>
+  <text>Р¦РµРЅР°</text>
   </string>
  <string id="ui_repair_2">
-  <text>Починить</text>
+  <text>РџРѕС‡РёРЅРёС‚СЊ</text>
   </string>
  <string id="ui_repair_3">
-  <text>Выбери предмет для ремонта</text>
+  <text>Р’С‹Р±РµСЂРё РїСЂРµРґРјРµС‚ РґР»СЏ СЂРµРјРѕРЅС‚Р°</text>
   </string>
  <string id="ui_repair_4">
-  <text>Кол-во денег:</text>
+  <text>РљРѕР»-РІРѕ РґРµРЅРµРі:</text>
   </string>
  <string id="ui_repair_5">
-  <text>Частичный ремонт:</text>
+  <text>Р§Р°СЃС‚РёС‡РЅС‹Р№ СЂРµРјРѕРЅС‚:</text>
   </string>
  <string id="ui_repair_6">
-  <text>Полный ремонт:</text>
+  <text>РџРѕР»РЅС‹Р№ СЂРµРјРѕРЅС‚:</text>
   </string>
  <string id="ui_repair_7">
-  <text>Частичный ремонт</text>
+  <text>Р§Р°СЃС‚РёС‡РЅС‹Р№ СЂРµРјРѕРЅС‚</text>
   </string>
  <string id="ui_repair_8">
-  <text>Полный ремонт</text>
+  <text>РџРѕР»РЅС‹Р№ СЂРµРјРѕРЅС‚</text>
   </string>
  </string_table>
