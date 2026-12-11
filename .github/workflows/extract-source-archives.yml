@@ -1,0 +1,50 @@
+name: Extract source archives
+on:
+  push:
+    branches:
+      - work/advanced-technician-system
+    paths:
+      - ".github/workflows/extract-source-archives.yml"
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout working branch
+        uses: actions/checkout@v4
+        with:
+          ref: work/advanced-technician-system
+      - name: Extract original source archives
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil
+
+          root = Path.cwd()
+          targets = [
+              ("RP3_Technician_Research.zip", Path("research/originals/RP3_Technician_Research")),
+              ("Radiophobia3_modding_sources.zip", Path("research/originals/Radiophobia3_modding_sources")),
+          ]
+          for archive_name, destination in targets:
+              archive = root / archive_name
+              if not archive.is_file():
+                  raise SystemExit(f"Missing source archive: {archive_name}")
+              destination.mkdir(parents=True, exist_ok=True)
+              with ZipFile(archive) as zf:
+                  for info in zf.infolist():
+                      resolved = (root / destination / info.filename).resolve()
+                      if not resolved.is_relative_to((root / destination).resolve()):
+                          raise SystemExit(f"Unsafe ZIP member path: {info.filename}")
+                  zf.extractall(root / destination)
+              print(f"Extracted {archive_name} -> {destination}")
+          PY
+      - name: Commit extracted source files and remove temporary workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/originals
+          git rm .github/workflows/extract-source-archives.yml
+          git commit -m "Extract original modding source archives"
+          git push origin HEAD:work/advanced-technician-system
