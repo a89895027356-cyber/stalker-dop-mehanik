@@ -1,12 +1,12 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="stalker_general_default_bio">
-    <text>Опытный сталкер. Детальная информация отсутствует.</text>
+    <text>РћРїС‹С‚РЅС‹Р№ СЃС‚Р°Р»РєРµСЂ. Р”РµС‚Р°Р»СЊРЅР°СЏ РёРЅС„РѕСЂРјР°С†РёСЏ РѕС‚СЃСѓС‚СЃС‚РІСѓРµС‚.</text>
   </string>
   <string id="stalker_osoznanie_name">
     <text>Osoznanie</text>
   </string>
   <string id="stalker_osoznanie_bio">
-    <text>Представитель проекта "О-Cознание"</text>
+    <text>РџСЂРµРґСЃС‚Р°РІРёС‚РµР»СЊ РїСЂРѕРµРєС‚Р° "Рћ-CРѕР·РЅР°РЅРёРµ"</text>
   </string>
 </string_table>
