@@ -1,0 +1,727 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+<!--Kvest na ubiystvo Fraera-->
+	<string id="trader_relation_bandit_1">
+		<text>Что-то с братвой в последнее время у меня какие-то непонятки. Наехать на меня пытаются. Мне это бодалово не в кайф. Не подсобишь уладить головняк?</text>
+	</string>
+	<string id="trader_relation_bandit_2">
+		<text>Да, пацаны малость не в восторге. Кое-где братва уже намекает, что косяков ты напорол. Но звонарей я могу унять. Плати 10000 и все непонятки будут улажены.</text>
+	</string>
+	<string id="trader_relation_bandit_3">
+		<text>Конкретный ты кипеш поднял, братва хочет на перья тебя поставить. Шум этот можно уладить, но нужно заплатить 30000.</text>
+	</string>
+	<string id="trader_relation_bandit_4">
+		<text>По всей зоне столько шума о твоих косяках! Братва крайне недовольна. Требуется серьёзно возместить ущерб. Плати 50000.</text>
+	</string>
+	<string id="trader_relation_bandit_5">
+		<text>Без базара. Держи деньги.</text>
+	</string>
+	<string id="trader_relation_bandit_6">
+		<text>Много чести для такой шелупони.</text>
+	</string>
+	<string id="trader_relation_bandit_7">
+		<text>Что ж, бабло побеждает зло. Замётано. Держи деньги.</text>
+	</string>
+    <string id="kkill_fraer_done_0">
+	    <text>Замочил я чушкаря Фраера.</text>
+	</string>
+	<string id="kill_fraer_0">
+	    <text>Что за дело у тебя есть?</text>
+	</string>
+	<string id="kill_fraer_1">
+	    <text>Дельце тут одно подвернулось как раз для тебя. Тут один шнырь суетится сильно. Авторитет пытается заработать. Базар гнилой ведёт за глаза перед братвой, опустить меня тужится, а такое западло у братвы не по-понятиям. Скопытишь чушкана этого - с пустыми руками не уйдешь. Чёб там кто не ботал, а Боров за базар отвечает! Получишь за работу очень неплохой бандитский плащ.</text>
+	</string>
+	<string id="kill_fraer_2">
+	    <text>А погоняло какое у этого фраера?</text>
+	</string>
+    <string id="kill_fraer_3">
+	    <text>Какой ты сообразительный однако. Так Фраером и кличут. Только скопытить его надо по-тихому, без кипеша.</text>
+	</string>
+	<string id="kill_fraer_4">
+	    <text>Такое дело не западло и состряпать.</text>
+	</string>
+	<string id="kill_fraer_5">
+	    <text>Извини. На мокруху сейчас не дёргаюсь.</text>
+	</string>
+	<string id="borov_meet_again_0">
+	    <text>Хорошо тут у вас...</text>
+	</string>
+	<string id="borov_meet_again_1">
+	    <text>О чём покашлять захотел?</text>
+	</string>
+	<string id="borov_meet_again_2">
+	    <text>Достала меня жизнь одиночки. Хочу с вами дела мутить.</text>
+	</string>
+	<string id="borov_meet_again_3">
+	    <text>Ну что ж. Плати в общак 10000 рублей и присоединяйся к нам.</text>
+	</string>
+	<string id="borov_meet_again_4">
+	    <text>Да так, ни о чём. Просто заглянул на огонёк.</text>
+	</string>
+	<string id="borov_meet_again_5">
+	    <text>Нет с собой у меня сейчас таких денег. Загляну к вам позже.</text>
+	</string>
+	<string id="borov_meet_again_6">
+	    <text>Без базара. Держи деньги.</text>
+	</string>
+	<string id="chto_namutil_0">
+	    <text>Что ты там с долговцами намутил?</text>
+	</string>
+	<string id="chto_namutil_1">
+	    <text>Брателло, помоги. Замочи этого козла недобитого, Пулю, достал он. Братва тебе будет сильно благодарна - перед всеми нашими пацанами кентом ходить будешь, отвечаю! Если завалишь козла, подскажу где тайник бугра Долговского заныкан. Замочи его, а я зуб даю - тут буду тебя ждать!</text>
+	</string>
+	<string id="chto_namutil_2">
+	    <text>Что за базар, конечно помогу. Тока давай, чтоб я тебя нашёл потом!</text>
+	</string>
+	<string id="chto_namutil_3">
+	    <text>Да пошёл ты...</text>
+	</string>
+	<string id="chto_namutil_4">
+	    <text>Ну фраер, мля, попадешься нашим, на шнурки порежут</text>
+	</string>
+	<string id="chto_namutil_5">
+	    <text>Ты лучше не трепыхайся, вон уже поблизости слепые псы круги нарезают, а мы с тобой на том свете сочтёмся</text>
+	</string>
+	<!--Plennyy bandit ryadom s dolgovcem na vhode-->
+	<string id="cherep_treasure_0">
+	    <text>Замочил я твоего врага. Так что ты там втирал насчёт тайника?</text>
+	</string>
+	<string id="cherep_treasure_1">
+	    <text>Гадом буду. Есть такое тайное место, где Пуля любит с убитых людей хабар временно прятать. Мне братва нашептала, что недавно спрятал он там шикарный автомат. Точно тебе говорю. Век воли не видать. А может и ещё что-нибудь там найдёшь. Где-то на околтцах Бара у него схрон, в одном из закутков.</text>
+	</string>
+	<string id="cherep_treasure_2">
+	    <text>Что ж... Лучше для тебя будет, если ты сказал правду.</text>
+	</string>
+<!--Dialogi c telohranitelyami Borova-->
+	<string id="prebandit_0">
+	    <text>Эй, тормози, куда прёшь?</text>
+	</string>
+	<string id="prebandit_1">
+	    <text>Да я, это, к Борову иду...</text>
+	</string>
+	<string id="prebandit_2">
+	    <text>Это зачем ещё? Чё тебе от него?</text>
+	</string>
+	<string id="prebandit_3">
+	    <text>Разговор к нему есть.</text>
+	</string>
+<!--Vstuplenie v Bandity cherez Borova-->
+	<string id="borov_ask_document_0">
+	<text>Что ты хотел спросить?</text>
+	</string>	
+	<string id="borov_ask_document_1">
+	<text>Как что? Принёс документ?</text>
+	</string>	
+	<string id="borov_ask_document_2">
+	<text>Ещё нет.</text>
+	</string>
+	<string id="borov_ask_document_3">
+	<text>Очень хреново. Я ждать долго не буду. Понимаешь?</text>
+	</string>
+	<string id="borov_ask_document_4">
+	<text>Думаю что да.</text>
+	</string>
+	<string id="borov_ask_document_5">
+	<text>Принёс, держи.</text>
+	</string>
+	<string id="borov_ask_document_6">
+	<text>Неплохо Меченый, ну что ж, я слово держу. Сделал дело без косяков - получай ключ от лаборатории. </text>
+	</string>
+	<string id="borov_ask_document_7">
+	<text>Ну что ж. А почему бы и нет?</text>
+	</string>
+	<string id="borov_ask_document_8">
+	<text>Ништяк, все бодрячком.</text>
+	</string>
+	<string id="borov_ask_document_9">
+	    <text>Что ж, мы с тобой квиты. Сейчас я тебя не трону, но в будущем лучше нам реже встречаться. Хе-хе-хе.</text>
+	</string>
+	<string id="borov_ask_document_10">
+	    <text>Бывай.</text>
+	</string>
+	<string id="borov_ask_document_11">
+	    <text>Неплохо Меченый, ну что ж, я слово держу. Сделал дело без косяков - получай ключ от лаборатории.</text>
+	</string>
+	<string id="borov_enter_bandit_0">
+		<text>Доброго здравия.</text>
+	</string>
+	<string id="borov_enter_bandit_1">
+		<text>Да это же сам Меченый! Наслышан о тебе. Темные слухи о тебе ходят. Будто тебя вытащили живым из Грузовика Смерти. Кстати, у тебя прикольное погоняло "Меченый".</text>
+	</string>
+		<string id="borov_enter_bandit_2">
+		<text>Меня послал осведомитель</text>
+	</string>	
+	<string id="borov_enter_bandit_3">
+		<text>Осведомитель, говоришь? Хм-м... Ладно, чего тебе надо? </text>
+	</string>
+	<string id="borov_enter_bandit_4">
+		<text>И есть у меня одно дело...</text>
+	</string>
+	<string id="borov_enter_bandit_5">
+		<text>Что за дело? Говори.</text>
+	</string>
+	<string id="borov_enter_bandit_6">
+		<text>Я ищу ключ от двери в лабораторию X18... </text>
+	</string>	
+		<string id="borov_enter_bandit_7">
+		<text>И почему это я его тебе отдать должен? Может за твои красивые глаза?</text>
+	</string>
+	<string id="borov_enter_bandit_8">
+		<text>Я могу заплатить деньги.</text>
+	</string>
+	<string id="borov_enter_bandit_9">
+		<text>И много ты денег заплатишь? Может тебе... Ладно... Хм-м. Знаю, кто тебя послал. С барменом мы соблюдаем нейтралитет. Но нам нужен человек, не принадлежащий нашей группировке, способный выполнить одно небольшое поручение.</text>
+	</string>
+	<string id="borov_enter_bandit_10">
+		<text>Что это за поручение такое? Убить, поди, кого-то нужно?</text>
+	</string>
+	<string id="borov_enter_bandit_11">
+		<text>Ну зачем же сразу убить? Нам нужно выкрасть одни документы у бармена так, чтобы он не догадался, что это дело воров. Документы эти хранятся у него в комнате, которую охраняют его люди. Сделаешь задание - станешь своим, а с меня - второй ключ от лаборатории.</text>
+	</string>
+	<string id="borov_enter_bandit_12">
+		<text>Хорошо.</text>
+	</string>
+	<string id="borov_enter_bandit_13">
+		<text>Я не готов</text>
+	</string>
+	<string id="borov_enter_bandit_14">
+		<text>Я пришёл по наводке твоего человека.</text>
+	</string>
+	<string id="borov_enter_bandit_15">
+		<text>Да я в курсе. Ты выручил его. Поэтому мы тебя и не тронули. Слушаю тебя.</text>
+	</string>
+	<string id="borov_enter_bandit_16">
+		<text>И много ты денег заплатишь? Может тебе... Ладно... Хм-м. Знаю, кто тебя сподобил спуститься в этот ад, хе-хе. С барменом мы соблюдаем нейтралитет. Но мне нужен отчаянный человек, способный выполнить одно нетривиальное дело.</text>
+	</string>
+	<string id="borov_enter_bandit_17">
+		<text>Да я в курсе. Ты выручил его. И, что немаловажно, ты, по его просьбе, приложил руку к убийству Пули. Трудно было валить красноперого?</text>
+	</string>
+	
+<!--Vstuplenie v Bandity cherez Borova-->
+	<string id="start_dialog_1">
+		<text>Что ты так на меня уставился?</text>
+	</string>
+	<string id="start_dialog_2">
+		<text>Матерь божья, ты кто?</text>
+	</string>
+		<string id="start_dialog_3">
+		<text>Когда-то я был человеком... из меня контроллёра сделать пытались, но что-то у них там не вышло. Умереть тоже не получилось, вот и живу в этом контейнере.</text>
+	</string>
+	<string id="val_escort_captive_dialog_11">
+		<text>Бандиты... с-суки, вели меня на старую фабрику. Не знаю, что там со мной собирались делать, но одного парня, которого отвели туда до меня, я так больше и не видел.\nУ них есть ещё один наш, Серёга. Его держат в подвале... там здание такое... большое, недостроенное. Помоги ему, ладно? А-то они его тоже...</text>
+	</string>
+	<string id="val_escort_captive_dialog_2">
+		<text>Не знаешь, что у них там на фабрике?</text>
+	</string>
+	<string id="val_escort_captive_dialog_21">
+		<text>Я мало что слышал. Знаю только, что у Борова, пахана ихнего, есть часть ключа от входа в подземелье, которое там находится. Лаборатория там раньше была какая-то что ли... Ещё они между собой трепались, что Боров очень хотел бы туда пробраться, только без второй части ключа хрен что выходит.\nЭто... ты ежели соваться туда вздумал - не советую. Бандюков полно.</text>
+	</string>
+	<string id="val_escort_captive_dialog_211">
+		<text>Ясно. Спасибо, учту.</text>
+	</string>
+	<string id="val_escort_captive_dialog_3">
+		<text>Попробую помочь вашим парням.</text>
+	</string>
+	<string id="val_escort_captive_dialog_41">
+		<text>Напарника моего жалко... хороший товарищ был. Но всё равно я тебе обязан.</text>
+	</string>
+	<string id="val_escort_captive_dialog_411">
+		<text>Бывает.</text>
+	</string>
+	<string id="val_escort_captive_dialog_51">
+		<text>Спасибо за помощь!</text>
+	</string>
+	<string id="val_escort_captive_dialog_511">
+		<text>Пока.</text>
+	</string>
+	<string id="val_escort_captive_dialog_61">
+		<text>Ты на людей чхать хотел... О чём мне с тобой говорить?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21">
+		<text>Спасибо, брат! Отбили моего напарника! Вот, возьми - от чистого сердца.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2111">
+		<text>Договорились.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212">
+		<text>Ты, наверное, неплохо знаешь эти места. Что здесь есть интересного?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2121">
+		<text>На севере - лагерь бандитов. На востоке - фабрика старая. На юго-западе - заброшенная свиноферма, а невдалеке от неё ворота какие-то... даже не знаю, что там, не ходил за них.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21211">
+		<text>Можешь про лагерь бандитов поподробнее?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212111">
+		<text>Поподробнее?.. Обосновались они в здании таком недостроенном прямо на север отсюда. Главный у них Боров - скотина, каких поискать. Нас как раз сюда и послали, чтоб его прикончить.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21212">
+		<text>А что на фабрике творится?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212121">
+		<text>Что удалось разузнать, так это то, что там есть вход в какие-то подземные помещения. Только охраняют его бандюки здорово.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2121211">
+		<text>Какое подземелье? И что там внутри?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21212111">
+		<text>Вот чего не знаю, того не знаю. Мы туда не совались. Единственное известно, что у Борова есть половина ключа от входа.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21213">
+		<text>Настоящая свиноферма? И свиньи там есть?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212131">
+		<text>Слюнки потекли, так отбивных захотелось, да? Так по всей Зоне кабаны бегают! Съешь такого - глядишь, светиться будешь в темноте, фонарик не понадобится! Ладно, шучу, шучу... Ферма заброшена давно, там какие-то сталкеры обосновались. Только не понравились они мне, а я своему предчувствию доверять привык.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21214">
+		<text>А что за ворота такие?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212141">
+		<text>Да не пойму я что-то. Ворота как ворота, только закрытые и охраняются хорошо. Мы туда не совались.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_21215">
+		<text>Понял, спасибо.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_212151">
+		<text>Всегда пожалуйста! Обращайся, если что.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_213">
+		<text>В разведку всего вдвоём пошли?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_2131">
+		<text>Ещё двое были. Не знаю я куда они пропали, ничего не слышал... Наверное бандиты их пришили-таки.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_214">
+		<text>Счастливо.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_31">
+		<text>Эх, друг... дружище, как же я теперь?.. Спасибо, брат! Ты хоть помочь пытался. А я своё слово держу.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_41">
+		<text>Спасибо за помощь! Что ты хотел узнать ещё?</text>
+	</string>
+	<string id="val_escort_nap1_dialog_61">
+		<text>Ты отказался помочь когда я просил. Вали отсюда, не о чем нам разговаривать...</text>
+	</string>
+	<string id="val_escort_nap1_dialog_611">
+		<text>Пока.</text>
+	</string>
+	<string id="val_prisoner_hello_11">
+		<text>Эй, друг! Помоги! Я разведчик «Долга». Помоги выбраться!..</text>
+	</string>
+	<string id="val_prisoner_hello_111">
+		<text>Постараюсь.</text>
+	</string>
+	<string id="val_prisoner_hello_112">
+		<text>Ничем не могу тебе помочь.</text>
+	</string>
+	<string id="val_prisoner_hello_21">
+		<text>Спасибо, брат! Я теперь твой должник. Смотри что я узнал - может пригодится, мало ли... Боров - это у них заводила, припас у себя много всякого добра. Есть у него часть ключа от подземелья на старой фабрике. Охранники мои трепались, что там раньше какая-то лаборатория была. Только пробраться к Борову нелегко.</text>
+	</string>
+	<string id="val_prisoner_hello_211">
+		<text>Спасибо за информацию.</text>
+	</string>
+	<string id="val_prisoner_hello_2111">
+		<text>Пора выбираться к своим. Хорошо бы отсюда живым уйти...</text>
+	</string>
+	<string id="val_prisoner_hello_21111">
+		<text>Удачи.</text>
+	</string>
+	<string id="val_prisoner_hello_31">
+		<text>Уходить надо отсюдова, а то бандюки могут невзначай заглянуть! Хотел чего? Только побыстрей!..</text>
+	</string>
+	<string id="val_prisoner_hello_311">
+		<text>Нет, ничего.</text>
+	</string>
+	<string id="val_prisoner_hello_41">
+		<text>Эй, друг! Там на стене есть переключатель - он открывает дверь решётки.</text>
+	</string>
+	<string id="val_prisoner_hello_411">
+		<text>Хорошо, я посмотрю.</text>
+	</string>
+	<string id="val_rob_dialog_11">
+		<text>Слушай, классная пушка нужна? Я возле Янтаря нашёл кое-что... тайник там был одним словом. Среди всякого, там гауссовка лежала. Отличная, тебе доложу, штука - за сто метров любого наповал. Могу уступить, если интересуешься. За восемьсот всего, через две минуты вынесу!</text>
+	</string>
+	<string id="val_rob_dialog_111">
+		<text>Держи деньги.</text>
+	</string>
+	<string id="val_rob_dialog_112">
+		<text>Нет, спасибо, не хочу.</text>
+	</string>
+	<string id="val_rob_dialog_113">
+		<text>Да не надо. С деньгами напряг.</text>
+	</string>
+	<string id="val_rob_dialog_21">
+		<text>Достал деньги? Только давай быстрей, а то тут у меня уже спрашивали... Скоро должны прийти.</text>
+	</string>
+	<string id="val_rob_dialog_3">
+		<text>Отлично. Подожди здесь, я сейчас вынесу.</text>
+	</string>
+	<string id="val_rob_dialog_31">
+		<text>Жду.</text>
+	</string>
+	<string id="val_sos_dialog_11">
+		<text>Чувак, дай аптечку!</text>
+	</string>
+	<string id="val_sos_dialog_111">
+		<text>Держи.</text>
+	</string>
+	<string id="val_sos_dialog_112">
+		<text>Извини, нет у меня аптечки.</text>
+	</string>
+	<string id="val_sos_dialog_21">
+		<text>Спасибо, друг, выручил ты меня, нет слов. Если жив буду и ещё доведётся свидеться - постараюсь свой долг вернуть. Сейчас, разве что, информацией интересной поделиться получится. Значит, на юг отсюда есть ферма, там вольные сталкеры обосновались. Так вот, один из них продаёт гаусс совсем по дешевке, за восемьсот. Я сам собирался купить, и на тебе, - в такую лажу попал... Так что, если есть деньжата, вперёд.</text>
+	</string>
+	<string id="val_sos_dialog_211">
+		<text>Спасибо за информацию.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_4111">
+		<text>Я твой должник, а долги я возвращаю. Идём.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_41111">
+		<text>Отлично. Теперь мы всех порвём.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_4112">
+		<text>Извини, у меня другие планы.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_41121">
+		<text>Что ж, тогда удачи тебе.</text>
+	</string>
+	<string id="val_escort_nap1_dialog_412">
+		<text>Пока.</text>
+	</string>
+<string id="otday_habar_phrase_1">     <text>Здраствуй. Мне нужен хабар торговца Сидоровича, который передал тебе Федька.</text>
+	</string>
+
+<string id="otday_habar_phrase_2">     <text>Чего?</text>
+</string>
+
+<string id="otday_habar_phrase_3">     <text>Не отпирайся, у меня есть доказательства. В своем блокноте Федька упоминал о сделке с тобой.</text>
+</string>
+<string id="otday_habar_phrase_4">     <text>Слышь, да ты кто ваще такой? А ну пошел отсюда на.уй, я тебя не знаю и никакого Федьки тоже! Вали отсюда и не лезь не в свое дело!</text>
+</string>
+<string id="otday_habar_phrase_5">     <text>Отпираться бессмысленно. Отдай вещи, если не хочешь проблем на свою голову.</text>
+</string>
+<string id="otday_habar_phrase_6">     <text>Да ты че, козел, не врубаешься? Я щас тебе по рылу заеду, говнюк! Вали, я сказал!</text>
+</string>
+<string id="otday_habar_phrase_7">     <text>А если я сейчас тебе твою тупую башку свинцом начиню как следует?</text>
+</string>
+<string id="otday_habar_phrase_8">     <text>Мужик, не шмаляй! Я же пошутил, ты чего! Я же все понял, не нервничай. Чего там ты говорил-то? Хабар? Сидоровича? Да это все Федька, с.ка, меня подставить хотел!! Он не говорил, что это ворованное добро!</text>
+</string>
+<string id="otday_habar_phrase_9">     <text>Вот, сразу бы так. А говорил, что не знаешь никакого Федьки. Где вещи Сидора?!</text>
+</string>
+<string id="otday_habar_phrase_10">     <text>Да у меня они, у меня... были. Я их спрятал в одном укромном месте, и забыл в каком именно - я таких местечек много знаю...</text>
+</string>
+<string id="otday_habar_phrase_11">     <text>Ты, я вижу, за старое??</text>
+</string>
+<string id="otday_habar_phrase_12">     <text>Да чего ты опять, я ж сказал что пошутил, какой ты нервный однако. Я ж не дурак какой-нибудь, чтобы хабаром разбрасываться. Место я не запомнил, зато когда прятал, отметил его в своем ПДА.</text>
+</string>
+<string id="otday_habar_phrase_13">     <text>Ну так сливай инфу, чего тянешь кота за яйца?</text>
+</string>
+<string id="otday_habar_phrase_14">     <text>Не могу... Я свой ПДА потерял недавно. Вместе со всей инфой.</text>
+</string>
+<string id="otday_habar_phrase_15">     <text>Ты опять шутить надумал?</text>
+</string>
+<string id="otday_habar_phrase_16">     <text>На этот раз я не шучу, ПДА я потерял, вот те крест! Могу только сказать где именно. Можешь попробовать его найти, хотя вряди ли у тебя что-то получиться, я его сам долго искал...</text>
+</string>
+<string id="otday_habar_phrase_17">     <text>Давай координаты места где ты его посеял. Погляжу.</text>
+</string>
+<string id="otday_habar_phrase_18">     <text>Держи.</text>
+</string>
+<string id="otday_pda_phrase_1">     <text>Эй ты, думал меня псевдогиганту скормить? Я сейчас тебе твое ПДА прямо в .опу засуну, хочешь?</text>
+</string>
+<string id="otday_pda_phrase_2">     <text>Да ты чего, мужик? Откуда же я знал-то? Совпадение это, не повезло просто... Забудь.</text>
+</string>
+<string id="otday_pda_phrase_3">     <text>С гнильцой ты, Вован, вот что. Забирай свое ПДА и говори где вещи Сидора лежат!</text>
+</string>
+<string id="otday_pda_phrase_4">     <text>Здесь, на ферме. За одним из деревьев, возле забора.</text>
+</string>
+
+<string id="hitruga_quest_dialog_phrase_1">     <text>Здорово, ты кто такой? Чего тебе нужно от меня?</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_2">     <text>Спокойно, мужик, я не гопник, так что не шуми. Дело к тебе есть.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_3">     <text>Говори, что за дело.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_4">     <text>Я - Хитрюга, наемник. Меня сюда послал наш главарь для выполнения одной миссии, но у меня с ней возникли проблемы. Миссия эта простая - шлепнуть одного чувака, но тип этот оказался хитрым и пожаловался "Долгу", что за ним идет охота. Теперь он у долговцев под крылышком сидит, а меня мой шеф ждет с докладом о выполнении. А я здесь комаров кормлю. Подсоби мне, замочи этого гада! А я тебе два ценных артефакта дам, - четвортой категории!</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_5">     <text>Я не хочу убивать человека за деньги.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_6">     <text>Почему бы и нет.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_7">     <text>Отлично! Слушай меня внимательно: чувак этот - диггер по кличке "Черный археолог". Зовут его так потому, что он занимаеться раскопками старинного оружия времен Второй Мировой. Ходит слух, что он где-то раздобыл фашистскую карту, на которой помечены места оружейных складов. Так вот, с недавних пор Археолог этот взял и заключил договоренность с группировкой "Долг" на поставку им этого самого оружия. Сам подумай: раз он решил продавать свои стволы "Долгу", значит у него их там прилично накопилось, а это значит, что долговцы будут вооружены еще лучше. А одной крупной группировке, не будем тыкать пальцем, это совсем не с руки, они решили избавиться от этого, блин, старателя и обратились к нам. Если мы его грохнем, то это будет означать, что стволы "Долгу" не достануться, ибо о местонахождении схронов с ними знает один только Черный Археолог, потому что занимаеться раскопками сам.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_8">     <text>Ты сказал, что он под охраной у долговцев?</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_9">     <text>Да, сейчас по моим данным он находиться на Свалке, недалеко от блокпоста "Долга" на дороге к Бару. Долговцы присматривают за ним и у них откуда-то появилась информация, что завалить Археолога хотим именно мы, поэтому они никого из наших туда не подпустят. А вот ты можешь туда пробраться и сделать свое дело.</text>
+</string>
+<string id="hitruga_quest_dialog_phrase_10">     <text>Хорошо, я скоро буду. Готовь награду.</text>
+</string>
+
+<string id="hitruga_reward_dialog_phrase_1">     <text>Привет, я сделал дело. Археолог мертв, долговцы не получат оружия.</text>
+</string>
+<string id="hitruga_reward_dialog_phrase_2">     <text>Ну, молодец, мужик! Получи заслуженную награду:</text>
+</string>
+
+<string id="hitruga_reward_2_dialog_phrase_1">     <text>Я убрал этого Археолога. Оружия долговцы не получат.</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_2">     <text>Точно убрал, говоришь? А если честно?</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_3">     <text>Я не понял, ты что, мне не веришь?</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_4">     <text>Ты меня за придурка не держи! Я за тобой к границе Свалки не поленился пройтись и в бинокль понаблюдать. Археолога ты не убивал и решил меня надуть. Что ж, это тебе просто так не сойдет с рук.</text>
+</string>
+<string id="hitruga_reward_2_dialog_phrase_5">     <text>Посмотрим.</text>
+</string>
+
+	<string id="borch_travel_dialog_phrase_1">
+		<text>Проведи меня к бандитской базе.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_2">
+		<text>Не, к бандитам не поведу - мы с ними ни ножах. Разве что до заброшенной заправки. У тебя пару копыт кабана не найдеться? А то у меня недобор по трофеям. А если нет, тогда давай четыре с половиной тыщи рублей, - тогда поведу.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_3">
+		<text>Держи копыта.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_4">
+		<text>Я заплачу.</text>
+	</string>
+	<string id="borch_travel_dialog_phrase_5">
+		<text>Нет, такого нету.</text>
+	</string>
+
+
+	<string id="borov_strelka_dialog_phrase_1">
+		<text>Я хочу присоединиться к вашей ватаге.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_2">
+		<text>Прописаться в нашу хату хошь? А ты какой масти будешь, а?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_3">
+		<text>Я из блатных.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_4">
+		<text>Мужиком буду.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_5">
+		<text>Сталкер я, а что?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_6">
+		<text>Из блатных, говоришь? А сколько ходок было у тебя, блатной ты наш?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_7">
+		<text>Я не сидел в тюрьме.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_8">
+		<text>Одна была ходка.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_9">
+		<text>По какой статье сидел?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_10">
+		<text>За хулиганство и ограбление.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_11">
+		<text>Я тебя не спрашиваю за что тебя посадили, ты мне скажи ПО КАКОЙ СТАТЬЕ ты сидел?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_12">
+		<text>Да, блин, не помню. Сколько там статей этих в кодексе, я не секу. Прохожего я гоп-стопнул, понимаешь? Кошелек отобрал.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_13">
+		<text>Не сечешь, да? А я секу хорошо. Что ты - дурилка картонная, падла, фраер недорезанный, хочешь к нашей честной хате примазаться. Таких как ты мы считаем за опущеных, так что если уж так сильно хочешь вступить в нашу группировку, то я тебе могу предложить разве что место возле параши, - это под моей комнатой, этажом ниже. Будешь всегда при деле: полы помыть, мусор и падаль убирать, ну и, конечно же, парашу в чистоте и порядке содержать. Понял?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_14">
+		<text>Не сидел, да? А я сидел и потому знаю. Что ты - дурилка картонная, падла, фраер недорезанный, хочешь к нашей честной хате примазаться. Таких как ты мы считаем за опущеных, так что если уж так сильно хочешь вступить в нашу группировку, то я тебе могу предложить разве что место возле параши, - это под моей комнатой, этажом ниже. Будешь всегда при деле: полы помыть, мусор и падаль убирать, ну и, конечно же, парашу в чистоте и порядке содержать. Понял?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_15">
+		<text>Да пошел ты!</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_16">
+		<text>Нормально, это прокатит. Однако, если хочешь быть мужиком, то эту масть в хате нужно заслужить. Мужики должны работать. Выполнишь поручение бугра - и считай что заслужил масть.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_17">
+		<text>Что за поручение?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_18">
+		<text>Два моих гладиатора наехали на одного сталкера за то, что он им вовремя долг не вернул. Дело привычное вроде-бы, - пойти и забрать у фраера должок, но бойцы мои рассудили, что вдвоем идти на стрелку будет неправильно, нужно еще кого-то найти, для поддержки.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_19">
+		<text>Что это за люди у тебя такие, бугор, что бояться вдвоем на одного фраера двинуть?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_20">
+		<text>Ты в моих гладиаторах не сомневайся, они ведь не только бойцы, но еще и мозгами крутить умеют. Одна крыса из сталкерской братии слила им инфу, что должник их на стрелу не сам собираеться идти, а со своими корешами. А сколько их будет там - х.й его знает, но понятно, что не двое и не трое. Так что надо подстраховать моих ребят. Понял?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_21">
+		<text>Понял. Где они?</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_22">
+		<text>Они во дворе, возле ворот тусуються. Подойди к ним, скажи, что ты от меня насчет стрелы.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_23">
+		<text>Хорошо.</text>
+	</string>
+	<string id="borov_strelka_dialog_phrase_24">
+		<text>Сталкеры для нас - фраеры, лохи и пи.оры. Вали отсюда и не зашкваривай нам хату, а то отмывать заставим.</text>
+	</string>
+
+	<string id="kaligula_second_dialog_phrase_1">
+		<text>Мы на месте?</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_2">
+		<text>Да. Вон тот лашара у забора - мой типа далжник. Падайди к нему и скажи, чобы он атдал бабло тебе, потом передашь их мне.</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_3">
+		<text>Почему сам не подойдешь?</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_4">
+		<text>Не блатное эта дела - туда-сюда бегать. Давай иди и забери у него моё бабло, заадно пасморим, как у тебя язык падвешен.</text>
+	</string>
+	<string id="kaligula_second_dialog_phrase_5">
+		<text>Хорошо.</text>
+	</string>
+
+
+	<string id="grigor_first_dialog_phrase_1">
+		<text>Слышь ты, баклан, а ну гони сюда бабло, а то пожалеешь!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_2">
+		<text>Не нервничай, я все отдам... Слушай, а что это ты, здесь делаешь? Выглядишь вроде-бы как нормальный человек, а связался с этими отморозками.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_3">
+		<text>Не твое с.чье дело! Давай бабло, а не то бошку отстрелю!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_3_1">
+		<text>Нет</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_4">
+		<text>Тебе этого не понять.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_5">
+		<text>Что ж тут непонятного-то? Эх, мужик, ну почему в последнее время так много порядочных людей вроде тебя подаеться в бандиты? Могли бы все мирно жить-поживать, Зона большая, артефактов на всех с головой хватит. Ну скажи: зачем тебе этот блатной выпендреж? Пошли лучше с нами. Будем артефакты собирать и без денег не останемся. Подумай сам: если вольных сталкеров будет больше, то бандиты не посмеют нападать на нас когда и где им вздумаеться.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_6">
+		<text>Я не верю тебе. Гони бабло! Быстро!!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_6_1">
+		<text>Нет</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_7">
+		<text>Ну хорошо. Только что мне делать с напарниками?</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_8">
+		<text>Сейчас мы от них избавимся. Вместе нас будет больше, поверь: тут кроме меня есть еще мои друзья, они ждут сигнала к нападению. Ну так что, поддержишь нас? Компания Григоровича в долгу не останеться, поверь.</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_9">
+		<text>Помогу. Завалим бандитов вместе!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_9_1">
+		<text>Хорошо</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_10">
+		<text>Ты меня заколебал!</text>
+	</string>
+	<string id="grigor_first_dialog_phrase_10_1">
+		<text>Нет</text>
+	</string>
+
+
+	<string id="kaligula_first_dialog_phrase_1">
+		<text>Здорово, я от пахана насчет "стрелки".</text>
+	</string>
+	<string id="kaligula_first_dialog_phrase_2">
+		<text>Ну здравствуй. Ща пазырим, на чо ты спасобен. Прикинь, паставил одного казла на счетчик, а он гнилые мутки какие-то мутит, наверна, завалить меня хочет... Х.й ему! Кароче, нада разабрацца. Щас двигаем са мной на автозаправку, эта пряма напротив нашей хаты. Там этат мудила уже типа ждет нас. Если чо - падстрахуешь нас, понял? Тока не ссать, а то на том свете найду.</text>
+	</string>
+	<string id="kaligula_first_dialog_phrase_3">
+		<text>Двинули.</text>
+	</string>
+
+
+	<string id="borov_strelka_finish_dialog_phrase_1">
+		<text>Я был на "стрелке" вместе с твоими "гладиаторами".</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_2">
+		<text>Ну и чё там?</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_3">
+		<text>Сталкер-должник организовал засаду, но мы отбились.</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_4">
+		<text>Во, от это ты доказал, что настоящий мужик! Теперь ни один блатарь тебе без основания понтов кинуть не имеет права, а слушаться ты будешь только бугра, то есть меня. Понял?</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_5">
+		<text>Я все понял, бугор. Примешь меня в вашу хату теперь?</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_6">
+		<text>Не тупи, ты уже принят, с того момента, как пацанам помог.</text>
+	</string>
+	<string id="borov_strelka_finish_dialog_phrase_7">
+		<text>Отлично.</text>
+	</string>
+
+
+	<string id="kaligula_pobeda_dialog_phrase_1">
+		<text>Все ништяк?</text>
+	</string>
+	<string id="kaligula_pobeda_dialog_phrase_2">
+		<text>С-с-суки, пи.ары сталкерские, хотели нас зашкварить, но от.осали! Так я и думал, что дела хлапушкай закончицца. Подыбали на хату, пошло оно все на.уй!</text>
+	</string>
+	<string id="kaligula_pobeda_dialog_phrase_3">
+		<text>Пошли.</text>
+	</string>
+
+	<string id="neron_pobeda_dialog_phrase_1">
+		<text>Все ништяк?</text>
+	</string>
+	<string id="neron_pobeda_dialog_phrase_2">
+		<text>Х.й там, Калигулу завалили, пи.дец! Теперь пахан нам яц.а на столб намотает... Ты как хошь, а я - на хату и отсижусь, пока его попустит. Пакедава.</text>
+	</string>
+	<string id="neron_pobeda_dialog_phrase_3">
+		<text>Давай.</text>
+	</string>
+
+
+	<string id="kaligula_planshet_dialog_phrase_1">
+		<text>Все ништяк?</text>
+	</string>
+	<string id="kaligula_planshet_dialog_phrase_2">
+		<text>Ну, типа таво. Не удалось им нас зашкварить, ха-ха! Туда им и дарога, пидарам. Слушай, мужик, падайди-ка к таму х.есо.у, каторый мне был бабло дожен ну и типа абыщи его, чё там у него па карманам пылицца. А я пакурю пака.</text>
+	</string>
+	<string id="kaligula_planshet_dialog_phrase_3">
+		<text>Сейчас посмотрю.</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_1">
+		<text>Я нашел у него вот этот планшет.</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_2">
+		<text>А бабло? Я не понил, у него чё, бабла при себе чиста не была или чё?!</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_3">
+		<text>Нет, только планшет.</text>
+	</string>
+	<string id="kaligula_return_dialog_phrase_4">
+		<text>Бля.ь, я так и думал, что этот пи.ар.с на стрелку без бабла явицца! Кароче так, х.ли тут тогда седеть, я так кумекаю. Валим на хату и х.й с этими обс.сами, боше я с ними не связуюсь.</text>
+	</string>
+
+	<string id="grigor_second_dialog_phrase_1">
+		<text>Теперь все в порядке?</text>
+	</string>
+	<string id="grigor_second_dialog_phrase_2">
+		<text>Да. Молодец мужик, поддержал вольных сталкеров! Я не сомневался в тебе. Слушай, я хочу тебя отблагодарить как следует. Сейчас у меня ничего нет с собой, но это не беда: подойди в Баре к моему другу, его кличут Лысый. Я ему передам, что ты нам помог и он тебя отблагодарит.</text>
+	</string>
+	<string id="grigor_second_dialog_phrase_3">
+		<text>Лады.</text>
+	</string>
+
+	<string id="new_mamay_start_dialog_phrase_1">
+		<text>Что, не ожидал? Теперь я тут заправляю, хе-хе!</text>
+	</string>
+	<string id="new_mamay_start_dialog_phrase_2">
+		<text>Шустрый ты, однако.</text>
+	</string>
+	<string id="new_mamay_start_dialog_phrase_3">
+		<text>В большой семье клювом не щелкают. Пока Борова вперед ногами выносили, я и подсуетился. А ты в самом деле неплохо стреляешь! Кстати, винтовку, из которой ты нашего бывшего бугра хлопнул, можешь оставить себе - в качестве награды.</text>
+	</string>
+	<string id="new_mamay_start_dialog_phrase_4">
+		<text>Спасибо и на том.</text>
+	</string>
+</string_table>

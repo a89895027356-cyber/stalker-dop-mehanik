@@ -1,0 +1,2158 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<string id="kakie_dela_s_ecologami">
+		<text>Слушай, а ты с экологами какие дела имеешь?</text>
+	</string>
+	<string id="ty_o_chem">
+		<text>Ч-что?! С какими экологами, о чем ты? Экологи и Долг наши злейшие враги! Мы их режем на куски! Мы... э... а т-ты... откуда знаешь? Только - тсс! Тише... А то мне не сбродр... не сдробров... не сдобровать!..</text>
+	</string>
+	<string id="sahar_rasskazal">
+		<text>Да так, Сахаров про одного пьяницу рассказывал... Который крутой ствол на ящик водки поменял.</text>
+	</string>
+	<string id="moi_gromoboi">
+		<text>Мой "Громобойчик"!.. Г-где он?! Ты его видел?!...</text>
+	</string>
+	<string id="takoi_zaebatelskiy">
+		<text>Такой легкий, с большим магазином, крутой оптикой и глушителем?</text>
+	</string>
+	<string id="da_takoi">
+		<text>Да, да!</text>
+	</string>
+	<string id="nea_ne_videl">
+		<text>Нет, не видел...</text>
+	</string>
+	<string id="fuck">
+		<text>Ч-чёрт... Угораздило же меня его промотать... Это всё эти голоса... В голове, не дают покоя... Вот... Опять... Слушай, принеси еще водяры! Будь другом!</text>
+	</string>
+	<string id="chto_dash">
+		<text>А что мне за это будет?</text>
+	</string>
+	<string id="patronov_dam">
+		<text>Блин, Меченый! Я аж протрезвел! Не можешь безвозмездно раз в жизни человеку помочь? Эх, ладно... Я тебя понимаю... Единственное что могу дать, так это патроны, что от моего "Громобойчика" остались... Всё равно они мне теперь не нужны... Десять бутылок мне принесешь - все отдам!</text>
+	</string>
+	<string id="horosho_prinesu">
+		<text>Согласен. Уже ушёл.</text>
+	</string>
+	<string id="idi_nafig">
+		<text>Не, неохота мне тебе водку по всей Зоне бегать собирать.</text>
+	</string>
+	<string id="poluchi_vodku">
+		<text>Вот тебе вода огненная, как и заказывал. 10 бутылок.</text>
+	</string>
+	<string id="oi_spasibo">
+		<text>Спасибо, Меченый, выручил ты меня... Всё, напиться и забыться... Забирай свои патроны...</text>
+	</string>
+	<string id="ne_peite_bolshe">
+		<text>Смотри не переусердствуй. Пьянству бой.</text>
+	</string>
+
+	<string id="stvol_u_menya">
+		<text>Да, твой ствол у меня.</text>
+	</string>
+	<string id="verni_stvol">
+		<text>Слушай, Меченый, верни, а... Всё что есть отдам!</text>
+	</string>
+	<string id="chto_est">
+		<text>А что у тебя есть?</text>
+	</string>
+	<string id="vibiraj">
+		<text>Ну смотри, выбирай...</text>
+	</string>
+	<string id="artefakty">
+		<text>Артефакты.</text>
+	</string>
+	<string id="oruzhie">
+		<text>Оружие.</text>
+	</string>
+	<string id="bablo">
+		<text>Деньги.</text>
+	</string>
+	<string id="ostavlu_sebe">
+		<text>Пожалуй, я оставлю его у себя.</text>
+	</string>
+	<string id="vot_beri">
+		<text>Вот, бери. В заначке лежало на черный день... \nИ спасибо тебе, вошёл в моё положение.</text>
+	</string>
+	<string id="zhal">
+		<text>Жаль... \nНу, что ж, твоё право...</text>
+	</string>
+
+
+
+	<string id="mil_bodyguard_dialog_0">
+		<text>Чего тебе?</text>
+	</string>
+	<string id="mil_bodyguard_dialog_1">
+		<text>Мне нужен лидер "Свободы". Крайне важная информация.</text>
+	</string>
+	<string id="mil_bodyguard_dialog_2">
+		<text>И насколько же она важная?</text>
+	</string>
+	<string id="mil_bodyguard_dialog_5">
+		<text>Я встретил отряд "Долга" неподалёку от вашей базы.</text>
+	</string>
+	<string id="mil_bodyguard_dialog_6">
+		<text>Оп-па... Похоже, "Долг" опять пробует отыграться... \nТак, проходи на территорию, только убери ствол. Не вздумай тут у нас пальбу поднимать - вперёд ногами вынесут.</text>
+	</string>
+	<string id="mil_bodyguard_dialog_7">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_cook_common1_0">
+		<text>День добрый.</text>
+	</string>
+	<string id="mil_cook_common1_101">
+		<text>Ага-а!..</text>
+	</string>
+	<string id="mil_cook_common1_102">
+		<text>То есть?</text>
+	</string>
+	<string id="mil_cook_common1_103">
+		<text>Да не вопрос...</text>
+	</string>
+	<string id="mil_cook_common1_104">
+		<text>В чём шутка-то?</text>
+	</string>
+	<string id="mil_cook_common1_105">
+		<text>О, мэн! Здорова!</text>
+	</string>
+	<string id="mil_cook_common1_106">
+		<text>Здравствуй.</text>
+	</string>
+	<string id="mil_cook_common1_107">
+		<text>Давненько не виделись!</text>
+	</string>
+	<string id="mil_cook_common1_108">
+		<text>А мы знакомы?</text>
+	</string>
+	<string id="mil_cook_common1_109">
+		<text>Э-э-э... н-да! Хе-хе...</text>
+	</string>
+	<string id="mil_cook_common1_110">
+		<text>Честно говоря, я тебя не припомню.</text>
+	</string>
+	<string id="mil_cook_common1_111">
+		<text>Хм-м... Да нормально, нормально...</text>
+	</string>
+	<string id="mil_cook_common2_0">
+		<text>А что это вообще за место?</text>
+	</string>
+	<string id="mil_cook_common2_201">
+		<text>Место... местечко-о... Да ничего себе местечко... в черте оседлости, хе-хе...</text>
+	</string>
+	<string id="mil_cook_common2_202">
+		<text>А всё-таки?</text>
+	</string>
+	<string id="mil_cook_common2_203">
+		<text>Та... ну, ты и вопросы задаёшь, добрый пришелец!..</text>
+	</string>
+	<string id="mil_cook_common2_204">
+		<text>А если по сути?</text>
+	</string>
+	<string id="mil_cook_common2_205">
+		<text>Да расслабься! Ща-а... д-да... нормальное место! Спокойное. Всё ништяк! Да... Ты расслабься, ага? Не торопись...</text>
+	</string>
+	<string id="mil_cook_common3_0">
+		<text>А ты сам-то кто будешь?</text>
+	</string>
+	<string id="mil_cook_common3_301">
+		<text>Я?</text>
+	</string>
+	<string id="mil_cook_common3_302">
+		<text>Точно. Ты. Не я.</text>
+	</string>
+	<string id="mil_cook_common3_303">
+		<text>Ну ты да-ал!.. Я... Я-я, фантастиш!.. Ну, я... Еду готовлю... вот. Повар я! Мастер ножа и приправ! Петрушка там... укроп, зелень всякая... ну, трава, в общем... Хлеб тоже... ага?</text>
+	</string>
+	<string id="mil_cook_common3_304">
+		<text>Ясно.</text>
+	</string>
+	<string id="mil_cook_common3_305">
+		<text>А ещё консерва бывает... сгущёнка... тушёнка... быки в помидорах... да...</text>
+	</string>
+	<string id="mil_cook_common3_306">
+		<text>Я понял.</text>
+	</string>
+	<string id="mil_cook_common3_307">
+		<text>Батон... кетчуп... яйца... хлеб... батон... сыр. Ну там... Сосиски-и! Колбаса-а! Дичь... неживая...</text>
+	</string>
+	<string id="mil_cook_common3_308">
+		<text>Всё, я понял! Скажи хоть, как тебя зовут.</text>
+	</string>
+	<string id="mil_cook_common3_309">
+		<text>Хм-м?.. А! Славик меня зовут... это так за этикетку... Не! За передник!.. Есть у меня передник белый... А вообще да... Ты садись, не маячь... А то ещё снайпер... ка-ак подстрелит!.. Они, знаешь... да, такие они...</text>
+	</string>
+	<string id="mil_cook_common4_0">
+		<text>Тут вроде деревня рядом?</text>
+	</string>
+	<string id="mil_cook_common4_401">
+		<text>Ну-у...</text>
+	</string>
+	<string id="mil_cook_common4_402">
+		<text>Что "ну-у"?</text>
+	</string>
+	<string id="mil_cook_common4_403">
+		<text>А?</text>
+	</string>
+	<string id="mil_cook_common4_404">
+		<text>Деревня.</text>
+	</string>
+	<string id="mil_cook_common4_405">
+		<text>А-а... Есть деревня. Продукты там... сгущёнка...</text>
+	</string>
+	<string id="mil_cook_common4_406">
+		<text>Как туда добраться?</text>
+	</string>
+	<string id="mil_cook_common4_407">
+		<text>А? Ща. Ща подумаю... Не, слушай, оно тебе надо? Расслабься... Садись... Посидим, покурим, угу?</text>
+	</string>
+	<string id="mil_cook_common4_408">
+		<text>Мне нужно в деревню.</text>
+	</string>
+	<string id="mil_cook_common4_409">
+		<text>Лады... вот щас посидим, да... покурим... и нормально, да... Я тебя отведу. Не вопрос.</text>
+	</string>
+	<string id="mil_cook_common4_410">
+		<text>Не напрягайся. Просто расскажи как туда добраться.</text>
+	</string>
+	<string id="mil_cook_common4_411">
+		<text>Ага... Не, ну ты задачи задаёшь!.. Ща нормально вместе дойдём. Вот посидим, и да...</text>
+	</string>
+	<string id="mil_cook_common5_0">
+		<text>Слушай, не знаешь где здесь можно разжиться снаряжением?</text>
+	</string>
+	<string id="mil_cook_common5_501">
+		<text>Снаряжением? Эт-то, брат, шифры... шифры!..</text>
+	</string>
+	<string id="mil_cook_common5_502">
+		<text>Снаряжение. Оружие. Артефакты.</text>
+	</string>
+	<string id="mil_cook_common5_503">
+		<text>Оружие... не... нож мой... Хочешь нож? Не? Ага-а... Артефакты. А нафига? Не напрягайся. Давай садись. Покурим. Поговорим... про артефакты...</text>
+	</string>
+	<string id="mil_cook_common5_504">
+		<text>Где в округе можно найти артефакты?</text>
+	</string>
+	<string id="mil_cook_common5_505">
+		<text>Да не вопрос! Артефакты... выше крыши артефактов!.. Болото радиоактивное знаешь? Не? Ну и пофиг. Там. В смысле артефакты. Там. А вообще ты не суетись. Не напрягай, а? Артефакты... хе-хе... артефакты-артефакты...</text>
+	</string>
+	<string id="mil_cook_common6_0">
+		<text>Ладно. Будь здоров.</text>
+	</string>
+	<string id="mil_cook_common6_601">
+		<text>Угу... да ты садись, раз пришёл!</text>
+	</string>
+	<string id="mil_cook_common6_602">
+		<text>Я ухожу.</text>
+	</string>
+	<string id="mil_cook_common6_603">
+		<text>А? Не вопрос... расслабься... Ага? Закрой за мной дверь... я ухожу... там-тадам...</text>
+	</string>
+	<string id="mil_cook_dialog_0">
+		<text>Да ты присаживайся!.. Посиди-им...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_0">
+		<text>Давай, что ли, дёрнем, а?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_1">
+		<text>Не вопрос, брат! Наливай!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_2">
+		<text>Так-так... Ну, хлопнули!..</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_3">
+		<text>Ух, хорошо пошла!.. Держи бутылку... там ещё чего-то осталось.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_4">
+		<text>Ну что, ещё стопочку?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_5">
+		<text>Эх-х... кайф! Жаль, бутылка уже уговорилась. Ещё есть?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_1_6">
+		<text>Сейчас посмотрю.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_0">
+		<text>Ага, вот! Держи стопку ровнее.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_1">
+		<text>Хе-хе..., а ловко ты это!.. Р-р-раз - и новая бутылка. У тебя там склад что ли?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_2">
+		<text>Ты это... пей, пей. У меня давненько практики не было.</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_3">
+		<text>За нашу победу! Во-от... \nЭх-х, хорошо сидим!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_4">
+		<text>Да... за нашу победу!</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_5">
+		<text>Давай-давай, ещё давай... Есть еш-шь... еш-щё... а?</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_2_6">
+		<text>Сейчас гляну...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_0">
+		<text>Так... это последняя, лады?.. А то я н-не осилю больше...</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_1">
+		<text>Давай её с-сю-у... сю-юда!..</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_2">
+		<text>Ну ты... даёшь... Что ж ты её всю сам оприходо... вывал?..</text>
+	</string>
+	<string id="mil_cook_drink_for_rg6_3_3">
+		<text>Ик!.. Э-э-это, бра-ат, до дн... дна!.. М-м-м... Мда-а...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_0">
+		<text>Я слышал, у "Свободы" есть на вооружении РГ-6. Хотелось бы взглянуть на эту штуку.</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_1">
+		<text>Ты вообще куда клонишь, мэн? Чтобы я... чтобы тебе... взял и всю подноготную?.. Да ты за кого меня держишь?!</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_2">
+		<text>Спокойней. Я не знал что это настолько серьёзно.</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_3">
+		<text>Нечего о нашем оружии разнюхивать, понял? Ты кто вообще такой, а?! В первый раз тебя вижу!..</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_4">
+		<text>Да брось ты! Я просто спросил...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_5">
+		<text>Тс-с!.. И осторожней с ним, понял?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_1_6">
+		<text>Замётано.</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_0">
+		<text>Я тут... это... Слышал, у вас РГ-6 есть... Мне б одним глазком глянуть, а? Ну очень хочется... а? Н-ну глазочком бы... одним...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_1">
+		<text>Чего-о?.. Ты эта... сходи к... блин, как же там... забыл!.. А чего ты спрашивал?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_2">
+		<text>Гр-р... грамото... гратмо... тьфу! Гра-на-то-мёт бы... мне бы... глянуть!</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_3">
+		<text>Не... это нельзя... вот всё что хочешь, друг, а это нельзя... вот. Ну не можно...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_2_4">
+		<text>Да ладно... я, э-э-э... просто! Спросил просто...</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_3_0">
+		<text>Ик!.. Гранатомётик, а?</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_3_1">
+		<text>Ч-чего?.. А! Так это... в деревне он! У нас их вообще... всего два было... а эти... д-дятлы! Посеяли его... про... протеряли!..</text>
+	</string>
+	<string id="mil_cook_drunk_question_about_rg6_3_2">
+		<text>Да-а? Ну, это... б-болваны...</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_100">
+		<text>Здравствуй, брат. Я из "Долга", выполняем задание на этой территории. Не желаешь к нам присоединиться?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1001">
+		<text>Нет особого желания.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1002">
+		<text>Тогда под ногами не мешайся..., одиночка.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_101">
+		<text>Не против.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_102">
+		<text>Отлично. Тут, за холмом, главный рассадник этих подонков - "свободных", который мы с ребятами собираемся сейчас хорошенько разворошить.\nЕсть, правда, небольшая проблема. Вход на базу один и хорошо охраняется. Мы думали пробить в заборе дыру, но снайпер ихний на вышке нам мешает. Не хочу посылать ребят под пули... а тебя он подпустит близко, сразу стрелять точно не станет. Снимешь его - с нас причитается, а ещё снарягу на базе возьмёшь, какую захочешь, если дело выгорит.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_103">
+		<text>Продолжай.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_104">
+		<text>Да я сказал уже: всё, что надо сделать, - снять снайпера на вышке за забором.\nНу так как?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1041">
+		<text>Нет, я пока не готов.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1042">
+		<text>Тогда под ногами не мешайся.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_105">
+		<text>Я попробую.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_1051">
+		<text>Вот и отлично! Как только ты его снимешь, мы концерт и начнём.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_106">
+		<text>Есть небольшая проблема. Так как вход на базу один и хорошо охраняется, мы, недолго думая, собрались сделать еще один, но..</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_107">
+		<text>Но?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_108">
+		<text>Отправил я ночью бойца подорвать забор. Но, то ли снайпер попался хороший, то ли день не наш, в общем, завалили его. Так что теперь взрывчатка установлена на заборе, а взорвать ее мы не можем.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_109">
+		<text>Почему?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_110">
+		<text>Я не хочу посылать ребят под пули этого засранца, но ты вполне можешь его убрать. В тебя-то он сразу стрелять не станет. Что скажешь?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_111">
+		<text>Сколько я за это получу?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_112">
+		<text>Вот это правильный подход. 2000 от нас за снайпера и кучу снаряжения на базе - трупов там будет много, это я тебе обещаю. И нам поможешь, и сам доволен будешь. Так как?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_120">
+		<text>Договорились.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_121">
+		<text>Удачи.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_130">
+		<text>Вначале я должен поглядеть, а потом скажу.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_131">
+		<text>Ждем. Но не долго.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_200">
+		<text>Спасибо за помощь, Меченый. Вот, держи свой гонорар.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_201">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_300">
+		<text>Мы, кажется, договорились?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_400">
+		<text>Итак, снайпера ты завалил. Получи свои законные.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_401">
+		<text>Понял.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_402">
+		<text>Чуть в сторонку, ладно? Нам подготовиться надо...</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_403">
+		<text>Ладно.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_411">
+		<text>В другой раз.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_412">
+		<text>Как знаешь.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_413">
+		<text>До встречи.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_420">
+		<text>Ну что, продолжаем?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_421">
+		<text>Что именно?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_450">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_451">
+		<text>Сейчас мы взорвём забор и начнём веселье. Ты, вижу, парень меткий - так, может, займёшься снайперами на вышках? Ну, а без снайперов нам будет проще добраться до этого урода Лукаша.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_501">
+		<text>Ты снайпера завалил?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_502">
+		<text>Да.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_503">
+		<text>Молодчина! Убрал его с нашей дороги... вот, возьми за работу.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_504">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_506">
+		<text>Что надо делать?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_507">
+		<text>Пока мы будем разбираться с этими козлами, потолкуй с оставшимися снайперами, а? Ты в этом деле, я гляжу, хорошо сечёшь.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_5070">
+		<text>В другой раз.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_5071">
+		<text>Ну, смотри. Неволить не буду.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_508">
+		<text>Добро.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_5080">
+		<text>Вот и отлично.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_601">
+		<text>Не мешай, Меченый.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_602">
+		<text>Ладно.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_701">
+		<text>Иди своей дорогой.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_702">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_801">
+		<text>Что ещё?</text>
+	</string>
+	<string id="mil_dolg_skull_dialog_802">
+		<text>Ничего.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_0">
+		<text>Вот так - на троих засранцев меньше! Ты вовремя появился: и нас не спалил, и сам цел остался. Я так думаю, что никто об этом не узнает, а?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_1">
+		<text>Не думаю.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_2">
+		<text>Вот и ладушки. Есть желание заработать, сталкер?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_20">
+		<text>Сложно сказать.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_21">
+		<text>Тебе что, жить надоело?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_22">
+		<text>Нет.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_3">
+		<text>Как же без него.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_30">
+		<text>Может быть.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_4">
+		<text>Тогда двигай за нами, потолкуешь с нашим командиром.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_5">
+		<text>Командиром?</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_6">
+		<text>А то. Череп тебе сам всё и расскажет.</text>
+	</string>
+	<string id="mil_dolg_soldier_dialog_7">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_freedom_commander_1001">
+		<text>Здорова, сталкер! Вовремя ты! Мы от придурков монолитовских отбиваемся, сейчас будет очередная волна! У нас, прикинь, последнего снайпера сняли! Можешь помочь? А после боя сочтёмся, не пожалеешь!</text>
+	</string>
+	<string id="mil_freedom_commander_10011">
+		<text>Нет, не смогу помочь.</text>
+	</string>
+	<string id="mil_freedom_commander_10012">
+		<text>Это жаль. Смотри, подходи, если передумаешь.</text>
+	</string>
+	<string id="mil_freedom_commander_1002">
+		<text>Помогу.</text>
+	</string>
+	<string id="mil_freedom_commander_1003">
+		<text>Отлично! Давай дуй на вышку, там есть СВД и патронов куча. Бей их сверху, вниз не спускайся, а то случайно сами угостим. Задача понятна?</text>
+	</string>
+	<string id="mil_freedom_commander_1004">
+		<text>Как дважды два.</text>
+	</string>
+	<string id="mil_freedom_commander_1005">
+		<text>И правильно. Надеюсь, утром потолкуем. Да, не уходи далеко... а то подумаю, что сбежать решил. Со всеми вытекающими подумаю, учти! Ну, дуй на позицию.</text>
+	</string>
+	<string id="mil_freedom_commander_1007">
+		<text>Вот это правильно. Ну ладно, к делу. Есть предположение, что скоро сюда будет прорываться отряд монолитовцев. Так что скоро тут будет жарко.</text>
+	</string>
+	<string id="mil_freedom_commander_1008">
+		<text>Ясно.</text>
+	</string>
+	<string id="mil_freedom_commander_1009">
+		<text>Это ты прав. Надеюсь их будет не слишком много...</text>
+	</string>
+	<string id="mil_freedom_commander_1010">
+		<text>Где мое место?</text>
+	</string>
+	<string id="mil_freedom_commander_1011">
+		<text>Дуй на вышку, там лежит СВД и патроны. Будешь бить их сверху и не спускайся вниз, а то под наши пули попадешь. Задача ясна?</text>
+	</string>
+	<string id="mil_freedom_commander_1012">
+		<text>Да.</text>
+	</string>
+	<string id="mil_freedom_commander_2001">
+		<text>Забей себе место, а то потом некогда будет!</text>
+	</string>
+	<string id="mil_freedom_commander_3001">
+		<text>Похоже всех припечатали. Как по мне, на сегодня достаточно. Спасибо за помощь! Вот, держи - тут деньжат немного, с ними веселей.</text>
+	</string>
+	<string id="mil_freedom_commander_3002">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_freedom_commander_3003">
+		<text>Удачи, Меченый!</text>
+	</string>
+	<string id="mil_freedom_commander_4001">
+		<text>Здорово, Меченый. Тебя Лукаш прислал?</text>
+	</string>
+	<string id="mil_freedom_commander_4002">
+		<text>Да. Вам помочь попросил.</text>
+	</string>
+	<string id="mil_freedom_commander_4003">
+		<text>Вовремя ты! Мы как раз от придурков монолитовских отбиваемся, сейчас очередная волна пойдёт. У нас, прикинь, последнего снайпера сняли! Можешь помочь? А после боя сочтёмся, не пожалеешь!</text>
+	</string>
+	<string id="mil_freedom_commander_5001">
+		<text>Похоже, всех припечатали. Как по мне, на сегодня достаточно. Спасибо за помощь! Вот, держи - тут деньжат немного, с ними веселей.</text>
+	</string>
+	<string id="mil_freedom_commander_5002">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_freedom_commander_5003">
+		<text>Удачи, Меченый.</text>
+	</string>
+	<string id="mil_freedom_commander_common2_0">
+		<text>Что это за место?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_1">
+		<text>Мы называем его Барьером... да так оно, в принципе, и есть. Это, считай, последний нормальный блокпост перед центром Зоны. Буфер такой, знаешь, между людьми и Дикой территорией.</text>
+	</string>
+	<string id="mil_freedom_commander_common2_2">
+		<text>А дальше там что?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_3">
+		<text>Дальше только смерть... ну.., или служба Монолиту. "Наш Монолит! Во имя твоё!.." Тьфу ты!.. \nОдним словом - ходить туда никому не стоит. Вот мы и стоим тут, не даём дряни всякой заполонить Зону... джедаи, блин. Ещё задерживаем особо тупых; по крайней мере, стараемся, чтобы к центру не совались.</text>
+	</string>
+	<string id="mil_freedom_commander_common2_4">
+		<text>Зачем вам это?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_5">
+		<text>А кто же тогда, как не мы? "Долг"? Они, конечно, доки по части истребления монстров и неугодных сталкеров, да только попробуй их заставить чего-нибудь по-настоящему полезное сделать! Ты здесь их видишь? Нет? Вот и я о том. А мы, например, не ставим перед собой цель уничтожать тварей, которые тут живут. Барьер, нормальный Барьер - его будет достаточно. Главное, чтоб черту ни одна из сторон не переступила...</text>
+	</string>
+	<string id="mil_freedom_commander_common2_6">
+		<text>Ну, а если переступит?</text>
+	</string>
+	<string id="mil_freedom_commander_common2_7">
+		<text>Всякое может случится. Всякое. Не хочу я...</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_1000">
+		<text>Стой! Доступ к арсеналу разрешён только членам "Свободы".</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2000">
+		<text>Ну вот, теперь ты можешь и в арсенал войти. Есть, правда, одна проблема...</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2001">
+		<text>Какая?</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2002">
+		<text>Да не напрягайся ты, ничего страшного. Замок заклинило, вот и все дела. Если ждать невмоготу, отстрели его нахрен, а я позже новый повешу.</text>
+	</string>
+	<string id="mil_guard_arsenal_dialog_2003">
+		<text>Понятно.</text>
+	</string>
+	<string id="mil_hunter_dialog_1">
+		<text>Меня Скряга отправил сюда, чтобы кровососов завалить.</text>
+	</string>
+	<string id="mil_hunter_dialog_101">
+		<text>А тебя, сталкер, как в это гиблое место занесло? Уноси лучше ноги пока не поздно!</text>
+	</string>
+	<string id="mil_hunter_dialog_2">
+		<text>А-а, ну тогда другое дело... Тут хрен его знает что творится! Парочка наших как пошла в деревню, так и не вернулась. Ну, а нам помирать неохота! Сидим вот пока тут, решаем, что дальше делать.</text>
+	</string>
+	<string id="mil_hunter_dialog_201">
+		<text>Ну, брат, ты вчера и учудил!</text>
+	</string>
+	<string id="mil_hunter_dialog_202">
+		<text>В смысле?</text>
+	</string>
+	<string id="mil_hunter_dialog_203">
+		<text>Мы тут сидим, осматриваемся, а тут ты прёшь, пьяный в зюзю! И прёшь, главное, прямо в деревню, к кровососам! Хорошо хоть, было кому тебя тормознуть и положить отсыпаться.</text>
+	</string>
+	<string id="mil_hunter_dialog_204">
+		<text>А вы чего тут сидите?</text>
+	</string>
+	<string id="mil_hunter_dialog_205">
+		<text>Тут хрен его знает что творится! Парочка наших как пошла в деревню, так и не вернулась. Ну, а нам помирать неохота! Сидим вот пока тут, решаем, что дальше делать.</text>
+	</string>
+	<string id="mil_hunter_dialog_3">
+		<text>Вы кровососов видели?</text>
+	</string>
+	<string id="mil_hunter_dialog_301">
+		<text>Ну что? Как успехи?</text>
+	</string>
+	<string id="mil_hunter_dialog_302">
+		<text>Завалил я их.</text>
+	</string>
+	<string id="mil_hunter_dialog_303">
+		<text>Ого! Даёшь! Ну, мужик, с тебя причитается, раз жив остался!..</text>
+	</string>
+	<string id="mil_hunter_dialog_304">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_hunter_dialog_4">
+		<text>Нет. Наши ребята должны были пойти к старой водонапорной башне. Наверное где-то там и полегли. Раз уж ты со Скрягой договорился, сходи туда и посмотри... Адресок-то черкни! Если что, письмо родне твоей отправим.</text>
+	</string>
+	<string id="mil_hunter_dialog_401">
+		<text>Что ты бродишь тут как привидение?</text>
+	</string>
+	<string id="mil_hunter_dialog_402">
+		<text>Осматриваюсь.</text>
+	</string>
+	<string id="mil_hunter_dialog_5">
+		<text>Добрые вы, как я посмотрю... Ладно, пойду.</text>
+	</string>
+	<string id="mil_hunter_dialog_501">
+		<text>И чего тебя сюда занесло?</text>
+	</string>
+	<string id="mil_hunter_dialog_502">
+		<text>Осматриваюсь.</text>
+	</string>
+	<string id="mil_hunter_dialog_503">
+		<text>А получше места не нашёл? Здесь, может, самое дерьмовое место в Зоне...</text>
+	</string>
+	<string id="mil_hunter_dialog_504">
+		<text>Что здесь плохого?</text>
+	</string>
+	<string id="mil_hunter_dialog_505">
+		<text>Тут хрен его знает что творится... Кровососы, видимо, в деревне завелись. Парочка наших как пошла в деревню, так и не вернулась. Ну, а нам помирать неохота! Сидим вот пока тут, решаем, что дальше делать.</text>
+	</string>
+	<string id="mil_hunter_dialog_506">
+		<text>То есть сами вы не в курсе?</text>
+	</string>
+	<string id="mil_hunter_dialog_507">
+		<text>Ну так! Если тебе делать нечего и голова не в порядке, можешь пойти погулять по деревне. Завалишь тварей - Скряга раскошелится, это уж точно. Эй, адресок-то черкни! Если что, письмо родне твоей отправим.</text>
+	</string>
+	<string id="mil_hunter_dialog_508">
+		<text>Ладно, пойду посмотрю.</text>
+	</string>
+	<string id="mil_hunter_dialog_601">
+		<text>Ты что, через деревню шёл?!</text>
+	</string>
+	<string id="mil_hunter_dialog_602">
+		<text>Да.</text>
+	</string>
+	<string id="mil_hunter_dialog_603">
+		<text>Там пара наших ушла и не вернулась. Видел их?</text>
+	</string>
+	<string id="mil_hunter_dialog_604">
+		<text>Нет, не видел. Вроде только трупы чьи-то были.</text>
+	</string>
+	<string id="mil_hunter_dialog_605">
+		<text>А кровососов видел?</text>
+	</string>
+	<string id="mil_hunter_dialog_606">
+		<text>Видел. Сами пойдите и посмотрите, уже можно - я их завалил.</text>
+	</string>
+	<string id="mil_hunter_dialog_607">
+		<text>Ого! Вот это номер! Ты знаешь что... ты сходи к Скряге на нашу базу. Он за хорошее дело деньги платит.</text>
+	</string>
+	<string id="mil_hunter_dialog_7">
+		<text>Ладно, пойду посмотрю.</text>
+	</string>
+	<string id="mil_hunter_dialog_701">
+		<text>Ну что? Как успехи?</text>
+	</string>
+	<string id="mil_hunter_dialog_702">
+		<text>Завалил я этих тварей.</text>
+	</string>
+	<string id="mil_hunter_dialog_703">
+		<text>Ого, ну ты дал жару! Ты знаешь что... ты сходи к Скряге на нашу базу. Он за хорошее дело платит.</text>
+	</string>
+	<string id="mil_hunter_dialog_704">
+		<text>Схожу.</text>
+	</string>
+	<string id="mil_hunter_dialog_80">
+		<text>Как хочешь...</text>
+	</string>
+	<string id="mil_hunter_dialog_801">
+		<text>И чего тебя сюда занесло?</text>
+	</string>
+	<string id="mil_hunter_dialog_802">
+		<text>Осматриваюсь...</text>
+	</string>
+	<string id="mil_hunter_dialog_803">
+		<text>А получше места не нашел? Занесло тебя в самое отвратное место Зоны...</text>
+	</string>
+	<string id="mil_hunter_dialog_804">
+		<text>Что здесь плохого?</text>
+	</string>
+	<string id="mil_hunter_dialog_805">
+		<text>Да хрен его знает. Похоже, что кровососы в деревне завелись. Парочка наших как пошла в деревню, так и не вернулась. Ну, а нам помирать неохота.</text>
+	</string>
+	<string id="mil_hunter_dialog_806">
+		<text>То есть сами вы не в курсе?</text>
+	</string>
+	<string id="mil_hunter_dialog_807">
+		<text>Ну так! Если тебе делать нечего и голова не в порядке, можешь пойти погулять по деревне. Завалишь тварей - Скряга раскошелится, это уж точно. Эй, адресок-то черкни! Если что, письмо родне твоей отправим.</text>
+	</string>
+	<string id="mil_hunter_dialog_808">
+		<text>Ладно, пойду посмотрю.</text>
+	</string>
+	<string id="mil_hunter_dialog_901">
+		<text>Ну что? Как успехи?</text>
+	</string>
+	<string id="mil_hunter_dialog_902">
+		<text>Завалил я этих тварей.</text>
+	</string>
+	<string id="mil_hunter_dialog_903">
+		<text>Вот это да - так да! Ну, принимай мои поздравления! Главное, что жив остался!..</text>
+	</string>
+	<string id="mil_hunter_dialog_904">
+		<text>Спасибо.</text>
+	</string>
+	<string id="mil_leader_start_dialog_10001">
+		<text>Раз ты помог ребятам на Барьере, можешь рассчитывать на отдых и помощь на нашей территории. Ну, а от меня лично - немного дензнаков...</text>
+	</string>
+	<string id="mil_leader_start_dialog_1001">
+		<text>Привет, сталкер. Что нужно?</text>
+	</string>
+	<string id="mil_leader_start_dialog_10011">
+		<text>Да ничего, в общем-то.</text>
+	</string>
+	<string id="mil_leader_start_dialog_10012">
+		<text>Тогда разбежались, ага? Время - деньги.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1100">
+		<text>Я видел отряд "Долга" на хуторе, неподалёку от вашей базы. Человек восемь, хорошо вооружены.</text>
+	</string>
+	<string id="mil_leader_start_dialog_11001">
+		<text>Какого чёрта ты сбежал с Барьера?! Вали-ка ты с моей базы, и чтобы я тебя больше не видел...</text>
+	</string>
+	<string id="mil_leader_start_dialog_1101">
+		<text>Блин, никак эти козлы не угомонятся! Ладно, придётся их наказать... Ну, сталкер, если поможешь нам - будем благодарны. Иди к Максу - он у нас главный вояка. Соберёте народ и выкорчуете этих сохатых.</text>
+	</string>
+	<string id="mil_leader_start_dialog_11011">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_leader_start_dialog_11012">
+		<text>Удачи, сталкер.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1200">
+		<text>Я уже с ними разобрался.</text>
+	</string>
+	<string id="mil_leader_start_dialog_12001">
+		<text>Со стукачом, значит, не сложилось и с Барьером тоже? Вали с базы, и чтобы духу твоего здесь не было!</text>
+	</string>
+	<string id="mil_leader_start_dialog_1210">
+		<text>Серьёзно? Сколько, ты говорил, их там было?</text>
+	</string>
+	<string id="mil_leader_start_dialog_1221">
+		<text>Восемь человек.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1222">
+		<text>Резвый ты, сталкер... Раз так, то, может, ещё кое в чём нам пособишь? Прискорбно признавать, однако у нас завёлся стукач... Павликом зовут. Информацию передаёт на сторону, и это дело надо прекращать.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1223">
+		<text>Каким образом?</text>
+	</string>
+	<string id="mil_leader_start_dialog_1300">
+		<text>Твоя задача - пойти за ним на хутор и узнать, кому он передаёт информацию. Тебя он не знает, о нашем разговоре - тоже, так что...</text>
+	</string>
+	<string id="mil_leader_start_dialog_13001">
+		<text>Ты думаешь, что у меня есть для тебя работа?</text>
+	</string>
+	<string id="mil_leader_start_dialog_13002">
+		<text>Возможно.</text>
+	</string>
+	<string id="mil_leader_start_dialog_13003">
+		<text>У нас на базе завелся крот по имени Павлик, который передает информацию на сторону. Хотя мы и знаем это, но знать мало - надо доказать. Твоя задача - проследить за ним и узнать, кому он передает информацию. Я думаю, что сегодня он пойдет на встречу со связным. Пойдешь тихонько за ним. Только аккуратно, чтобы он не видел - он очень осторожен. Как узнаешь с кем он встречается, то шлепни его, а заодно и того связного.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1301">
+		<text>Берусь.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1302">
+		<text>У нас на базе завелся крот по имени Павлик, который передает информацию на сторону. Хотя мы и знаем это, но знать мало - надо доказать. Твоя задача - проследить за ним и узнать, кому он передает информацию. Я думаю, что сегодня он пойдет на встречу со связным. Пойдешь тихонько за ним. Только аккуратно, чтобы он не видел - он очень осторожен. Как узнаешь с кем он встречается, то шлепни его, а заодно и того связного.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1391">
+		<text>Нет, не сейчас.</text>
+	</string>
+	<string id="mil_leader_start_dialog_14001">
+		<text>Есть одно дело, о котором я хотел бы тебя попросить.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1500">
+		<text>Он недавно ушёл, так что придётся догонять. Запомни: шлепнуть его можно и нужно, но не раньше, чем он засветит того, кому сливает информацию. Второго тоже придётся убрать.</text>
+	</string>
+	<string id="mil_leader_start_dialog_1501">
+		<text>Ясно.</text>
+	</string>
+	<string id="mil_leader_start_dialog_2001">
+		<text>Я же говорю - иди к Максу.</text>
+	</string>
+	<string id="mil_leader_start_dialog_3001">
+		<text>Задача, стало быть, выполнена... Неплохо. А у меня ещё одна есть!</text>
+	</string>
+	<string id="mil_leader_start_dialog_3002">
+		<text>Хм-м... И какая же?</text>
+	</string>
+	<string id="mil_leader_start_dialog_30021">
+		<text>Прискорбно признавать, однако у нас завёлся стукач... Павликом зовут. Информацию передаёт на сторону, и это дело надо прекращать.</text>
+	</string>
+	<string id="mil_leader_start_dialog_3003">
+		<text>Именно так. Я думаю, что он попытается пойти на встречу где-то между 22:00 и 23:00. В такое время достаточно темно, чтобы мало кто его увидел, а ночные мутанты еще не все повысовывались. Вперед, сталкер. По выполнении задания можешь считать себя членом нашей группировки. Запомни, стукача нужно застать на горячем ! То есть, шлепнуть его нужно во время встречи, иначе задача будет считаться проваленной.</text>
+	</string>
+	<string id="mil_leader_start_dialog_4001">
+		<text>Ты ещё здесь?</text>
+	</string>
+	<string id="mil_leader_start_dialog_5001">
+		<text>Отличная работа, Меченый! Держи вот... гонорар за стукача. Приглашаю отдыхать на нашей территории, когда захочешь, да и на нашу помощь тоже можешь рассчитывать. Только есть ещё одно дело, которое я хотел бы тебе поручить. Не устал ещё?</text>
+	</string>
+	<string id="mil_leader_start_dialog_5002">
+		<text>Какое именно?</text>
+	</string>
+	<string id="mil_leader_start_dialog_5003">
+		<text>Если чувствуешь в себе силы, то можешь пойти на заставу у выхода на Радар - по некоторым признакам там ожидается очередная попытка прорыва мутантов или Монолита. Надо помочь ребятам.</text>
+	</string>
+	<string id="mil_leader_start_dialog_5004">
+		<text>Ну, ты же ребятам на "Барьере" помог, так что отдыхай.</text>
+	</string>
+	<string id="mil_leader_start_dialog_6001">
+		<text>Отдыхай. Работы пока нет.</text>
+	</string>
+	<string id="mil_leader_start_dialog_7001">
+		<text>Да, задачу ты завалил... плохо дело. Ладно, шанс исправиться всегда есть!</text>
+	</string>
+	<string id="mil_leader_start_dialog_7002">
+		<text>И какой?</text>
+	</string>
+	<string id="mil_leader_start_dialog_7003">
+		<text>Кое-что указывает, что в ближайшее время "монолитовцы" опять будут пытаться прорваться со стороны Радара. Надо сходить к Кэпу - он командир на Барьере, и узнать, не нужна ли ему помощь. Хотя тут и выяснять не нужно, и так всё ясно...</text>
+	</string>
+	<string id="mil_leader_start_dialog_7004">
+		<text>Хорошо, я возьмусь.</text>
+	</string>
+	<string id="mil_leader_start_dialog_7006">
+		<text>Нет, не буду пока браться.</text>
+	</string>
+	<string id="mil_leader_start_dialog_7007">
+		<text>Подумай, каково там нашим ребятам придётся! Понимаешь, мне и послать-то кроме тебя некого...</text>
+	</string>
+	<string id="mil_leader_start_dialog_8001">
+		<text>Ты провалил задание и теперь этих документов нам не видать, как своих ушей. Нам не нужны такие неудачники.</text>
+	</string>
+	<string id="mil_leader_start_dialog_8004">
+		<text>Да, задачу ты завалил... плохо дело. Ладно, раз уж ты помог ребятам на Барьере, так и быть - отдыхай на нашей территории. Если что - и мы при случае тебе поможем.</text>
+	</string>
+	<string id="mil_leader_start_dialog_8005">
+		<text>Есть какая-то работа?</text>
+	</string>
+	<string id="mil_leader_start_dialog_8006">
+		<text>Пока нет.</text>
+	</string>
+	<string id="mil_leader_start_dialog_9001">
+		<text>Я же тебе говорил - иди на Барьер.</text>
+	</string>
+	<string id="mil_max_dialog_10001">
+		<text>Завалим "долговцев" - тогда и поговорим.</text>
+	</string>
+	<string id="mil_max_dialog_10002">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_max_dialog_1001">
+		<text>Лукаш сообщал, что ты подойдёшь. Видал этих... на хуторе?</text>
+	</string>
+	<string id="mil_max_dialog_1100">
+		<text>Нет.</text>
+	</string>
+	<string id="mil_max_dialog_1101">
+		<text>Хреново... Опять у "Долга" в жопе зудит! Ну да ладно. Пошли с нами, а?</text>
+	</string>
+	<string id="mil_max_dialog_1102">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_max_dialog_1200">
+		<text>Да.</text>
+	</string>
+	<string id="mil_max_dialog_1201">
+		<text>И много их там?</text>
+	</string>
+	<string id="mil_max_dialog_1210">
+		<text>Точно не скажу. Не думаю, что очень много.</text>
+	</string>
+	<string id="mil_max_dialog_1220">
+		<text>Человек шесть-восемь. Неплохо экипированы.</text>
+	</string>
+	<string id="mil_max_dialog_2001">
+		<text>Иди к Лукашу.</text>
+	</string>
+	<string id="mil_max_dialog_3001">
+		<text>Есть вопросы?</text>
+	</string>
+	<string id="mil_max_dialog_3002">
+		<text>Да. Лукаш поставил задачу - перехватить курьера "Долга" по пути с Радара в Мертвый город. Не подскажешь, где лучше это сделать ?</text>
+	</string>
+	<string id="mil_max_dialog_3003">
+		<text>Хм. Лучше его перехватить до того, как он дойдет до хутора у прохода на Мертвый город. Там его явно будут ждать и ты вряд ли справишься. Да и через деревню идти надо будет, а там лучше не показываться. Двигай восточнее деревни и быстрее.</text>
+	</string>
+	<string id="mil_max_dialog_3004">
+		<text>А что там в деревне ?</text>
+	</string>
+	<string id="mil_max_dialog_3005">
+		<text>Поверь - ничего хорошего. Тварей много лазит, аномалий тоже хватает. Потом расскажу.</text>
+	</string>
+	<string id="mil_max_dialog_4001">
+		<text>Тебя можно поздравить?</text>
+	</string>
+	<string id="mil_max_dialog_4002">
+		<text>Можно.</text>
+	</string>
+	<string id="mil_max_dialog_4003">
+		<text>Ты от Счастливчика? Он рассказал мне, что ты ему помог.</text>
+	</string>
+	<string id="mil_max_dialog_4004">
+		<text>Да, он сказал, что у тебя есть какая-то проблема.</text>
+	</string>
+	<string id="mil_max_dialog_4005">
+		<text>Тут на болоте засел один парень. Ребята видели, как он мчался из деревни, не разбирая дороги. Явно что-то увидел такое, что крышу сорвало - теперь обстреливает всех, кого видит. Нужно узнать, что он там такого надыбал и почему так резко съехал с катушек, потому что до этого он был абсолютно нормальным и никаких подозрений не вызывал. Только предупреждаю сразу: у психа этого снайперка, поэтому будь осторожен. Если согласишься мне помочь, то я выдам тебе оптический прицел, установишь его на свою винтовку и попробуешь снять этого придурка. Я бы и сам этим занялся, но времени нет. Идет?</text>
+	</string>
+	<string id="mil_max_dialog_40051">
+		<text>Нет, не в этот раз.</text>
+	</string>
+	<string id="mil_max_dialog_400511">
+		<text>Идет.</text>
+	</string>
+	<string id="mil_max_dialog_40052">
+		<text>Мне пришлось убить этого снайпера, - он был зомбирован. В его дневнике я нашел информацию о том, что перед припадком помешательства он заключил какую-то сделку со сталкером по кличке Ворон.</text>
+	</string>
+	<string id="mil_max_dialog_400521">
+		<text>Интерестная загогулина... Что же это за Ворон такой?</text>
+	</string>
+	<string id="mil_max_dialog_400522">
+		<text>Я не знаю, но надеюсь скоро это выяснить.</text>
+	</string>
+	<string id="mil_max_dialog_400523">
+		<text>Держи награду - заработал. Кстати, там тебя Счастливчик искал, хотел тебе что-то важное передать. Подойди к нему.</text>
+	</string>
+	<string id="mil_max_dialog_4006">
+		<text>Хорошо, я разберусь.</text>
+	</string>
+	<string id="mil_max_dialog_4007">
+		<text>Тогда удачи. Держи в голове - там старое минное поле, но с помощью старых верных болтиков мины можно обойти.</text>
+	</string>
+	<string id="mil_max_dialog_5001">
+		<text>Ну что, узнал? Что ж там такого нашёл этот психованный?</text>
+	</string>
+	<string id="mil_max_dialog_5002">
+		<text>Мне пришлось убить этого снайпера, - он был зомбирован. В его дневнике я нашел информацию о том, что перед припадком помешательства он заключил какую-то сделку со сталкером по кличке Ворон.</text>
+	</string>
+	<string id="mil_max_dialog_6001">
+		<text>Что, уже?</text>
+	</string>
+	<string id="mil_max_dialog_7001">
+		<text>Что ты хочешь узнать?</text>
+	</string>
+	<string id="mil_max_dialog_8001">
+		<text>Здорова, сталкер! С чем пришёл?</text>
+	</string>
+	<string id="mil_max_dialog_8002">
+		<text>По делам пришёл. Не подскажешь, где ваш главный?</text>
+	</string>
+	<string id="mil_max_dialog_8003">
+		<text>К Лукашу - он у нас старший. Иди в главное здание.</text>
+	</string>
+	<string id="mil_max_dialog_9001">
+		<text>Вижу, справился с задачей. Отдай Лукашу документы.</text>
+	</string>
+	<string id="mil_max_dialog_9100">
+		<text>Сходи к Лукашу, доложись, а потом поговорим, лады?</text>
+	</string>
+	<string id="mil_max_dialog_9101">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_patrol_dialog1_0">
+		<text>Чувак, ты на базе "Свободы"! Расслабься, будь как дома!..</text>
+	</string>
+	<string id="mil_patrol_dialog1_1">
+		<text>Понятно.</text>
+	</string>
+	<string id="mil_patrol_dialog1_2">
+		<text>Только в рамках, да? Понял? Будешь сильно баловать - пеняй на себя. Был тут один непонятливый, так когда всех достал, мы его голяком по минному полю пустили прогуляться. Вот Скряга матерился, когда ему на голову рука этого типа свалилась! Да-а... Вкурил, в общем?</text>
+	</string>
+	<string id="mil_patrol_dialog1_3">
+		<text>Понял.</text>
+	</string>
+	<string id="mil_patrol_dialog1_4">
+		<text>Молодец! Свободен.</text>
+	</string>
+	<string id="mil_patrol_dialog2_0">
+		<text>А, свежачок... Ходи-ка сюда.</text>
+	</string>
+	<string id="mil_patrol_dialog2_1">
+		<text>Не понял.</text>
+	</string>
+	<string id="mil_patrol_dialog2_10">
+		<text>Куда? Оставайся! У нас хорошо... обед скоро будет.</text>
+	</string>
+	<string id="mil_patrol_dialog2_11">
+		<text>Да я невкусный.</text>
+	</string>
+	<string id="mil_patrol_dialog2_12">
+		<text>Что?! Вот блин, что ж ты сразу не сказал! Только время зря тратили. Вали отсюда, невкусный... Это я уже на полном серьёзе тебе говорю, чувак.</text>
+	</string>
+	<string id="mil_patrol_dialog2_2">
+		<text>Чего ты не понял? А-а, историю про непонятливых наверно ещё не слышал?</text>
+	</string>
+	<string id="mil_patrol_dialog2_3">
+		<text>Не слышал.</text>
+	</string>
+	<string id="mil_patrol_dialog2_4">
+		<text>Значит, так. Сам посуди: времена нынче голодные...</text>
+	</string>
+	<string id="mil_patrol_dialog2_5">
+		<text>В смысле?</text>
+	</string>
+	<string id="mil_patrol_dialog2_6">
+		<text>Да в прямом! Голодный боец - плохой боец. А нас тут во-он сколько...</text>
+	</string>
+	<string id="mil_patrol_dialog2_7">
+		<text>И что?</text>
+	</string>
+	<string id="mil_patrol_dialog2_8">
+		<text>Где столько мяса напастись? А тут, как по заказу, ты!</text>
+	</string>
+	<string id="mil_patrol_dialog2_9">
+		<text>Ясно.</text>
+	</string>
+	<string id="mil_screw_dialog_1000">
+		<text>Мужик, у тебя сломалось что?</text>
+	</string>
+	<string id="mil_screw_dialog_1001">
+		<text>Сломалось?</text>
+	</string>
+	<string id="mil_screw_dialog_1002">
+		<text>Так ты не ко мне? Ух ты! А меня задолбали уже. Как что сломается - сразу сюда бегут и канючат.</text>
+	</string>
+	<string id="mil_screw_dialog_1003">
+		<text>А ты кто?</text>
+	</string>
+	<string id="mil_screw_dialog_1004">
+		<text>Механик я. Самоделкин... Стволы ремонтирую, да и вообще всё, что принесут. Счас вот машины решил в порядок привести.</text>
+	</string>
+	<string id="mil_screw_dialog_1005">
+		<text>Получается?</text>
+	</string>
+	<string id="mil_screw_dialog_1006">
+		<text>Какое! Всё хлам. Задолбался уже. Слушай, у тебя водочки нету? Я б тебе... хочешь, прицел хороший дам? Оптика - высший сорт!</text>
+	</string>
+	<string id="mil_screw_dialog_1100">
+		<text>Нет.</text>
+	</string>
+	<string id="mil_screw_dialog_1101">
+		<text>Это ты зря. Так если будет - ты заходи, не стесняйся.</text>
+	</string>
+	<string id="mil_screw_dialog_1102">
+		<text>Хорошо.</text>
+	</string>
+	<string id="mil_screw_dialog_1200">
+		<text>Вот, держи.</text>
+	</string>
+	<string id="mil_screw_dialog_1201">
+		<text>Ну, спасибо! Уважил. Теперь хоть будет чем чуть позже расслабиться.</text>
+	</string>
+	<string id="mil_screw_dialog_1202">
+		<text>Удачи.</text>
+	</string>
+	<string id="mil_screw_dialog_2000">
+		<text>Не мешай, я думаю...</text>
+	</string>
+	<string id="mil_screw_dialog_4">
+		<text>Неужто водку принёс?</text>
+	</string>
+	<string id="mil_trader_dialog_1001">
+		<text>Чего надо?</text>
+	</string>
+	<string id="mil_trader_dialog_1002">
+		<text>Вопрос на засыпку: где можно разжиться артефактами и оружием?</text>
+	</string>
+	<string id="mil_trader_dialog_1003">
+		<text>У меня, за деньги. Или в деревне нахаляву, но больше риска.</text>
+	</string>
+	<string id="mil_trader_dialog_1004">
+		<text>В деревне?</text>
+	</string>
+	<string id="mil_trader_dialog_1005">
+		<text>В деревне. Там аномалий дохрена и всякие новички в них часто попадают. Туда наши ребята пошли, хочешь - присоединись к ним.</text>
+	</string>
+	<string id="mil_trader_dialog_1006">
+		<text>Ясно.</text>
+	</string>
+	<string id="mil_trader_dialog_2001">
+		<text>И чего ж интересного принёс?</text>
+	</string>
+	<string id="mil_trader_dialog_3001">
+		<text>Чего изволим?</text>
+	</string>
+	<string id="mil_trader_dialog_3002">
+		<text>Ничего... просто осматриваюсь.</text>
+	</string>
+	<string id="mil_trader_dialog_3003">
+		<text>Ты лучше делом займись. Тем более, у меня сейчас есть кое-что на примете... Подзаработать тебе интересно?</text>
+	</string>
+	<string id="mil_trader_dialog_3004">
+		<text>Интересно.</text>
+	</string>
+	<string id="mil_trader_dialog_3005">
+		<text>Я могу дать тебе "Кристалл", если ты окажешь одну услугу. Тут ситуация сложилась неприятная... В последнее время из деревни артефакты не несут - боятся. Говорят, кровососы там завелись. А в эти дни особо и некого послать. Хоть "Долг" приглашай.</text>
+	</string>
+	<string id="mil_trader_dialog_3006">
+		<text>Продолжай.</text>
+	</string>
+	<string id="mil_trader_dialog_3007">
+		<text>Пара ребят ушли в деревню и не вернулись, а остальные трое так на околице и сидят. Если ты кровососов убьёшь, я тебе "Кристалл" дам. Берёшься?</text>
+	</string>
+	<string id="mil_trader_dialog_30071">
+		<text>Не в этот раз.</text>
+	</string>
+	<string id="mil_trader_dialog_30072">
+		<text>Смотри, дело такое... Рано или поздно кто-то их всё равно завалит. А "Кристалл" штука редкая и недешёвая.</text>
+	</string>
+	<string id="mil_trader_dialog_3008">
+		<text>Берусь.</text>
+	</string>
+	<string id="mil_trader_dialog_3009">
+		<text>Вот и хорошо. А если что ещё найдешь, так тащи - возьму по хорошей цене.</text>
+	</string>
+	<string id="mil_trader_dialog_3101">
+		<text>И что?</text>
+	</string>
+	<string id="mil_trader_dialog_3110">
+		<text>Сидят, осматриваются...</text>
+	</string>
+	<string id="mil_trader_dialog_3111">
+		<text>Ну, если ты им поможешь в охоте, то я дам тебе артефакт под названием "Кристалл". Ну как?</text>
+	</string>
+	<string id="mil_trader_dialog_3200">
+		<text>Мы поговорили и пошли по деревне мутанта какого-то ловить...</text>
+	</string>
+	<string id="mil_trader_dialog_3201">
+		<text>И что? Не тяни кота за хвост!</text>
+	</string>
+	<string id="mil_trader_dialog_3300">
+		<text>Завалили мы тварь какую-то, но ребята погибли. Как подошли к водокачке, они за головы похватались, да и у меня туман кровавый перед глазами... Тварь эта на мозги действует. Завалил я ее, но ребятам это уже не помогло.</text>
+	</string>
+	<string id="mil_trader_dialog_3301">
+		<text>Хреново дело... Угрюмый - умелый сталкер. Жаль. Ладно, возьми артефакт за то, что ребятам помог...</text>
+	</string>
+	<string id="mil_trader_dialog_3310">
+		<text>Ну, ребята пошли охотиться, а я сюда вернулся...</text>
+	</string>
+	<string id="mil_trader_dialog_3311">
+		<text>Понятно.</text>
+	</string>
+	<string id="mil_trader_dialog_3400">
+		<text>У тебя можно снаряжение раздобыть?</text>
+	</string>
+	<string id="mil_trader_dialog_3401">
+		<text>За определённую плату можно все.</text>
+	</string>
+	<string id="mil_trader_dialog_3500">
+		<text>Я уже с ними разобрался.</text>
+	</string>
+	<string id="mil_trader_dialog_3501">
+		<text>Ну, даёшь, сталкер! Резкий, что понос... Ладно, уговор - есть уговор! Держи "Кристалл".</text>
+	</string>
+	<string id="mil_trader_dialog_4001">
+		<text>Ну как прошла охота?</text>
+	</string>
+	<string id="mil_trader_dialog_4002">
+		<text>Убил я тварей.</text>
+	</string>
+	<string id="mil_trader_dialog_4003">
+		<text>Тяжко было?</text>
+	</string>
+	<string id="mil_trader_dialog_4004">
+		<text>Средне.</text>
+	</string>
+	<string id="mil_trader_dialog_4005">
+		<text>Вот интересно... Прёт всякая гадость из центра Зоны. Откуда она только берётся?.. Держи. Это тебе за работу.</text>
+	</string>
+	<string id="mil_trader_dialog_5001">
+		<text>Я же тебя попросил укокошить кровососов в деревне!</text>
+	</string>
+	<string id="mil_trader_dialog_5002">
+		<text>Я передумал.</text>
+	</string>
+	<string id="mil_trader_dialog_5003">
+		<text>Не вопрос. Только тогда и награды не будет.</text>
+	</string>
+	<string id="mil_trader_dialog_5004">
+		<text>Да и ладно.</text>
+	</string>
+	<string id="mil_trader_dialog_5010">
+		<text>Я попробую.</text>
+	</string>
+	<string id="mil_trader_dialog_6001">
+		<text>Итак, задачку ты не решил... Артефакта, стало быть, я тебе не дам.</text>
+	</string>
+	<string id="mil_trader_dialog_6002">
+		<text>Кто ж спорит.</text>
+	</string>
+	<string id="mil_trader_dialog_7001">
+		<text>Тут народ рассказывал, ты кровососов в деревне порешил. Правда? Нет?</text>
+	</string>
+	<string id="mil_trader_dialog_7002">
+		<text>Было дело.</text>
+	</string>
+	<string id="mil_trader_dialog_7003">
+		<text>Тяжко пришлось?</text>
+	</string>
+	<string id="mil_trader_dialog_7004">
+		<text>Средне.</text>
+	</string>
+	<string id="mil_trader_dialog_7005">
+		<text>Вот интересно... Прёт всякая гадость из центра Зоны. И откуда она только берётся?.. Держи, это вот тебе за работу.</text>
+	</string>
+	<string id="mil_trader_dialog_8001">
+		<text>Ну, чего принес ?</text>
+	</string>
+	<string id="mil_zoneguard_common1_0">
+		<text>У вас тут повар есть?</text>
+	</string>
+	<string id="mil_zoneguard_common1_1">
+		<text>Есть конечно! А на кой ляд он тебе?</text>
+	</string>
+	<string id="mil_zoneguard_common1_2">
+		<text>Да вот хочу едой малость разжиться.</text>
+	</string>
+	<string id="mil_zoneguard_common1_3">
+		<text>Так он на кухне своей. Как обычно, сидит и бормочет.</text>
+	</string>
+	<string id="mil_zoneguard_common1_4">
+		<text>Бормочет?</text>
+	</string>
+	<string id="mil_zoneguard_common1_5">
+		<text>А чего ты хотел? Пьянь - она пьянь и есть. Если бы готовить не умел, давно бы его уже спровадили на все четыре стороны. На кухне он. Я тебе привязку дам - найдёшь.</text>
+	</string>
+	<string id="mil_zoneguard_common1_6">
+		<text>Спасибо за информацию.</text>
+	</string>
+	<string id="mil_zoneguard_common1_7">
+		<text>Не за что.</text>
+	</string>
+	<string id="mil_zoneguard_common2_0">
+		<text>Кто у вас здесь старший?</text>
+	</string>
+	<string id="mil_zoneguard_common2_1">
+		<text>А тебе зачем?</text>
+	</string>
+	<string id="mil_zoneguard_common2_2">
+		<text>Информация для него есть.</text>
+	</string>
+	<string id="mil_zoneguard_common2_3">
+		<text>Лукаш у нас командир. Иди в главное здание.</text>
+	</string>
+	<string id="mil_zoneguard_common2_4">
+		<text>Понял. Спасибо.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_10">
+		<text>Тебе того же. Что тебя сюда привело?\n</text>
+	</string>
+	<string id="mil_zoneguard_dialog_100">
+		<text>Кто у вас тут старший? Дело к нему есть.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_1000">
+		<text>Старший у нас Лукаш, находится в главном здании. Но, когда в него войдешь - спрячь оружие, а то могут и пристрелить.\n</text>
+	</string>
+	<string id="mil_zoneguard_dialog_10000">
+		<text>Чего так ?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_100000">
+		<text>Да был прецедент... Лукаша чуть было не грохнул какой-то наемник. С тех пор и перестраховываемся.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_1000000">
+		<text>Ясно.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_10000000">
+		<text>Ладно, иди.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_20">
+		<text>Да так себе. Не мешай...</text>
+	</string>
+	<string id="mil_zoneguard_dialog_3">
+		<text>Приветствую.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_30">
+		<text>Стой! Пароль?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_31">
+		<text>Южноафриканская ласточка!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_32">
+		<text>Ха-ха! Молодец! Проходи.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_4">
+		<text>Что это тут за болото рядом?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_41">
+		<text>Совершенно радиоактивная лужа. В неё лучше не соваться - нахватаешься рентген столько, что пупок развяжется. Там посерёдке засел какой-то тип и никого не подпускает. В принципе, его можно понять: кому охота с дураками общаться? А нормальный туда фиг полезет.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_42">
+		<text>Что хоть за тип?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_43">
+		<text>А хрен его знает. Говорят, кто-то из наших, который в деревне побывал.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_44">
+		<text>Что за деревня?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_45">
+		<text>Да есть тут недалеко деревенька одна... Мутантов полно, аномалий. Я там ещё не был, только недавно на базу попал. Спроси у Макса - он тут сто лет уже.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_5">
+		<text>Где можно патронов прикупить? А то до "Ростка" далековато, переть туда не особо хочется...</text>
+	</string>
+	<string id="mil_zoneguard_dialog_51">
+		<text>Иди в главное здание - на первом этаже найдёшь.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6">
+		<text>Приветище, бродяга! Решил зарулить к нам на огонёк?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_601">
+		<text>Что-то вроде.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_602">
+		<text>Хочешь присоединиться к нам или как?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_603">
+		<text>Или как. Я по делу.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_604">
+		<text>Да ну, присоединяйся лучше! У нас тут весело.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_605">
+		<text>Я подумаю.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_607">
+		<text>Говорящая лошадь?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_608">
+		<text>Мимо.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_609">
+		<text>А 9?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_610">
+		<text>Ранил, тьфу блин. Харе зубы заговаривать. Еще будут варианты?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_611">
+		<text>Себе.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_612">
+		<text>Очко. Блин опять. Ну ты и жук. Ладно, я понял, пароль ты не знаешь?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_613">
+		<text>Подскажешь?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_614">
+		<text>Щассс.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_615">
+		<text>Ну пропусти меня, не в поле же мне ночевать?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_616">
+		<text>А чо, погода хорошая - лето можно сказать. Ну ладно пройдешь тест - пущу, нет - свободен.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_617">
+		<text>Тест?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_618">
+		<text>Ага, всего три вопроса, на которые должен ответить настоящий мужчина.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_619">
+		<text>Я не боюсь, задавай свои вопросы.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_620">
+		<text>Первый - самый простой. Готов? Слушай: размер груди Памелы Андерсон?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6200">
+		<text>Третий.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6201">
+		<text>Ни хрена ты не знаешь. Вали отсюда!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6202">
+		<text>Ёлки.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6203">
+		<text>Пятый.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6204">
+		<text>Ни хрена ты не знаешь. Вали отсюда.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6205">
+		<text>Седьмой.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6206">
+		<text>Молодец! Сразу видно - правильной ориентации мужик!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6207">
+		<text>Есть такое дело.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6208">
+		<text>Второй потяжелее! Так... Количество патронов в рожке российского пистолета-пулемета "Бизон"?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6300">
+		<text>Двадцать пять.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6301">
+		<text>Шестьдесят восемь.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6302">
+		<text>Пятьдесят четыре.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6400">
+		<text>Отлично! Ты мне нравишься всё больше и больше... не пойми меня неправильно!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6401">
+		<text>Нормально.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6402">
+		<text>Поехали, третий! С какой скоростью летает южноафриканская ласточка?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6403">
+		<text>Кто?!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6404">
+		<text>Ласточка!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6405">
+		<text>Откуда я могу такое знать?! Ты сам-то хоть знаешь?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6406">
+		<text>Нет конечно. В том-то и дело, что никак выяснить не могу... эх. Ладно, проходи.</text>
+	</string>
+	<string id="mil_zoneguard_dialog_6407">
+		<text>Ну ты даёшь!</text>
+	</string>
+	<string id="mil_zoneguard_dialog_81">
+		<text>Хочешь ещё попробовать? Ну давай. Вопрос: размер груди Дотти Стрейнджлав?</text>
+	</string>
+	<string id="mil_zoneguard_dialog_91">
+		<text>Экий ты настырный! Повторяю: количество патронов в рожке российского пистолета-пулемета "Бизон"?</text>
+	</string>
+
+
+	<string id="hochu_v_svobodu">
+		<text>Я тут поразмыслил... Всё-таки у вас тут клёво, ребята. Я хочу вступить в Свободу!</text>
+	</string>
+	<string id="aha_odumalsa">
+		<text>Хе-хе... Ну что ж, Меченый, я рад что ты с нами. Нам нужны такие хорошие бойцы, как ты. По такому случаю разрешаю тебе доступ к нашему арсеналу. Поговори с охранником, он тебя пустит.</text>
+	</string>
+
+	<string id="mil_freedom_1">
+		<text>Отличная работа, Меченый! Держи вот... гонорар за стукача. Приглашаю отдыхать на нашей территории, когда захочешь и на нашу помощь тоже можешь рассчитывать. Кстати, не желаешь ли вступить в Свободу?</text>
+	</string>
+
+	<string id="mil_freedom_2">
+		<text>Да, я хочу вступить в Свободу.</text>
+	</string>
+
+	<string id="mil_freedom_3">
+		<text>Нет, спасибо.</text>
+	</string>
+
+	<string id="mil_freedom_4">
+		<text>Отлично, Меченый. Поздравляю, теперь ты один из нас. По такому случаю разрешаю тебе доступ к нашему арсеналу. Поговори с охранником, он тебя пустит.</text>
+	</string>
+
+	<string id="mil_freedom_5">
+		<text>Спасибо.</text>
+	</string>
+
+	<string id="mil_freedom_6">
+		<text>Кстати, есть ещё одно дело, которое я хотел бы тебе поручить. Не устал ещё?</text>
+	</string>
+
+	<string id="mil_freedom_7">
+		<text>Что ж, Меченый, ты меня сейчас сильно огорчил. Ты или с нами, или против нас, понял? Обычно я такое не прощаю... Но готов забыть об этом, если ты выполнишь для меня еще одно задание...</text>
+	</string>
+	
+	<!-- Torgovla transportom u Shurupa. Armeyskie sklady -->
+	<string id="shurup_car_trade_0">
+		<text>Слышал, что механик ты хороший, любой мусор ездить заставишь! Для меня колеса найдутся? Устал по Зоне пешком мотаться.</text>
+	</string>
+	<string id="shurup_car_trade_1">
+		<text>Мы не Долговцы, за собачьими хвостами в дальние рейды не ходим. У нас тут Барьер под боком. А чтоб снарягу на своем горбу не таскать каждый раз, заставляю автомобильный хлам разный послужить еще. Иногда и сталкеры себе колеса заказывают. Блин, кто б Выжигатель отключил - я б там автосервис открыл. Могу и тебе продать - деньга лишней не бывает. И учти деньги беру заранее.</text>
+	</string>
+	<string id="shurup_car_trade_5">
+		<text>Да не, пешком прогуляюсь, воздухом подышу.</text>
+	</string>
+	<string id="shurup_car_trade_6">
+		<text>Извини, передумал я, не буду машину брать.</text>
+	</string>
+	<string id="shurup_car_trade_7">
+		<text>Ты чувак тоже извини, но тачку уже гонят. Так что денег я тебе не верну, но горю твоему помогу.</text>
+	</string>
+	<string id="shurup_car_trade_8">
+		<text>Эх, ладно, давай что ли выпьем.</text>
+	</string>
+	<!-- Armeyskie sklady -->
+	<string id="shurup_car_trade_2">
+		<text>Давай здесь пока, уж сам как-нибудь вырулю куда надо.</text>
+	</string>
+	<string id="shurup_car_trade_21">
+		<text>Ну тогда прям на выходе и забирай нашу "рабочую лошадку". Всего 10000 монет. А я новую потом сделаю.</text>
+	</string>
+	<string id="shurup_car_trade_22">
+		<text>Что-ж, посмотрим что ты за инженер-конструктор.</text>
+	</string>
+	<string id="shurup_car_trade_3">
+		<text>Поближе к стоянке сталкеров.</text>
+	</string>
+	<string id="shurup_car_trade_31">
+		<text>Угу... Ага... Космич. 20000 и он твой... В Деревне кровососов... Заодно и поохотишся! Хе-хе!</text>
+	</string>
+	<string id="shurup_car_trade_32">
+		<text>О! Москвич беру!!!</text>
+	</string>
+	<!-- Radar -->	
+	<string id="shurup_car_trade_4">
+		<text>Давай на Радаре.</text>
+	</string>
+    <string id="shurup_car_trade_41">
+		<text>18000 рублёв. Фиг его знает чего за корыто, но машина твоя. Пригоним прям к блокпосту монолитовцев. Так сказать полный сервис.</text>
+	</string>
+    <string id="shurup_car_trade_42">
+		<text>А можно в кредит? Нет? Ну и ладно...</text>
+	</string>	
+		
+	<!-- Razgovor s Cherepom o dinamite -->	
+	<string id="volkdead_dinamit_1">
+		<text>Ты не в курсе кому здесь мог динамит понадобиться?</text>
+	</string>
+	<string id="volkdead_dinamit_2">
+		<text>Уж не ты ли тот хмырь, про которого Волк весточку кинул, перед тем как скопытится?!</text>
+	</string>
+    <string id="volkdead_dinamit_3">
+		<text>Нет, не я.</text>
+	</string>
+    <string id="volkdead_dinamit_4">
+		<text>Я не хмырь. Притащил я твой чёртов динамит.</text>
+	</string>	
+	<string id="volkdead_dinamit_3_2">
+		<text>Ну и ладно, всё равно уже раздобыли.</text>
+	</string>
+	<string id="volkdead_dinamit_4_2">
+		<text>Давай сюда! Второй ящик взрывчатки всегда пригодится.</text>
+	</string>	
+	<string id="volkdead_dinamit_3_3">
+		<text>Пока.</text>
+	</string>
+	<string id="volkdead_dinamit_4_3">
+		<text>На, забирай свой динамит!</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_1">
+		<text>У меня вопрос. Не появлялись ли в ваших рядах в последнее время какие-нибудь незнакомцы?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_2">
+		<text>За последнюю неделю никто к нам не приходил. Хотя, был один случай, не совсем подходящий, но все же.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_3">
+		<text>Что за случай?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_4">
+		<text>Ну приходил ко мне один мужик, из сталкеров. Закупил много провизии, амуниции, патронов. Палатку купил. Такое впечатление, что он в дальний поход собирался. Сам потом всю эту снарягу еле на горбу утащил куда-то. Я потом еще подумал: интерестно, нафига ему столько? Видимо, он на целую группу запасы брал. Еды, например, взял на неделю точно.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_5">
+		<text>Не помнишь, как того сталкера звали?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_6">
+		<text>То ли Кнопкиным, то ли Кнопычем... А тебе зачем?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_7">
+		<text>Ищу одних людей. Они должны быть где-то здесь, на Складах. Не знаешь ничего о них?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_8">
+		<text>Не знаю ничего, но думаю что Кнопкин этот может с ними заодно. Видимо, он один из тех людей.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_9">
+		<text>Согласен. Не подскажешь, в какую сторону этот мужик свое добро утащил?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_10">
+		<text>Подскажу. Один из наших патрульных потом за ним в бинокль проследил по моей просьбе, куда он вещи унес я приблизительно знаю. Но скажу тебе только если поможешь мне.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_11">
+		<text>Что нужно сделать?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_12">
+		<text>У нас тут такая беда на днях произошла. Пропал без вести лидер наших Следопытов Миклуха. Крутой был сталкер, почти легендарная личность. Он ушел в одиночку исследовать местность за Барьером и не вернулся. Вот уже неделю его никто не видел. Наш главарь Лукаш его очень уважал, когда-то Миклуха спас ему жизнь. Поэтому он заявил, что тому, кто найдет тело Миклухи будет выдана награда. Он хочет придать тело следопыта земле, похоронить его, так сказать, по человечески. Вот если ты разведаешь, где Миклуха наш свои косточки сложил, то и получишь от меня нужную тебе информацию. Идет?</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_13">
+		<text>Ты сказал - за Барьером? Но там же Выжигатель мозгов.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_14">
+		<text>За Барьером есть еще территория, на которой нет излучения. Туда еще наши хотели в рейд пойти, но не вышло - там монолитовцев дофига. Так что поаккуратнее там.</text>
+	</string>
+	<string id="skryaga_about_gruppa_phrase_15">
+		<text>Хорошо.</text>
+	</string>
+	<string id="skryaga_reward_phrase_1">
+		<text>Я нашел тело Миклухи.</text>
+	</string>
+	<string id="skryaga_reward_phrase_2">
+		<text>Вот как? И где же оно находиться? Как он погиб?</text>
+	</string>
+	<string id="skryaga_reward_phrase_3">
+		<text>На Радаре, на краю Черного леса. Судя по всему, Миклуха попал в какую-то странную аномалию... Я и сам выбрался оттуда по чистой случайности.</text>
+	</string>
+	<string id="skryaga_reward_phrase_4">
+		<text>Какой только дряни Зона не сотворит, чтоб нашего брата сгубить. Жаль конечно Миклуху, он был настоящим мастером... Насчет твоего дела: тут пока ты был на Радаре, ко мне приходил один сталкер, который тоже интересовался той самой группой неизвестных. Расказывал, что следит за ними давно. Правда о Стрелке он ничего не говорил.</text>
+	</string>
+	<string id="skryaga_reward_phrase_5">
+		<text>Кто это был такой?</text>
+	</string>
+	<string id="skryaga_reward_phrase_6">
+		<text>Зовут его Алан, он одиночка. Ты не перебивай меня, а то я тебе о главном забуду сказать! Я этому Алану рассказал о тебе, так вот он этим заинтересовался и захотел выйти с тобой на контакт. Я ему сказал, что ты должен быть на Радаре и он пошел за тобой. Вы с ним, должно быть разминулись.</text>
+	</string>
+	<string id="skryaga_reward_phrase_7">
+		<text>Спасибо за информацию, я постараюсь его догнать!</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_1">
+		<text>Здравствуй, ты - Алан?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_2">
+		<text>Собственной персоной. Я знаю кто ты, ты - Меченый и пришел сюда в поисках группы неизвестных под командованием Водяного. Если есть вопросы - задавай, ибо времени у меня мало.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_3">
+		<text>Кто такой этот Водяной и зачем ему нужен Стрелок?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_4">
+		<text>Водяной - это наемный убийца, киллер. Очевидно, кому-то понадобилось уничтожить Стрелка и он нанял для этой цели настоящего профессионала. Кому это могло понадобиться - не знаю.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_5">
+		<text>Что ты знаешь о Стрелке?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_6">
+		<text>Это был опытный сталкер, работал на севере Зоны. Контактировал с очень немногими, включая членов своей группы. Лично я его не знал и никогда не видел. Но один сталкер из его группировки по кличке Клык был моим близким другом и просил меня помочь Стрелку, если с ним самим что-то случиться. Недавно до меня дошла весть, что Клык погиб, а по следу Стрелка идут какие-то неизвестные сталкеры. И я решил вмешаться.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_7">
+		<text>Где находиться Стрелок, ты тоже не знаешь?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_8">
+		<text>У меня есть только предположения. Но об этом позже. Сейчас моя цель - догнать Водяного и помешать ему убить Стрелка. Мне нужна твоя помощь, поэтому я и ждал тебя здесь. Давай вместе остановим убийцу. Я экипирован неплохо, да и стреляю хорошо, но Водяной - настоящий профессионал. Присоединяйся ко мне!</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_9">
+		<text>Я согласен. Где сейчас находиться киллер?</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_10">
+		<text>Нет, я еще не готов.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_11">
+		<text>Отлично, как говориться, две головы всегда лучше одной. Итак, ситуация следующая: Водяной каким-то образом узнал, что у Стрелка есть тайник в Припяти и судя по всему сам Стрелок сейчас должен находиться именно там. Мне рассказал один знакомый, который работает на ученых, что недавно кто-то купил за огромные деньги у профессора Сахарова на Янтаре экземпляр защитного устройства, которое может помочь пробраться сквозь излучение Радара. Я уверен, что это устройство приобрел себе Водяной, чтобы таким образом пробраться в Припять. До недавнего времени Водяной с одним из своих помощников находился на Армейских складах, его видели свободовцы. Но на днях он исчез, скорее всего после покупки защиты он сразу же двинулся сюда, на Радар. Не знаю, как он собираеться прорываться сквозь монолитовцев, но верю что это у него может получиться. Медлить нельзя ни минуты, возможно сейчас Водяной уже подходит к Припяти.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_12">
+		<text>Как мы его догоним? У меня есть защитный прототип, а у тебя - нет...</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_13">
+		<text>У меня он тоже есть. Я хочу отомстить за Клыка, которого по моим сведениям убил именно Водяной или кто-то из его людей. Поэтому я тоже приобрел у ученых их третий по счету экземпляр защитного шлема. Такой же, который есть и у тебя. Так что выдвигаться мы можем уже сейчас.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_14">
+		<text>Ну что же, пошли!</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_15">
+		<text>Погоди, я не сказал тебе главного: наши шлемы хоть и защитят нас от излучения на подходах к Радару, но ближе к Припяти уровень его настолько велик, что никакая защита не поможет. Поэтому чтобы попасть в Припять, нам нужно будет сперва отключить Радар.</text>
+	</string>
+	<string id="alan_hello_dialog_phrase_16">
+		<text>Понятно.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_1">
+		<text>Ты вызывал меня?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_2">
+		<text>Да, Меченый, похоже пришло время раскрыть карты.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_3">
+		<text>Ты о чем?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_4">
+		<text>О том, что свою миссию я считаю практически выполненой и закончить ее должным образом мне мешаешь только ты.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_5">
+		<text>Выполненой? Но мы же пока не нашли Водяного в Припяти...</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_6">
+		<text>Никакого Водяного и никакой Припяти ты уже не увидишь, будь спокоен. А не увидишь ты их потому, что в ближайшее время тебя не будет в живых. Именно поэтому я сейчас и расскажу тебе всю историю с самого начала. Все равно ведь не проболтаешься, отсюда тебе выхода не будет.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_7">
+		<text>Что ты несешь... На тебя что, подействовало излучение??</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_8">
+		<text>Отнюдь. Просто опасаться мне теперь нечего. Радар отключен, самая серьезная преграда на пути к Припяти, ЧАЭС и Монолиту открыта. Я в любом случае самым первым достигну Исполнителя желаний, ибо нахожусь к нему ближе всего в данный момент.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_9">
+		<text>При чем тут Монолит?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_10">
+		<text>А притом, что это и есть моя, вернее наша настоящая миссия. Не наша с тобой, не подумай. А миссия американского народа - самого сильного и самого могущественного народа в мире!</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_11">
+		<text>Американского?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_12">
+		<text>Именно так. Впрочем, чтобы ты понял, я расскажу тебе все с самого начала. Итак, я - не сталкер по кличке Алан. Вернее это не моя кличка, а настоящее имя. Меня зовут Алан Уотерс, я служу в специальном отделе международной контрразведки государственной службы безопасности Соединенных Штатов Америки. Некоторые мои сотрудники и старые друзья называют меня "Водяным" - из-за моей фамилии. Теперь тебе ясно?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_13">
+		<text>Черт побери. Вот это поворот событий! Не могу поверить. Если ты не врешь конечно...</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_14">
+		<text>В этом нет смысла, почему - расскажу позже. Итак, я продолжаю. Мы давно интересуемся  тем, что твориться на ЧАЭС и в самом Саркофаге. Наши спутники фиксируют там мощные всплески энергии неизвестного ранее типа, - так называемые "выбросы". Это очень интерестное явление в плане внедрения технологий пси-излучения в военную промышленность. Подумай сам: ведь если создать такое же по мощности устройство, генерирующее подобные "выбросы", а возможно и более мощное, то никакая атомная бомба не будет нужна. Достаточно будет просто сгенерировать подобный импульс в заданном регионе и можно, обойдясь без разрушений, уничтожить армию противника.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_15">
+		<text>Военные разработки... Но как это все относиться ко мне?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_16">
+		<text>Дело в том, что до недавнего времени Саркофаг и вместе с ним очаг излучения был недоступен для исследований. Мы неоднократно посылали своих агентов для того, чтобы они, внедрившись в общество сталкеров, попытались бы разведать путь к ЧАЭС. Но всем попыткам мешало излучение Радара - оно невидимой стеной отгораживало Центр Зоны от других территорий. Месяц назад к нам поступила информация о том, что кому-то из сталкеров удалось пробраться через Радар. Мы поняли, что проникнуть сквозь эту преграду вполне возможно. Поэтому нам нужно было найти этого сталкера по кличке Стрелок, чтобы он провел нас тем самым путем, которым прошел сам. Иными словами - использовать его в качестве проводника. Однако тут возникла новая проблемма - выяснилось, что Стрелок исчез.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_17">
+		<text>Ну и что же потом?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_18">
+		<text>Мне и двоим моим напарникам был дан приказ: найти Стрелка и выведать у него всю информацию о пути к Центру Зоны. Если бы нам удалось проникнуть туда первыми, то мы смогли бы беспрепятственно изучать Монолит и никто из простых сталкеров нам не помешал бы. С естественной защитой в виде мутантов, аномалий и фанатиков-зомби мы бы справились, поверь. Наше внедрение в Зону было спланировано устроить в виде обычного проникновения очередных новичков на Кордон. Однако здесь нас ждала первая неудача: район прорыва был выбран неверно и мы вышли прямо на блокпост военных. Пришлось прорываться с боем. В перестрелке погиб один из членов нашего отряда - Ден Зидофф. Именно он обладал информацией о Стрелке, о его внешности и вероятном местонахождении.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_19">
+		<text>Да, я нашел его тело. У него была флешка с информацией о вашем тайнике.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_20">
+		<text>Этот тайник был приготовлен нашим агентом - сталкером по кличке Кнопыч. Он был нанят за деньги и ничего не знал об истинных целях экспедиции. Думал, что мы - богатые заграничные туристы, решившие тайно проникнуть в Зону с целью охоты на местных тварей. Кнопыч приготовил нам снаряжение и разведывал путь. У нас была проверенная информация о том, что у Стрелка есть тайник в подземельях Агропрома. Туда мы и направились после Кордона.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_21">
+		<text>Да, я шел по вашему следу. Но в подземельях тайника вы не нашли, так?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_22">
+		<text>Не нашли, нам помешали военные и бандиты. Я с напарником Максемом решил идти на Бар, а оттуда - на Армейские склады. Почему туда - потому что когда мы были в Баре, то к нам поступила информация о том, что о нас спрашивал какой-то сталкер.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_23">
+		<text>Кто вам об этом сказал?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_24">
+		<text>Осведомитель. Он сказал, что к нему подходил какой-то сталкер и спрашивал о незнакомцах и подробно описал мне его. Именно тогда я и понял, что сталкер этот - Стрелок, то есть ты. Я решил: зачем гоняться за добычей, если она сама идет в руки? Мы с Максцемом устроили временный лагерь возле Барьера - чтобы после прибытия Стрелка сразу же отправиться на Радар. Но была еще одна небольшая проблемма.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_25">
+		<text>Агент-Кнопыч?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_26">
+		<text>Именно так. Он что-то заподозрил и решил убежать. Мне пришлось пустить по его следу киллеров, я нанял их там же, на Складах. Но потом мне пришло в голову, что по пути на Бар агент вполне может встретиться с тобой и выдать много ненужной информации. Поэтому я приказал Максцему проследить за наемниками и если они не справяться - убить агента самому. Что он и сделал. Однако сам с задания он не вернулся - это странно. Уж не ты ли приложил к этому руку?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_27">
+		<text>Вообще-то я. И, честно говоря, не жалею о содеянном.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_28">
+		<text>Вот как? Впрочем, это уже не важно. Все, теперь т ы знаешь правду. У тебя есть вопросы?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_29">
+		<text>Да, один. Зачем ты мне все это рассказал?</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_30">
+		<text>А ты не понял? Да потому что у меня приказ: после того, как Радар будет преодолен, я должен ликвидировать Стрелка. Та что готовься к смерти.</text>
+	</string>
+	<string id="alan_demask_dialog_phrase_31">
+		<text>Ты чего, мужик...</text>
+	</string>
+	
+	<string id="alan_demask_alt_dialog_phrase_1">
+		<text>Привет, ты Алан?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_2">
+		<text>Лично. Я знаю, кто ты, ты Помеченный, и ты пришел сюда в поисках группы неизвестных под командованием Ватермана. И так как ты уже отключил Мозгорушитель, похоже, пришло время раскрыть все карты.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_3">
+		<text>О чем ты говоришь?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_4">
+		<text>Ну, как насчет того, что я считаю свою миссию почти завершенной, и что ты сейчас — единственное, что стоит на пути моей цели.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_5">
+		<text>Какая миссия? Слушай, я не понимаю, о чем ты говоришь. Ты знаешь, где найти Ватермана или нет?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_6">
+		<text>Не переживай ни о Ватермане, ни о чем другом, потому что ты не проживешь здесь долго. Поэтому я расскажу тебе всю историю с самого начала. Все равно ты не заговоришь, отсюда нет выхода.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_7">
+		<text>Что ты говоришь... Тебя радиация повлияла?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_8">
+		<text>Совсем нет. Просто мне теперь нечего бояться. Мозгорушитель отключен, самое серьезное препятствие на пути в Припять, Чернобыль и Исполнитель Желаний устранено, путь открыт. В любом случае, я буду первым, кто доберется до Исполнителя Желаний, потому что ты не будешь жив, чтобы конкурировать со мной.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_9">
+		<text>Ты с ума сошел? Мне вообще не интересно все это с Исполнителем Желаний, я только за Стрелка и Ватермана!</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_10">
+		<text>Ну, как оказывается, Исполнитель Желаний как раз и есть причина, по которой я здесь. Пройти через Мозгорушитель — это всего лишь техническая деталь благодаря этому шлему, я бы мог просто заплатить и все бы решилось. Однако пробиться через защиту Монолита в одиночку — это совсем другое дело, это было бы самоубийством. Ты должен понять, моя настоящая миссия важнее твоего мелочного стремления к Стрелку, она важнее человеческой жадности к желаниям. Я представляю интересы американского народа, потребности целой нации!</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_11">
+		<text>Американский народ!? </text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_12">
+		<text>Именно. Если ты не можешь сложить все в кучу, я расскажу тебе всю историю с самого начала. Ты помог мне, и это наименьшее, что я могу сделать для тебя, прежде чем ты умрешь. Начну с того, что я не совсем сталкер, не в традиционном смысле. Меня зовут Алан Уотерс, я оперативник Специальной Деятельности Центрального Разведывательного Управления США. Я выбрал удобный позывной "Ватерман" из-за своей фамилии. Все стало яснее?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_13">
+		<text>Шпион-коммандос ЦРУ в Зоне, не могу поверить. Если только ты не лжешь...</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_14">
+		<text>Не имеет смысла лгать тебе сейчас, ты все равно скоро умрешь. Зачем мне тратить время на выдумывание истории для трупа? \n \nТак вот, продолжим. С момента второй катастрофы и появления Зоны, правительство США стало очень заинтересовано в феноменах, возникающих на развалинах Чернобыльской АЭС. Наши спутники постоянно фиксируют мощные выбросы неопознанной энергии, так называемые "излучения", которые отслеживаются в районе саркофага, построенного над 4-м энергоблоком. Независимо от их происхождения, американский военно-промышленный комплекс заинтересован в обратной разработке и вооружении этих излучений. Подумай об этом: если создать устройство, генерирующее подобные излучения, более мощное и способное действовать на обширной территории, то ядерное оружие устареет. Можно будет нейтрализовать всех противников в выбранной области без физических разрушений инфраструктуры... Тот, кто первым получит эту технологию, будет править планетой. Несомненно, наше правительство должно было сделать это первым, до того, как это сделает кто-то еще. Многие пытались, все потерпели неудачу. Мы будем первыми, кто добьется успеха.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_15">
+		<text>То есть ты хочешь создать новое оружие конца света... Но как это все связано с Исполнителем Желаний?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_16">
+		<text>Мы считаем, что источник этих излучений находится внутри Саркофага, в так называемой "Машине Исполнителя Желаний". До сих пор все попытки проникнуть в центр были сорваны так называемым "Мозгорушителем" — источник которого мы локализовали на старой радиолокационной станции. Мозгорушитель создавал защитный купол над старой АЭС и прилегающими территориями, как невидимый шар, отделяющий Центр Зоны от окраин. Электромагнитная энергия выжигала цепи, сбивала навигацию и уничтожала человеческий мозг за считанные секунды. Многие пытались проникнуть, различные военные силы, включая украинские, российские, НАТО и наши, даже твои собственные сотоварищи, все они пытались и погибли в безнадежных экспедициях и самовольных миссиях-самоубийствах. Бомбардировка радиолокационной станции тоже не дала результата, поверь мне, мы пробовали. Каждая взрывчатка, посланная для разрушения эмиттера Мозгорушителя, не сработала, наши ученые чуть не сошли с ума, пытаясь понять, почему. Единственный оставшийся вариант — как-то найти защитное средство от этого излучения. Мы зашли в тупик, из которого могли выйти только ученые. Тогда твой товарищ Стрелок, видимо, опередил ученых. Больше месяца назад мы получили информацию, которая подняла много вопросов в Лэнгли. Надежная информация, что одинокий сталкер сумел прорваться в зону действия Мозгорушителя. Операция была запланирована незамедлительно. Основной целью было захватить и извлечь Стрелка, а затем допросить его. Он стал бы ключом к центру. Как только мы были на земле в зоне, дела пошли не так гладко. Помимо неудачной высадки, отслеживание Стрелка оказалось трудным.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_17">
+		<text>Да, я слышал об этом, что случилось?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_18">
+		<text>Наше проникновение в Зону было спланировано как обычный проход новичков через военный кордон. Однако это была наша первая неудача: выбранная для прорыва зона оказалась неправильной, и мы прямо наткнулись на военный контрольный пункт. Нам пришлось прорываться напрямую, развернулась жестокая перестрелка. В этой стычке мы потеряли одного из наших бойцов - Дэна Зидоффа. Он провел разведку в Зоне перед этой операцией и был назначен передовым, благодаря своему знанию местных и окружающей среды. С его смертью наша миссия стала гораздо сложнее, чем мы ожидали. Я и еще два оператора попытались следить за Стрелком в одиночку, но, как и следовало ожидать, мы потерпели неудачу. К счастью, Стрелок больше не нужен, главная цель - прорыв через Скатерть - была выполнена без него. Теперь осталось только обеспечить безопасность саркофага любыми средствами, не дать местным войти. Я ожидаю, что новость скоро разнесется, и за ним потянется целая орда сталкеров, которые в любой момент ринутся к заводу. Они уничтожат друг друга, пытаясь получить свое. Они как дети, не понимают, с чем имеют дело. Я рассчитываю, что мутанты, аномалии и эти фанатики купят мне время.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_19">
+		<text>Ну, я нашел тело Дэна. У него был флеш-накопитель с информацией о вашем тайнике, это и привело меня к вам.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_20">
+		<text>Этот тайник был подготовлен одним из наших активов, сталкером по прозвищу Кнопик. Он был нанят за деньги и ничего не знал о настоящей цели миссии. Он думал, что мы - богатые иностранные туристы, которые решили тайно войти в Зону, чтобы охотиться на местных существ. Кнопик подготовил наше снаряжение и разведал путь. У нас была проверенная информация, что у Стрелка есть тайник в подземельях Агропрома. Вот туда мы и направились после Кордона.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_21">
+		<text>Думаю, вам там не повезло, да?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_22">
+		<text>Правильно, мы не смогли найти укрытие. Там шла интенсивная перестрелка между украинскими вооруженными силами и местными, слишком много активности для безопасного входа. Поэтому мы с моим напарником Максемом решили отступить и отправиться в Бар, а оттуда на Армейские склады. Пока мы были в баре, нам пришла информация о загадочном сталкере, который бродил по Зоне и задавал вопросы о Стрелке и группе неизвестных мужчин, которые его преследуют.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_23">
+		<text>Кто тебе это сказал?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_24">
+		<text>Информатор. Он сказал, что какой-то сталкер по имени Помеченный, с странной татуировкой на руке, подошел к нему и спрашивал о незнакомцах, подходящих под наше описание, и тоже интересовался Стрелком. Я подозревал, что ты один из людей Стрелка и хотел захватить и допросить тебя о его местонахождении. Вместо того чтобы идти перехватывать, я решил залечь и просто подождать; зачем гнаться за тобой, если было ясно, что ты в итоге найдешь нас? Мы с Максемом разбили временный лагерь возле барьера, мы знали, что это лишь вопрос времени, прежде чем ты доберешься туда. Мы даже договорились следить за тобой, чтобы видеть, как ты двигаешься. Когда стало ясно, что ты работаешь с торговцами, чтобы прорвать Брейн-Скочер, мы решили дать тебе работать и посмотреть, куда это приведет нас. Но была еще одна маленькая проблема.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_25">
+		<text>Твой актив, Кнопик?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_26">
+		<text>Да, именно. Он стал любопытным и увидел информацию, которую не должен был видеть. Он заподозрил что-то неладное, понял, что мы убили бы его за то, что он узнал. Поэтому он решил действовать самостоятельно, и мы не хотели рисковать, что он предупредит тебя. Я организовал, чтобы на него были отправлены киллеры как можно скорее; в Зоне полно кровожадных наемников без моральных принципов, особенно если у тебя есть деньги, чтобы их заплатить. Однако, на случай если Кнопик каким-то образом ускользнул от преследователей и добрался к тебе первым, я решил подготовить запасной план. Я приказал Максиму следить за киллерами, а если они не справятся с этим, то убить Кнопика самому. И он это сделал. Однако, что странно, он так и не вернулся с миссии. Я подозреваю, что ты как-то в этом замешан, да?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_27">
+		<text>Честно говоря, да. Если быть откровенным, ты сделал мне одолжение, избавив меня от него.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_28">
+		<text>Правда? В любом случае, теперь это не имеет значения. Ладно, теперь ты знаешь правду. Есть еще какие-нибудь вопросы?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_29">
+		<text>Да, один. Почему ты мне все это рассказал?</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_30">
+		<text>Как последнее выражение благодарности за твои усилия. Ведь ты сыграл важную роль в том, чтобы помочь нам достичь нашей цели. Ты помог мне отключить скочер и позволил мне прорваться в центр Зоны, это все, что я мог сделать для тебя перед тем, как уничтожить тебя. В какой-то степени, ты был огромным активом для правительства США, настоящим героем, хотя американский народ никогда не узнает твоего имени. За это я решил удовлетворить твоё любопытство перед смертью. Да, ты был использован как пешка, смирись с этим и убери свою злобную рожу. Извиняюсь, конечно, ты получил хреновую руку. А что касается Стрелка, я соврал насчет Припяти, я не знаю, где он, и, честно говоря, мне все равно, в какой поганой дыре этот крысиный селюк прячется. Не могу поверить, что я потерял таких хороших людей, ползая в грязи, аномалиях и сражаясь с мутантами в поисках этого урода. Хорошо, что ты пришел, когда пришел, ты сделал всю тяжелую работу. Так что надеюсь, ты понимаешь, что это ничего личного. Я просто устраняю потенциальную угрозу и неприятного свидетеля. Конечно, то, что ты убил моего друга Максема, сделает это для меня намного легче.</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_31">
+		<text>Давайте покончим с этим...</text>
+	</string>
+	<string id="alan_demask_alt_dialog_phrase_32">
+		<text>Увидимся на другой стороне!</text>
+	</string>
+	
+	<string id="kosyak_start_dialog_phrase_1">
+		<text>Опаньки! Клиент явился...</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_2">
+		<text>Чем ты торгуешь и почему сидишь в этом сарае?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_3">
+		<text>Тихо, мужик, не ори... Я делом торгую. "Делом", понимаешь?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_4">
+		<text>Коноплей, что ли? Нафиг мне она не вперлась.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_5">
+		<text>Да ты че, какая конопля? Хотя коноплей я тоже приторговываю, но это так, на досуге... А ты, я вижу, человек серьезный, поэтому для тебя эксклюзивный товар.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_6">
+		<text>Что это?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_7">
+		<text>Морфин. Полезная хреновина, особенно здесь, в Зоне. Вкалываешь несколько кубиков - и можешь идти в штыковую атаку хоть на полк врагов - они нихрена тебе не сделают. Плюс приятное расслабление и кайф, само собой. Действует правда недолго, но за это время можно много чего успеть. Бери, не пожалешь!</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_8">
+		<text>Что ты хочешь за него?</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_9">
+		<text>Артефакт "Золотая рыбка" за пару кубиков, т.е. за одну дозу. Цена более чем символическая за такой эффект.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_10">
+		<text>Хорошо, вот артефакт.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_11">
+		<text>Нет, не надо.</text>
+	</string>
+	<string id="kosyak_start_dialog_phrase_12">
+		<text>Вот, забирай, но запомни: ни в коем случае не вздумай накатить сразу несколько доз, а то копыта откинешь! Удачи, спортсмен.</text>
+	</string>
+
+	<string id="lucky_start_dialog_phrase_1">
+		<text>Здравствуй, Бармен сказал мне что ты разбираешься в электронике и компьютерах.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_2">
+		<text>Есть немного... А что такое? ПДА заглючил? Или детектор не включаеться?</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_3">
+		<text>Нет, тут дело поинтерестнее. Видишь этот ноутбук? Вход в его систему зашифрован паролем. Мне нужно посмотреть что за данные находяться в нем и поэтому я пришел к тебе.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_4">
+		<text>А, вон оно что! Ну-ка дай-ка я посмотрю... Ага, так и есть. Такое сделать вполне возможно. Для этого мне нужен пакет специальных программ, которые я написал для подобного рода дел в свое время... Кстати, через подобного рода дела я и нахожусь сейчас в этой дыре, вот так вот.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_5">
+		<text>Ясно, но тогда может попробуешь?</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_6">
+		<text>Я не договорил: дело в том, что этих программ у меня сейчас нету. Я хранил их в памяти своего ПДА, который всегда носил с собой. Но неделю назад на меня и моих друзей напали бандиты, которые подстерегли нас на Дикой Территории. Они ограбили нас и хотели взять в заложники, так как знали, что за меня, как за специалиста по электронике, можно получить выкуп у руководства "Свободы". Мне удалось сбежать от этих подонков, а вот моих напарников они скорее всего убили... Жаль ребят. Но я к чему веду: ПДА с моей информацией остался у ихнего главаря. Так что если хочешь, чтобы я тебе помог, то придеться пойти и отобрать у него ПДА, - другого выхода я не вижу. Нам, свободовцам, дорога на Дикую территорию перекрыта с тех пор, как подходы к ней охраняються "Долгом". А вот ты туда пройдешь без проблем, так что думай.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_7">
+		<text>Я принесу тебе твой ПДА с инфой. Жди.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_8">
+		<text>Хорошо, подумаю.</text>
+	</string>
+	<string id="lucky_start_dialog_phrase_9">
+		<text>Отлично, тогда я сброшу тебе координаты того места, откуда шел сигнал от моего ПДА. И будь осторожен: эти бандиты очень хитры и коварны! А ноутбук оставь пока у меня, - целее будет.</text>
+	</string>
+	<string id="lucky_second_dialog_phrase_1">
+		<text>Я нашел тех бандитов и отобрал у них твой ПДА. Он в целости и сохранности, забирай.</text>
+	</string>
+	<string id="lucky_second_dialog_phrase_2">
+		<text>Большое тебе спасибо, на нем много ценной для меня информации. Теперь я должен посмотреть что там с твоим ноутбуком, - это займет некоторое время, так что придеться подождать. Сходи-ка ты пока что к Лукашу, у него найдеться работа для тебя.</text>
+	</string>
+	<string id="lucky_second_dialog_phrase_3">
+		<text>Ладно, схожу.</text>
+	</string>
+
+	<string id="cherep_treasure_dialog_phrase_1">
+		<text>Да, круты вы ребята, прям как будто из голивудского кино. А с одним свободовским снайпером справиться не можете. Что ж такое?</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_2">
+		<text>Знаешь что, а не пошел бы ты... Нам серьезная операция предстоит, не играй на нервах, а то хуже будет! И насчет снайпера мы продумали все, чтоб ты знал. Обстоятельства помешали! </text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_3">
+		<text>Что же за обстоятельства?</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_4">
+		<text>Заказал я у технаря одного снайперку, а забрать не смог вовремя - спешили перед вылазкой. Так она в моем тайнике и осталась лежать, а я на ее апгрейд такие бабки угрохал... Слушай, а тебе она не нужна случайно? Могу продать. Винтовка мощная, да еще и с усиленной оптикой, - ручная, можно сказать работа! За 40 000 отдам инфу о тайнике с ней. Или же за артефакты "Пустышка" и "Мамины бусы" - мне перед боем дополнительная защита от пуль и взрывов не помешает. Ну так что?</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_5">
+		<text>Вот деньги.</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_6">
+		<text>Возьми "Пустышку" и "Бусы".</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_7">
+		<text>Нет у меня ни того, ни другого.</text>
+	</string>
+	<string id="cherep_treasure_dialog_phrase_8">
+		<text>Отлично, вот информация о тайнике: он находиться в заколоченном ангаре, что возле входа на территорию нашей базы. На вертикальном зеленом баке я его устроил, чтоб никто случайно не наткнулся.</text>
+	</string>
+	<string id="lucky_life_dialog_phrase_1">
+		<text>Привет. Ну что, удалось разблокировать ноутбук?</text>
+	</string>
+	<string id="lucky_life_dialog_phrase_2">
+		<text>Да, конечно: система блокировки оказалась простой как семечки. Что касаеться информации, то файлов на нем совсем мало: непонятная карта с пометками; описание какого-то "Образца №1", - напоминает описание артефакта, но о свойствах ничего не сказано, зато есть фотографии; еще имееться что-то вроде дневника: бывший владелец составлял что-то наподобие списка задач и отмечал их по мере выполнения. Содержание странное - я лично почти ничего не понял, если честно, создаеться впечатление, что писал какой-то псих или большой фантазер. В общем, я тебе их скидываю на ПДА, а ты уж сам разбирайся.</text>
+	</string>
+	<string id="lucky_life_dialog_phrase_3">
+		<text>Спасибо.</text>
+	</string>
+
+	<string id="shurup_conteiner_dialog_phrase_1">
+		<text>Здравствуй, самоделкин. Я к тебе работу принес.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_2">
+		<text>Эх, привыкли руки к топорам! Ну, что там у тебя, показывай.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_3">
+		<text>Да нашел вот какой-то запертый ящик, хрен знает что в нем лежит. А узнать охота. Вскрой его мне, будь добр.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_4">
+		<text>Та-а-ак, дай-ка взглянуть... Нихрена себе, он же из пуленепробиваемого метала! Где ты его вырыл?</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_5">
+		<text>Где взял, там нету... Ну так что, вскроешь, или слабо?</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_6">
+		<text>Вскрыть-то можно, но это займет время. А ты готовь пока что артефакт "Слюду", - его возьму в качестве оплаты. Ибо попотеть придеться ого-го как.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_7">
+		<text>Нет, тогда не надо.</text>
+	</string>
+	<string id="shurup_conteiner_dialog_phrase_8">
+		<text>Отлично, согласен.</text>
+	</string>
+
+	<string id="kandibober_travel_dialog_phrase_1">
+		<text>Мне надо к Барьеру.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_2">
+		<text>Я тебя проведу туда, если дашь мне две головы тушканов. Или если заплатишь три с половиной тысячи рублей.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_3">
+		<text>Держи головы.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_4">
+		<text>Вот деньги.</text>
+	</string>
+	<string id="kandibober_travel_dialog_phrase_5">
+		<text>Я передумал.</text>
+	</string>
+
+	<string id="lukash_sniper_dialog_phrase_1">
+		<text>Приветствую. Я слышал, у тебя есть работа?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_2">
+		<text>Да, есть, но только для хорошего стрелка. У тебя как с этим делом?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_3">
+		<text>Вроде не жалуюсь, а что?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_4">
+		<text>Учти, если врешь - хуже будет тебе... Дело такое: надо нейтрализовать снайпера.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_5">
+		<text>Это можно. Где он засел?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_6">
+		<text>Что-то мне не нравиться эта затея...</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_7">
+		<text>Хе-хе, тогда иди откуда пришел, бродяга. А то портки пропитаються - не отстираешь.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_8">
+		<text>На болоте. Тут все не так просто: дело в том, что снайпер этот - из наших, свободных... Вернее, был. Мужик был как мужик, настоящий анархист, скажу я тебе, а потом вдруг слетел с катушек, буквально за несколько дней. Причем, стал полным психом: орет как зомби и палит из своего винтаря во все, что шевелиться и в нас в том числе. Подозрительно, правда?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_9">
+		<text>Верно, хотя чего только Зона с человеком не сделает.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_10">
+		<text>Вот и я о том же. Короче. Наши мужики валить его не хотят, потому что он многим из них другом был, а убрать этого психа надо, - через него наши патрули и смены на Барьер страдают. Посему, поручаю это дело тебе, как чужаку. Никто тебе за это мстить не станет, я прослежу.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_11">
+		<text>Понял. Слушай, дядя, я вот подумал: ведь снайпера может убить только снайпер, верно?</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_12">
+		<text>Ну и? Ты ж говорил, что ты стреляешь хорошо.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_13">
+		<text>Это да. Но к точному глазу еще бы и точную винтовку... А у меня такой и нет как на зло.</text>
+	</string>
+	<string id="lukash_sniper_dialog_phrase_14">
+		<text>Я понял, куда ты клонишь. Вот тебе снайперский прицел, а винтовку к нему сам найдешь.  А, и еще: всю информацию, которую найдешь у него - флешку там, или блокнот - тащи ко мне.</text>
+	</string>
+
+	<string id="lukash_sniper_reward_dialog_phrase_1">
+		<text>А вот и я.</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_2">
+		<text>Ну что там?</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_3">
+		<text>Сумасшедшего снайпера больше нету. Вот его дневник.</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_4">
+		<text>Молодца! Так, щас посмотрим что там... Хм, какой-то Ворон. Что за тип?</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_5">
+		<text>Не знаю, но пытаюсь выяснить.</text>
+	</string>
+	<string id="lukash_sniper_reward_dialog_phrase_6">
+		<text>Ладно, как разберешься - дашь знать. А пока что держи награду. И еще: подойди к Счастливчику, он хотел тебе что-то сказать.</text>
+	</string>
+</string_table>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="dialogs_repair_0">
+  <text>Ну давай поглядим на твои расценки.</text>
+  </string>
+ <string id="dialogs_repair_1">
+  <text>Сейчас покажу.</text>
+  </string>
+ <string id="dialogs_repair_2">
+  <text>Что поделать, согласен.</text>
+  </string>
+ <string id="dialogs_repair_3">
+  <text>Сейчас покажу.</text>
+  </string>
+ <string id="dialogs_repair_4">
+  <text>Понятное дело.</text>
+  </string>
+ </string_table>

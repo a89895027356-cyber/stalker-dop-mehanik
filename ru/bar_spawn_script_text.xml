@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="bar_spawn_0">
+  <text>бандитов</text>
+  </string>
+ <string id="bar_spawn_1">
+  <text>свободы</text>
+  </string>
+ <string id="bar_spawn_2">
+  <text>зомбированных</text>
+  </string>
+ <string id="bar_spawn_3">
+  <text>наёмников</text>
+  </string>
+ <string id="bar_spawn_4">
+  <text>военных</text>
+  </string>
+ <string id="bar_spawn_5">
+  <text>собак</text>
+  </string>
+ <string id="bar_spawn_6">
+  <text>котов</text>
+  </string>
+ <string id="bar_spawn_7">
+  <text>кабанов</text>
+  </string>
+ <string id="bar_spawn_8">
+  <text>плотей</text>
+  </string>
+ <string id="bar_spawn_9">
+  <text>зомби</text>
+  </string>
+ <string id="bar_spawn_10">
+  <text>псевдособак</text>
+  </string>
+ <string id="bar_spawn_11">
+  <text>бюреров</text>
+  </string>
+ <string id="bar_spawn_12">
+  <text>снорков</text>
+  </string>
+ <string id="bar_spawn_13">
+  <text>кровососов</text>
+  </string>
+ <string id="bar_spawn_14">
+  <text>Свалки</text>
+  </string>
+ <string id="bar_spawn_15">
+  <text>Ростока</text>
+  </string>
+ <string id="bar_spawn_16">
+  <text>Армейских складов</text>
+  </string>
+ <string id="bar_spawn_17">
+  <text>Внимание! Внимание! Группа &#8199;</text>
+  </string>
+ <string id="bar_spawn_18">
+  <text>&#8199; идут от &#8199;</text>
+  </string>
+ <string id="bar_spawn_19">
+  <text>! К оружию! Всем занять позиции!</text>
+  </string>
+ <string id="bar_spawn_20">
+  <text>Долг</text>
+  </string>
+ <string id="bar_spawn_21">
+  <text>Внимание! Внимание! Группа &#8199;</text>
+  </string>
+ <string id="bar_spawn_22">
+  <text>&#8199; был замечен на подходе около</text>
+  </string>
+ <string id="bar_spawn_23">
+  <text>! Всех, кто находится поблизости, просьба помочь Долгу уничтожить мутантов.</text>
+  </string>
+ <string id="bar_spawn_24">
+  <text>Долг</text>
+  </string>
+ </string_table>

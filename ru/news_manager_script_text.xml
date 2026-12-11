@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+<string id="news_manager_1">
+  <text>&#8199; на Кордоне</text>
+</string>
+<string id="news_manager_2">
+  <text>&#8199; на Свалке</text>
+</string>
+<string id="news_manager_3">
+  <text>&#8199; в туннелях Агропрома</text>
+</string>
+<string id="news_manager_4">
+  <text>&#8199; на Агропроме</text>
+</string>
+<string id="news_manager_5">
+  <text>&#8199; в Тёмное Долине</text>
+</string>
+<string id="news_manager_6">
+  <text>&#8199; на Армейский Складах</text>
+</string>
+<string id="news_manager_7">
+  <text>&#8199; на Янтаре</text>
+</string>
+<string id="news_manager_8">
+  <text>&#8199; в лаборатории X-16</text>
+</string>
+<string id="news_manager_9">
+  <text>&#8199; на Радаре</text>
+</string>
+<string id="news_manager_10">
+  <text>&#8199; в Припяти</text>
+</string>
+<string id="news_manager_11">
+  <text>&#8199; в лаборатории X-18</text>
+</string>
+<string id="news_manager_12">
+  <text>&#8199; в Баре</text>
+</string>
+<string id="news_manager_13">
+  <text>&#8199; на Дикой Территории</text>
+</string>
+ </string_table>

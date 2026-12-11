@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="stas_chujoi_name">
+    <text>Стас Чужой</text>
+  </string>
+  <string id="leha_slon_name">
+    <text>Леха Слон</text>
+  </string>
+  <string id="izlom_escape_name">
+    <text>Хрыч</text>
+  </string>
+  <string id="muzikant_name">
+    <text>Музыкант</text>
+  </string>
+  <string id="cherv_name">
+    <text>Червь</text>
+  </string>
+  <string id="nastavnik_name">
+    <text>Наставник</text>
+  </string>
+  <string id="iskatel_1_name">
+    <text>Сивый</text>
+  </string>
+  <string id="iskatel_2_name">
+    <text>Змей</text>
+  </string>
+  <string id="esc_telo_name">
+    <text>Неизвестный</text>
+  </string>
+  <string id="esc_stalker_fedka_name">
+    <text>Федька</text>
+  </string>
+  <string id="esc_stalker_izgoy_name">
+    <text>Изгой</text>
+  </string>
+  <string id="sidr_guard_name">
+    <text>Серёга Сталин</text>
+  </string>
+</string_table>

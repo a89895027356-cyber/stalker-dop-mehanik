@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="agr_factory_krot_start_0">
+		<text>Спасибо тебе за помощь, сталкер! Не приди ты вовремя, я был бы уже покойником.</text>
+	</string>
+	<string id="agr_factory_krot_start_10001">
+		<text>Я ищу информацию о Стрелке, может ты что-нибудь знаешь?</text>
+	</string>
+	<string id="agr_factory_krot_start_10002">
+		<text>Как мне попасть в эти подвалы?</text>
+	</string>
+	<string id="agr_factory_krot_start_15001">
+		<text>Тайник Стрелка?</text>
+	</string>
+	<string id="agr_factory_krot_start_15002">
+		<text>Спасибо за информацию.</text>
+	</string>
+	<string id="agr_factory_krot_start_1501">
+		<text>Да, я слышал о таком, он вроде тоже промышлял в этих местах. К тому же, где-то в местных подвалах находится тайник Стрелка. Говорили даже, что здесь была база его группировки.</text>
+	</string>
+	<string id="agr_factory_krot_start_1502">
+		<text>Тут один из многих входов, через него ты попадёшь в один из соединённых друг с другом подвалов, ну, а там смотри сам, карты у меня нет, они очень длинные, с множеством комнат и довольно запутаны.</text>
+	</string>
+	<string id="agr_factory_krot_start_2">
+		<text>Я ищу информацию о Стрелке. Серый мне говорил, что ты что-то знаешь.</text>
+	</string>
+	<string id="agr_factory_krot_start_30001">
+		<text>Спасибо.</text>
+	</string>
+	<string id="agr_factory_krot_start_3001">
+		<text>Да, мы тоже его искали, только ничего не нашли. Я тебе скину информацию, может тебе повезёт. Там вся информация о тайнике, которая у нас есть.</text>
+	</string>
+	<string id="agr_factory_stalker_about_0">
+		<text>Что здесь происходит?</text>
+	</string>
+	<string id="agr_factory_stalker_about_1">
+		<text>Воюем, а точнее сидим и подставляем свои задницы под пули. Более подробно у Крота спрашивай. Он здесь за главного.</text>
+	</string>
+	<string id="agr_factory_stalker_start_0">
+		<text>Ух! Ну тут и заварушка была, врагу не пожелаешь. Совсем эти военные оборзели!</text>
+	</string>
+	<string id="agr_krot_about_agroprom_0">
+		<text>Где находится НИИ «Агропром»?</text>
+	</string>
+	<string id="agr_krot_about_agroprom_10">
+		<text>Недалеко отсюда. Пройди по дороге на запад - она ведёт прямо к одним из ворот НИИ.</text>
+	</string>
+	<string id="agr_krot_about_agroprom_100">
+		<text>Говорят, там сейчас военные обосновались?</text>
+	</string>
+	<string id="agr_krot_about_agroprom_120">
+		<text>Спасибо за информацию.</text>
+	</string>
+	<string id="agr_krot_about_agroprom_20">
+		<text>Да, там сейчас база военных. Я не в курсе сколько их там, но могу сказать, военных там не менее взвода. Они хорошо вооружены, и прорваться, если уж ты и решишься, не получится - завалят, пикнуть не успеешь. Лучше всего туда проникать ночью, днём базу хорошо охраняют, у них там везде посты стоят. А вообще, я слышал, что на болотах прячется служивый, который сбежал с этой базы. Потряси его - он тебе всё и выложит.</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_0">
+		<text>Что тут происходит?</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_100">
+		<text>Я со своими ребятами нашёл тут неплохое местечко с артефактами, когда на нас непонятно почему напали военные. Не пойму, чего они от нас хотели?!</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_200">
+		<text>Да, я слышал о таком, он вроде тоже промышлял в этих местах, здесь неплохое место. Он ушёл отсюда давно, точно не знаю когда и куда. Больше мне ничего не известно.</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_2000">
+		<text>Ты ведь здесь не зря сидел? Иначе зачем военный спецназ тут высадился?</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_250">
+		<text>Хорошо, мне ещё кое-что известно о Стрелке.</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_2500">
+		<text>Да? Мне это очень нужно знать!</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_3500">
+		<text>Если ты меня обманул, я тебя найду и доделаю то, что военные не смогли!</text>
+	</string>
+	<string id="agr_krot_actor_hasnot_met_seriy_400">
+		<text>Я тебя не обманываю. Знаю, что здесь никто никому не доверяет, но выбор у тебя тут небольшой.</text>
+	</string>
+	<string id="agr_krot_actor_met_seriy_100">
+		<text>Серый? Ну хорошо, слушай. Говорят, что Стрелок промышлял в этих местах. К тому же, где-то в местных подвалах находится тайник Стрелка. Говорили даже, что здесь была база его группировки. Мы тоже искали тайник, только ничего не нашли. Я скину информацию, может тебе повезёт. Там вся информация о тайнике, которая у нас есть.</text>
+	</string>
+	<string id="agr_krot_actor_met_seriy_2000">
+		<text>Что ты ещё знаешь?</text>
+	</string>
+	<string id="agr_krot_actor_met_seriy_250">
+		<text>Больше мне ничего не известно, всё, что я знал, уже тебе сказал, дальше ты сам должен действовать. Желаю тебе удачи.</text>
+	</string>
+	<string id="agr_krot_help_0">
+		<text>Помоги, сталкер!!!</text>
+	</string>
+	<string id="agr_krot_help_10">
+		<text>Хорошо.</text>
+	</string>
+	<string id="agr_ratcatcher_start_0">
+		<text>Не стреляй, братишка!</text>
+	</string>
+	<string id="agr_stalker_esc_0">
+		<text>Что делаешь?</text>
+	</string>
+	<string id="agr_stalker_esc_20">
+		<text>C завода иду, это дальше по дороге. Не знаю как, но про нашу группу пронюхали военные. Не стал я их дожидаться и свалил оттуда. Надеюсь, наши все уже слиняли, а то, если долго задержаться, им точно недолго жить останется: ты же видел вертолёты?</text>
+	</string>
+	<string id="agr_stalker_esc_300">
+		<text>Понял, спасибо.</text>
+	</string>
+	<string id="agr_stalker_esc_400">
+		<text>Понял, спасибо.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_0">
+		<text>У меня есть пара вопросов.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_10">
+		<text>Что ты хочешь узнать?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_1000">
+		<text>Что тут в районе интересного?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_120">
+		<text>Сколько тебе надо?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_130">
+		<text>Вот, держи деньги. Говори, где оно.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_131">
+		<text>Да пошёл ты.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_140">
+		<text>Спасибо.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_20">
+		<text>Да есть пара мест! Тока придётся немного раскошелиться!</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_21">
+		<text>Раньше спокойно всё было. А сейчас чё-то военные разбушевались. Мочат всех. Вот бандитов недавно выкурили. Говорят, часть успела уйти в катакомбы.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_30">
+		<text>Ну, тридцать и по рукам?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_40">
+		<text>Тут рядом есть выход из железнодорожного туннеля. В нём, в тупике перед завалом, достаточно безопасно. По крайней мере пока там никого спящим не съели.\nЕщё, на северо-западе от завода есть болото, в нём вагон, там можно спокойно перекантоваться. Только вокруг него радиация, заходить лучше с западной стороны. И ещё, там недавно видели какого-то солдатика, явно с базы на НИИ. Пару дней уже там сидит. Он крышей, наверное, поехал - подохнет ведь в одиночку.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher_9999">
+		<text>Пока!</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_0">
+		<text>Что у вас тут интересного творится?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_1">
+		<text>Про Крысолова знаешь? Информация будет стоить 30 денег.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_11">
+		<text>По рукам.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_111">
+		<text>Есть у нас тут один герой местный, зовут Крысолов. Живёт на болотах. Он развёл столько крыс в коллекторах, что они скоро заживо съедят легавых.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_1111">
+		<text>Отлично. Спасибо.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_1112">
+		<text>Расскажи подробнее о коллекторах.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_11121">
+		<text>Коллекторы... Да обычная вонючая канализация. Отводят агропромовские стоки к ближайшему водоёму.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_111211">
+		<text>Отлично. Пока. Береги себя.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_12">
+		<text>Знаю уже. Спасибо.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_121">
+		<text>Больше ничего рассказать не могу.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_13">
+		<text>У меня недостаточно средств.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_14">
+		<text>Мне это неинтересно.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_3">
+		<text>Что у вас тут интересного творится?</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_31">
+		<text>Совсем ничего.</text>
+	</string>
+	<string id="agr_stalker_talk_about_ratcatcher1_311">
+		<text>Ясно. Пока!</text>
+	</string>
+	<string id="agr_stalker_talk_level_0">
+		<text>Расскажи мне об этом месте.</text>
+	</string>
+	<string id="agr_stalker_talk_level_1">
+		<text>Это территория НИИ «Агропром». Само здание института находится на юго-западе. А завод на севере - это производственно-техническая база института. Здания давно заброшены и взять там нечего. Но в последнее время военные начали что-то активно искать.</text>
+	</string>
+	<string id="agr_stalker_talk_level_2">
+		<text>Расскажи поподробнее об институте.</text>
+	</string>
+	<string id="agr_stalker_talk_level_21">
+		<text>Об институте этом легенды ходят. До аварии в 1986 году здесь только и было, что одиноко стоящее здание института селекции и генетики злаковых. А на месте завода были экспериментальные поля. После аварии институт закрыли, а поля сожгли. А потом вспомнили, здание побелили, обнесли забором, бараки построили. На месте полей выстроили завод. Уж не знаю, чем там в институте занимались, но денег явно не жалели.</text>
+	</string>
+	<string id="agr_stalker_talk_level_3">
+		<text>Расскажи поподробнее о заводе.</text>
+	</string>
+	<string id="agr_stalker_talk_level_31">
+		<text>Завод этот выстроили в конце восьмидесятых. Вроде как для того, чтобы строить и проверять машины, которые способны обрабатывать заражённую радиацией почву. Но, насколько я знаю, никто ни одной такой машины так и не увидел. Сейчас он пуст совсем. Только сталкеры любят там останавливаться. Говорят, что довольно безопасное место, если не заглядывать в тёмные углы.</text>
+	</string>
+	<string id="agr_stalker_talk_level_4">
+		<text>Спасибо.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_0">
+		<text>Что делаешь?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_10">
+		<text>Прячусь тут. Мне проблем не надо.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_100">
+		<text>От кого прячешься?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_120">
+		<text>Катакомбы?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_130">
+		<text>Ты знаешь где в НИИ «Агропром» хранятся документы?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_140">
+		<text>Что дальше делать собираешься?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_141">
+		<text>Что дальше делать собираешься?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_20">
+		<text>Я из разведотряда. Нас в катакомбы послали, чтоб посмотреть, что там творится под базой. Там полная жопа. Я один убежал. Остальные, наверное, уже не жильцы. Но возвращаться на базу я не хочу. Нами вечно все дыры в этой проклятой Зоне затыкают, чёртовы ублюдки.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_30">
+		<text>Подземные туннели. Они ведут из НИИ за его территорию, я покажу тебе где входы. Карт самих катакомб у меня нет.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_40">
+		<text>В штабе. Он на третьем этаже института. Там же эти чёртовы бумажки. Но туда ещё добраться надо.\nДнём территория патрулируется полностью. Ночью патрулей меньше. Если хочешь на базу пролезть, то сразу скажу: через ворота не пройдёшь, самый реальный путь - через катакомбы.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks_50">
+		<text>Хм. Не знаю. По военным законам я дезертир. А выбираться из Зоны как-то нужно.\nКогда мы сюда пришли, тут в гараже Запорожец стоял, почти на ходу. Я его к жизни вернул за полчаса, а капитан, собака, его себе забрал - мол ему по уставу положено! По дороге, что тут рядом, катался и у ворот под дождь бросил. Вот бы спереть этот Запорожец - на колёсах убегать надёжнее!</text>
+	</string>
+
+	
+
+<string id="agr_swamp_ratcatcher_lc_info_0">
+		<text>Слушай, а как с агропрома на кордон по-быстрому попасть?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_lc_info_1">
+		<text>Я тебе сейчас координаты скину, там вообще выход опасненький, а дальше дорога нормальная идёт, выйдешь на кордон по железной дороге.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_lc_info_2">
+		<text>Спасибо тебе! А ты сам чего не выбираешься?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_lc_info_3">
+		<text>Да сослуживцы эти, бывшие, не упустят случая пулю в спину выпустить... суки...</text>
+	</string>
+
+
+
+
+	<string id="agr_swamp_ratcatcher_talks1_0">
+		<text>Здравствуй.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_01">
+		<text>С чем пожаловал?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_011">
+		<text>Расскажи мне о коллекторе. Как в него попасть и где входы и выходы?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0111">
+		<text>В коллекторе сейчас опасно. Входов шесть. Два из них на территории института - там база военных. Территория НИИ патрулируется. Расписание патрулей находится у капитана в каптёрке.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_01111">
+		<text>Откуда столько информации?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_011111">
+		<text>Крысы рассказали.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0111111">
+		<text>Ясно. Прощай. Удачи тебе.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_012">
+		<text>Ни с чем. До встречи.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_013">
+		<text>Ты кто?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0134">
+		<text>Живу здесь. Если это можно жизнью назвать. А так, развожу крыс в коллекторе, тем самым донимаю военных в институте.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_0135">
+		<text>Я Крысолов.</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_01351">
+		<text>Что ты делаешь в этом болоте?</text>
+	</string>
+	<string id="agr_swamp_ratcatcher_talks1_123">
+		<text>А... понятно.... Я в общем не из этой сказки. Ха-ха-ха...</text>
+	</string>
+
+	<string id="mahno_hello_phrase_1">
+		<text>Ой-вей, это кто тут у нас такой красивый нарисовался?</text>
+	</string>
+	<string id="mahno_hello_phrase_2">
+		<text>Здорово, это я - сталкер Меченый.</text>
+	</string>
+	<string id="mahno_hello_phrase_3">
+		<text>Есть базар - толкай, нет - вали нах.</text>
+	</string>
+	<string id="mahno_hello_phrase_4">
+		<text>Ну и местечко же ты себе нашел. А как выбираться думаешь отсюда?</text>
+	</string>
+	<string id="mahno_hello_phrase_5">
+		<text>Очень просто: прийму 200 граммов водочки и вперед, с музыкой!</text>
+	</string>
+	<string id="mahno_hello_phrase_6">
+		<text>М-да, интерестная тактика. Надо будет и себе как-то попробовать. А что привело тебя в Зону, коли не секрет, за чем ты сюда пришел?</text>
+	</string>
+	<string id="mahno_hello_phrase_7">
+		<text>Все очень просто: море, солнце, яхта, коньяк штук за десять баксов, телочки - самые дорогие! Ну и тому подобное.</text>
+	</string>
+	<string id="mahno_hello_phrase_8">
+		<text>Думаю, ты не один мечтаешь о подобном. Но почему тогда сидишь в этом туннеле?</text>
+	</string>
+	<string id="mahno_hello_phrase_9">
+		<text>Чтобы разная сволочь не доставала. Короче, не твои это заботы. Если терки какие-то будут, - заходи, погутарим, мне не так скучно будет здесь сидеть.</text>
+	</string>
+	<string id="mahno_hello_phrase_10">
+		<text>Понял.</text>
+	</string>
+
+	<string id="krisolov_about_gruppa_phrase_1">
+		<text>Фууух, ну, спасибо тебе, мужик, что пришел! А то я не уверен, что отбился бы.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_2">
+		<text>Пожалуйста. Привет тебе от Махновца.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_3">
+		<text>А, спасибо. Так что ты хотел?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_4">
+		<text>Меня зовут Меченый, я ищу информацию об одном человеке, вернее о группе людей. Они приходили к тебе два дня назад и просили провести их сюда, в катакомбы. Им был нужен сталкер по имени Стрелок.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_5">
+		<text>Было дело... Хотя лучше бы и не было!</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_6">
+		<text>А что не так?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_7">
+		<text>Да фигня полная у меня с этими ребятами вышла. До сих пор жалею, что пошел с ними.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_8">
+		<text>Что произошло?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_9">
+		<text>Короче, спустились мы с ними вниз. Там еще какие-то бандюки хотели за нами увязаться, но мы их выстрелами в воздух отогнали... Со мной двое человек пошло. Лица незнакомые, раньше я их никогда не видел. Имен их так и не узнал, - они друг друга называли по кличкам. Что-то вроде "Первый", "Третий" или "Пятый" - не помню. Парням этим, оказываеться, нужен был тайник этого самого Стрелка. Стрелка они тоже искали, даже у меня спрашивали, мол, не видел ли? Описание его показывали. Кстати, на тебя он по описанию похож, да... Так вот, мы по подвалам долго рыскали, кучу всякой нечисти повстречали. Если б я сам был бы, то фиг бы справился, а парни эти тварей живо отстреляли, видно, что опыт у них в подобных делах имееться. Провели мы за поисками несколько часов, как вдруг слышим - кто-то в подземелье спускаеться с того хода, который в НИИ ведет. Кто оттуда еще может переть, как не солдаты? Мы давай по быстрому отступать к входу, как вдруг - из за угла бандиты выскочили, которые у нас на хвосте сидели! Зажали нас, короче, с обеих сторон.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_10">
+		<text>Интерестная ситуация!</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_11">
+		<text>Да, тебе, как слушателю, она интерестная, а вот как нам-то было, представляешь? В общем, спрятались мы в одном из коридоров и клиенты мои решили прорываться. Главарь сказал так: "Раз тут такая обстановка, заначит Стрелок сюда точно не сунеться. Идем к агенту!" Я, конечно, решил на рожон не лезть, а пересидеть здесь, пока солдаты или бандиты не уйдут. Сталкеры ушли, а я тут остался сидеть. Долго сидел, где-то день, наверное, пока ты не пришел.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_12">
+		<text>Понятно, значит, они сказали, что идут к агенту. А где этот агент находиться, не говорили?</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_13">
+		<text>Нет, не говорили.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_14">
+		<text>Впрочем, кажеться я знаю, где его надо искать.</text>
+	</string>
+	<string id="krisolov_about_gruppa_phrase_15">
+		<text>Еще раз спасибо тебе, Меченый!</text>
+	</string>
+
+
+	<string id="mahno_about_gruppa_phrase_1">
+		<text>У меня к тебе вопрос: в последнее время к тебе не приходили двое сталкеров за некоторой информацией?</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_2">
+		<text>Ну, допустим приходили.</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_3">
+		<text>Они искали убежище Стрелка, мне известно об этом. Что ты им рассказал и куда они ушли? И где находиться это убежище?</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_4">
+		<text>Где находиться убежище я не знаю, а прислали их ко мне потому, что я знал одного диггера, который вроде-бы это убежище нашел.</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_5">
+		<text>Что это за диггер, как его зовут?</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_6">
+		<text>Кличут его Крысоловом. Где он может быть - наверное, и сам Черный Сталкер не знает. Но, если покумекать как следует, то напрашиваеться вывод: эти двое пришли к нему, значит им тоже нужно было в убежище. А раз Крысолов согласился их провести, значит они сейчас все там и находяться - в подземельях Агропрома. А что Крысолов согласился - это уж точно, - денежки он любит, а те двое чудаков обещали заплатить.</text>
+	</string>
+	<string id="mahno_about_gruppa_phrase_7">
+		<text>Ясно, спасибо.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_1">
+		<text>Хорошо, но чем ты тут вообще занимаешься? Тупо сидишь?</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_2">
+		<text>Не сижу я, еще не посадил меня никто покамест. За мной кореша мои бывшие охоту открыли, гробануть меня хотят.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_3">
+		<text>За что же они так?</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_4">
+		<text>А низачто. Говорят, что задолжал я им, а это гон конкретный. Кидонули меня, короче.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_5">
+		<text>Так пойди и разберись, ты ж крутой и все такое...</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_6">
+		<text>Не, ты меня не понял, фраерок. Меня по пути со Свалки вояки принимали, хотели закрыть. Я прикладом одному из них по рылу заехал - он отвял. Второму хотел тоже приложить, - не мочить же красноперых, еще не хватало, чтоб они облаву устроили. А этот х.й взял и ствол у меня из рук выдернул. Я бежать, - он меня за шиворот - хвать! И как клещами железными держит, волк позорный. Я тогда из ватничка-то своего повытряхнулся и был таков. Так что мусора прикид и ружжо мое притырили, с.ки! Слыш, помоги, а? Верни ватник и ружжо, я тебе приколюхами отдам, век воли не видать.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_7">
+		<text>Хорошо, я верну тебе их.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_8">
+		<text>Не сейчас.</text>
+	</string>
+	<string id="mahno_quest_dialog_phrase_9">
+		<text>Вот малацца, хороший фраерок! Они мои шмотки к себе на базу уволокли, в институт. Где-то там пошухарь.</text>
+	</string>
+
+	<string id="mahno_reward_dialog_phrase_1">
+		<text>Получай свои "ружжо и ватник". Не пойму, зачем тебе этот тулуп? Лучше бронижелет купи.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_2">
+		<text>Хе-хе, нихрена ты в Зоновской жизни не сечешь, фраер. В нем слой ваты - в три пальца, псевопес цапнет - клок вырвет, и я свалю себе. А тебя за твой моднявый прикид он зубами зацепит и фиг ты куда денишься, понил? Кроме того, за крутой прикид или забугорную волыну можно и перо под ребро получить.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_3">
+		<text>Понял, понял, что насчет награды?</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_4">
+		<text>Не ссы, фраерок, все будет пучком. С собой у меня нет ниче, так что звиняй. Я все по схронам храню, вот тебе наводка на один из них, иди и бери все, что там надыбаешь.</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_5">
+		<text>А в схроне твоем что? Небось пару дохлых крыс?</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_6">
+		<text>Ты что, фраерок, за балабола меня держишь? Не веришь??</text>
+	</string>
+	<string id="mahno_reward_dialog_phrase_7">
+		<text>Верю, верю. Но проверю.</text>
+	</string>
+
+	<string id="rujjo_vatnik_dialog_phrase_1">
+		<text>Привет, Задов. У меня к тебе вопрос.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_2">
+		<text>Чего тебе?</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_3">
+		<text>Тут тебе солдатики недавно должны были принести ружье и ватник одного бродяги. Я хочу их у тебя забрать.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_4">
+		<text>Ну ты рееезкий, прям как понос! Что значит - "забрать"? Отнимать, что ли собрался? Ну попробуй!</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_5">
+		<text>Расслабься, служивый. Это была проверка на то, действительно ли нужные мне вещи находяться у тебя.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_6">
+		<text>Чего?...</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_7">
+		<text>Того. Если бы их у тебя не было, ты бы первым делом сказал бы, что их у тебя нет. А раз ты сразу же начал спорить, значит они все-же у тебя. Назови цену.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_8">
+		<text>Гм, ну ты жук... Ладно, проехали. Плати бабло за вешички, они того стоят. Десять кусков гони!</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_9">
+		<text>Брось, Задов. Красна цена им тыщи полторы - старый потертый ватник, да ржавый обрез. Кому они здесь могут понадобиться? Пользуйся случаем, бери мои полторы штуки и по рукам.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_10">
+		<text>Пойду подкоплю деньжат.</text>
+	</string>
+	<string id="rujjo_vatnik_dialog_phrase_11">
+		<text>Хрен с тобой, забирай:</text>
+	</string>
+
+
+	<string id="trofei_dialog_phrase_0">
+		<text>Здорово.</text>
+	</string>
+	<string id="trofei_dialog_phrase_1">
+		<text>Привет, мужик! Хочешь подзаработать? Мне нужны части мутантов.</text>
+	</string>
+	<string id="trofei_dialog_phrase_2">
+		<text>Что ты дашь мне за них?</text>
+	</string>
+	<string id="trofei_dialog_phrase_3">
+		<text>Оплачу хабаром. У меня контракт с учеными на поставку биоти... биоги... короче, образцов, вот! Или, по-нашенскому - запчастей местных тварей. Если подстрелил чего - сдавай мне, я рассчитаюсь как следует. Если принесешь мне 3 хвоста слепых псов - получишь "Медузу";\nЗа 3 кошачьих хвоста дам тебе "Выверт";\nЗа хвост псевдопса - "Кровь камня";\nЗа 2 копыта кабана - "Колючку";\nЗа ногу снорка - "Слизь"\nЗа лапу Бюрера - "Огненный шар";\nЗа 2 коготя химеры - "Каменный цветок";\nЗа руку контролёра - "Кусок мяса";\nЗа лапу псевдогиганта - "Вспышку";\nЗа щупальце кровососа - "Кристальную колючку";\nЗа глаз полтергейста - "Слизняк";\nЗа 3 руки зомби - медикаменты;\nЗа 2 руки изломов - охотничьи патроны.\nЗа 2 тушканьи головы - антирад; Ну так что, есть что-то на обмен?</text>
+	</string>
+	<string id="trofei_dialog_phrase_4">
+		<text>У меня есть хвосты слепых псов.</text>
+	</string>
+	<string id="trofei_dialog_phrase_5">
+		<text>Есть хвосты дикой кошки. Пойдет?</text>
+	</string>
+	<string id="trofei_dialog_phrase_6">
+		<text>Хвост псевдособаки, достался с трудом.</text>
+	</string>
+	<string id="trofei_dialog_phrase_7">
+		<text>Глаз плоти имееться, забирай.</text>
+	</string>
+	<string id="trofei_dialog_phrase_8">
+		<text>Есть копыта кабана.</text>
+	</string>
+	<string id="trofei_dialog_phrase_9">
+		<text>Я добыл ногу снорка.</text>
+	</string>
+	<string id="trofei_dialog_phrase_10">
+		<text>Тушканьи головы, забирай.</text>
+	</string>
+	<string id="trofei_dialog_phrase_11">
+		<text>Лапа Бюрера, бери.</text>
+	</string>
+	<string id="trofei_dialog_phrase_12">
+		<text>Коготи химеры. Расстаюсь как с талисманом.</text>
+	</string>
+	<string id="trofei_dialog_phrase_13">
+		<text>Рука контролёра. Пользуйся случаем, береги эту редкость.</text>
+	</string>
+	<string id="trofei_dialog_phrase_14">
+		<text>Лапа псевдогиганта. Ты таких тварей небось и не видел.</text>
+	</string>
+	<string id="trofei_dialog_phrase_15">
+		<text>Щупальце кровососа, забирай.</text>
+	</string>
+	<string id="trofei_dialog_phrase_16">
+		<text>Есть глаз полтергейста.</text>
+	</string>
+	<string id="trofei_dialog_phrase_17">
+		<text>Руки зомби в наличии.</text>
+	</string>
+	<string id="trofei_dialog_phrase_18">
+		<text>Руки Излома. Бери.</text>
+	</string>
+	<string id="trofei_dialog_phrase_19">
+		<text>Крысиная тушка. Нужна?</text>
+	</string>
+
+
+	<string id="trofei_dialog_phrase_20">
+		<text>Отлично, за этот хвост получай "Медузу":</text>
+	</string>
+	<string id="trofei_dialog_phrase_21">
+		<text>Вот тебе "Выверт":</text>
+	</string>
+	<string id="trofei_dialog_phrase_22">
+		<text>За хвост псевдопса дам тебе "Кровь камня":</text>
+	</string>
+	<string id="trofei_dialog_phrase_23">
+		<text>Вот тебе за это "Капли":</text>
+	</string>
+	<string id="trofei_dialog_phrase_24">
+		<text>За копыто кабана получи "Колючку"</text>
+	</string>
+	<string id="trofei_dialog_phrase_25">
+		<text>Вот тебе "Слизь" за нее:</text>
+	</string>
+	<string id="trofei_dialog_phrase_26">
+		<text>За тушканью голову даю один "Антирад":</text>
+	</string>
+	<string id="trofei_dialog_phrase_27">
+		<text>Лапа Бюрера - ценный трофей, получи за него "Огненный шар":</text>
+	</string>
+	<string id="trofei_dialog_phrase_28">
+		<text>За него дам "Каменный цветок":</text>
+	</string>
+	<string id="trofei_dialog_phrase_29">
+		<text>Да, очень ценный экземпляр. Возьми-ка этот "Кусок мяса" взамен:</text>
+	</string>
+	<string id="trofei_dialog_phrase_30">
+		<text>Ух ты, вот это удача! Спасибо, вот тебе артефакт "Вспышка" в награду:</text>
+	</string>
+	<string id="trofei_dialog_phrase_31">
+		<text>Матерый был? Сам завалил или помогли? Возьми-ка "Кристальную колючку" в награду:</text>
+	</string>
+	<string id="trofei_dialog_phrase_32">
+		<text>Да, редко где можно повстречать этих тварей. Вот тебе "Слизняк":</text>
+	</string>
+	<string id="trofei_dialog_phrase_33">
+		<text>Давай ее сюда, вот медикаменты в награду:</text>
+	</string>
+	<string id="trofei_dialog_phrase_34">
+		<text>Пригодиться, получай патроны, настоящему охотнику такие всегда сгодяться: </text>
+	</string>
+	<string id="trofei_dialog_phrase_35">
+		<text>Не, эту фигню себе оставь.</text>
+	</string>
+	<string id="trofei_dialog_phrase_36">
+		<text>Такого у меня нету.</text>
+	</string>
+
+</string_table>

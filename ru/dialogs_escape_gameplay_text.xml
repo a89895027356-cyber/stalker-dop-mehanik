@@ -1,0 +1,516 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="ogse_kuznetsov_phr_1">
+  <text>Ну, пропускаю я хабар за бабки через кордон, и что? Сам живу и другим жить даю, понял?</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_1">
+  <text>Да я понял.</text>
+  </string>
+ <string id="ogse_kuznetsov_phr_2">
+  <text>Слышь, умник, а ты вообще знаешь, какая у меня зарплата официально?</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_2">
+  <text>Догадываюсь.</text>
+  </string>
+ <string id="ogse_kuznetsov_phr_3">
+  <text>Вот ты попробуй на неё прожить, ага.</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_3">
+  <text>Прожить непросто.</text>
+  </string>
+ <string id="ogse_kuznetsov_phr_4">
+  <text>Так вот за эти слёзки мне полагается испытывать охренительное чувство гордости за своё дело, государство, правительство, чтоб его...</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_4">
+  <text>Ну и как, испытываешь?</text>
+  </string>
+ <string id="ogse_kuznetsov_phr_5">
+  <text>Начальники жируют, все как один с Зоны прибыли имеют! Так почему мне нельзя?!</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_5">
+  <text>Хороший вопрос.</text>
+  </string>
+ <string id="ogse_kuznetsov_phr_6">
+  <text>У военного какая задача? Выполнить приказ и выжить! И я выживаю как умею!</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_6">
+  <text>Это - способ выживания.</text>
+  </string>
+ <string id="ogse_kuznetsov_phr_7">
+  <text>Ёпрст, это ж какой звиздец кругом, одни уроды? Ещё чуток, и либо перестреляю всех, либо сам застрелюсь...</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_7">
+  <text>Точно звиздец. Ну бывай.</text>
+  </string>
+ <string id="ogse_kuznetsov_rep_0">
+  <text>Так ты, значит, за деньги пропускаешь?</text>
+  </string>
+ <string id="ogse_jokes_start_0">
+  <text>Ну что грустим? О чём думаем?</text>
+  </string>
+ <string id="ogse_jokes_pc14_0">
+  <text>Дай перевести дыхание. Передохну и ещё расскажу.</text>
+  </string>
+ <string id="dialogs_escape_0">
+  <text>Ну бывай. Спасибо, что повеселил.</text>
+  </string>
+ <string id="dialogs_escape_1">
+  <text>Каких только чудаков в зоне не встретишь.</text>
+  </string>
+ <string id="dialogs_escape_2">
+  <text>Смешно.</text>
+  </string>
+ <string id="dialogs_escape_3">
+  <text>Ну повеселил.</text>
+  </string>
+ <string id="dialogs_escape_4">
+  <text>Сталкерская мудрость: не лезь вперёд гайки в пекло.</text>
+  </string>
+ <string id="dialogs_escape_5">
+  <text>Ты однако перепил.</text>
+  </string>
+ <string id="dialogs_escape_6">
+  <text>Ну ты умеешь рассказывать.</text>
+  </string>
+ <string id="dialogs_escape_7">
+  <text>Слышал я эту историю.</text>
+  </string>
+ <string id="dialogs_escape_8">
+  <text>История с бородой.</text>
+  </string>
+ <string id="dialogs_escape_9">
+  <text>Он что, бывший военный?</text>
+  </string>
+ <string id="dialogs_escape_10">
+  <text>Ты ещё бутылку выпей и всю зону перебьёшь.</text>
+  </string>
+ <string id="dialogs_escape_11">
+  <text>Что такой суровый? Может что весёлое знаешь?</text>
+  </string>
+ <string id="dialogs_escape_12">
+  <text>Да так сразу не вспомню. Как вспомню, так и расскажу.</text>
+  </string>
+ <string id="dialogs_escape_13">
+  <text>Ну бывай. Спасибо, что повеселил.</text>
+  </string>
+ <string id="dialogs_escape_14">
+  <text>Да, блин, прикольно.</text>
+  </string>
+ <string id="dialogs_escape_15">
+  <text>Смешно.</text>
+  </string>
+ <string id="dialogs_escape_16">
+  <text>Ну повеселил.</text>
+  </string>
+ <string id="dialogs_escape_17">
+  <text>Да, смешной анекдот.</text>
+  </string>
+ <string id="dialogs_escape_18">
+  <text>Хороший анекдот. Надо запомнить.</text>
+  </string>
+ <string id="dialogs_escape_19">
+  <text>Ну ты умеешь рассказывать.</text>
+  </string>
+ <string id="dialogs_escape_20">
+  <text>Сталерская мудрость: "Пусть моется тот, кому лень чесаться."</text>
+  </string>
+ <string id="dialogs_escape_21">
+  <text>Старый добрый чёрный юмор.</text>
+  </string>
+ <string id="dialogs_escape_22">
+  <text>Мы все немного лошади.</text>
+  </string>
+ <string id="dialogs_escape_23">
+  <text>Эх, чёрный юмор.</text>
+  </string>
+ <string id="dialogs_escape_24">
+  <text>Да ты юморист.</text>
+  </string>
+ <string id="dialogs_escape_25">
+  <text>Такому приколисту лучше не попадаться.</text>
+  </string>
+ <string id="dialogs_escape_26">
+  <text>И на зоне про поручика вспомнил.</text>
+  </string>
+ <string id="dialogs_escape_27">
+  <text>Расскажи что-нибудь весёленькое</text>
+  </string>
+ <string id="dialogs_escape_28">
+  <text>Да так сразу не вспомню. Как вспомню, так и расскажу.</text>
+  </string>
+ <string id="dialogs_escape_29">
+  <text>Ну бывай. Спасибо, что повеселил.</text>
+  </string>
+ <string id="dialogs_escape_30">
+  <text>Да, блин, прикольно.</text>
+  </string>
+ <string id="dialogs_escape_31">
+  <text>Смешно.</text>
+  </string>
+ <string id="dialogs_escape_32">
+  <text>Ну повеселил.</text>
+  </string>
+ <string id="dialogs_escape_33">
+  <text>Да, смешной анекдот.</text>
+  </string>
+ <string id="dialogs_escape_34">
+  <text>Хороший анекдот. Надо запомнить.</text>
+  </string>
+ <string id="dialogs_escape_35">
+  <text>Ну ты умеешь рассказывать.</text>
+  </string>
+ <string id="dialogs_escape_36">
+  <text>Давно так не смеялся.</text>
+  </string>
+ <string id="dialogs_escape_37">
+  <text>Так ему и надо.</text>
+  </string>
+ <string id="dialogs_escape_38">
+  <text>Развеселил.</text>
+  </string>
+ <string id="dialogs_escape_39">
+  <text>Что-то и меня на хавчик пробило.</text>
+  </string>
+ <string id="dialogs_escape_40">
+  <text>Каких только побасёнок не выдумывают.</text>
+  </string>
+ <string id="dialogs_escape_41">
+  <text>Забавно.</text>
+  </string>
+ <string id="dialogs_escape_42">
+  <text>Для них мы и впрямь завтрак туриста.</text>
+  </string>
+ <string id="dialogs_escape_43">
+  <text>Больно молчалив ты, может веселого расскажешь чего?</text>
+  </string>
+ <string id="dialogs_escape_44">
+  <text>Как-нибудь потом расскажу. Дай передохнуть.</text>
+  </string>
+ <string id="dialogs_escape_45">
+  <text>Ладно. Спасибо, что повеселил.</text>
+  </string>
+ <string id="dialogs_escape_46">
+  <text>Да, блин, прикольно.</text>
+  </string>
+ <string id="dialogs_escape_47">
+  <text>Смешно.</text>
+  </string>
+ <string id="dialogs_escape_48">
+  <text>Ну повеселил.</text>
+  </string>
+ <string id="dialogs_escape_49">
+  <text>Да, смешной анекдот.</text>
+  </string>
+ <string id="dialogs_escape_50">
+  <text>Хороший анекдот. Надо запомнить.</text>
+  </string>
+ <string id="dialogs_escape_51">
+  <text>Ну ты умеешь рассказывать.</text>
+  </string>
+ <string id="dialogs_escape_52">
+  <text>Давно так не смеялся.</text>
+  </string>
+ <string id="dialogs_escape_53">
+  <text>Так ему и надо.</text>
+  </string>
+ <string id="dialogs_escape_54">
+  <text>Развеселил.</text>
+  </string>
+ <string id="dialogs_escape_55">
+  <text>Что-то и меня на хавчик пробило.</text>
+  </string>
+ <string id="dialogs_escape_56">
+  <text>Весело.</text>
+  </string>
+ <string id="dialogs_escape_57">
+  <text>Забавно.</text>
+  </string>
+ <string id="dialogs_escape_58">
+  <text>Ну ты рассказчик.</text>
+  </string>
+ <string id="dialogs_escape_59">
+  <text>Расскажи что-нибудь для поднятия настроения.</text>
+  </string>
+ <string id="dialogs_escape_60">
+  <text>А может тебе ещё что-нибудь поднять? Дай передохнуть.</text>
+  </string>
+ <string id="dialogs_escape_61">
+  <text>Ладно. Спасибо, что повеселил.</text>
+  </string>
+ <string id="dialogs_escape_62">
+  <text>Да, блин, прикольно.</text>
+  </string>
+ <string id="dialogs_escape_63">
+  <text>Смешно.</text>
+  </string>
+ <string id="dialogs_escape_64">
+  <text>Ты что, это же - его малая родина.</text>
+  </string>
+ <string id="dialogs_escape_65">
+  <text>Да, смешной анекдот.</text>
+  </string>
+ <string id="dialogs_escape_66">
+  <text>Хороший анекдот. Надо запомнить.</text>
+  </string>
+ <string id="dialogs_escape_67">
+  <text>Ну ты умеешь рассказывать.</text>
+  </string>
+ <string id="dialogs_escape_68">
+  <text>Давно так не смеялся.</text>
+  </string>
+ <string id="dialogs_escape_69">
+  <text>Так ему и надо.</text>
+  </string>
+ <string id="dialogs_escape_70">
+  <text>Интересно, а бывают псевдомандавошки?</text>
+  </string>
+ <string id="dialogs_escape_71">
+  <text>О, бл..., поменьше бы таких совпадений.</text>
+  </string>
+ <string id="dialogs_escape_72">
+  <text>Весело.</text>
+  </string>
+ <string id="dialogs_escape_73">
+  <text>Если бы был не в Зоне, подумал бы что это - белая горячка.</text>
+  </string>
+ <string id="dialogs_escape_74">
+  <text>Полтергейст этот - бывший сталкер.</text>
+  </string>
+ <string id="dialogs_escape_75">
+  <text>Грустно что-то, может расскажишь чего весёленькое?</text>
+  </string>
+ <string id="dialogs_escape_76">
+  <text>Как-нибудь потом расскажу. Дай передохнуть.</text>
+  </string>
+ <string id="dialogs_escape_77">
+  <text>Ладно. Спасибо, что повеселил.</text>
+  </string>
+ <string id="joke3_stalker_1_reply">
+  <text>Они бы ещё туда яйца псевдогиганта повесили.</text>
+  </string>
+ <string id="dialogs_escape_78">
+  <text>Смешно.</text>
+  </string>
+ <string id="dialogs_escape_79">
+  <text>Ну повеселил.</text>
+  </string>
+ <string id="dialogs_escape_80">
+  <text>Да, смешной анекдот.</text>
+  </string>
+ <string id="dialogs_escape_81">
+  <text>Хороший анекдот. Надо запомнить.</text>
+  </string>
+ <string id="dialogs_escape_82">
+  <text>Ну ты умеешь рассказывать.</text>
+  </string>
+ <string id="dialogs_escape_83">
+  <text>Давно так не смеялся.</text>
+  </string>
+ <string id="joke3_stalker_8_reply">
+  <text>Эх, мне бы хоть такую прибыль.</text>
+  </string>
+ <string id="joke3_stalker_9_reply">
+  <text>Ну вот, теперь знаю, откуда кровососы берутся.</text>
+  </string>
+ <string id="dialogs_escape_84">
+  <text>А что, жизненно.</text>
+  </string>
+ <string id="dialogs_escape_85">
+  <text>Весело.</text>
+  </string>
+ <string id="dialogs_escape_86">
+  <text>Забавно.</text>
+  </string>
+ <string id="dialogs_escape_87">
+  <text>Ну ты рассказчик.</text>
+  </string>
+ <string id="dialogs_escape_88">
+  <text>Погоди... Слышишь?... Черт, опять эта стая, что преследует меня от самой Свалки. Помоги отстреляться, не обижу.</text>
+  </string>
+ <string id="dialogs_escape_89">
+  <text>Хорошо. Да, похоже приближаются. Ну, ни пуха нам!</text>
+  </string>
+ <string id="dialogs_escape_90">
+  <text>Хорошо, показывай что у тебя есть.</text>
+  </string>
+ <string id="dialogs_escape_91">
+  <text>Здравствуй.</text>
+  </string>
+ <string id="dialogs_escape_92">
+  <text>Слышал, тебя с Грузовика Смерти притащили? Выглядишь не так уж плохо.</text>
+  </string>
+ <string id="dialogs_escape_93">
+  <text>Да, повезло, что тут говорить. А ты кто вообще? Понимаешь с мозгами пока не всё хорошо, плохо помню детали.</text>
+  </string>
+ <string id="esc_quardstory_part3">
+  <text>Я наёмник, в Зоне почти три года, охраняю Сидоровича, много кто хочет посягнуть на его добро, вот и нанял меня. Платит хорошо и харчами обеспечивает, работа не сложная, но напрягаюсь часто!</text>
+  </string>
+ <string id="dialogs_escape_94">
+  <text>Вот ты говоришь: долго в Зоне, наверняка у тебя есть история которую можно послушать.</text>
+  </string>
+ <string id="dialogs_escape_95">
+  <text>Ну, ну, а дальше?</text>
+  </string>
+ <string id="dialogs_escape_96">
+  <text>Мне понравилось, будет что вспомнить.</text>
+  </string>
+ <string id="dialogs_escape_97">
+  <text>Ну ты сказочник, думаешь я поверил?</text>
+  </string>
+ <string id="dialogs_escape_98">
+  <text>Ну бывай, Счастливчик. Удачи!</text>
+  </string>
+ <string id="dialogs_escape_99">
+  <text>Слушай, ты не знаешь, почему мне вдруг захотелось тебя завалить?</text>
+  </string>
+ <string id="dialogs_escape_100">
+  <text>И тебе удачи.</text>
+  </string>
+ <string id="dialogs_escape_101">
+  <text>Ладно, я пошутил. Бывай!</text>
+  </string>
+ <string id="dialogs_escape_102">
+  <text>Что-то худо мне...</text>
+  </string>
+ <string id="dialogs_escape_103">
+  <text>А что такое?</text>
+  </string>
+ <string id="dialogs_escape_104">
+  <text>Да понимаешь... Перед глазами всё плывёт, двоится... голова раскалывается... мутит...</text>
+  </string>
+ <string id="dialogs_escape_105">
+  <text>Ага! И твари разные из-под каждого куста выпрыгивают? И не поймёшь - настоящие или нет?</text>
+  </string>
+ <string id="dialogs_escape_106">
+  <text>Во-во!</text>
+  </string>
+ <string id="dialogs_escape_107">
+  <text>Хех! Да ты как вчера в Зону свалился.</text>
+  </string>
+ <string id="dialogs_escape_108">
+  <text>Считай, что так оно и есть.</text>
+  </string>
+ <string id="dialogs_escape_109">
+  <text>Да, понятно.</text>
+  </string>
+ <string id="dialogs_escape_110">
+  <text>Да совсем хреново... Голоса какие-то, кажется всё чего-то... Голова гудит, как колокол...</text>
+  </string>
+ <string id="dialogs_escape_111">
+  <text>И что ты обычно делаешь в это время?</text>
+  </string>
+ <string id="dialogs_escape_112">
+  <text>Да мутанты...кто. Я по ним стреляю, а они исчезают. Не падают...не умирают, просто исчезают...растворяются...</text>
+  </string>
+ <string id="dialogs_escape_113">
+  <text>Бывает тут такое. Либо после выброса, либо возле пси-зоны. Ничего привыкнешь - здесь это еще не самая плохая вешь.</text>
+  </string>
+ <string id="dialogs_escape_114">
+  <text>Да фантомы появляются, иногда даже сквозь стены проходят. Откуда же они берутся?</text>
+  </string>
+ <string id="dialogs_escape_115">
+  <text>Не тебе одному худо. У нашего брата сейчас голова болит. Я в такие моменты стараюсь поменьше думать головой и побольше - спиной.</text>
+  </string>
+ <string id="dialogs_escape_116">
+  <text>А почему поменьше головой?</text>
+  </string>
+ <string id="dialogs_escape_117">
+  <text>Потому что, во-первых, голова просто болит, а во-вторых, говорят, что фантомы - это порождения наших мыслей. Вот и стараюсь поменьше думать.</text>
+  </string>
+ <string id="dialogs_escape_118">
+  <text>Ну а почему спиной побольше?</text>
+  </string>
+ <string id="dialogs_escape_119">
+  <text>А спиной нужно думать, чтобы в живых остаться. Иначе фантомы твои мозги так переформатируют, что зомби станешь, а то и помрёшь вовсе.</text>
+  </string>
+ <string id="dialogs_escape_120">
+  <text>Так это... сам знаешь, что после после выброса такая хрень случается. Слушай, а у тебя водки не найдется, чтобы этот кошмар пережить?</text>
+  </string>
+ <string id="dialogs_escape_121">
+  <text>Отчего же, бери дружище, угощайся. Может, и ты меня когда-нибудь выручишь.</text>
+  </string>
+ <string id="dialogs_escape_122">
+  <text>Извини, браток - нет у меня водки.</text>
+  </string>
+ <string id="dialogs_escape_123">
+  <text>Ну, спасибо - удружил. Держи консервы.</text>
+  </string>
+ <string id="dialogs_escape_124">
+  <text>Хороший ты человек. Возьми-ка от меня подарочек.</text>
+  </string>
+ <string id="dialogs_escape_125">
+  <text>Спасибо друг.</text>
+  </string>
+ <string id="dialogs_escape_126">
+  <text>Ну, спасибо. Чем бы тебя отблагодарить? Вот, держи "Медузу".</text>
+  </string>
+ <string id="dialogs_escape_127">
+  <text>Ой, бл.., выручил. Век не забуду. Возьми от меня в благодарность "Каменный цветок".</text>
+  </string>
+ <string id="dialogs_escape_128">
+  <text>И тебе спасибо.</text>
+  </string>
+ <string id="dialogs_escape_129">
+  <text>Не за что.</text>
+  </string>
+ <string id="dialogs_escape_130">
+  <text>Уважаммй, уважмй, фуфы у мня к вам просьба душевного хрктера, я вас очень, вы понимаете ну очнь прошу помчь мне в этм деле.</text>
+  </string>
+ <string id="dialogs_escape_131">
+  <text>Что тебе нужно, выживший с Грузовика Смерти?</text>
+  </string>
+ <string id="dialogs_escape_132">
+  <text>Да так, ничего. Просто развезло меня от водки.</text>
+  </string>
+ <string id="dialogs_escape_133">
+  <text>Да хандра на меня нашла. Составь мне компанию. У меня ещё водка осталась.</text>
+  </string>
+ <string id="dialogs_escape_134">
+  <text>Ну отчего же не угоститься. И я не прочь расслабиться.</text>
+  </string>
+ <string id="dialogs_escape_135">
+  <text>Спасибо. Но не до неё сейчас.</text>
+  </string>
+ <string id="dialogs_escape_136">
+  <text>Ну как знаешь.</text>
+  </string>
+ <string id="dialogs_escape_137">
+  <text>Угощайся.</text>
+  </string>
+ <string id="dialogs_escape_138">
+  <text>А ты знаешь, салага, что мой дедушка до 106 лет дожил и ничего!</text>
+  </string>
+ <string id="dialogs_escape_139">
+  <text>Он что, ел тушёнку, с колбасой и пил водку?</text>
+  </string>
+ <string id="dialogs_escape_140">
+  <text>Нет, он не лез в чужие дела.</text>
+  </string>
+ <string id="dialogs_escape_141">
+  <text>Отвали отсюда.</text>
+  </string>
+ <string id="dialogs_escape_142">
+  <text>Понял, ухожу.</text>
+  </string>
+ <string id="dialogs_escape_143">
+  <text>А не пошёл-ка ты куда подальше, придурок.</text>
+  </string>
+ <string id="dialogs_escape_144">
+  <text>Понятно. Ещё пояснения будут?</text>
+  </string>
+ <string id="dialogs_escape_145">
+  <text>Хорошо, уже иду.</text>
+  </string>
+ <string id="dialogs_escape_146">
+  <text>Какая услуга?</text>
+  </string>
+ <string id="dialogs_escape_147">
+  <text>Уже иду.</text>
+  </string>
+ <string id="dialogs_escape_148">
+  <text>Меченый, иди к торговцу! Он тебя звал.</text>
+  </string>
+ <string id="dialogs_escape_149">
+  <text>Уже иду.</text>
+  </string>
+ </string_table>

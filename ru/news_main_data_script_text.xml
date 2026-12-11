@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="news_main_data_0">
+  <text>Связь восстановлена.</text>
+  </string>
+ <string id="news_main_data_1">
+  <text>Приём сигнала возобновлён.</text>
+  </string>
+ <string id="news_main_data_2">
+  <text>Подключение к сети...</text>
+  </string>
+ <string id="news_main_data_3">
+  <text>Подключение к серверу...</text>
+  </string>
+ <string id="news_main_data_4">
+  <text>Нет подключения к серверу.</text>
+  </string>
+ <string id="news_main_data_5">
+  <text>Связь прервана.</text>
+  </string>
+ <string id="news_main_data_6">
+  <text>Прием невозможен, связь потеряна.</text>
+  </string>
+ <string id="news_main_data_7">
+  <text>Сигнал отсутствует.</text>
+  </string>
+ <string id="news_main_data_8">
+  <text>%c[255,0,255,0]PDA\n%c[default]</text>
+  </string>
+ <string id="news_main_data_9">
+  <text>%c[255,0,255,0]PDA\n%c[default]</text>
+  </string>
+ </string_table>
