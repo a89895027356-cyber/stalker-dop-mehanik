@@ -1,66 +1,66 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="mamay_name">
-    <text>Мамай</text>
+    <text>РњР°РјР°Р№</text>
   </string>
   <string id="new_krot_name">
-    <text>Крот</text>
+    <text>РљСЂРѕС‚</text>
   </string>
   <string id="sufferot_name">
-    <text>Сафферот</text>
+    <text>РЎР°С„С„РµСЂРѕС‚</text>
   </string>
   <string id="bar_izlom_name">
-    <text>Бомж</text>
+    <text>Р‘РѕРјР¶</text>
   </string>
   <string id="jekan_name">
-    <text>Жекан</text>
+    <text>Р–РµРєР°РЅ</text>
   </string>
   <string id="dusty_name">
-    <text>Пыльный</text>
+    <text>РџС‹Р»СЊРЅС‹Р№</text>
   </string>
   <string id="albert_name">
-    <text>Альберт А.</text>
+    <text>РђР»СЊР±РµСЂС‚ Рђ.</text>
   </string>
   <string id="yuriy_name">
-    <text>Юрий</text>
+    <text>Р®СЂРёР№</text>
   </string>
   <string id="shaman_name">
-    <text>Шаман</text>
+    <text>РЁР°РјР°РЅ</text>
   </string>
   <string id="iskatel_11_name">
-    <text>Сказочник</text>
+    <text>РЎРєР°Р·РѕС‡РЅРёРє</text>
   </string>
   <string id="iskatel_12_name">
-    <text>Сухой</text>
+    <text>РЎСѓС…РѕР№</text>
   </string>
   <string id="iskatel_9_name">
-    <text>Зеленый</text>
+    <text>Р—РµР»РµРЅС‹Р№</text>
   </string>
   <string id="iskatel_10_name">
-    <text>Романтик</text>
+    <text>Р РѕРјР°РЅС‚РёРє</text>
   </string>
   <string id="stalker_otshelnik_name">
-    <text>Отшельник</text>
+    <text>РћС‚С€РµР»СЊРЅРёРє</text>
   </string>
   <string id="stalker_sinyak_name">
-    <text>Синяк</text>
+    <text>РЎРёРЅСЏРє</text>
   </string>
   <string id="ahmet_stalker_name">
-    <text>Ахмет</text>
+    <text>РђС…РјРµС‚</text>
   </string>
   <string id="bar_sniper_name">
-    <text>Неизвестный</text>
+    <text>РќРµРёР·РІРµСЃС‚РЅС‹Р№</text>
   </string>
   <string id="knop_stalker_name">
-    <text>Кнопыч</text>
+    <text>РљРЅРѕРїС‹С‡</text>
   </string>
   <string id="vardok_stalker_name">
-    <text>Вардок</text>
+    <text>Р’Р°СЂРґРѕРє</text>
   </string>
   <string id="bar_bar_hunter_bio">
-    <text>Добродушный весельчак, единственная его проблема это то, что умеет стрелять только из охотничьего ружья. Остальное даже не пробует. Недавно попал в передрягу на Дикой территории и потерял там свое фамильное ружье. Теперь околачивается в баре, надеется, что кто-то вернет ему его ружье.</text>
+    <text>Р”РѕР±СЂРѕРґСѓС€РЅС‹Р№ РІРµСЃРµР»СЊС‡Р°Рє, РµРґРёРЅСЃС‚РІРµРЅРЅР°СЏ РµРіРѕ РїСЂРѕР±Р»РµРјР° СЌС‚Рѕ С‚Рѕ, С‡С‚Рѕ СѓРјРµРµС‚ СЃС‚СЂРµР»СЏС‚СЊ С‚РѕР»СЊРєРѕ РёР· РѕС…РѕС‚РЅРёС‡СЊРµРіРѕ СЂСѓР¶СЊСЏ. РћСЃС‚Р°Р»СЊРЅРѕРµ РґР°Р¶Рµ РЅРµ РїСЂРѕР±СѓРµС‚. РќРµРґР°РІРЅРѕ РїРѕРїР°Р» РІ РїРµСЂРµРґСЂСЏРіСѓ РЅР° Р”РёРєРѕР№ С‚РµСЂСЂРёС‚РѕСЂРёРё Рё РїРѕС‚РµСЂСЏР» С‚Р°Рј СЃРІРѕРµ С„Р°РјРёР»СЊРЅРѕРµ СЂСѓР¶СЊРµ. РўРµРїРµСЂСЊ РѕРєРѕР»Р°С‡РёРІР°РµС‚СЃСЏ РІ Р±Р°СЂРµ, РЅР°РґРµРµС‚СЃСЏ, С‡С‚Рѕ РєС‚Рѕ-С‚Рѕ РІРµСЂРЅРµС‚ РµРјСѓ РµРіРѕ СЂСѓР¶СЊРµ.</text>
   </string>
   <string id="bar_crazy_veterans_lucky_0_name">
-    <text>Ошпаренный</text>
+    <text>РћС€РїР°СЂРµРЅРЅС‹Р№</text>
   </string>
 </string_table>
