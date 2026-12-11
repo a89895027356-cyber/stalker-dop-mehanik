@@ -1,12 +1,12 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
   <string id="pazuk_infa_name">
-    <text>Записка Пацюка. Да пошли они все.</text>
+    <text>Р—Р°РїРёСЃРєР° РџР°С†СЋРєР°. Р”Р° РїРѕС€Р»Рё РѕРЅРё РІСЃРµ.</text>
   </string>
   <string id="dlinniy_infa_name">
-    <text>Отчет Длинного. Друзья и враги.</text>
+    <text>РћС‚С‡РµС‚ Р”Р»РёРЅРЅРѕРіРѕ. Р”СЂСѓР·СЊСЏ Рё РІСЂР°РіРё.</text>
   </string>
   <string id="mahno_taynik_name">
-    <text>Тайник Махновца.</text>
+    <text>РўР°Р№РЅРёРє РњР°С…РЅРѕРІС†Р°.</text>
   </string>
 </string_table>
