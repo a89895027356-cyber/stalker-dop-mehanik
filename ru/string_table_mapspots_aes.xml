@@ -1,42 +1,42 @@
 	<string id="aes_btr1">
-		<text>«Броненосец-1»</text>
+		<text>В«Р‘СЂРѕРЅРµРЅРѕСЃРµС†-1В»</text>
 	</string>
 	<string id="aes_btr2">
-		<text>«Броненосец-2»</text>
+		<text>В«Р‘СЂРѕРЅРµРЅРѕСЃРµС†-2В»</text>
 	</string>
 	<string id="aes_btr3">
-		<text>«Броненосец-3»</text>
+		<text>В«Р‘СЂРѕРЅРµРЅРѕСЃРµС†-3В»</text>
 	</string>
 	<string id="aes_grif">
-		<text>«Гриф»</text>
+		<text>В«Р“СЂРёС„В»</text>
 	</string>
 	<string id="aes_korshun">
-		<text>«Коршун»</text>
+		<text>В«РљРѕСЂС€СѓРЅВ»</text>
 	</string>
 	<string id="aes_kvartet">
-		<text>«Квартет»</text>
+		<text>В«РљРІР°СЂС‚РµС‚В»</text>
 	</string>
 	<string id="aes_lun">
-		<text>«Лунь»</text>
+		<text>В«Р›СѓРЅСЊВ»</text>
 	</string>
 	<string id="aes_pustelga">
-		<text>«Пустельга»</text>
+		<text>В«РџСѓСЃС‚РµР»СЊРіР°В»</text>
 	</string>
 	<string id="aes_sapsan">
-		<text>«Сапсан»</text>
+		<text>В«РЎР°РїСЃР°РЅВ»</text>
 	</string>
 	<string id="aes_sarcofag_hint">
-		<text>Вход в Саркофаг</text>
+		<text>Р’С…РѕРґ РІ РЎР°СЂРєРѕС„Р°Рі</text>
 	</string>
 	<string id="aes_sokol">
-		<text>«Сокол»</text>
+		<text>В«РЎРѕРєРѕР»В»</text>
 	</string>
 	<string id="aes_sova">
-		<text>«Сова»</text>
+		<text>В«РЎРѕРІР°В»</text>
 	</string>
 	<string id="aes_yastreb">
-		<text>«Ястреб»</text>
+		<text>В«РЇСЃС‚СЂРµР±В»</text>
 	</string>
 <string id="sar_warlab_hint">
-		<text>Встретиться с О-Сознанием</text>
+		<text>Р’СЃС‚СЂРµС‚РёС‚СЊСЃСЏ СЃ Рћ-РЎРѕР·РЅР°РЅРёРµРј</text>
 	</string>
