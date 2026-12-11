@@ -28,54 +28,57 @@
     <text>radar deactivate</text>
   </string>
   <string id="journal_after_agroprom_documents_name">
-    <text>Даные из ПДА Круглова</text>
+    <text>Data from Kruglov's PDA</text>
   </string>
   <string id="kruglov_infa_name">
-    <text>Даные из ПДА Волкодава</text>
+    <text>Data from Wolfhound's PDA</text>
   </string>
   <string id="volkodav_infa_name">
-    <text>Даные из ПДА Арни</text>
+    <text>Data from Arnie's PDA</text>
   </string>
   <string id="ubit_bastu_name">
-    <text>Записная книжка Зеленого. Иногда надо быть жестоким.</text>
+    <text>Green's notebook. Sometimes you have to be cruel.</text>
   </string>
   <string id="zeleniy_infa_name">
-    <text>Блокнот Романтика. Дайте мне понять.</text>
+    <text>Romantik's notepad. Please let me know.</text>
   </string>
   <string id="romantik_infa_name">
-    <text>Рукопись Сказочника. Нервы.</text>
+    <text>Storyteller's manuscript. Nerves</text>
   </string>
   <string id="skazochnik_infa_name">
-    <text>Заметки Сухого. По имени смерть.</text>
+    <text>Notes of Sukhoi. By the name of death.</text>
   </string>
   <string id="new_krot_shron_1_name">
-    <text>Крот. Наводка №1</text>
+    <text>Mole. Tip #1</text>
   </string>
   <string id="new_krot_shron_2_name">
-    <text>Крот. Наводка №2</text>
+    <text>Mole. Tip #2</text>
   </string>
   <string id="new_krot_shron_3_name">
-    <text>Крот. Наводка №3</text>
+    <text>Mole. Tip #3</text>
   </string>
   <string id="new_krot_shron_4_name">
-    <text>Крот. Наводка №4</text>
+    <text>Mole. Tip #4</text>
   </string>
   <string id="new_krot_shron_5_name">
-    <text>Крот. Наводка №5</text>
+    <text>Mole. Tip #5</text>
   </string>
   <string id="shaman_navodka_1_name">
-    <text>Шаман. Наводка 1</text>
+    <text>Shaman. Tip #1</text>
+  </string>
+  <string id="shaman_navodka_1_name">
+    <text>Shaman. Tip #2</text>
   </string>
   <string id="shaman_navodka_2_name">
-    <text>Шаман. Наводка 2</text>
+    <text>Shaman. Tip #3</text>
   </string>
   <string id="shaman_navodka_3_name">
-    <text>Шаман. Наводка 3</text>
+    <text>Shaman. Tip #4</text>
   </string>
   <string id="shaman_navodka_4_name">
-    <text>Шаман. Наводка 4</text>
+    <text>Shaman. Tip #5</text>
   </string>
   <string id="shaman_navodka_5_name">
-    <text>Шаман. Наводка 5</text>
+    <text>The Wanderer's Cipher</text>
   </string>
 </string_table>

@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="red_shuhart_name">
-    <text>Рэд Шухарт</text>
+    <text>Redrick "Red" Schuhart</text>
   </string>
   <string id="aes_Monolit_specnaz_rg6_bio">
-    <text>Боевик группировки "Монолит". Хорошо экипирован. Детальная информация отсутствует.</text>
+    <text>Militant from the Monolith group. Well equipped. No details available.</text>
   </string>
   <string id="aes_Monolit_sniper_gauss_bio">
-    <text>Сталкер группировки "Монолит". Детальная информация отсутствует.</text>
+    <text>Stalker from the Monolith group. No details available.</text>
   </string>
   <string id="aes_Monolit_master_bio">
-    <text>Хранитель группировки "Монолит". Лучше держаться от него подальше. Детальная информация отсутствует.</text>
+    <text>Sentinel of the Monolith group. Better stay away from him. No details available.</text>
   </string>
   <string id="aes_x_bio">
-    <text>Рядовой солдат. Детальная информация отсутствует.</text>
+    <text>Regular private in the Ukrainian Army. No details available.</text>
   </string>
   <string id="aes_x_2_bio">
-    <text>Рядовой солдат. Детальная информация отсутствует.</text>
+    <text>Regular private in the Ukrainian Army. No details available.</text>
   </string>
 </string_table>

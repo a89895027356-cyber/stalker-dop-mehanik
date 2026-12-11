@@ -1,66 +1,66 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="mamay_name">
-    <text>Мамай</text>
+    <text>Mamay</text>
   </string>
   <string id="new_krot_name">
-    <text>Крот</text>
+    <text>Mole</text>
   </string>
   <string id="sufferot_name">
-    <text>Сафферот</text>
+    <text>Suffereth</text>
   </string>
   <string id="bar_izlom_name">
-    <text>Бомж</text>
+    <text>Vagabond</text>
   </string>
   <string id="jekan_name">
-    <text>Жекан</text>
+    <text>Gekan</text>
   </string>
   <string id="dusty_name">
-    <text>Пыльный</text>
+    <text>Dusty</text>
   </string>
   <string id="albert_name">
-    <text>Альберт А.</text>
+    <text>Albert A.</text>
   </string>
   <string id="yuriy_name">
-    <text>Юрий</text>
+    <text>Yuri</text>
   </string>
   <string id="shaman_name">
-    <text>Шаман</text>
+    <text>Shaman</text>
   </string>
   <string id="iskatel_11_name">
-    <text>Сказочник</text>
+    <text>Storyteller</text>
   </string>
   <string id="iskatel_12_name">
-    <text>Сухой</text>
+    <text>Dry</text>
   </string>
   <string id="iskatel_9_name">
-    <text>Зеленый</text>
+    <text>Green</text>
   </string>
   <string id="iskatel_10_name">
-    <text>Романтик</text>
+    <text>Romantic</text>
   </string>
   <string id="stalker_otshelnik_name">
-    <text>Отшельник</text>
+    <text>Hermit</text>
   </string>
   <string id="stalker_sinyak_name">
-    <text>Синяк</text>
+    <text>Bruise</text>
   </string>
   <string id="ahmet_stalker_name">
-    <text>Ахмет</text>
+    <text>Ahmet</text>
   </string>
   <string id="bar_sniper_name">
-    <text>Неизвестный</text>
+    <text>Unknown</text>
   </string>
   <string id="knop_stalker_name">
-    <text>Кнопыч</text>
+    <text>Knopik</text>
   </string>
   <string id="vardok_stalker_name">
-    <text>Вардок</text>
+    <text>Vardock</text>
   </string>
   <string id="bar_bar_hunter_bio">
-    <text>Добродушный весельчак, единственная его проблема это то, что умеет стрелять только из охотничьего ружья. Остальное даже не пробует. Недавно попал в передрягу на Дикой территории и потерял там свое фамильное ружье. Теперь околачивается в баре, надеется, что кто-то вернет ему его ружье.</text>
+    <text>Good-natured, cheerful guy whose only problem is that he can't shoot from anything other than a hunting rifle. Hunter hasn't even tried any other guns lately. He recently got into a scrap in the Wild Territory and lost his family rifle. Now he is lounging about in the bar hoping that someone will give him his rifle back.</text>
   </string>
   <string id="bar_crazy_veterans_lucky_0_name">
-    <text>Ошпаренный</text>
+    <text>Scalded</text>
   </string>
 </string_table>

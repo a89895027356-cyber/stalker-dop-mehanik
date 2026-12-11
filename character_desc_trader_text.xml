@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="military_trader_name">
-    <text>Прапорщик Задов</text>
+    <text>Warrant officer Zadov</text>
   </string>
   <string id="bandit_trader_name">
-    <text>Барыга</text>
+    <text>Profiteer</text>
   </string>
   <string id="monolit_trader_name">
-    <text>Фурхад</text>
+    <text>Furkhad</text>
   </string>
   <string id="merc_trader_name">
-    <text>Голландец</text>
+    <text>Dutchman</text>
   </string>
 </string_table>

@@ -1,794 +1,613 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="actor_break_dialog_0">
-		<text>До встречи!</text>
+		<text>See you!</text>
 	</string>
 	<string id="actor_help_wounded_0">
-		<text>Как ты?</text>
+		<text>Are you alright?</text>
 	</string>
 	<string id="actor_help_wounded_1">
-		<text>Хреново мне, не видишь что ли? Нужна аптечка или хотя бы бинт.</text>
+		<text>I'm hurt damn it, don't you see that? I need a medkit or at least a bandage.</text>
 	</string>
 	<string id="actor_help_wounded_11">
-		<text>Держи аптечку.</text>
+		<text>Here, take this medkit.</text>
 	</string>
 	<string id="actor_help_wounded_111">
-		<text>Спасибо, брат, не забуду.</text>
+		<text>Thanks bro, I won't forget it.</text>
 	</string>
 	<string id="actor_help_wounded_12">
-		<text>Держи бинт.</text>
+		<text>Here, take this bandage.</text>
 	</string>
 	<string id="actor_help_wounded_13">
-		<text>Извини, ничего нет.</text>
+		<text>Sorry, I don't have any.</text>
 	</string>
 	<string id="actor_help_wounded_131">
-		<text>Как же ты в Зоне ходишь? Зацепит тебя какая-то зараза, а ты даже вылечить себя не сможешь.</text>
+		<text>So how do you go around the Zone then? What if you're infected or something? You won't even be able to heal yourself!</text>
 	</string>
 	<string id="actor_help_wounded_14">
-		<text>Хех, что ж ты так? Извини, свои я тебе не дам, иначе сам останусь ни с чем.</text>
+		<text>Sorry man. But if I give you mine I won't have any left for myself.</text>
 	</string>
 	<string id="actor_help_wounded_141">
-		<text>Твоё дело, но не думай, что это делает тебе чести.</text>
+		<text>It's your business, but it doesn't do you any good.</text>
 	</string>
 	<string id="hello_dialog_2">
-		<text>Привет!</text>
+		<text>Hey!</text>
 	</string>
 	<string id="hello_dialog_3">
-		<text>Слышь, браток, помоги!</text>
+		<text>Help me out, would you?</text>
 	</string>
-	
+
 <!-- COMPANION STALKER -->	
-	
 	<string id="companion_release_dialog_0">
-		<text>Спасибо тебе, дружище. Дальше один пойду.</text>
+		<text>Thanks, buddy. Now I'm on my own..</text>
 	</string>	
-	
 	<string id="companion_release_dialog_1">
-		<text>И тебе спасибо. Удачи.</text>
+		<text>Thanks. Good luck.</text>
 	</string>
-
 	<string id="companion_hire_dialog_0">
-		<text>Не желаешь составить мне компанию?</text>
+        <text>Would you like to accompany me?</text>
 	</string>	
-	
 	<string id="companion_hire_dialog_1">
-		<text>Отчего бы и не составить. Я согласен.</text>
+        <text>Why not. I agree.</text>
 	</string>
-
 	<string id="companion_hire_dialog_2">
-		<text>Извини, у меня другие планы.</text>
+        <text>Sorry, I've got other plans.</text>
 	</string>
 
 	<string id="companion_hire_dialog_3">
-		<text>Не, ну тебя нахрен, я боюсь с тобой идти.</text>
+		<text>No, I'm afraid to go with you.</text>
 	</string>
 
 	<string id="companion_hire_dialog_4">
-		<text>Шел бы ты к черту, Меченый, с тобой еще никто назад не возвращался. Ищи себе отмычек в другом месте.</text>
+		<text>Go to hell, Marked One, no one ever returned from your journeys. Find a fool for yourself in some other places.</text>
 	</string>
 
 	<string id="companion_hire_dialog_5">
-		<text>Извини, но не могу. Устал я мотаться по Зоне, передохнуть мне надо.</text>
+		<text>Sorry, I can't. Just tired of wandering about the Zone, need to get some rest.</text>
 	</string>
 
 	<string id="companion_hire_dialog_6">
-		<text>Не, парниша, зелен ты еще со мной в Зону ходить. Не потянешь, уж не обижайся.</text>
+		<text>No, man, you're too green. Sorry, but you're not able to handle it.</text>
 	</string>
 
 	<string id="companion_hire_dialog_7">
-		<text>Не, Меченый, я с тобой боюсь идти. Ты в такие закоулки Зоны лазишь, где я и часа не продержусь. Разве что отмычкой поработаю... Лучше уж я сам тут пока, на мелкой воде. Глядишь, и хабарка найду, и жив останусь.</text>
+		<text>No, Marked One, I'm afraid to go with you. You're exploring such places, where I won't last even an hour. Don't want to die... I'd better just hang around here for a while, just to be safe.</text>
 	</string>
-
 	<string id="companion_hire_dialog_8">
-		<text>Нет, с тобой и так уже достаточно народу, ни к чему толпами по Зоне бродить, не любит она этого.</text>
+		<text>You have big company already. It's no good to wander in the Zone in crowds.</text>
 	</string>
-
 	<string id="companion_hire_dialog_9">
-		<text>Меченый, ты уж не обижайся, но пока ты не из наших -  у нас с тобой общих дел быть не может.</text>
+		<text>Marked One, I can't have business with you while you're not one of us. No offence.</text>
 	</string>
-
 	<string id="companion_management_dialog_0">
-		<text>Давай обсудим нашу тактику.</text>
+        <text>Listen to my command.</text>
 	</string>
-
 	<string id="companion_management_dialog_1">
-		<text>Я слушаю.</text>
+        <text>I'm listening.</text>
 	</string>
 
 	<string id="companion_management_dialog_2">
-		<text>Следуй за мной.</text>
+		<text>Follow me.</text>
 	</string>
-
 	<string id="companion_management_dialog_3">
-		<text>Как мне при этом себя вести?</text>
+		<text>How should I act?</text>
 	</string>
-
 	<string id="companion_management_dialog_4">
-		<text>Просто иди за мной и будь настороже.</text>
+		<text>Just follow me and be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_5">
-		<text>Иди за мной и старайся подпустить врага поближе.</text>
+		<text>Follow me and look for close encounters.</text>
 	</string>
-
 	<string id="companion_management_dialog_6">
-		<text>Иди за мной и атакуй только при самой крайней необходимости.</text>
+		<text>Follow me and try to avoid fighting.</text>
 	</string>	
-	
 	<string id="companion_management_dialog_7">
-		<text>Жди здесь.</text>
+		<text>Wait here.</text>
 	</string>
-
 	<string id="companion_management_dialog_8">
-		<text>Как мне при этом себя вести?</text>
+		<text>How should I act?</text>
 	</string>
-
 	<string id="companion_management_dialog_9">
-		<text>Просто жди здесь и будь настороже.</text>
+		<text>Wait here and be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_10">
-		<text>Жди здесь и старайся подпустить врага поближе.</text>
+		<text>Wait here and look for close encounters.</text>
 	</string>
-
 	<string id="companion_management_dialog_11">
-		<text>Жди здесь и атакуй только при самой крайней необходимости.</text>
+		<text>Wait here and don't attack enemies first.</text>
 	</string>
-
 	<string id="companion_management_dialog_12">
-		<text>Крадись за мной.</text>
+		<text>Follow me.</text>
 	</string>
-
 	<string id="companion_management_dialog_13">
-		<text>Как мне при этом себя вести?</text>
+		<text>How should I act?</text>
 	</string>
-
 	<string id="companion_management_dialog_14">
-		<text>Просто крадись за мной и будь настороже.</text>
+		<text>Follow me crouching and be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_15">
-		<text>Крадись за мной и старайся подпустить врага поближе.</text>
+		<text>Follow me crouching and look for close encounters.</text>
 	</string>
-
 	<string id="companion_management_dialog_16">
-		<text>Крадись за мной и атакуй только при самой крайней необходимости.</text>
+		<text>Follow me crouching and don't attack enemies first.</text>
 	</string>
-
 	<string id="companion_management_dialog_17">
-		<text>Спрячься здесь.</text>
+		<text>Hide here.</text>
 	</string>
-
 	<string id="companion_management_dialog_18">
-		<text>Как мне при этом себя вести?</text>
+		<text>How should I act?</text>
 	</string>
-
 	<string id="companion_management_dialog_19">
-		<text>Просто спрячься здесь и будь настороже.</text>
+		<text>Hide here and be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_20">
-		<text>Спрячься здесь и старайся подпустить врага поближе.</text>
+		<text>Hide here and look for close encounters.</text>
 	</string>
-
 	<string id="companion_management_dialog_21">
-		<text>Спрячься здесь и атакуй только при самой крайней необходимости.</text>
+		<text>Hide here and don't attack enemies first.</text>
 	</string>	
 	
 	<!-- COMPANION DOLG -->
-	
 	<string id="companion_release_dialog_dolg_0">
-		<text>Спасибо за службу, боец. Свободен!</text>
+		<text>Thanks for serving, soldier. At ease!</text>
 	</string>	
-	
 	<string id="companion_release_dialog_dolg_1">
-		<text>Служу Долгу!</text>
+		<text>Serving Duty!</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_0">
-		<text>Боец, вместе повоюем?</text>
+		<text>Soldier, want to fight together?</text>
 	</string>	
-	
 	<string id="companion_hire_dialog_dolg_1">
-		<text>Так точно. Ожидаю ваших распоряжений.</text>
+		<text>Affirmative. Waiting for your commands.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_2">
-		<text>Нет, Меченый, у меня задание, занят я.</text>
+		<text>No, Marked One, I'm on a mission.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_3">
-		<text>Извини, не пойду. Бойцы про тебя всякое рассказывают...</text>
+		<text>Sorry, I can't. There're some rumors about you...</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_4">
-		<text>Нет уж, Меченый, о тебе дурная слава ходит. Ты каждый раз в одиночку возвращаешься, а жить всем охота.</text>
+		<text>No way, Marked One, you always return alone. I don't want to die.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_5">
-		<text>Извини, но не могу. Передохнуть мне надо после вылазок, умаялся монстров валить.</text>
+		<text>Sorry, I can't. Very tired, need rest.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_6">
-		<text>Меченый, тебе со мной в Зону идти опыта не хватит. Научись сначала монстров валить как следует, да звание получи повыше.</text>
+		<text>Marked One, you can't go with me. Gain some experience first, then we'll talk.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_7">
-		<text>Не пойду, уж не обижайся. Опыта у меня маловато с тобой тягаться - ты боец закаленный, я салага по сравнению с тобой.</text>
+		<text>No, thanks. Your experience is way bigger than mine.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_8">
-		<text>Нет, с тобой и так уже достаточно народу, я тут нужнее буду.</text>
+		<text>You have enough companions by now.</text>
 	</string>
-
 	<string id="companion_hire_dialog_dolg_9">
-		<text>Меченый, ты уж не обижайся, но пока ты не из наших -  у нас с тобой общих дел быть не может.</text>
+		<text>Marked One, I can't have business with you while you're not one of us. No offence.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_0">
-		<text>Боец, слушай указания.</text>
+		<text>Soldier, listen to my command.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_1">
-		<text>Так точно!</text>
+		<text>Affirmative!</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_2">
-		<text>Следуй за мной.</text>
+		<text>Follow me.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_3">
-		<text>Как реагировать на угрозы?</text>
+		<text>How should I react to threats?</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_4">
-		<text>Сохраняй повышенную боеготовность.</text>
+		<text>Keep elevated readiness.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_5">
-		<text>Следуй позади, веди огонь со средней дистанции.</text>
+		<text>Follow me, proceed with mid distance fire.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_6">
-		<text>Иди за мной и атакуй только при самой крайней необходимости.</text>
+		<text>Follow me and don't attack first.</text>
 	</string>	
-	
 	<string id="companion_management_dialog_dolg_7">
-		<text>Жди здесь.</text>
+		<text>Wait here.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_8">
-		<text>Как реагировать на угрозы?</text>
+		<text>How should I react to threats?</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_9">
-		<text>Сохраняй повышенную боеготовность.</text>
+		<text>Keep elevated readiness.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_10">
-		<text>Жди здесь и веди огонь со средней дистанции.</text>
+		<text>Wait here, proceed with mid distance fire.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_11">
-		<text>Жди здесь и вступай в бой только при самой крайней необходимости.</text>
+		<text>Wait here and don't attack first.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_12">
-		<text>Крадись за мной.</text>
+		<text>Follow me crouching.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_13">
-		<text>Как реагировать на угрозы?</text>
+		<text>How should I react to threats?</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_14">
-		<text>Сохраняй повышенную боеготовность.</text>
+		<text>Keep elevated readiness.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_15">
-		<text>Крадись за мной и веди огонь со средней дистанции.</text>
+		<text>Follow me crouching, proceed with mid distance fire.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_16">
-		<text>Крадись за мной и вступай в бой только при самой крайней необходимости.</text>
+		<text>Follow me crouching and don't attack first.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_17">
-		<text>Спрячься здесь.</text>
+		<text>Hide here.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_18">
-		<text>Как реагировать на угрозы?</text>
+		<text>How should I react to threats?</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_19">
-		<text>Сохраняй повышенную боеготовность.</text>
+		<text>Keep elevated readiness.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_20">
-		<text>Спрячься здесь и веди огонь со средней дистанции.</text>
+		<text>Hide here, proceed with mid distance fire.</text>
 	</string>
-
 	<string id="companion_management_dialog_dolg_21">
-		<text>Спрячься здесь и вступай в бой только при самой крайней необходимости.</text>
+		<text>Hide here and don't attack first.</text>
 	</string>		
 	
-	<!-- COMPANION FREEDOM -->
-	
+	<!-- COMPANION FREEDOM -->	
 	<string id="companion_release_dialog_freedom_0">
-		<text>Сэнькс, мэн. Дальше сам потопаю, зачетно потусили!</text>
+		<text>Thanks, man. Now I'm om my own, but it was good to hang with ya!</text>
 	</string>	
-	
 	<string id="companion_release_dialog_freedom_1">
-		<text>Покедова, чувак, Свобода рулит!</text>
+		<text>See ya, man, Freedom rules!</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_0">
-		<text>Эй, мэн, потусим вместе? На пару веселее!</text>
+		<text>Hey, man, wanna hang with me? Let's party!!!</text>
 	</string>	
-	
 	<string id="companion_hire_dialog_freedom_1">
-		<text>Не против, пошли потусуемся, я в теме.</text>
+		<text>Yeah, let's hang together, I'm in.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_2">
-		<text>Не, мэн, занят я, извини.</text>
+		<text>No, dude, got my own business.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_3">
-		<text>Нафиг-нафиг, Меченый, стремает меня с тобой идти.</text>
+		<text>Ya kidding?! You're no good, Marked One.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_4">
-		<text>Отвали, мэн, с тобой и так уже народу ушло много. Чего-то я их не видел никого с тех пор.</text>
+		<text>Get lost, man, there were plenty of dudes with you. I didn't see a one since then.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_5">
-		<text>Пардон, не могу. Замордовался уже бродить, надо передохнуть, травки покурить, расслабиться. У тебя травка есть? Нету? Жаль...</text>
+		<text>Sorry, I can't. Tired to wander around, need to rest, smoke some weed and relax. Got any weed? No? Pity...</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_6">
-		<text>Не, мэн, слабоват ты еще. Подрасти сначала.</text>
+		<text>No, man, you're like a kid. Grow bigger.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_7">
-		<text>Не, нахрен, Меченый, стремно мне - ты в такие места лезешь! Я по жизни торчу, как ты оттуда одним куском возвращаешься.</text>
+		<text>No, Marked One - you're roaming such places! Don't know how you're staying alive yet.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_8">
-		<text>Нет, мэн, с тобой и так уже достаточно народу, один косяк на троих соображать не прет.</text>
+		<text>No, man, there's enough people with you already. Don't want to share my weed with them.</text>
 	</string>
-
 	<string id="companion_hire_dialog_freedom_9">
-		<text>Не, мэн, ты уж не обижайся, но пока ты не из наших -  у нас с тобой общих дел быть не может.</text>
+		<text>No, man, you're not one of us. No offence, can't make business with you.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_0">
-		<text>Слухай сюда, мэн, надо по тактике перетереть.</text>
+		<text>Hey, man, let's discuss our tactics.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_1">
-		<text>Гри, внимаю.</text>
+		<text>I'm all ears, bro.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_2">
-		<text>Пошли за мной короче.</text>
+		<text>Follow me.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_3">
-		<text>А если какая хрень?</text>
+		<text>And if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_4">
-		<text>Да все ништяк, но ты будь готов, если вдруг что.</text>
+		<text>That's ok, but be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_5">
-		<text>Да путем, но если что - поближе подпусти.</text>
+		<text>Be calm and get them close.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_6">
-		<text>Ты топай себе и стволом не маши.</text>
+		<text>Just go and strap your gun.</text>
 	</string>	
-	
 	<string id="companion_management_dialog_freedom_7">
-		<text>Посиди тут, покури, мне отойти надо.</text>
+		<text>Sit here and smoke one, I need to move away.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_8">
-		<text>А если какая хрень?</text>
+		<text>And if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_9">
-		<text>Да кури покамест, но ты будь готов если что вдруг.</text>
+		<text>Just rest here, but be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_10">
-		<text>Да ништяк все, кури себе, но если что - поближе подпускай.</text>
+		<text>Rest here, let them get close to you.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_11">
-		<text>Кури себе спокойно, как мирный мэн, на провокации не ведись.</text>
+		<text>Smoke one with peace, don't bother.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_12">
-		<text>Пошли за мной, только не пались смотри.</text>
+		<text>Follow me and don't stick your head out.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_13">
-		<text>А если какая хрень?</text>
+		<text>And if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_14">
-		<text>Пошли, просто будь готов если вдруг что.</text>
+		<text>Let's go and be ready.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_15">
-		<text>Нормуль, не пались только и, если что, поближе подпусти.</text>
+		<text>Ok, just be calm and let them get close to you.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_16">
-		<text>Слушай, не пались до последнего, понял?</text>
+		<text>Listen, wait as much as you can, ok?</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_17">
-		<text>Сныкайся тут и не пались.</text>
+		<text>Sit here and hide.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_18">
-		<text>А если какая хрень?</text>
+		<text>And if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_19">
-		<text>Да ты ныкайся как следует и просто будь готов, если вдруг что.</text>
+		<text>Hide and be prepared.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_20">
-		<text>Ныкайся основательно и, если что, поближе подпусти.</text>
+		<text>Hide and let them get close to you.</text>
 	</string>
-
 	<string id="companion_management_dialog_freedom_21">
-		<text>Сныкайся ваще и носа не кажи, будто нету тебя.</text>
+		<text>Hide and don't show up yourself.</text>
 	</string>	
 	
 	<!-- COMPANION BANDIT -->
-	
 	<string id="companion_release_dialog_bandit_0">
-		<text>Ну все, брателла, разбежались. Бывай здоров.</text>
+		<text>All right, bro, let's fly out. Take care.</text>
 	</string>	
-	
 	<string id="companion_release_dialog_bandit_1">
-		<text>Тебе тоже не болеть.</text>
+		<text>Up yours.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_0">
-		<text>Слышь, братан, давай банду устроим?</text>
+		<text>Hey, bro, let's arrange a gang?</text>
 	</string>	
-	
 	<string id="companion_hire_dialog_bandit_1">
-		<text>Дело базаришь.</text>
+		<text>Good thinking.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_2">
-		<text>Не, я сам себе банда.</text>
+		<text>No, I'm a gang myself.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_3">
-		<text>Иди ты, с тобой только лохи ходят.</text>
+		<text>No way, only goofs walks with you.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_4">
-		<text>Не, нахрен тебя, беспредельщика! Ты только и знаешь что пацанов под маслины подставлять, в натуре.</text>
+		<text>Go **ck yourself, moron! You set up bros in deep mess.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_5">
-		<text>Не, не в жилу, и так запарился уже.</text>
+		<text>No, I'm tired already.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_6">
-		<text>Кишка у тебя тонка, фраерок. Сначала из шестерок выйди, потом побазарим.</text>
+		<text>You're a thin guts, goofy. Go gain experience first.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_7">
-		<text>Не, ты в законе, на серьезные дела ходишь, мне сцыкотно - самое большее на стреме постоять, и то вряд ли.</text>
+		<text>No, you're too tough, serious business. I'm not so cool, can only be on lookout.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_8">
-		<text>Не, браток, у тебя и так уже шестерка есть.</text>
+		<text>No, bro, you already have some goof.</text>
 	</string>
-
 	<string id="companion_hire_dialog_bandit_9">
-		<text>Не, в натуре, ты не из наших -  мне нечего с тобой тереть вообще.</text>
+		<text>You not from our band. Get lost.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_0">
-		<text>Слышь, брателла, слухай сюда в натуре.</text>
+		<text>Hey, bro, listen here.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_1">
-		<text>Чего нада, нах?</text>
+		<text>Whazzup?</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_2">
-		<text>Слышь, ты кандехай за мной, понял?</text>
+		<text>Follow me, bro.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_3">
-		<text>Не, а что, в натуре, если шухер?</text>
+		<text>What to do if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_4">
-		<text>Не бухти, если шухер - достал волыну и шмаляй, нах.</text>
+		<text>Shut up, if alarm - get your gun and shoot like a hell.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_5">
-		<text>Кандехай за мной, если что - пусть фраера поближе подвалят.</text>
+		<text>Follow me and get our foes closer before shooting.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_6">
-		<text>Кандехай за мной и шухера вообще не подымай. Волыну убрал, бегом нах!</text>
+		<text>Follow me and don't shoot. Get away your gun!</text>
 	</string>	
-	
 	<string id="companion_management_dialog_bandit_7">
-		<text>Стой тут, понял? Вернусь проверю.</text>
+		<text>Stay here, got it? I'm watching you.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_8">
-		<text>Не, а что, в натуре, если шухер?</text>
+		<text>What to do if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_9">
-		<text>Не бухти, если шухер - достал волыну и шмаляй нах, не маленький.</text>
+		<text>Don't whine, just take your gun and shoot.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_10">
-		<text>Стой сказал, если что, пусть фраера поближе подвалят.</text>
+		<text>Stay and wait when they come closer to you.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_11">
-		<text>Не бухти, сказано. Волыну убрал бегом и шухера не подымай, в натуре!</text>
+		<text>Don't whine. Strap your gun and be quiet.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_12">
-		<text>Кандехай за мной без палева.</text>
+		<text>Follow me.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_13">
-		<text>Не, а что, в натуре, если шухер?</text>
+		<text>What to do if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_14">
-		<text>Не бухти, если шухер - достал волыну и шмаляй нах.</text>
+		<text>Don't whine, just get your gun and shoot.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_15">
-		<text>Без палева сказал, что, не вкурил, в натуре? Если что, пусть фраера поближе подвалят.</text>
+		<text>Don't whine, I'm telling you. Just get them closer to you.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_16">
-		<text>Без палева, твою мать, и никакого шухера чтобы! Волыну убрал быренько!</text>
+		<text>Don't whine and don't set me up! Get away your gun!</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_17">
-		<text>Сныкайся тут и жди.</text>
+		<text>Sneak and wait.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_18">
-		<text>Не, а что, в натуре, если шухер?</text>
+		<text>What to do if something happens?</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_19">
-		<text>Не бухти, если шухер - достал волыну и шмаляй нах.</text>
+		<text>Don't whine, just get your gun and shoot.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_20">
-		<text>Ныкайся, сказано тебе, если что, пусть фраера поближе подвалят.</text>
+		<text>>Don't whine, I'm telling you. Just get them closer to you.</text>
 	</string>
-
 	<string id="companion_management_dialog_bandit_21">
-		<text>Ты не вкурил?! Ваще не высовывайся нах, и волыну убери, мля!</text>
+		<text>Don't whine and don't set me up! Get away your gun!</text>
 	</string>	
 	
 	<!-- COMPANION ZOMBIED -->
-	
 	<string id="companion_release_dialog_zombied_0">
-		<text>Ыыыыы... Покаааа... Я туда...</text>
+		<text>Uuuuu... byyyeee... i am theree...</text>
 	</string>	
-	
 	<string id="companion_release_dialog_zombied_1">
-		<text>Идиии-и-и...</text>
+		<text>Gooo-ooo-oo...</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_0">
-		<text>Пашлииии... Мачиииить... Крашыыыыть...</text>
+		<text>Let' gooooo... kiiiillll... craaaash...</text>
 	</string>	
-	
 	<string id="companion_hire_dialog_zombied_1">
-		<text>Пашлииии....</text>
+		<text>Gooooo....</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_2">
-		<text>Нееее... Занят-занят... ..Ыыы...</text>
+		<text>Noooo... busyyyyy... ..uuuu...</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_3">
-		<text>Нееее... Страааааш... нннооо...</text>
+		<text>Noooo... Scaaar...yyyy...</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_4">
-		<text>Ыыыы... Ухооодииии... Ты смееерть...</text>
+		<text>Uuuu... Goooo... you deeeaaath...</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_5">
-		<text>Нееее... Спааать... Устааал...</text>
+		<text>Noooo... Sleeep... Tiiired...</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_6">
-		<text>Слабовааат, нееее.</text>
+		<text>Nooo, weeeaaak.</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_7">
-		<text>Бооюююсь... Неее...</text>
+		<text>Scaaary... nooo...</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_8">
-		<text>Многа... Многа... Нееее</text>
+		<text>Luuut... luuut... nooo</text>
 	</string>
-
 	<string id="companion_hire_dialog_zombied_9">
-		<text>Ухооодиии... Ты злооой...</text>
+		<text>Gooooo... youu baaaad...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_0">
-		<text>Ыыыы! Говорю...</text>
+		<text>Uuu! I say...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_1">
-		<text>Ааааа?</text>
+		<text>Uuuh?</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_2">
-		<text>Пашлииии...</text>
+		<text>Gooooo...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_3">
-		<text>Врагииии?</text>
+		<text>Foooeess?</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_4">
-		<text>Ммммаааачииии!!!! Крааашыыыы!!!</text>
+		<text>KKiiiiiillll!!!! Cruuush!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_5">
-		<text>Ближее... Ближе... Ммммааачиии!!!</text>
+		<text>Cloooser... closer... kiiiiiilllll!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_6">
-		<text>Нннеее крааашыыы... Тиииишшеее...</text>
+		<text>Nooo cruuushh... caaaalm...</text>
 	</string>	
-	
 	<string id="companion_management_dialog_zombied_7">
-		<text>Стооой.... Ждиии...</text>
+		<text>Stoooop.... Waaaiit...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_8">
-		<text>Врагииии?</text>
+		<text>Foooeess?</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_9">
-		<text>Ммммаааачииии!!!! Крааашыыыы!!!</text>
+		<text>KKiiiiillll!!!! Cruuushhh!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_10">
-		<text>Ближее... Ближе... Ммммааачиии!!!</text>
+		<text>Closer... Clooser... kiiillll!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_11">
-		<text>Нннеее крааашыыы... Тиииишшеее...</text>
+		<text>Nooo cruuush... caaaalm...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_12">
-		<text>Тииихо... Пашлии...</text>
+		<text>Quieeet... gooo...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_13">
-		<text>Врагииии?</text>
+		<text>Foooees?</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_14">
-		<text>Ммммаааачииии!!!! Крааашыыыы!!!</text>
+		<text>KKKiiiiiilll!!!! Cruuushhh!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_15">
-		<text>Ближее... Ближе... Ммммааачиии!!!</text>
+		<text>Closer... Clooser... kiiillll!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_16">
-		<text>Нннеее крааашыыы... Тиииишшеее...</text>
+		<text>Nooo cruuush... caaaalm...</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_17">
-		<text>Лежыыы....</text>
+		<text>Layyyy....</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_18">
-		<text>Врагииии?</text>
+		<text>Fooeees?</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_19">
-		<text>Ммммаааачииии!!!! Крааашыыыы!!!</text>
+		<text>KKKiiiiiilll!!!! Cruuushhh!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_20">
-		<text>Ближее... Ближе... Ммммааачиии!!!</text>
+		<text>Closer... Clooser... kiiillll!!!</text>
 	</string>
-
 	<string id="companion_management_dialog_zombied_21">
-		<text>Нннеее крааашыыы... Тиииишшеее...</text>
-	</string>	
-	
+		<text>Nooo cruuush... caaaalm...</text>
+	</string>		
 	<string id="companion_management_dialog_weapon_root">
-		<text>Кстати, насчет оружия...</text>
+		<text>By the way, about your weapon...</text>
 	</string>
-	
 	<string id="companion_management_dialog_weapon_what">
-		<text>Да?</text>
+		<text>Yes?</text>
 	</string>
-	
 	<string id="companion_management_dialog_weapon_use_anything">
-		<text>Используй все, что есть под рукой.</text>
+		<text>Use whatever you have.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_pistol">
-		<text>Используй пистолет.</text>
+		<text>Use a pistol.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_submashinegun">
-		<text>Используй пистолет-пулемет.</text>
+		<text>Use a submachine gun.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_shotgun">
-		<text>Используй дробовик.</text>
+		<text>Use a shotgun.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_assault_shotgun">
-		<text>Используй штурмовой дробовик.</text>
+		<text>Use an assault shotgun.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_carbine">
-		<text>Используй карабин.</text>
+		<text>Use a carbine.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_assault_rifle">
-		<text>Используй штурмовую винтовку.</text>
+		<text>Use an assault rifle.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_sniper_rifle">
-		<text>Используй снайперскую винтовку.</text>
+		<text>Use a sniper rifle.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_mashinegun">
-		<text>Используй пулемет.</text>
+		<text>Use a machinegun.</text>
 	</string>
-	
 	<string id="companion_management_dialog_weapon_use_grenade_launcher">
-		<text>Используй гранатомет.</text>
+		<text>Use a grenade launcher.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_use_flamethrower">
-		<text>Используй огнемет.</text>
+		<text>Use a flamethrower.</text>
 	</string>
-	
 	<string id="companion_management_dialog_weapon_allright">
-		<text>Понял.</text>
+		<text>All right.</text>
 	</string>
-
 	<string id="companion_management_dialog_weapon_its_a_threeheaded_monkey">
-		<text>Эй, у тебя за спиной трехголовая обезьяна!</text>
+		<text>Hey, there's three-headed monkey behind your back!</text>
 	</string>
-	
 	<string id="companion_management_dialog_weapon_omg_its_a_lion">
-		<text>Где? Блин, ну тебя в баню, хорош прикалываться!</text>
-	</string>	
-	
+		<text>Where? Ha-ha, funny.</text>
+	</string>
 </string_table>

@@ -1,29 +1,29 @@
 	<string id="bun_code">
-		<text>Навязчивое число, как будто из прошлой жизни, преследует меня. Я знал его еще тогда, когда был неверным. Я помню его и сейчас - 342089. Это код от двери, но я не помню дорогу к этой двери.</text>
+		<text>A number haunts me, as if it's chasing me from a previous life. I knew it then, when I didn't believe. I remember it now - 342089. It's the code to a door but I do not remember the way to the door.</text>
 	</string>
 	<string id="bun_monolith_pda">
-		<text>КПК монолитовца</text>
+		<text>Monolith soldier's PDA</text>
 	</string>
 	<string id="rad_code_door_info">
-		<text>Братья! Неверным удалось отключить Антенны. Всем немедленно отступать к Припяти, мы не должны пустить их на Север! Оставшимся отрядам оставляю припасы в Управлении Скоростным Каналом - верю, они помогут вам остановить неверных. Код двери 1287975. Да поможет нам Монолит!</text>
+		<text>Brethren! The infidels managed to shut off the Antennae. All squads, retreat to Pripyat, we must not let them through to the North! I am leaving some ammunition for the retreating squads - in the Rapid-Transit Control section. Use it if running low on ammo, and do your best to slow them down. Code is 1287975. Glory to the Monolith!</text>
 	</string>
 	<string id="rad_code_door_info_name">
-		<text>Перехваченные переговоры</text>
+		<text>Intercepted conversation</text>
 	</string>
 	<string id="rad_get_to_aes_desc">
-		<text>Бармен: "Тут все просто с ума посходили, когда узнали! Все, кто мог, тут же ринулись пробиваться к центру Зоны: одиночки, Свобода, Долг, даже наемники. Кто первый доберется, тот и получит все! Исполнитель желаний, клондайк артефактов и, черт его знает, что еще. Поспеши, если Исполнитель действительно в саркофаге станции, то тот, кто первый доберется, того желание и исполнится. Сейчас как раз перед Припятью собирается отряд ветеранов. Если поспешишь, пойдешь с ними."</text>
+		<text>Barkeep:"Everyone here just went crazy when they found out! Everyone who could started pushing towards the center of the Zone: loners, Freedom, Duty, even mercs. The one who gets there first will get everything! The Wish Granter, the goldmine of artifacts, and the devil knows what else. Hurry up, if the Granter is indeed in the sarcophagus of the station, then the one who gets there first will get all he ever wished for! Right now there's a detachment of veterans gathering in front of Pripyat. If you hurry, you'll be able to go with them."</text>
 	</string>
 	<string id="rad_sleep_info">
-		<text>Я отключил Выжигатель. По какой-то причине в момент выключения потерял сознание. И увидел сон: опять громада Чернобыльской станции и Саркофага. Потом Вспышка. Сияющий Монолит, внутри Саркофага. Я понимаю, что это и есть Исполнитель Желаний. Сталкер, оборванный и изможденный, из последних сил протягивает к нему дрожащие руки...яркая вспышка и я опять вижу отрывок из первого сна...Человек, стоит к нам спиной и стреляет. Вдруг раздается окрик: «Стрелок!». Человек вздрагивает, застывает на мгновение и медленно начинает поворачиваться...но как кинолента, пущенная в обратную сторону, прокручиваются кадры, как он автоматом загоняет крыс обратно на станцию...Я понимаю одно - я был там. Я должен идти к Монолиту.</text>
+		<text>I turned off the Scorcher. For some reason, I lost consciousness just as I did it. Then, I had a dream: I saw again the massive Chernobyl power plant and the sarcophagus. Then a flash. The shining Monolith inside the sarcophagus. I understand that it is the Wish-Granting Machine. A stalker, exhausted and in rags, reaches feebly out to it... a bright flash and I see a fragment of the first dream... A man stands with his back to me and keeps shooting. Someone shouts, "Strelok!". The man shudders, freezes for a moment and then starts to turn slowly... but the pictures slide past, as if a film was played backwards, and I see how he uses his weapon to force the rats back into the station... I realize that I was there. I must go to the Monolith.</text>
 	</string>
 	<string id="rad_sleep_info1">
-		<text>С Выжигателем покончено</text>
+		<text>The Scorcher is done with</text>
 	</string>
 
 	<string id="freeplay_info_name">
-		<text>С "О-Сознанием" покончено</text>
+		<text>The "C-consciousness" is done with</text>
 	</string>
 
 	<string id="freeplay_info_text">
-		<text>Я не знаю, правильно я поступил или нет. И, наверное, никогда не узнаю. Но я сделал выбор. Надеюсь, он был верным. Теперь, после уничтожения этих безумных ученых, ставивших страшные эксперименты над людьми и природой все эти долгие годы, мой путь, казалось бы, должен быть завершен. Но я не верю, что Зона после этого просто исчезнет, а люди перестанут убивать друг друга ради сомнительной выгоды от её страшных порождений. Боюсь, что мне предстоит сделать еще не один выбор. А пока, я снова отправляюсь в путь, в котором всё будет зависеть только от меня...</text>
+		<text>I don't know if I was right or not. And I never will know it for sure. But I've made the choice. I hope it was correct. Those mad scientists, who had conducted horrible experiments on humanity and nature for many years, are now gone... My goal has been reached and my journey is over, or so it seems... But I don't believe the Zone will just disappear and the people will stop killing each other for its dubious children - the artifacts. I'm sure there are many more choices for me to make. Yet one thing is for sure, from now on I alone decide my path, and everything I face in the future will depend solely on my own decisions...</text>
 	</string>

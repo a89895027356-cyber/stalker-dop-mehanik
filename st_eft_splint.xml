@@ -2,13 +2,13 @@
 <string_table>
 
 	<string id="st_eft_splint">
-		<text>Шина для переломов (EFT)</text>
+		<text>Splint</text>
 	</string>
 	<string id="st_eft_splint_descr">
-		<text>Обычная шина для фиксации повреждённых костей. При наложении шины на ногу вы не сможете двигаться в течение всего времени её наложения. Вы сможете двигаться, пока она наложена на руку.\n \n
-		%c[ui_gray_3]Характеристики:\n
-		%c[d_blue] • %c[ui_gray_2] изделие первой помощи\n
-		%c[d_blue] • %c[ui_gray_2] быстрое использование (жгут)\n
+		<text>A common splint for fixing damaged bones in place. When applying the splint to your leg you will be unable to move for the duration of the application. You are able to move while it is applied to an arm.\n \n
+		%c[ui_gray_3]PROPERTIES:\n
+		%c[d_blue] пїЅ %c[ui_gray_2] first-aid item\n
+		%c[d_blue] пїЅ %c[ui_gray_2] fast usage (tourniquet)\n
 		</text>
 	</string>
 	

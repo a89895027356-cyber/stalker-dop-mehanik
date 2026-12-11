@@ -1,54 +1,61 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
+
+<!--
+	UNUSED
+-->
+
 	<string id="speech_attack">
-		<text>Все в атаку!</text>
+		<text>Attack!</text>
 	</string>
 	<string id="speech_covermeartifact">
-		<text>Беру артефакт! Прикройте!</text>
+		<text>I'm going for the artifact! Cover me.</text>
 	</string>
 	<string id="speech_followme">
-		<text>За мной!</text>
+		<text>Follow me!</text>
 	</string>
 	<string id="speech_guardartifact">
-		<text>Охраняем артефакт. Пока не берём!</text>
+		<text>Guard the artifact. Don't attack yet!</text>
 	</string>
 	<string id="speech_holdingpos">
-		<text>Остаюсь на позиции.</text>
+		<text>I'm holding ground</text>
 	</string>
 	<string id="speech_holdpos">
-		<text>Держим позицию!</text>
+		<text>Hold the position!</text>
 	</string>
 	<string id="speech_icoverartifact">
-		<text>Берите артефакт! Я прикрою!</text>
+		<text>Go for the artifact! I'll cover you.</text>
 	</string>
 	<string id="speech_needhelp">
-		<text>Нужна помощь!</text>
+		<text>Need help</text>
 	</string>
 	<string id="speech_needmoney">
-		<text>Нет денег, купите экипировку.</text>
+		<text>No money, buy some equipment</text>
 	</string>
 	<string id="speech_no">
-		<text>Нет.</text>
+		<text>No</text>
 	</string>
 	<string id="speech_noenemy">
-		<text>Никого поблизости.</text>
+		<text>No-one around</text>
 	</string>
 	<string id="speech_report">
-		<text>Доложите ситуацию!</text>
+		<text>Report on the situation!</text>
 	</string>
 	<string id="speech_retreat">
-		<text>Отступаем!</text>
+		<text>Fall back!</text>
 	</string>
 	<string id="speech_roger">
-		<text>Вас понял.</text>
+		<text>Roger</text>
 	</string>
 	<string id="speech_silence">
-		<text>Заткнитесь!!</text>
+		<text>Quiet, everyone!</text>
 	</string>
 	<string id="speech_sticktogether">
-		<text>Держимся вместе.</text>
+		<text>Keep close together</text>
 	</string>
 	<string id="speech_takeartifact">
-		<text>Берём артефакт!</text>
+		<text>Go for the artifact!</text>
 	</string>
+
 </string_table>

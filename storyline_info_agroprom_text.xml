@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="pazuk_infa_name">
-    <text>Записка Пацюка. Да пошли они все.</text>
+    <text>Patsyuk's note. Fuck them all.</text>
   </string>
   <string id="dlinniy_infa_name">
-    <text>Отчет Длинного. Друзья и враги.</text>
+    <text>The report is Long. Friends and enemies.</text>
   </string>
   <string id="mahno_taynik_name">
-    <text>Тайник Махновца.</text>
+    <text>Makhnovec's hiding place.</text>
   </string>
 </string_table>

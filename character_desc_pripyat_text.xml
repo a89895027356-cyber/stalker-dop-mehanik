@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="pri_merc_1_name">
-    <text>Стив Денар</text>
+    <text>Steve Dinar</text>
   </string>
   <string id="pri_merc_2_name">
-    <text>Ганс Хендрик</text>
+    <text>Hans Hendrik</text>
   </string>
   <string id="pri_merc_3_name">
-    <text>Майкл Смитт</text>
+    <text>Michael Smith</text>
   </string>
   <string id="pri_merc_4_name">
-    <text>Уильям Стоу</text>
+    <text>William Stone</text>
   </string>
   <string id="buiniy_name">
-    <text>Буйный</text>
+    <text>Violent</text>
   </string>
 </string_table>

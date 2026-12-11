@@ -1,30 +1,30 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="prof_petrov_name">
-    <text>Доктор Петров</text>
+    <text>Dr. Petrov</text>
   </string>
   <string id="assistent_name">
-    <text>Ассистент Ванюшкин</text>
+    <text>Assistant Vanyushkin</text>
   </string>
   <string id="bacha_name">
-    <text>Майор Бачинский</text>
+    <text>Major Bachinsky</text>
   </string>
   <string id="nikita_name">
-    <text>Никита Л.</text>
+    <text>Nikita L.</text>
   </string>
   <string id="trofim_name">
-    <text>Трофим</text>
+    <text>Trofim</text>
   </string>
   <string id="iskatel_13_name">
-    <text>Абориген</text>
+    <text>Aboriginal</text>
   </string>
   <string id="iskatel_14_name">
-    <text>Боцман</text>
+    <text>Boatswain</text>
   </string>
   <string id="basta_stalker_name">
-    <text>Баста</text>
+    <text>Basta</text>
   </string>
   <string id="tompson_name">
-    <text>Томпсон</text>
+    <text>Tompson</text>
   </string>
 </string_table>

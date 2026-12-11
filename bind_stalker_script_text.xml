@@ -1,36 +1,36 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
- <string id="bind_stalker_0">
-  <text>Запись в дневнике:</text>
- </string>
- <string id="bind_stalker_1">
-  <text>Заметка о мутантах:</text>
- </string>
- <string id="bind_stalker_2">
-  <text>Информация о фракциях:</text>
- </string>
- <string id="bind_stalker_3">
-  <text>Заметка об артефактах:</text>
- </string>
- <string id="bind_stalker_4">
-  <text>Заметка об аномалиях:</text>
- </string>
- <string id="bind_stalker_5">
-  <text>Информация о локациях:</text>
- </string>
- <string id="bind_stalker_6">
-  <text>История Зоны:</text>
- </string>
- <string id="bind_stalker_7">
-  <text>Местный фольклор:</text>
- </string>
- <string id="bind_stalker_8">
-  <text>Частные заметки:</text>
- </string>
- <string id="bind_stalker_9">
-  <text>Загруженные данные:</text>
- </string>
- <string id="bind_stalker_10">
-  <text>Заметка в дневнике:</text>
- </string>
+  <string id="bind_stalker_0">
+    <text>Note in the diary:</text>
+  </string>
+  <string id="bind_stalker_1">
+    <text>Note about mutants:</text>
+  </string>
+  <string id="bind_stalker_2">
+    <text>Info about faction:</text>
+  </string>
+  <string id="bind_stalker_3">
+    <text>Note about artifacts:</text>
+  </string>
+  <string id="bind_stalker_4">
+    <text>Note about anomalies:</text>
+  </string>
+  <string id="bind_stalker_5">
+    <text>Info about location:</text>
+  </string>
+  <string id="bind_stalker_6">
+    <text>History of the Zone:</text>
+  </string>
+  <string id="bind_stalker_7">
+    <text>Local folklore:</text>
+  </string>
+  <string id="bind_stalker_8">
+    <text>Private note:</text>
+  </string>
+  <string id="bind_stalker_9">
+    <text>Data uploaded:</text>
+  </string>
+  <string id="bind_stalker_10">
+    <text>Note in the diary:</text>
+  </string>
 </string_table>

@@ -1,305 +1,306 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="gar_dolg_blokpost_11">
-		<text>Стой, сталкер. Дальше тебе нельзя!</text>
+		<text>Halt, stalker. You can't go any further!</text>
 	</string>
 	<string id="gar_dolg_blokpost_111">
-		<text>Почему?</text>
+		<text>Why?</text>
 	</string>
 	<string id="gar_dolg_blokpost_1111">
-        <text>Дальше находится наша территория - база группировки Долг. И мы очень придирчиво выбираем тех, кого пускаем к себе домой. Если у тебя нет особо важных дел к нашему руководству, то бесплатно мы тебя не пропустим.</text>
+		<text>Because that's our territory - Duty territory; and we're very picky about who we let through into our base. If you don't have anything important to discuss with our leaders you ain't getting past here for free.</text>
 	</string>
 	<string id="gar_dolg_blokpost_11111">
-        <text>Сколько денег-то нужно, чтобы пройти?</text>
+		<text>I see. And how much is it to pass?</text>
 	</string>
 	<string id="gar_dolg_blokpost_111111">
-        <text>Ну, учитывая что мы тебя в первый раз видим, а вдруг ты киллер какой... ммм... Короче - сто кусков.</text>
+		<text>Well, regarding the fact that we see you for the first time - you may be some killer, or something... Mmm... Let's say - a hundred grand.</text>
 	</string>
 	<string id="gar_dolg_blokpost_11112">
-		<text>Мне надо пройти, у меня дело к Бармену.</text>
+		<text>I need to pass, I have some business with the Barkeep.</text>
 	</string>
 	<string id="gar_dolg_blokpost_111121">
-		<text>Да, Бармен сообщил нам о тебе, ты можешь пройти.</text>
+		<text>Yes, Barkeep told us about you. You can pass.</text>
 	</string>
 	<string id="gar_dolg_blokpost_1111211">
-		<text>Я заплачу за проход. Вот держи.</text>
+		<text>I'd rather pay. Here.</text>
 	</string>
 	<string id="gar_dolg_blokpost_11112111">
-		<text>Отлично, теперь проходи, и лучше, чтобы у тебя действительно было важное дело к Бармену. Будь осторожнее, дальше по дороге много аномалий.</text>
+		<text>Good! You can go, but you better have some really important business with the Barkeep, you hear? And be careful - there's lots of anomalies ahead.</text>
 	</string>
     <string id="gar_dolg_blokpost_11112111x1">
-        <text>Отлично, теперь проходи. Будь осторожнее, дальше по дороге много аномалий.</text>
+        <text>Good! You can go. Be careful - there's lots of anomalies ahead.</text>
     </string>
 	<string id="gar_dolg_blokpost_1111212">
-		<text>Что за услуга?</text>
+		<text>What's the favor?</text>
 	</string>
 	<string id="gar_dolg_blokpost_11112121">
-		<text>Вообщем, мелочи. Тут неподалёку стая кабанов бродит, надо их перебить. Зачистишь и считай, что ты заплатил взнос.</text>
+		<text>Nothing much. There is a herd of boars wandering nearby that needs to be killed. Take 'em out and consider your passage paid for.</text>
 	</string>
 	<string id="gar_dolg_blokpost_111121211">
-		<text>Договорились.</text>
+		<text>Deal.</text>
 	</string>
 	<string id="gar_dolg_blokpost_1111212111">
-		<text>Удачи, сталкер.</text>
+		<text>Good luck, stalker.</text>
 	</string>
 	<string id="gar_dolg_blokpost_111121212">
-		<text>У меня нет таких денег.</text>
+		<text>I don't have the money.</text>
 	</string>
 	<string id="gar_dolg_blokpost_1111212121">
-		<text>Тогда приходи, когда накопишь.</text>
+		<text>Well, then you better start looking for it!</text>
 	</string>
 	<string id="gar_dolg_blokpost_111122">
-		<text>У меня нет денег.</text>
+		<text>I don't have the money.</text>
 	</string>
 	<string id="gar_dolg_blokpost_111123">
-		<text>Тогда в бар тебе прохода нет.</text>
+		<text>Well, you can't go through to the bar then.</text>
 	</string>
 	<string id="gar_dolg_blokpost_1231">
-		<text>Спасибо тебе, что помог нам отбиться от кабанов, за услугу возьми заслуженную награду.</text>
+		<text>Thanks for helping us fight off the boars, take the deserved reward.</text>
 	</string>
 	<string id="gar_dolg_blokpost_12311">
-		<text>Спасибо!</text>
+		<text>Thanks!</text>
 	</string>
 	<string id="gar_dolg_blokpost_22">
-		<text>Ну что, перебил стаю кабанов?</text>
+		<text>So, you killed those boars yet?</text>
 	</string>
 	<string id="gar_dolg_blokpost_221">
-		<text>Ещё нет.</text>
+		<text>Not yet.</text>
 	</string>
 	<string id="gar_dolg_blokpost_2211">
-		<text>Когда будешь из них окорочка делать, мне один принеси.</text>
+		<text>Shame. When you start cutting them up for chops, bring me one, would you?</text>
 	</string>
 	<string id="gar_dolg_blokpost_222">
-		<text>Перебил.</text>
+		<text>Yeah, I killed them all.</text>
 	</string>
 	<string id="gar_dolg_blokpost_2221">
-		<text>Ладно, проходи, передавай привет Бармену.</text>
+		<text>OK, go on. And say "hi" to the Barkeep for me, will you?</text>
 	</string>
 	<string id="gar_dolg_blokpost_33">
-		<text>Будешь у Бармена, передай привет от меня. Да, не забудь, в проходе много аномалий, будь осторожен.</text>
+		<text>Say "hi" for the Barkeep from me when you see him. Oh, and don't forget - there are lots of anomalies on the way, so be careful.</text>
 	</string>
 	<string id="gar_dramm_novice_start_0">
-		<text>Спасибо, друг, ты мне очень помог. Я это не забуду.</text>
+		<text>Thanks man- you really helped me out. I won't forget it.</text>
 	</string>
 	<string id="gar_dramm_novice_start_1">
-		<text>Что здесь происходит?</text>
+		<text>What's going on here?</text>
 	</string>
 	<string id="gar_dramm_novice_start_11">
-		<text>Хорошо.</text>
+		<text>OK.</text>
 	</string>
 	<string id="gar_dramm_novice_start_2">
-		<text>Мы пытаемся очистить Свалку от бандитов. Сейчас мои друзья неподалёку ждут рейд бандитов, чтобы остановить их. Если бандиты станут контролировать эту Свалку, то ни для кого не будет прохода вглубь Зоны. Поговори с нашим командиром, он тут рядом на кладбище машин со своими бойцами стоит. Я сейчас к нему иду, можем пойти вместе.</text>
+		<text>We're trying to clear the Garbage of bandits. My friends are going to ambush a bandit squad nearby. If we don't stop them, they'll take control of the Garbage and nobody will be able to go deeper into the Zone. Talk to our commander. He and his men are near here, at the machinery scrapyard. I'm going there myself - we can go together if you want.</text>
 	</string>
 	<string id="gar_dramm_novice_start_21">
-		<text>Идём.</text>
+		<text>Let's go.</text>
 	</string>
 	<string id="gar_dramm_novice_start_3">
-		<text>Можешь что-нибудь о Свалке рассказать?</text>
+		<text>Can you tell me anything about the Garbage?</text>
 	</string>
 	<string id="gar_dramm_novice_start_31">
-        <text>Да ничего вроде тут такого и нету. Свалка как свалка. Северную дорогу на "Бар" охраняют боевики "Долга". С ними лучше не связываться, в "Долге" вообще мрачные ребята собираются. Справа - проходы в Темную Долину, но там очень сильная радиация. Чуть ближе - "Гримпенская трясина", болота, полные аномалий. Говорят, так можно неплохо на артефакты разжиться, но на неприятности разжиться там намного проще. Единственное, что хорошо - хоть собаки Баскервилей на болотах нет.</text>
+		<text>There ain't much to tell, man. The Garbage is... a dump. Duty fighters guard the northern road to the Bar. You might want to avoid them - Duty is full of real nasty types. To the right are the paths into the Dark Valley but the radiation levels are very high there. A little closer is the Grimpen Mire - terrible marshes full of anomalies. They say it's easy to find some decent artifacts there but even easier to find a lot of trouble. Oh well, at least there ain't no Hound of the Baskervilles in the Mire!</text>
 	</string>
 	<string id="gar_dramm_novice_start_311">
-		<text>Продолжай.</text>
+		<text>Go on.</text>
 	</string>
 	<string id="gar_dramm_novice_start_3111">
-		<text>Справа, где болота, есть тайник. Увидишь металлическую конструкцию, которая нависает прямо над одной из луж. Так вот, прямо под ней есть заначка. Я её спрятал в своё время, но ты мне жизнь спас и я думаю, что тебе она нужнее. Так что пользуйся на здоровье.</text>
+		<text>To the right, by the marshes, there's a secret hiding place. You'll see a metallic construction overhanging a puddle. My stash is right below it...I put it there a while ago but you saved my life and you probably need it more than I do anyway. So feel free to use it.</text>
 	</string>
 	<string id="gar_dramm_novice_start_31111">
-		<text>Спасибо, старик. Полезная информация.</text>
+		<text>Thanks man, that's useful info.</text>
 	</string>
 	<string id="gar_dramm_novice_start_312">
-		<text>Интересная информация, спасибо.</text>
+		<text>That's interesting, thanks.</text>
 	</string>
 	<string id="gar_hellcar_start_11">
-		<text>Привет, сталкер, ты как раз вовремя. Нам сейчас очень нужна твоя помощь. Бандитское отродье пытается получить контроль над Свалкой. Здесь полчаса назад была драка. Троих уродов мы положили. Остальные братки отступили, но явно вот-вот вернутся с подкреплением. Нас мало и лишний ствол не помешает.</text>
+		<text>Hey stalker, you're just in time! We could really use your help. Those bandit bastards are trying to take control of the Garbage. We had a shootout here half an hour ago and managed to take down three of the dogs. The others retreated, but I'm dead certain they are going to come back with reinforcements any minute now. There aren't too many of us left and another man wouldn't hurt.</text>
 	</string>
 	<string id="gar_hellcar_start_111">
-		<text>Продолжай.</text>
+		<text>Go on.</text>
 	</string>
 	<string id="gar_hellcar_start_1111">
-		<text>Мы тут устроили им засаду. Они пойдут со стороны НИИ «Агропром», с запада. Если поможешь нам уничтожить их подкрепление, то я в долгу не останусь.</text>
+		<text>We've set up an ambush for them here. They'll be coming from the West, from the Agroprom Research Institute. Help us destroy their reinforcements and you won't regret it!</text>
 	</string>
 	<string id="gar_hellcar_start_11111">
-		<text>Хорошо, я помогу.</text>
+		<text>OK, I'll help you.</text>
 	</string>
 	<string id="gar_hellcar_start_111111">
-		<text>Отлично.</text>
+		<text>Great.</text>
 	</string>
 	<string id="gar_hellcar_start_11112">
-		<text>Это не моё дело и вмешиваться я не буду.</text>
+		<text>It's none of my business and I don't want to get involved.</text>
 	</string>
 	<string id="gar_hellcar_start_111121">
-		<text>Как хочешь, потом сам будешь локти кусать, когда будешь платить пошлину отморозкам.</text>
+		<text>As you wish. You'll be cursing your stupidity every time you pay those boneheads for passage into the Zone.</text>
 	</string>
 	<string id="gar_hellcar_start_11113">
-		<text>Я их уже пострелял.</text>
+		<text>I've killed them all.</text>
 	</string>
 	<string id="gar_hellcar_start_111131">
-		<text>Да, ты крут. Но я все же подстрахуюсь. Мало ли что.</text>
+		<text>You're the man! But I'll play it safe just in case.</text>
 	</string>
 	<string id="gar_hellcar_start_21">
-		<text>Мне не о чем с тобой говорить.</text>
+		<text>We have nothing to talk about.</text>
 	</string>
 	<string id="gar_hellcar_start_3111">
-		<text>Спасибо, друг, ты нам очень помог. Деньгами возьмёшь благодарность?</text>
+		<text>Thanks man, you really helped us out there. Will you accept some cash? A small token of our gratitude.</text>
 	</string>
 	<string id="gar_hellcar_start_31111">
-		<text>Возьму.</text>
+		<text>Sure.</text>
 	</string>
 	<string id="gar_hellcar_start_311111">
-		<text>Держи, на поправку здоровья.</text>
+		<text>Here, this should pay for the medical treatment to recover your health.</text>
 	</string>
 	<string id="gar_hellcar_start_3111111">
-		<text>Спасибо.</text>
+		<text>Thank you.</text>
 	</string>
 	<string id="gar_hellcar_start_31113">
-		<text>Расскажи о себе.</text>
+		<text>Tell me about yourself.</text>
 	</string>
 	<string id="gar_hellcar_start_311131">
-		<text>Меня зовут Бес. Я пришёл сюда три года назад. Как и многие здесь - беглец. На мне висит два убийства и тяжкие телесные. Несколько лет назад моего друга сильно избили в чужом районе. Его по кускам в реанимации собирали. Пришлось нанести визит вежливости. Когда меня пришли задерживать менты, пришлось пристрелить одного из них и выпрыгнуть с третьего этажа. С тех пор я обитаю здесь. И счёт свой и набор статей увеличил прилично. А здесь, по мере сил, борюсь с беспределом. Как и на Большой Земле. Тренирую и организовываю молодняк, учу их здесь выживать.</text>
+		<text>Bes's my name. I came to these parts three years ago. Like many of the guys in the Zone I'm a fugitive, wanted for two murders and GBH. A few years ago a friend of mine got battered pretty bad - they had to literally stitch him back together at the hospital. So I paid the bastards who did it a little "visit". When the coppers showed up I had to shoot one of them and jump out of a third-floor window - I've been here since. I've done well in this place but the list of my crimes has got a little longer too. I try to fight the lawless just as I did on the outside. I train up rookies and teach them to survive in the Zone.</text>
 	</string>
 	<string id="gar_hellcar_start_3111311">
-		<text>А чего в «Долг» не пойдёшь с такими убеждениями?</text>
+		<text>So why don't you join Duty if you feel that way?</text>
 	</string>
 	<string id="gar_hellcar_start_31113111">
-		<text>«Долг» борется против Зоны, а я борюсь за людей. Кроме того, они слишком сильно связаны с правительством и армией. Не горю желанием в одно прекрасное утро проснуться в КПЗ.</text>
+		<text>Duty fights against the Zone, I fight for the people. Besides, they're too closely linked with the government and the army. I don't want to wake up in a cold cell one day.</text>
 	</string>
 	<string id="gar_hellcar_start_311131111">
-		<text>Удачи тебе.</text>
+		<text>Good luck to you.</text>
 	</string>
 	<string id="gar_hellcar_start_31114">
-		<text>Что это за место?</text>
+		<text>What's this place?</text>
 	</string>
 	<string id="gar_hellcar_start_311141">
-		<text>Свалка. Тут нам самое место. Видишь кучи всякого хлама? Туда лучше не ходи, там радиоактивные отходы, счётчик Гейгера, как соловей поёт. Тут единственный удобный проход вглубь Зоны. И последнее время здесь стали активизироваться бандиты. Дальше, куда ходят опытные сталкеры, где территория «Долга», они сунуться боятся. А здесь шакалить, обдирая молодняк - милое дело. Так что, если всем наплевать, приходится опять браться за оружие.</text>
+		<text>The Garbage. We are right at home here. You see the heaps of crap? You don't want to go there, trust me. So full of radioactive waste, the Geiger counters go off the scale. This is the only decent way into the Zone and bandits have been increasingly active here lately. They're shit scared of going deeper into the Zone, into Duty territory, like experienced stalkers. But those hyenas just love robbing the rookies here. So, if nobody else cares, we have to stand our ground and fight ourselves.</text>
 	</string>
 	<string id="gar_hellcar_start_3111411">
-		<text>Продолжай.</text>
+		<text>Go on.</text>
 	</string>
 	<string id="gar_hellcar_start_31114111">
-		<text>Это моя жизненная позиция. Везде, а тем более здесь, необходимо оставаться человеком, а не скотом, у которого только одна цель - жажда наживы.</text>
+		<text>Everywhere, and especially here, you gotta act like a human being, not like some greed-driven animal. That's my outlook on life.</text>
 	</string>
 	<string id="gar_hellcar_start_311141112">
-		<text>Какие-то крупные постройки на Свалке есть?</text>
+		<text>Are there any large buildings in the Garbage?</text>
 	</string>
 	<string id="gar_hellcar_start_31114111211">
-		<text>Спасибо.</text>
+		<text>Thank you.</text>
 	</string>
 	<string id="gar_hellcar_start_31115">
-		<text>Спасибо, мне от тебя ничего не надо.</text>
+		<text>Thanks, I don't need anything from you.</text>
 	</string>
 	<string id="gar_hellcar_start_3112">
-		<text>Я достаточно много знаю, могу поделиться информацией.</text>
+		<text>I know quite a lot, I could share some information with you.</text>
 	</string>
 	<string id="gar_hellcar_start_41">
-		<text>Дело ещё не сделано, болтать будем потом.</text>
+		<text>The job ain't done. Let's finish it and talk later.</text>
 	</string>
 	<string id="gar_hellcar_start_51">
-		<text>Привет, Меченый.</text>
+		<text>Hey, Marked One.</text>
 	</string>
 	<string id="gar_seriy_start_11">
-		<text>Блин, чувак, какой свистёж на хрен?! Тут сейчас только пули свистеть будут. Поможешь отбиться, тогда и побазарим.</text>
+		<text>Dammit it man, this ain't no time for talking! In a few seconds the only things talking will be guns. Help me fight them off and we can talk after.</text>
 	</string>
 	<string id="gar_seriy_start_22">
-		<text>Спасибо, что помог, было жарко. Ты вообще, откуда нарисовался?</text>
+		<text>Thanks for the help, things got pretty hairy. What are you doing here anyway?</text>
 	</string>
 	<string id="gar_seriy_start_221">
-		<text>Я ищу информацию о Стрелке, у Лиса узнал о тебе. Вот и пришёл.</text>
+		<text>I am looking for information about Strelok. Fox told me about you, so I came for a chat.</text>
 	</string>
 	<string id="gar_seriy_start_2211">
-		<text>Хорошо, учитывая твою почти безвозмездную помощь, слушай. Меня будет ждать один из ребят, бывший диггер, Кротом кличут. Он раскопал нычку Стрелка. Не знаю, нашёл он там что-либо или нет. Вот тебе координаты места встречи с ним и скажи ему, что ты от меня. А так как меня теперь стерегут, то я пока уйду в подполье. Вот, кстати, денюжка в благодарность за помощь.</text>
+		<text>OK, you helped me out for free so I'll tell you. One of the guys, a former "digger" called Mole is waiting for me. He dug up Strelok's stash but I don't know if he found anything there. Here are the coordinates of our meeting place. Tell him I sent you. They'll be looking for me now, so I am going to disappear for a while. Here's some cash for your help too.</text>
 	</string>
 	<string id="gar_seriy_start_2212">
-		<text>Спасибо за информацию.</text>
+		<text>Thanks for the information.</text>
 	</string>
 	<string id="gar_seriy_start_222">
-		<text>Я ищу информацию о Стрелке, может, ты что-нибудь знаешь?</text>
+		<text>I am looking for information about Strelok, maybe you know something?</text>
 	</string>
 	<string id="gar_seriy_start_2221">
-		<text>Хорошо, учитывая твою почти безвозмездную помощь, слушай. Меня будет ждать один из ребят, бывший диггер, Кротом кличут. Он раскопал нычку Стрелка и вытащил на свет божий одни документы, которые на многое проливают свет. Но так как у него на хвосте бандюки сидели, то он их не взял с собой, просто место запомнил. А так как меня теперь стерегут, то я пока уйду в подполье. Вот тебе координаты места встречи с ним и скажи ему, что ты от меня. Я тебе кое-какие материалы на КПК закачаю. Вот кстати денюжка в благодарность за помощь.</text>
+		<text>OK, you helped me out for free, so I'll tell you. One of the guys, a former "digger" called Mole, is waiting for me. He dug up Strelok's stash and found documents that explain a few things. He had some bandits on his tail so he had to leave the documents but he remembered the place. They'll be looking for me now so I am gonna disappear for a while. Here are the coordinates of the meeting place with Mole. Tell him I sent you. I'll upload some info to your PDA. Here's some cash for your help too.</text>
 	</string>
 	<string id="gar_seriy_start_2222">
-		<text>Спасибо за информацию.</text>
+		<text>Thanks for the information.</text>
 	</string>
 	<string id="gar_seriy_start_33">
-		<text>Привет, чувак, тут только что такая веселуха была, было жарко. А ты, вообще, откуда нарисовался?</text>
+		<text>Hey man! Things got pretty hairy here a minute ago, I have to say. What are you doing here anyway?</text>
 	</string>
 	<string id="gar_seriy_start_44">
-		<text>Прямой дороги тебе, сталкер, мимо аномалий через артефакты.</text>
+		<text>A safe path, stalker. A safe path past the anomalies and straight to the artifacts.</text>
 	</string>
 	<string id="gar_seriy_start_441">
-		<text>Что на Свалке можно найти интересного?</text>
+		<text>What can one find at the Garbage?</text>
 	</string>
 	<string id="gar_seriy_start_4411">
-		<text>Неприятностей на свою задницу найти можно в любых количествах. Ну если ты у нас такой пионер, то слушай. На востоке небольшой лесок, там особо ничего интересного, зато водятся стаи собак. Будь осторожен. Если пройдёшь по этим рельсам, то они приведут тебя в туннель. Там много аномалий, может есть ещё что-то интересное - не знаю, я особо там не шарился. О блокпосте «Долга» на севере, я думаю, ты знаешь. Вот в общем-то и всё, что я знаю об этом месте.</text>
+		<text>You can find a lot of trouble real quick, that's for sure. But since you're such an explorer I'll tell you what I know. To the East there is a little forest. Nothing interesting there and it's full of dogs, so be careful. This railway track will lead you to a tunnel. There are lots of anomalies there, maybe something else too but I don't know - never really looked very hard. You probably know about the Duty checkpoint in the North. That's basically all I know about this place.</text>
 	</string>
 	<string id="gar_seriy_start_44112">
-		<text>Спасибо за информацию.</text>
+		<text>Thanks for the information.</text>
 	</string>
 	<string id="gar_seryi_about_garbage_0">
-		<text>Слушай, старик, а что тут на этой Свалке можно найти интересного?</text>
+		<text>Listen man, what can I find at this Garbage?</text>
 	</string>
 	<string id="gar_seryi_about_garbage_1">
-		<text>Неприятностей на свою задницу найти можно в любых количествах. Ну если ты у нас такой пионер, то слушай. На востоке небольшой лесок, там особо ничего интересного, зато водятся стаи собак. Будь осторожен. Если пройдёшь по этим рельсам, то они приведут тебя в туннель. Там много аномалий, может есть ещё что-то интересное - не знаю, я особо там не шарился. О блокпосте «Долга» на севере, я думаю, ты знаешь. Вот в общем-то и всё, что я знаю об этом месте.</text>
+		<text>You can find a lot of trouble real quick, that's for sure. But since you're such an explorer I'll tell you what I know. To the East there is a little forest. Nothing interesting there and it's full of dogs, so be careful. This railway track will lead you to a tunnel. There are lots of anomalies there, maybe something else too but I don't know - never really looked very hard. You probably know about the Duty checkpoint in the North. That's basically all I know about this place.</text>
 	</string>
 	<string id="gar_seryi_about_garbage_11">
-		<text>Спасибо, полезная информация, учту.</text>
+		<text>Thanks for the info. I'll keep it in mind.</text>
 	</string>
 	<string id="gar_stalker_about_level_0">
-		<text>Можешь рассказать о здешних местах?</text>
+		<text>Can you tell me anything about this place?</text>
 	</string>
 	<string id="gar_stalker_about_level_1">
-		<text>Ну, в общем слушай. Мы с тобой сейчас находимся на большой вонючей свалке. Сюда после аварии в 1986 году свозили радиоактивный мусор, краны, разбитую технику. В общем, кругом один разбитый хлам, да и аномалий среди обломков достаточно. Артефакты встречаются, правда не сильно хорошие. Потому тут в основном новички и ошиваются. А где новички, там и бандитов хватает. Так что лучше здесь не задерживаться. Дальше, к востоку, много радиационных очагов, без защиты туда нельзя. Если идти на юг, то выйдешь к границе Зоны. Если пойдёшь на север, то выйдешь к заброшенному заводу «Росток» - там бар сталкеров, найти его не составит труда. На востоке - Тёмная Долина - мрачное, вечно туманное место. На западе - территория НИИ «Агропром». Я отмечу у тебя на карте места, где можно безопасно перебраться.</text>
+		<text>Well, listen. Everywhere you look it's a big stinking dump. After the accident in 1986 they brought radioactive waste, cranes and all the destroyed machinery here. Basically, it's full of useless crap and a few anomalies here and there. You can even find some artifacts, but they're not spectacular so that's why you'll mostly find rookies in this place. Lots of rookies means lots of bandits, so it's best not to hang around too long. Further to the East there are loads of radiation pockets; you can't go there without protection. Going South you'll reach the border of the Zone. Go North and you'll eventually reach Rostok factory and the stalker bar. To the East is the Dark Valley, a gloomy, misty place. To the West is the Agroprom Research Institute. I'll mark safe pathways on your map.</text>
 	</string>
 	<string id="gar_hellcar_start_3111411121">
-		<text>По центру стоит большой заброшенный ангар, там в принципе достаточно тихо. В крайнем случае можно и переночевать. Если пойти на запад, в сторону Агропрома - там лагерь бандитов, именно оттуда и шли эти отморозки, которых мы недавно постреляли, но я чувствую, что это далеко не все.</text>
+		<text>In the center there's a large hangar, usually it's pretty quiet there. Worst comes to worst, you can spend the night there. If you go west, in the direction of the Agroprom, there's a bandit camp there, and that's where those freaks that we killed off a while ago were coming from. But I have a feeling that there's more of them there.</text>
 	</string>
-
-	<string id="arheolog_start_dialog_phrase_1">
-		<text>Ты по мою душу?</text>
+	
+		<string id="arheolog_start_dialog_phrase_1">
+		<text>Are you after my soul?</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_2">
-		<text>Ну, типа того.</text>
+		<text>Well, sort of.</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_3">
-		<text>Может, договоримся?</text>
+		<text>Can we make a deal?</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_4">
-		<text>В смысле?</text>
+		<text>What do you mean?</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_5">
-		<text>Если ты меня не тронешь, то я тебе отплачу. Дам координаты своего самого лучшего схрона со старым военным оружием: там у меня винтовка, автоматы разных калибров, пистолеты, гранаты, патроны. Такого ты у торговцев не найдешь.</text>
+		<text>If you don't hurt me, I'll pay you back. I'll give you the coordinates of my best cache of old military weapons: There are rifles of various calibers, pistols and ammunition there. You won't find this kind of stuff at the dealers.</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_6">
-		<text>Ага, и на всем этом сантиметровый слой ржавчины?</text>
+		<text>Yeah, and there's a centimeter thick layer of rust all over it too, right?</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_7">
-		<text>Вовсе нет, я сам лично реставрирую, смазываю и проверяю каждый ствол, который нахожу... Сталкер, не делай глупого дела. Зачем тебе сдались эти терки между группировками? Если ты меня убьешь, то это ничего не изменит, поверь. А так еще и выгоду получишь.</text>
+		<text>Not at all, I personally restore, lubricate, and check every gun I find... Stalker, don't do anything stupid. Why do you need all this squabbling between factions? If you kill me, it won't change anything, believe me. And this way you'll also get a profit.</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_8">
-		<text>Хорош мне зубы заговаривать. Сдохни, падла!</text>
+		<text>Stop trying to talk me out of it. Die, you bastard!</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_9">
-		<text>Хрен с ним, говори, где там твой схрон.</text>
+		<text>Fuck it, tell me where your hiding place is.</text>
 	</string>
 	<string id="arheolog_start_dialog_phrase_10">
-		<text>Я так и знал что ты - порядочный сталкер, а не отморозок! Слушай меня внимательно: схрон находиться вон в той будке с двумя баками и сеткой, что напротив этих развалин.</text>
+		<text>I knew you were a decent stalker, and not some contract killer scumbag! Listen to me carefully: the cache is in that booth over there with the two tanks and the grid across from these ruins.</text>
 	</string>
 
 	<string id="troll_travel_dialog_phrase_1">
-		<text>Проведи меня к блокпосту "Долга".</text>
+		<text>Take me to the Duty roadblock.</text>
 	</string>
 	<string id="troll_travel_dialog_phrase_2">
-		<text>Проведу, если достанешь мне хвост чернобыльского кота. Нету хвоста - плати четыре тысячи рублей.</text>
+		<text>I will, if you get me the tail of one of those mutated cats. If you don't have a tail, you pay four thousand rubles.</text>
 	</string>
 	<string id="troll_travel_dialog_phrase_3">
-		<text>Держи хвост.</text>
+		<text>Take the tail.</text>
 	</string>
 	<string id="troll_travel_dialog_phrase_4">
-		<text>Вот деньги.</text>
+		<text>Here's the money.</text>
 	</string>
 	<string id="troll_travel_dialog_phrase_5">
-		<text>Нет, такого нету.</text>
+		<text>No, there is no such thing.</text>
 	</string>
 </string_table>
+in

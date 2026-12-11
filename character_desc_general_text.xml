@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
   <string id="stalker_general_default_bio">
-    <text>Опытный сталкер. Детальная информация отсутствует.</text>
+    <text>Experienced stalker. No details available.</text>
   </string>
   <string id="stalker_osoznanie_name">
     <text>Osoznanie</text>
   </string>
   <string id="stalker_osoznanie_bio">
-    <text>Представитель проекта "О-Cознание"</text>
+    <text>Representative of the "C-Consciousness" project.</text>
   </string>
 </string_table>

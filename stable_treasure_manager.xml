@@ -1,1328 +1,1328 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="st_found_new_treasure">
-		<text>Информация о схроне</text>
+		<text>Information about stash</text>
 	</string>
 	
 <!-- Tayiniki na Agroprome -->
 	<string id="agr_secret_0000_name">
-		<text>Боевой трофей</text>
+		<text>A combat trophy</text>
 	</string>
 	<string id="agr_secret_0000_descr">
-		<text>Какой-то хрен почти половину наших перевалил, ствол у него был навороченный - надо забрать пойти</text>
+		<text>Some dickhead has wasted almost half of our lot! Had a very interesting gun... I should pick it up.</text>
 	</string>
 	<string id="agr_secret_0001_name">
-		<text>Нычка спеца</text>
+		<text>Geek's stash</text>
 	</string>
 	<string id="agr_secret_0001_descr">
-		<text>Тут один бывший спец вещички хорошие держит, надо глянуть, что там...</text>
+		<text>One former egghead is used to keeping things here... I should take a look some day.</text>
 	</string>
 	<string id="agr_secret_0002_name">
-		<text>Под крестом</text>
+		<text>Under the cross</text>
 	</string>
 	<string id="agr_secret_0002_descr">
-		<text>Один чувак ничего лучше не придумал, как сюда заныкать хороший хабар...</text>
+		<text>Some guy couldn't think anything better than to bury some goodies under the cross by the bush.</text>
 	</string>
 	<string id="agr_secret_0003_name">
-		<text>Рюкзак хирурга</text>
+		<text>A surgeon's backpack</text>
 	</string>
 	<string id="agr_secret_0003_descr">
-		<text>Тут один фраер гробанулся, надо пойти прокоцать, чё там почем...</text>
+		<text>Someone got wasted there, some sort of doctor from what I hear. Have to check it out.</text>
 	</string>
 	<string id="agr_secret_0004_name">
-		<text>Снаряга взрывотехника</text>
+		<text>Hot-shot's loot</text>
 	</string>
 	<string id="agr_secret_0004_descr">
-		<text>Здесь один чертила кое-что ныкает, говорят, он раньше взрывотехником работал...</text>
+		<text>Someone skilled supposedly hides his stuff here. They say he was a member of some demolition squad...</text>
 	</string>
 	<string id="agr_secret_0005_name">
-		<text>Ящик с колесами</text>
+		<text>A drug crate</text>
 	</string>
 	<string id="agr_secret_0005_descr">
-		<text>Надо побольше такого шырева натырить, нехило торкает.</text>
+		<text>I must get more of that stuff! Gives one hell of a kick!</text>
 	</string>
 	<string id="agr_secret_0006_name">
-		<text>Рюкзак ЕЖЖа</text>
+		<text>Ezz's knapsack</text>
 	</string>
 	<string id="agr_secret_0006_descr">
-		<text>А тут кое-что из моего хабара валяется, кто сунется - жопу порву до самой шеи...</text>
+		<text>There's some of my stuff here. Whoever dares to take it - I'm gonna work him over!</text>
 	</string>
 	<string id="agr_secret_0007_name">
-		<text>У трех цистерн</text>
+		<text>By the three cisterns</text>
 	</string>
 	<string id="agr_secret_0007_descr">
-		<text>Мля, такая редкостная хрень у меня есть! Вчера у вояк стырил, схоронил, чтоб не просадить по накурке</text>
+		<text>I stole some damn rare shit from the soldiery! I must hide it before I get mugged.</text>
 	</string>
 	<string id="agr_secret_0008_name">
-		<text>Рюкзак в иллюминаторе</text>
+		<text>Backpack is in the porthole</text>
 	</string>
 	<string id="agr_secret_0008_descr">
-		<text>Вчера гопоту мочили и наткнулись на их схрон. Надо обнести его, пока не растащили всякие уроды...</text>
+		<text>When taking care of some goons yesterday, I spotted their stash. Need to empty it myself before anybody finds out...</text>
 	</string>
 	<string id="agr_secret_0009_name">
-		<text>Радиоактивный ящик</text>
+		<text>Radioactive chest</text>
 	</string>
 	<string id="agr_secret_0009_descr">
-		<text>Развел лоха на артефакты, надо заныкать, пока ветер без камней.</text>
+		<text>I swindled some greenhorn out of his artifacts. Better stash them before he gets wise.</text>
 	</string>
 	<string id="agr_secret_0010_name">
-		<text>Ствол в ящике</text>
+		<text>Gun crate</text>
 	</string>
 	<string id="agr_secret_0010_descr">
-		<text>Замочил я одного гада, у него ствол был неплохой...</text>
+		<text>I got some shithead and he had a nice piece on him...</text>
 	</string>
 	<string id="agr_secret_0011_name">
-		<text>Ящик наемника</text>
+		<text>Merc's box</text>
 	</string>
 	<string id="agr_secret_0011_descr">
-		<text>Надо прокоцать, чё за дела? Этот тип должен был со мной еще вчера связаться, может, мочканули его?</text>
+		<text>Need to find out! That dude was supposed to contact me yesterday. Maybe he got wasted?</text>
 	</string>
 	<string id="agr_secret_0012_name">
-		<text>Сумка на опоре</text>
+		<text>The bag on the support beam</text>
 	</string>
 	<string id="agr_secret_0012_descr">
-		<text>Опаньки! Какой-то черт крутых артефактов где-то надыбал!</text>
+		<text>Wow! Some asshole has got a grip on cool artifacts!</text>
 	</string>
 	<string id="agr_secret_0013_name">
-		<text>Ящик мусора</text>
+		<text>Trash bin</text>
 	</string>
 	<string id="agr_secret_0013_descr">
-		<text>Раздели мы с Толей-Бульдозером одного лоха, нехилое у него барахло оказалось!</text>
+		<text>We've fucked up some dupe! Man, he had nice stuff oh him!</text>
 	</string>
 	<string id="agr_secret_0014_name">
-		<text>Сейф под деревом</text>
+		<text>Safe under the tree</text>
 	</string>
 	<string id="agr_secret_0014_descr">
-		<text>Там у нас с мужиками нычка - в сейфе холодильник с водочкой и мяском, надо на охоту сходить, попить немного...</text>
+		<text>We've got a shared stash with the lads for hunting - a fridge with vodka and snacks...</text>
 	</string>
 	<string id="agr_secret_0015_name">
-		<text>Подарок Чака Норриса</text>
+		<text>Things in the stash</text>
 	</string>
 	<string id="agr_secret_0015_descr">
-		<text>Вот это реально ВЕЩЬ!!! Крутой Уокер с говном бы точно ходить не стал...</text>
+		<text>Left some good things in the stash for later.</text>
 	</string>
 	<string id="agr_secret_0016_name">
-		<text>Радиоактивная труба</text>
+		<text>Radioactive pipe</text>
 	</string>
 	<string id="agr_secret_0016_descr">
-		<text>Нормальных ништяков я надыбал недавно! Теперь надо офигенную пушку замутить - и конец всем лошарам!</text>
+		<text>Got some cool things recently! Enough to get myself a nice rifle...</text>
 	</string>
 	<string id="agr_secret_0017_name">
-		<text>Завал</text>
+		<text>The pile</text>
 	</string>
 	<string id="agr_secret_0017_descr">
-		<text>Нормальный ствол всегда пригодится, особенно такой.</text>
+		<text>A cool gun is always useful, saved it for later!</text>
 	</string>
 	<string id="agr_secret_0018_name">
-		<text>Аптека под кустом</text>
+		<text>Drugstore under the bush</text>
 	</string>
 	<string id="agr_secret_0018_descr">
-		<text>Тут у Горыныча схрон есть, подлечиться чтоб. Во всех возможных случаях...</text>
+		<text>Zmey has got a stash here with medicine and stuff...</text>
 	</string>
 	<string id="agr_secret_0019_name">
-		<text>Архивный бокс</text>
+		<text>Archive box</text>
 	</string>
 	<string id="agr_secret_0019_descr">
-		<text>Тут долговец один помер, хороший был парень, надо связаться с его напарниками, пусть снарягу заберут...</text>
+		<text>A Dutyer has kicked the bucket here. A good guy he was... Must tell his fellows to take the ammunition.</text>
 	</string>
 	<string id="agr_secret_0020_name">
-		<text>Под люком</text>
+		<text>Under the trap door</text>
 	</string>
 	<string id="agr_secret_0020_descr">
-		<text>Надо кое-что скинуть и прикинуться лошком, чтоб никто ничего не проведал. Потом свое наверстаю...</text>
+		<text>Must hide some trophies where no one cares to look...</text>
 	</string>
 	<string id="agr_secret_0021_name">
-		<text>Под кустом у стены</text>
+		<text>Under the bush by the wall</text>
 	</string>
 	<string id="agr_secret_0021_descr">
-		<text>Неплохо, неплохо... Хороший сейф у какого-то охотничка... Интересно посмотреть...</text>
+		<text>Nice, nice... Some hunter's got a good safe! I must take a look.</text>
 	</string>
 	<string id="agr_secret_0022_name">
-		<text>Ворованный ящик</text>
+		<text>Stolen box</text>
 	</string>
 	<string id="agr_secret_0022_descr">
-		<text>Вот это удача! Такой ящичек будет очень неплохих денежек стоить! Надо почаще что-то тырить у вояк...</text>
+		<text>How fortunate! Such a box may be cashed in nicely!</text>
 	</string>
 	<string id="agr_secret_0023_name">
-		<text>Агросейф</text>
+		<text>Agroprom safe</text>
 	</string>
 	<string id="agr_secret_0023_descr">
-		<text>Интересно, откуда здесь такой ствол? Или их несколько налепили? Ладно, главное - он теперь мой!</text>
+		<text>How did such a piece make its way here, I wonder? Ok, the most important thing is that it's mine now!</text>
 	</string>
 	<string id="agr_secret_0024_name">
-		<text>Кузов грузовика</text>
+		<text>The body of the truck</text>
 	</string>
 	<string id="agr_secret_0024_descr">
-		<text>Нормальный ход - вояка сныкал свое барахло в мою нычку! Надо пойти хоть глянуть, чем меня судьба одарила...</text>
+		<text>Nice move! Some soldier hid his stuff into MY stash! I should check this gift of fortune...</text>
 	</string>
 	<string id="agr_secret_0025_name">
-		<text>Гнилое бревно</text>
+		<text>Rotted log</text>
 	</string>
 	<string id="agr_secret_0025_descr">
-		<text>Что за?... У меня здесь был целый склад! Опять какие-то козлы все потырили! Надо новую нычку заделать...</text>
+		<text>WTF?! I had a damn warehouse there! Some bastards took out everything! I must find a new hiding place...</text>
 	</string>
 	<string id="agr_secret_0026_name">
-		<text>Ящик завхоза</text>
+		<text>Governor's crate</text>
 	</string>
 	<string id="agr_secret_0026_descr">
-		<text>Неплохо тут завхоз жил... Интересно, он не чечен был, а?</text>
+		<text>Nice life some governor was living here... Was he a Chechen separatist, I wonder?..</text>
 	</string>
 	<string id="agr_secret_0027_name">
-		<text>Инвентарь слесаря</text>
+		<text>Locksmith's inventory</text>
 	</string>
 	<string id="agr_secret_0027_descr">
-		<text>Да кто тут вообще работал??? То завхоз попадется с хабаром Салмана Радуева, теперь - слесарь с инструментом Бен Ладена...</text>
+		<text>Who was this locksmith??? He's kitted out like Bin Laden...</text>
 	</string>
 	
 <!-- Tayiniki v podzemelii Agroproma -->
 	<string id="agr_u_secret_0000_name">
-		<text>Гопотный общак</text>
+		<text>Bandits' communal "fund"</text>
 	</string>
 	<string id="agr_u_secret_0000_descr">
-		<text>Гопота поймала какого-то мутного типа, пытали, суки, он копыта отбросил, надо поглядеть на его хабарок, вроде что-то интересное было...</text>
+		<text>Some footpads caught a rookie and tortured him, bastards. I should check their stash for his stuff...</text>
 	</string>
 	<string id="agr_u_secret_0001_name">
-		<text>Хабарок мусорка</text>
+		<text>Cop's garbage</text>
 	</string>
 	<string id="agr_u_secret_0001_descr">
-		<text>Я тут с братанами гниду одну уработал, как посмотрел на эту сучару красную, так сразу и подумал - сдается мне, что ты мусорок...</text>
+		<text>The lads and I have wasted a louse here. I had the feeling he was a damn cop...</text>
 	</string>
 	<string id="agr_u_secret_0002_name">
-		<text>Нычка рядом с логовом кровососа</text>
+		<text>Bloodsucker's chest</text>
 	</string>
 	<string id="agr_u_secret_0002_descr">
-		<text>Полез за хабаром, смотрю - кровосос! Срет, сука! Куча - пипец! А че воняет-то до сих пор? Или то не кровосос насрал, не помню, пацаны...</text>
+		<text>I went for the stuff and saw... A shitting bloodsucker! Left behind a huge dunghill! Keeps stinking until now! Gotta remove my stuff from there.</text>
 	</string>
 	<string id="agr_u_secret_0003_name">
-		<text>Нора Крота</text>
+		<text>Mole's hole</text>
 	</string>
 	<string id="agr_u_secret_0003_descr">
-		<text>У одного олуха хабара тут было дофига...</text>
+		<text>Supplies for emergencies only, you know the place...</text>
 	</string>
 	<string id="agr_u_secret_0004_name">
-		<text>Хабарок черта одного</text>
+		<text>Some dolt's stuff</text>
 	</string>
 	<string id="agr_u_secret_0004_descr">
-		<text>Пацаны, вчера черта одного замочил, так с него такая пушка ссыпалась! Прям зенитка!</text>
+		<text>Look out guys! I've wasted some dolt yesterday and there was a cool weapon on him! Put it in the usual place!</text>
 	</string>
 	
 <!-- Tayiniki v Bare -->	
 	<string id="bar_secret_0000_name">
-		<text>Нычка на черный день</text>
+		<text>For a rainy day</text>
 	</string>
 	<string id="bar_secret_0000_description">
-		<text>В стране инфляция, хрен знает, что будет завтра, надо что-нибудь снычковать, чтоб без штанов не остаться...</text>
+		<text>The local economy is suffering from inflation, nobody has got any idea of how it'll turn out from day to day. I ought to store up some goodies...</text>
 	</string>
 	<string id="bar_secret_0001_name">
-		<text>Хабарок аптекаря</text>
+		<text>Chemist's stuff</text>
 	</string>
 	<string id="bar_secret_0001_description">
-		<text>Был тут один сталкерюга, опытный, блин, говорят, из говна псевдособак мазь делал от комаров, и гробанулся где-то он от переизбытка знаний...</text>
+		<text>There used to be an experienced stalker around here who made repellent salve from pseudodogs' shit... Must've gotten himself wasted but left his stash behind, he-he...</text>
 	</string>
 	<string id="bar_secret_0002_name">
-		<text>Остатки с пикника</text>
+		<text>Leftovers after a picnic</text>
 	</string>
 	<string id="bar_secret_0002_description">
-		<text>Вчера с парнями устроили пикничок, водка пить - земля валяться, нажрались как свиньи, а Васек, дурак, полез купаться в какую-то канаву...</text>
+		<text>We've had a picnic with the guys yesterday. Too many drinks... Vasyok even got into some gutter "for a bath", and the idiot lost his stuff!</text>
 	</string>
 	<string id="bar_secret_0003_name">
-		<text>Нычка Хромого</text>
+		<text>Lame's hideaway</text>
 	</string>
 	<string id="bar_secret_0003_description">
-		<text>Хромой вчера у долговцев что-то интересное стырил, снычковал - надо пойти посмотреть, пока он это не пропил, алкаш!</text>
+		<text>Lame got something from Duty yesterday and hid it. I should check it out before he squanders it on drink.</text>
 	</string>
 	<string id="bar_secret_0004_name">
-		<text>Склад в бункере</text>
+		<text>Supplies in the bunker</text>
 	</string>
 	<string id="bar_secret_0004_description">
-		<text>Ну что за уродцы эти долгОВЦЫ? Свалили вчера кучу снаряги в ящик и пофиг - хоть бы кто-нибудь охранял! Надо стырить...</text>
+		<text>Ammo for the Duty's security checkpoint is stored in a bunker, but nobody's keeping an eye on the chest.</text>
 	</string>
 	<string id="bar_secret_0005_name">
-		<text>Тайник долговца</text>
+		<text>Dutyer's stash</text>
 	</string>
 	<string id="bar_secret_0005_description">
-		<text>Видел вчера, как один долговец что-то скрысил у своих и приныкал, надо пойти и по-тихому забрать...</text>
+		<text>I saw how a Dutyer stuck something in the pipe by the gate. Must be checked!</text>
 	</string>
 	<string id="bar_secret_0006_name">
-		<text>Тайник Хмыря</text>
+		<text>Goon's stash</text>
 	</string>
 	<string id="bar_secret_0006_description">
-		<text>Хмырь как-то кричал, что надыбал кайфовый ствол, а вчера его гопота грохнула, надо посмотреть, что за пуха такая...</text>
+		<text>Goon mentioned he got hold of a cool gun. Yesterday he got wasted by some motherfuckers... High time to check his stash.</text>
 	</string>
 	<string id="bar_secret_0007_name">
-		<text>Ништяковая нычка</text>
+		<text>Cool stuff</text>
 	</string>
 	<string id="bar_secret_0007_description">
-		<text>Вчера закончил одно дельце для долговцев, так они мне таких примочек подогнали!</text>
+		<text>Fixed some things for Dutyers and got some nice stuff from them!</text>
 	</string>
 	<string id="bar_secret_0008_name">
-		<text>Заначка в электрощитке ангара</text>
+		<text>Switchboard with a secret stash</text>
 	</string>
 	<string id="bar_secret_0008_description">
-		<text>Один фраер из долговцев хочет на лыжи встать, надоел ему этот долговский "порядок", он себе нычку сделал, чтоб стырить нормально</text>
+		<text>Some Dutyer is fed up with service and is gathering supplies to make a run for it...</text>
 	</string>
 	<string id="bar_secret_0009_name">
-		<text>Снайперский тайник на башне</text>
+		<text>Sniper stash on the tower</text>
 	</string>
 	<string id="bar_secret_0009_description">
-		<text>Видел, как вчера долговский снайпер ныкал свой хабарок на башне, такое не каждый день бывает, забрать все обязательно...</text>
+		<text>Saw a Duty marksman hide something on the tower. It MUST be emptied! Opportunities like that don't happen every day...</text>
 	</string>
 	<string id="bar_secret_0010_name">
-		<text>Нычка врача</text>
+		<text>Doctor's stash</text>
 	</string>
 	<string id="bar_secret_0010_description">
-		<text>Хрен один, вроде врач долговский, че-то возился вчера там, надо бы глянуть, да хапнуть че-нить...</text>
+		<text>Some dick, probably the Duty medic, kept lurking about in one spot yesterday. I'm sure to find something there.</text>
 	</string>
 	<string id="bar_secret_0011_name">
-		<text>Тайник Вована</text>
+		<text>Petro's hide</text>
 	</string>
 	<string id="bar_secret_0011_description">
-		<text>Делали налет на долговцев, да подстрелили меня, пришлось прям там почти всю снарягу оставить, кроме бухла - его никому не отдам!</text>
+		<text>Got hit when robbing some Dutyers, had to drop the stuff here...</text>
 	</string>
 	<string id="bar_secret_0012_name">
-		<text>Нычка ветерана</text>
+		<text>A veteran's stash</text>
 	</string>
 	<string id="bar_secret_0012_description">
-		<text>Вчера с долговцами забухал, да так, что и не помню ни хрена, только вот где хабарок скинул - записал!</text>
+		<text>Had a party with the Duty guys yesterday... Man, I can't remember shit! But still managed to note the place I had put my things...</text>
 	</string>
 	<string id="bar_secret_0013_name">
-		<text>Мой склад</text>
+		<text>My storage</text>
 	</string>
 	<string id="bar_secret_0013_description">
-		<text>Вот понемножку и накопилось кое-что, еще чуть-чуть - и свалю отсюда, правда, придется этим козлам отомстить...</text>
+		<text>That's it, growing little by little. A bit more, and I can leave this damn Zone forever!</text>
 	</string>
 	<string id="bar_secret_0014_name">
-		<text>Хабар наемничков</text>
+		<text>Some mercs' stuff</text>
 	</string>
 	<string id="bar_secret_0014_description">
-		<text>Бежал от наемников, сныкал то, что у них стырил, а то тяжело бежать было с бодуна...</text>
+		<text>When escaping the mercs I had robbed, had to drop off some stuff - too damn heavy to run with...</text>
 	</string>
 	<string id="bar_secret_0015_name">
-		<text>Взрывной тайник</text>
+		<text>Explosive cache</text>
 	</string>
 	<string id="bar_secret_0015_description">
-		<text>Базарил вчера с саперами, много интересного узнал, ну и стырил тоже... А кому сейчас легко?</text>
+		<text>Had a chat with guys from the demolition squad. Learned plenty of new things and stole some things as well... Life's hard!</text>
 	</string>
 	<string id="bar_secret_0016_name">
-		<text>Хабарок экологов</text>
+		<text>Helping ecologists</text>
 	</string>
 	<string id="bar_secret_0016_description">
-		<text>Заглянул вчера на Янтарь, к ученым, ну и пришлось помочь там инвентаризацию провести, а то они считать разучились...</text>
+		<text>Dropped by at Yantar recently... Those bastards just HAD to be helped with excess inventory, ha-ha!</text>
 	</string>
 	<string id="bar_secret_0017_name">
-		<text>Нычка с боеприпасами</text>
+		<text>Ammo crate</text>
 	</string>
 	<string id="bar_secret_0017_description">
-		<text>Скинул чуток железа в ящик, чтоб за душой что-то имелось... А то война придет - а я как лох, ни патронов, ни гранат!</text>
+		<text>Hid some crap in a crate. Otherwise how do I survive without ammo and grenades on a bad day?!</text>
 	</string>
 	<string id="bar_secret_0018_name">
-		<text>Хабар Козла</text>
+		<text>Dick's crap</text>
 	</string>
 	<string id="bar_secret_0018_description">
-		<text>Вчера мочканул какого-то козла, хрен его знает, кто он и откуда, так с него броня какая-то непонятная ссыпалась, и фонит что-то сильно...</text>
+		<text>That dick I've wasted yesterday had some strange armor on him! Seems to be nice, but also slightly radioactive...</text>
 	</string>
 	<string id="bar_secret_0019_name">
-		<text>Нычка шпиона</text>
+		<text>Spy's secret hide</text>
 	</string>
 	<string id="bar_secret_0019_description">
-		<text>Видел, как на День ВДВ к долговцам шпион залез, переоделся и попер в бар, а там тааааких люлей отгреб!!! Ну не знал парень...</text>
+		<text>Saw some spy try to disguise himself and infiltrate the Duty HQ... But his sharp tongue got him into such a mess at the bar!!! Better keep my mouth shut about his stash.</text>
 	</string>
 	
 <!-- Tayiniki na Kordone -->
 	<string id="esc_secret_0000_name">
-		<text>Вагон над мостом</text>
+		<text>Train car above the bridge</text>
 	</string>
 	<string id="esc_secret_0000_descr">
-		<text>Такие боеприпасы командование нам запрещает использовать и приказывает сдавать, но я приныкал чуток, - местных тварей погонять.</text>
+		<text>How can one respect those military officers?! "Stand there! Come here!"... Got a cool weapon as a trophy and now they tell me to throw it away...</text>
 	</string>
 	<string id="esc_secret_0001_name">
-		<text>Вещи погибшего в аномалии</text>
+		<text>A perished stalker's things</text>
 	</string>
 	<string id="esc_secret_0001_descr">
-		<text>Попал бандит в аномалию, туда ему и дорога. А рюкзачок-то его цел остался...</text>
+		<text>I saw a stalker go down under an anomaly by the train tunnel in the woods. Seemed like he had some pretty good stuff.</text>
 	</string>
 	<string id="esc_secret_0002_name">
-		<text>Крест у лагеря бандюков</text>
+		<text>The cross by the bandits' camp</text>
 	</string>
 	<string id="esc_secret_0002_descr">
-		<text>Возле лагеря гопоты под крестом у меня нычка, завтра пойду люлей раздавать этим козлам</text>
+		<text>The chest with stolen goods has been moved on and hidden. Need to prepare to retrieve it.</text>
 	</string>
 	<string id="esc_secret_0003_name">
-		<text>Склад гопоты</text>
+		<text>Bandits' warehouse</text>
 	</string>
 	<string id="esc_secret_0003_descr">
-		<text>Да, нельзя дать всё всем, потому что всех много, а всего мало...</text>
+		<text>It is impossible to supply everybody with everything, because there's plenty of "everybody" and too little of "everything"...</text>
 	</string>
 	<string id="esc_secret_0004_name">
-		<text>Ширяевская нычка</text>
+		<text>Acid's cache</text>
 	</string>
 	<string id="esc_secret_0004_descr">
-		<text>Красные достали, везде свою рожу суют, пришлось сматываться и ширева по мелочи скинуть</text>
+		<text>Got fed up of those assholes! Had to take to my heels and hide some stuff.</text>
 	</string>
 	<string id="esc_secret_0005_name">
-		<text>Убежище на чердаке</text>
+		<text>Shelter in the cellar</text>
 	</string>
 	<string id="esc_secret_0005_descr">
-		<text>Ствол надо приныкать пока, в следующий раз я этим козлам навешаю по самые тапочки...</text>
+		<text>I should hide the gun until it is time to teach those fuckers a lesson!</text>
 	</string>
 	<string id="esc_secret_0006_name">
-		<text>Сейф на ферме</text>
+		<text>Safe on the farm</text>
 	</string>
 	<string id="esc_secret_0006_descr">
-		<text>Ныкал тут хабар на черный день, да столько заныкал, что ждал его наступления с нетерпением!</text>
+		<text>I've been hiding stuff for a rainy day here. So much of it that I'm almost thinking of getting out!</text>
 	</string>
 	<string id="esc_secret_0007_name">
-		<text>Антикозлятская нычка</text>
+		<text>Convenient hideaway</text>
 	</string>
 	<string id="esc_secret_0007_descr">
-		<text>Капец, откуда столько козлов кругом? Все хотят че-то скрысить, суки, некого в тему подтянуть...</text>
+		<text>So damn many goons around! I have to keep my eyes open and stash the good stuff...</text>
 	</string>
 	<string id="esc_secret_0008_name">
-		<text>Товар сталкера</text>
+		<text>Somebody's stuff</text>
 	</string>
 	<string id="esc_secret_0008_descr">
-		<text>Пацаны сказали, там лепила свинячий шарахался, надо пойти позырить, мож, че есть нормальное...</text>
+		<text>Lads mentioned some dick hanging about there. Maybe I should search around for whatever he stashed...</text>
 	</string>
 	<string id="esc_secret_0009_name">
-		<text>Хабар отморозка</text>
+		<text>Thug's cache</text>
 	</string>
 	<string id="esc_secret_0009_descr">
-		<text>Надо че-то заныкать, пока эти суки не схапали, или перебить всех, как собак</text>
+		<text>I must hide "something" before these bitches grab it. Maybe I should just waste them all!</text>
 	</string>
 	<string id="esc_secret_0010_name">
-		<text>Схрон наемников</text>
+		<text>Mercs' warehouse</text>
 	</string>
 	<string id="esc_secret_0010_descr">
-		<text>Попался хороший ствол, а брать с собой ни к чему было. На обратном пути заберу.</text>
+		<text>Found a nice gun. Better hide it here for some time...</text>
 	</string>
 	<string id="esc_secret_0011_name">
-		<text>Склад Гоги Шаурмяна</text>
+		<text>Attic in the village</text>
 	</string>
 	<string id="esc_secret_0011_descr">
-		<text>Ушастый че-то говорил про какого-то козла, который ларек шаурмы хотел открыть возле лоховской малины, надо позырить...</text>
+		<text>Found out from Lihoi that the secret stash is in the attic. He was talking too much so we shut him up for good.</text>
 	</string>
 	<string id="esc_secret_0012_name">
-		<text>Удобное место</text>
+		<text>A good place</text>
 	</string>
 	<string id="esc_secret_0012_descr">
-		<text>Ходили с пацанами на кабана, неплохо посидели побухали!</text>
+		<text>Went out hunting... Had a good time! Dropped off some goodies for next time.</text>
 	</string>
 	<string id="esc_secret_0013_name">
-		<text>Барыжный тайничок</text>
+		<text>Profiteer's stash</text>
 	</string>
 	<string id="esc_secret_0013_descr">
-		<text>Нашли мы вроде тех, кто с этим гадом с блок-поста барыжил, надо вернуть наши боеприпасы и люлей навалять</text>
+		<text>We seem to have found the hiding place of the profiteer who had been dealing with that asshole from the roadblock. Must get our ammo back and kick his ass!</text>
 	</string>
 	<string id="esc_secret_0014_name">
-		<text>Ценности командира</text>
+		<text>The valuables of the commander</text>
 	</string>
 	<string id="esc_secret_0014_descr">
-		<text>Командир, сука, набухался вчера, начал стволом махать, пришлось по шее ему дать и ствол приныкать</text>
+		<text>The commander got drunk and started waving his gun around. Had to knock him out and hide the piece.</text>
 	</string>
 	<string id="esc_secret_0015_name">
-		<text>У сельской дороги</text>
+		<text>By a country road</text>
 	</string>
 	<string id="esc_secret_0015_descr">
-		<text>Эти чуханы что-то базарили про какой-то схрон, где хабара до хрена...</text>
+		<text>Some oafs kept muttering about some stash of theirs by the road with lots of good crap inside...</text>
 	</string>
 	<string id="esc_secret_0016_name">
-		<text>Воровской чердак</text>
+		<text>The robbers' cellar</text>
 	</string>
 	<string id="esc_secret_0016_descr">
-		<text>Еле сбежал к своим пацанам от этих козлов, какой-то ствол хапнул по дороге, правда, пустой, надо патронов надыбать</text>
+		<text>Hardly managed to return to my buddies after that one. Found a good weapon with no ammo on my way. I should get some rounds for it.</text>
 	</string>
 	<string id="esc_secret_0017_name">
-		<text>Газовая труба</text>
+		<text>Gas pipe</text>
 	</string>
 	<string id="esc_secret_0017_descr">
-		<text>Пришлось там одного козла грохнуть, бабла не хотел давать, надо вернуться барахло забрать...</text>
+		<text>Had to choke some prick to retrieve the debt... I stashed it, ought to retrieve it when it's safer.</text>
 	</string>
 	<string id="esc_secret_0018_name">
-		<text>Забытый цинк</text>
+		<text>Lost crate</text>
 	</string>
 	<string id="esc_secret_0018_descr">
-		<text>Что за?.. Духи забыли цинк патронов забрать, сейчас перевешаю всех...</text>
+		<text>WTF?! Those rookie idiots forgot to bring back our ammo crate!!! I'll kill'em!</text>
 	</string>
 	<string id="esc_secret_0019_name">
-		<text>Вышка на КПП</text>
+		<text>Tower at the check-point</text>
 	</string>
 	<string id="esc_secret_0019_descr">
-		<text>Гопники, суки, все прут и прут, как в Мавзолей, так и патронов на всех скоро не хватит...</text>
+		<text>Arseholes keep coming here! They settled right by my stash, I hope they don't find it! I may run out of ammo if they decide to stick around...</text>
 	</string>
 	
 <!-- Tayiniki na Svalke -->
 	<string id="gar_secret_0000_name">
-		<text>Бандитский схрон</text>
+		<text>Bandits' storage</text>
 	</string>
 	<string id="gar_secret_0000_descr">
-		<text>Гопники с напарника хабар сняли. Вернусь - всех перевешаю</text>
+		<text>My friend got robbed, damn it! I'll get his stuff back and then I'll wipe the scumbags out!</text>
 	</string>
 	<string id="gar_secret_0001_name">
-		<text>Старый кран</text>
+		<text>Old crane</text>
 	</string>
 	<string id="gar_secret_0001_descr">
-		<text>Во херня какая - сняли с лоха шмотье реальное, а тут мусора - пришлось все сныкать</text>
+		<text>Holy shit! Just stripped some jerk of his stuff when a Duty patrol appeared! Had to hide everything.</text>
 	</string>
 	<string id="gar_secret_0002_name">
-		<text>Вещи Страуса</text>
+		<text>Grizzly's things</text>
 	</string>
 	<string id="gar_secret_0002_descr">
-		<text>Один тип Страусу заказал какого-то чертилу мочкануть и снарягу подогнал реальную, какой ни у кого больше нет</text>
+		<text>Some shithead hired Grizzly to waste one guy... And equipped him with some nice things, really special!</text>
 	</string>
 	<string id="gar_secret_0003_name">
-		<text>Труба на Северной куче</text>
+		<text>Pipe on the North pile</text>
 	</string>
 	<string id="gar_secret_0003_descr">
-		<text>Хорошего хабара насобирал, да гопота везде - пришлось грохнуть двух козлов и вещи спрятать - вернусь с напарником, заберу</text>
+		<text>Stowed the goodies away in a pipe at the garbage.</text>
 	</string>
 	<string id="gar_secret_0004_name">
-		<text>Заначка в металлоломе</text>
+		<text>Stash in the scrap metal</text>
 	</string>
 	<string id="gar_secret_0004_descr">
-		<text>Что там за херня случилась - не известно, да только хмырь какой-то лежал, то ли человек, то ли мутант, и гитара рядом... НЛО, блин...</text>
+		<text>Some strange shit happening.. A weird looking man digging around in the scrap metal, hiding something. He wasn't scared of the radiation, that's some x-files shit...</text>
 	</string>
 	<string id="gar_secret_0005_name">
-		<text>Чугунка возле цистерн</text>
+		<text>Iron furnace next to the cistern.</text>
 	</string>
 	<string id="gar_secret_0005_descr">
-		<text>Грабанул склад боеприпасов, то ли долговский, то ли военнных - один хрен, хабар хороший</text>
+		<text>Made a profitable raid on an ammo warehouse. Was it of the Duty or the Army - I don't give a shit, but the stuff was good.</text>
 	</string>
 	<string id="gar_secret_0006_name">
-		<text>Труба на Восточной куче</text>
+		<text>Pipe on the East pile</text>
 	</string>
 	<string id="gar_secret_0006_descr">
-		<text>Грохнул козла какого-то, он напарника послал на блокпосту, а это оказался долговец - хорошая у них снаряга, скажу я вам...</text>
+		<text>Wasted some oaf who had sworn at my buddy... And he turned out to be a Dutyer! Had some sweet equipment, we hid the body and the loot!</text>
 	</string>
 	<string id="gar_secret_0007_name">
-		<text>Ничейный рюкзак</text>
+		<text>Nobody's backpack</text>
 	</string>
 	<string id="gar_secret_0007_descr">
-		<text>Говорил я Коле-Отморозку - не лезь туда, да только он, баклан, разве послушает?</text>
+		<text>I told Kolya-Brute: "Don't try to go there!" Of course the idiot didn't listen..</text>
 	</string>
 	<string id="gar_secret_0008_name">
-		<text>Вещи убитого</text>
+		<text>The belongings of the murdered one</text>
 	</string>
 	<string id="gar_secret_0008_descr">
-		<text>Нашли мы эту суку вонючую, мусорам корешей сливал, замочили, а с него еще хабарок хороший ссыпался, мусорской, наверное...</text>
+		<text>We've figured out who was betraying our lads to the military! Wasted the piece of shit, had some cool stuff!</text>
 	</string>
 	<string id="gar_secret_0009_name">
-		<text>Трухлявый пень</text>
+		<text>Rotted stump</text>
 	</string>
 	<string id="gar_secret_0009_descr">
-		<text>Раздобыл ствол, чтоб завалить того козла, который Васька угробил. Найду - конец ему и всем его кентам-наемникам</text>
+		<text>I've got a weapon to waste that scum! He's doomed! He and his fellow mercs!</text>
 	</string>
 	<string id="gar_secret_0010_name">
-		<text>Бревно в лесу</text>
+		<text>Log in the forest</text>
 	</string>
 	<string id="gar_secret_0010_descr">
-		<text>Пацаны сказали, что помер тот тип, который собирался на Агропром идти, с воякой каким-то базарить, а я помню, где его заначка была</text>
+		<text>Lads say that guy is no longer alive. Good thing I remember where he used to keep stuff...</text>
 	</string>
 	<string id="gar_secret_0011_name">
-		<text>Склад группы Стрелка</text>
+		<text>Storage of the Strelok faction</text>
 	</string>
 	<string id="gar_secret_0011_descr">
-		<text>Стрелок со своими гробанулся, говорят, а снаряжением они у нас затаривались, надо пойти забрать все, чтоб в плохие руки не попало</text>
+		<text>Strelok and his men are said to have gotten wasted... And they used to carry cool guns. Got some info about their stashes to check out.</text>
 	</string>
 	<string id="gar_secret_0012_name">
-		<text>Тайник в машине</text>
+		<text>Secret stash in the car</text>
 	</string>
 	<string id="gar_secret_0012_descr">
-		<text>Мы с Длинным тут вояку пьяного поймали, пришлось побить немного, за нехорошие слова, а заодно и научить хабаром делиться...</text>
+		<text>The Long One and I stumbled upon some soldier. Had to teach him a lesson -  taught him how to be polite and how to share with others... We stashed the gifts nearby.</text>
 	</string>
 	<string id="gar_secret_0013_name">
-		<text>Рюкзак сталкера в автобусе</text>
+		<text>Stalker's backpack in the bus</text>
 	</string>
 	<string id="gar_secret_0013_descr">
-		<text>Тут был неприкосновенный запас тех, кто Бесу помогал. Что с ними теперь сталось - одному Богу известно</text>
+		<text>Here's the extra supplies for those who helped Bes. No idea what happened to them...</text>
 	</string>
 	<string id="gar_secret_0014_name">
-		<text>Сортирные запасы</text>
+		<text>Bathroom supplies</text>
 	</string>
 	<string id="gar_secret_0014_descr">
-		<text>Черт их разберет, куда они свое барахло ныкают - вонища, противогаз разъедает, зато надежно - подойдешь и сдохнешь</text>
+		<text>Those goons are crazy! Hiding stuff in the lavatory! The stink there nearly corrodes the gas mask! The only wise thing is - whoever approaches - dies.</text>
 	</string>
 	<string id="gar_secret_0015_name">
-		<text>Сейф на Южной куче</text>
+		<text>Safe in the South pile.</text>
 	</string>
 	<string id="gar_secret_0015_descr">
-		<text>Один хрен моржовый тут аптечками наворачивал, доктор типа, а когда грохнули его - медицина оказалась бессильна</text>
+		<text>Some prick used to prance around here selling medkits, some kinda doctor. His medicine couldn't help him, but it sure will help us later!</text>
 	</string>
 	<string id="gar_secret_0016_name">
-		<text>Схрон в металлоломе</text>
+		<text>Storage in the scrap metal yard</text>
 	</string>
 	<string id="gar_secret_0016_descr">
-		<text>Был тут один псих обдолбаный, тарзан сраный, ожерелье себе делал из хвостов, глаз, зубов и прочей хрени. Грохнули... Мерзость...</text>
+		<text>Some really crazy dickhead he was! Made necklaces out of mutants' tails, eyes, fangs and shit like that. Used to hide his disgusting shit around here.</text>
 	</string>
 	<string id="gar_secret_0017_name">
-		<text>Запас в ящике</text>
+		<text>Supplies in the chest</text>
 	</string>
 	<string id="gar_secret_0017_descr">
-		<text>Тут один чертила подходил, стволов ему подогнать нужно, нормально денег обещал, назавтра стрела с ним. Интересно, зачем ему глушак понадобился? Пожалуй, один не пойду.</text>
+		<text>Some motherfucker arranged for a weapon and supplies for himself. What does he need the silencer for? I know where he had it stashed...</text>
 	</string>
 	<string id="gar_secret_0018_name">
-		<text>Труба у автобуса</text>
+		<text>Pipe by the bus</text>
 	</string>
 	<string id="gar_secret_0018_descr">
-		<text>Решили пойти с пацанами завтра на охоту, на кабанчика, хабарок пришлось заныкать от жены в условном месте</text>
+		<text>I stuck the habar into the pipe at the garbage. It won't stay there for long.</text>
 	</string>
 	<string id="gar_secret_0019_name">
-		<text>Рюкзак в развалинах</text>
+		<text>Backpack in the ruins</text>
 	</string>
 	<string id="gar_secret_0019_descr">
-		<text>Говорят, тут ученых каких-то грохнули, надо сходить посмотреть, у них всегда интересные штуки при себе бывают</text>
+		<text>They say some scientists perished there. I must have a look - they always have some cool things on them.</text>
 	</string>
 	<string id="gar_secret_0020_name">
-		<text>Ящик на блокпосте</text>
+		<text>Chest at the roadblock</text>
 	</string>
 	<string id="gar_secret_0020_descr">
-		<text>На блокпосту вчера долговцы нажрались, по пьяни стреляться начали, а я втихаря их хабар пособирал, заныкал в ящик, надо сегодня забрать</text>
+		<text>Our stuff was seized by Duty. I have to get it back somehow..</text>
 	</string>
 	<string id="gar_secret_0021_name">
-		<text>Рюкзак Дохляка</text>
+		<text>Backpack of Weakling</text>
 	</string>
 	<string id="gar_secret_0021_descr">
-		<text>Грохнули того гада, который с Монолитом тер. У него крыша ваще съехала, молился, выл, сука, спать не давал</text>
+		<text>They say that Weakling croaked at the Garbage - need to drop by to check out the goods. Otherwise there'll be many interested parties coming in.</text>
 	</string>
 	<string id="gar_secret_0022_name">
-		<text>Авоська алкаша</text>
+		<text>Drunkard's string bag</text>
 	</string>
 	<string id="gar_secret_0022_descr">
-		<text>Вчера гопота алкаша того грохнула, что бутылки собирал. Надо пойти глянуть, он везде шлялся и всякую хрень с собой таскал</text>
+		<text>Robbers murdered the bum who used to wander about and gathered cans... I ought to check out his bag - he could've found something really useful...</text>
 	</string>
 	<string id="gar_secret_0023_name">
-		<text>Под ковшом</text>
+		<text>Under the dipper</text>
 	</string>
 	<string id="gar_secret_0023_descr">
-		<text>Сгинул тут один бедолага, аномалию не распознал. Жаль парня, а вот хабарок его может и пригодиться, уж очень он интересный...</text>
+		<text>One poor devil perished here - didn't notice an anomaly. Sorry for him. Must check his stuff, though.</text>
 	</string>
 	<string id="gar_secret_0024_name">
-		<text>Заначка под бетонными блоками</text>
+		<text>Secret among concrete blocks</text>
 	</string>
 	<string id="gar_secret_0024_descr">
-		<text>Лазил тут один, любил мутантов пострелять, а из чего - черт его знает, но мочило конкретно, надо пойти глянуть, да и забрать, если что...</text>
+		<text>One smartass rambo used to patrol around here killing mutants. Don't know what weapon he used, but I know where he could've stashed it.</text>
 	</string>
 	
 <!-- Tayiniki na Voennih Skladah -->
 	<string id="mil_secret_0000_name">
-		<text>Тайник снайпера в бревне</text>
+		<text>Sniper's stash in the log</text>
 	</string>
 	<string id="mil_secret_0000_description">
-		<text>Сделал тут себе лежку, да кровосос, сука, прискакал, пришлось сматываться оттуда, как зебре! Прям зоопарк!</text>
+		<text>The very moment I finished camouflaging my stash, that damn bloodsucker turned up! Had to make off quickly.</text>
 	</string>
 	<string id="mil_secret_0001_name">
-		<text>Печка с нычкой</text>
+		<text>Stash in the furnace</text>
 	</string>
 	<string id="mil_secret_0001_description">
-		<text>Лазил как-то с бодунища туда, искал, чем похмелиться, да и скинул заодно часть хабара, ну и само собой, забыл...</text>
+		<text>Got in there in search for something interesting and decided to drop some of my stuff there.</text>
 	</string>
 	<string id="mil_secret_0002_name">
-		<text>Тайник в КамАЗе</text>
+		<text>Secret stash in KAMAZ</text>
 	</string>
 	<string id="mil_secret_0002_description">
-		<text>На этом КамАЗе, говорят, сюда заехал какой-то импортный хрен, а вот уехать стало проблемой, пацаны постарались...</text>
+		<text>Once saw some loner tinkering around here. He must've gotten himself killed, gotta check out if there's anything left...</text>
 	</string>
 	<string id="mil_secret_0003_name">
-		<text>Клад Могильщика</text>
+		<text>Undertaker's treasure</text>
 	</string>
 	<string id="mil_secret_0003_description">
-		<text>Видел, как Могильщик клад нашел, но ему кровосос навалял, короче, надо глянуть, что там интересного...</text>
+		<text>I saw Undertaker find something right before a bloodsucker chased him away. Should take a look just in case...</text>
 	</string>
 	<string id="mil_secret_0004_name">
-		<text>Свободовская нычка</text>
+		<text>Freedomer's hide</text>
 	</string>
 	<string id="mil_secret_0004_description">
-		<text>Видел я, как один козел туда че-то скидывал, а охранял он склад боеприпасов свободовцев... Надо посмотреть.</text>
+		<text>Saw some Freedom fool drop something there. Too high to notice I was watching him...</text>
 	</string>
 	<string id="mil_secret_0005_name">
-		<text>Клад в башне</text>
+		<text>Treasure in the tower</text>
 	</string>
 	<string id="mil_secret_0005_description">
-		<text>Хорошая нычка, там кровососов, сук, немеряно! Главное, самому теперь как-нибудь забрать тот хабарок...</text>
+		<text>A wonderful place for a secret stash! Plenty of damn bloodsuckers there to keep away the curious, only issue is getting to it...</text>
 	</string>
 	<string id="mil_secret_0006_name">
-		<text>Печной тайник</text>
+		<text>Furnace secret stash</text>
 	</string>
 	<string id="mil_secret_0006_description">
-		<text>Ну и история со мной там приключилась! Контроллёр, кровососы, наемники откуда-то взялись... Капец, еле смылся!</text>
+		<text>Man, that is gonna be a story to tell! Bloodsuckers, mercs, then a fucking controller... Barely got away! Had to drop some stuff to run faster.</text>
 	</string>
 	<string id="mil_secret_0007_name">
-		<text>Авто-тайник</text>
+		<text>Secret stash in a wreck</text>
 	</string>
 	<string id="mil_secret_0007_description">
-		<text>Пытал одного монолитовца, так он кричит, что на этом запоре сам Билли Гейтс рассекал! Ни хрена себе, да, пацаны?</text>
+		<text>Was torturing a Monolithian the other day... So, the fanatic said his cache is wired up to blow! You never know with these bastards, should I risk it?</text>
 	</string>
 	<string id="mil_secret_0008_name">
-		<text>Опасный секрет</text>
+		<text>Dangerous secret</text>
 	</string>
 	<string id="mil_secret_0008_description">
-		<text>Не помню, как я по-пьяни туда заполз, фонит там страшно, как бы теперь хабарок забрать? Хоть и облеванный, а все-таки мой!</text>
+		<text>Don't remember how I got there, but the place was almost glowing with radiation! How do I get my stuff back, I wonder...</text>
 	</string>
 	<string id="mil_secret_0009_name">
-		<text>Нычка одного фраера</text>
+		<text>Some oaf's stash</text>
 	</string>
 	<string id="mil_secret_0009_description">
-		<text>Видел, как один фраерок туда подскакивал, че-то там мутил и смотался. Надо пойти разобраться</text>
+		<text>Saw some oaf slink in there and back. I must take a look.</text>
 	</string>
 	<string id="mil_secret_0010_name">
-		<text>Рюкзак патронов</text>
+		<text>Backpack with equipment</text>
 	</string>
 	<string id="mil_secret_0010_description">
-		<text>Че вам, сукам, надо возле моей нычки? Вас стадами приходится валить, так и патроны скоро кончатся...</text>
+		<text>Had to drop off some gear, too tired to carry it... Must rest up and retrieve it before anyone else does!</text>
 	</string>
 	<string id="mil_secret_0011_name">
-		<text>Ствол в нычке на холме</text>
+		<text>Secret stash on a hill</text>
 	</string>
 	<string id="mil_secret_0011_description">
-		<text>Видел тут одного лоха, где мне, говорит, мокрый ствол сныкать? Ну что, взял я и помог человеку, не бесплатно, разумеется...</text>
+		<text>Some idiot asked me to help him hide his stuff... Nice move! Big thanks, ha-ha!</text>
 	</string>
 	<string id="mil_secret_0012_name">
-		<text>Ящик из вертолёта</text>
+		<text>Chest from the helicopter</text>
 	</string>
 	<string id="mil_secret_0012_description">
-		<text>Ходят слухи, что наемники этот вертолет подбили, что-то в нем интересное везли, надо глянуть, только б в аномалию не попасть...</text>
+		<text>Rumors are that mercs have shot down a chopper to get its cargo... Maybe something's left in there...</text>
 	</string>
 	<string id="mil_secret_0013_name">
-		<text>Секрет в могиле</text>
+		<text>Secret in the tombstone</text>
 	</string>
 	<string id="mil_secret_0013_description">
-		<text>С собой заберу свой хабар, а кто сунется - с того света вернусь и таких люлей раздам - мало не покажется!</text>
+		<text>Buried my buddy along with some of his stuff. I'm sure he wouldn't mind if I dug it up when times get lean.</text>
 	</string>
 	<string id="mil_secret_0014_name">
-		<text>Пень с нычкой</text>
+		<text>Secret stump</text>
 	</string>
 	<string id="mil_secret_0014_description">
-		<text>Был на Ростке вчера, кайфовый костюмчик там хапнул, надо его приныкать...</text>
+		<text>Got a nice outfit at "Rostok". Better hide it for a rainy day.</text>
 	</string>
 	<string id="mil_secret_0015_name">
-		<text>Тайник высотника</text>
+		<text>Stash up on the crane</text>
 	</string>
 	<string id="mil_secret_0015_description">
-		<text>Вот это мы вчера нажрались! Очнулся в кабине крана, весь облеванный, черт его знает, как я туда попал...</text>
+		<text>That was a right piss-up yesterday! Woke up in the cabin of a crane all covered with puke! The devil knows how I had got up there, but I had to leave something behind on the way down...</text>
 	</string>
 	<string id="mil_secret_0016_name">
-		<text>Нычка для разборок</text>
+		<text>The agreed-upon stash</text>
 	</string>
 	<string id="mil_secret_0016_description">
-		<text>Вчера решили с Лохматым пойти долговцам навалять, снарягу скинули в вагончике, завтра - в путь! Вешайтесь, суки!</text>
+		<text>Me and Hairy are planning a raid against Duty soon. Hid the equipment for the job in an old scrapheap.</text>
 	</string>
 	<string id="mil_secret_0017_name">
-		<text>Кладовка в бревне</text>
+		<text>Stuff in the log</text>
 	</string>
 	<string id="mil_secret_0017_description">
-		<text>Сховал хабарок свой от уродов всяких подальше, а то столько всяких развелось... Надо браться за отстрел...</text>
+		<text>Had to hide my valuables from greedy vultures. So many of them nowadays! I'm gonna take them out, then retrieve the stuff.</text>
 	</string>
 	<string id="mil_secret_0018_name">
-		<text>Труба снайпера</text>
+		<text>Pipe with goods</text>
 	</string>
 	<string id="mil_secret_0018_description">
-		<text>Снычковал кое-что на случай атаса в трубу, а кто попробует стырить - будет схвачен и отфигачен! Это тебе я, Костя Дзю, говорю!</text>
+		<text>I concealed some stuff in a pipe for any hard times ahead...</text>
 	</string>
 	<string id="mil_secret_0019_name">
-		<text>Врачебный хабар</text>
+		<text>Healing habar</text>
 	</string>
 	<string id="mil_secret_0019_description">
-		<text>Вот, говорят, воровать - это плохо! Ну а что делать простому пацану в этом жестоком мире? Ну стырил кое-что, и че теперь?</text>
+		<text>They say stealing is a sin, yet if I don't steal, I die. Suicide is an even bigger sin, and I'm no sinner. I hid the goods here.</text>
 	</string>
 	<string id="mil_secret_0020_name">
-		<text>Хабаровское бревно</text>
+		<text>Goodies in the log</text>
 	</string>
 	<string id="mil_secret_0020_description">
-		<text>О, нашел себе бревнышко, будет хоть куда хабарок приныкать. Хороший костюмчик был у того вояки, земля ему пухом...</text>
+		<text>A nice log for a cache here! Rest in piece, unknown soldier with cool outfit...</text>
 	</string>
 	<string id="mil_secret_0021_name">
-		<text>Схрон со взрывчаткой</text>
+		<text>Explosive stash</text>
 	</string>
 	<string id="mil_secret_0021_description">
-		<text>Вот это я надыбал нычку! Столько всего лежит! Ну, теперь молитесь!</text>
+		<text>What a nice stash I stumbled upon!!! Start praying, bastards!</text>
 	</string>
 	<string id="mil_secret_0022_name">
-		<text>Туннельный рюкзак</text>
+		<text>Something in the tunnel</text>
 	</string>
 	<string id="mil_secret_0022_description">
-		<text>Видел, как один хрен в тоннеле с аномалиями околачивался. Надо пойти посмотреть, че там</text>
+		<text>Noticed some stiff hanging around that tunnel with anomalies. What was he doing there?.. Gotta check it out.</text>
 	</string>
 	<string id="mil_secret_0023_name">
-		<text>Ящичек с хабарчиком</text>
+		<text>Chest with goods</text>
 	</string>
 	<string id="mil_secret_0023_description">
-		<text>Знаю я, где этот ствол приныкали, надо пойти забрать</text>
+		<text>I know the exact place that shit is hidden! I must pick it up before the owner comes for it.</text>
 	</string>
 	<string id="mil_secret_0024_name">
-		<text>Нычка Патлатого</text>
+		<text>Untidy's hiding place</text>
 	</string>
 	<string id="mil_secret_0024_description">
-		<text>Патлатый че-то вымутил у гопоты, говорит, сели, хапнули, их на ха-ха пробило и они ему что-то втулили. Надо глянуть...</text>
+		<text>Untidy mentioned that he picked up something interesting from those stoners...</text>
 	</string>
 	<string id="mil_secret_0025_name">
-		<text>Вонючая нычка</text>
+		<text>Smelly chest</text>
 	</string>
 	<string id="mil_secret_0025_description">
-		<text>Проходил мимо, чую - воняет! Ну, думаю, кто-то скопытнулся. Смотрю - ящик, а там!!!</text>
+		<text>I was passing nearby when I smelt something awful. I thought something was rotting nearby, but it was coming from a chest! Not sure if I should even try to open it...</text>
 	</string>
 	<string id="mil_secret_0026_name">
-		<text>Стальной тайник</text>
+		<text>Steel hatch stash</text>
 	</string>
 	<string id="mil_secret_0026_description">
-		<text>Киданул шмотье в люк, заберу, когда пойду монолит бить. Надо еще что-нибудь туда подтянуть, хотя и так уже неплохо...</text>
+		<text>Organized some storage under the hatch. I will need it when we start the operation against those fanatics.</text>
 	</string>
 	<string id="mil_secret_0027_name">
-		<text>Загадочный ящик</text>
+		<text>Mysterious chest</text>
 	</string>
 	<string id="mil_secret_0027_description">
-		<text>Да, правильно говорят, что человек-паук никого не боится, кроме человека-тапка! Мутанты блин... Всем наваляю!</text>
+		<text>Saw a chest hidden away but had no time to poke around, need to remember it for later.</text>
 	</string>
 	<string id="mil_secret_0028_name">
-		<text>Нычка в багажнике</text>
+		<text>Trunk with goodies</text>
 	</string>
 	<string id="mil_secret_0028_description">
-		<text>Там хабарок неплохой спрятался, надо его как-нибудь освободить. А то тесно ему там, ха-ха, хочется же и побегать, ха-ха...</text>
+		<text>Some habar got locked in the trunk... I should set it free!</text>
 	</string>
 	
 <!-- Tayiniki v Pripati -->
 	<string id="pri_secret_0000_name">
-		<text>Хабар Стрелка</text>
+		<text>Strelok's loot</text>
 	</string>
 	<string id="pri_secret_0000_description">
-		<text>Говорят, в ту нычку сам Стрелок скинул лишнюю снарягу перед рейдом на АЭС</text>
+		<text>They say this stash belongs to Strelok himself! Got to see what he dropped in there before he went to the NPP.</text>
 	</string>
 	<string id="pri_secret_0001_name">
-		<text>Хабар ветеранов</text>
+		<text>Veterans' habar</text>
 	</string>
 	<string id="pri_secret_0001_description">
-		<text>Когда мозгоотжигатель ещё не работал, в Припять шастали некоторые и скидывали тут хабар.</text>
+		<text>Supposedly this hiding place was used by a group of veterans who actually bypassed the Scorcher a long time ago. Who knows what became of them, I'm more interested in what's inside.</text>
 	</string>
 	<string id="pri_secret_0002_name">
-		<text>Подарок Монолита</text>
+		<text>Monolith's gift</text>
 	</string>
 	<string id="pri_secret_0002_description">
-		<text>Кто-то из "Монолита" че-то заныкал в детском саду, надо все забрать и пару растяжек поставить...</text>
+		<text>One of those fanatics has made a stash in the kindergarten. I must check it out... Better watch out for booby traps.</text>
 	</string>
 	<string id="pri_secret_0003_name">
-		<text>Хабар Клыка</text>
+		<text>Fang's stash</text>
 	</string>
 	<string id="pri_secret_0003_description">
-		<text>Вещи Клыка похоронил на Припяти, под памятником.</text>
+		<text>Fang's stuff was buried in Pripyat, beneath the monument.</text>
 	</string>
 	<string id="pri_secret_0004_name">
-		<text>Склад боеприпасов</text>
+		<text>Ammo supply point</text>
 	</string>
 	<string id="pri_secret_0004_description">
-		<text>Там у вояк был перевалочный пункт и склад боеприпасов, который обязательно надо выставить...</text>
+		<text>The army guys had a supply point there. Gonna search around for any ammo, of course...</text>
 	</string>
 	
 <!-- Tayiniki na Radare -->
 	<string id="rad_secret_0000_name">
-		<text>Клад Угрюмого</text>
+		<text>Murk's treasure</text>
 	</string>
 	<string id="rad_secret_0000_description">
-		<text>Ну, поперся я... Хрен их знает, монолитовцы сраные, что там дальше будет... Ладно, размолотим всех!!!</text>
+		<text>The cross is on the way to the scorcher, didn't go any further, hid everything there under it.</text>
 	</string>
 	<string id="rad_secret_0001_name">
-		<text>Хабар мёртвого сталкера</text>
+		<text>Goodies of the dead stalker</text>
 	</string>
 	<string id="rad_secret_0001_description">
-		<text>Да, скопытился перец, а жалко, мог ведь в космос полететь, или еще че-нить замутить по накурке...</text>
+		<text>Some stalker perished here, and his goodies are still lying around... I feel bad for the kid! He could've become an astronaut, you never know!</text>
 	</string>
 	<string id="rad_secret_0002_name">
-		<text>Собачий сейф</text>
+		<text>Just a safe</text>
 	</string>
 	<string id="rad_secret_0002_description">
-		<text>Зашли с братанами как-то в лесок, черта одного прикопать, а там сейф стоит - думаю, и копать не придется!</text>
+		<text>The lads and me once went to the forest (had to bury a stiff). I noticed some safe there, didn't want others to know so I'll come back for it later.</text>
 	</string>
 	<string id="rad_secret_0003_name">
-		<text>Посылка Долгу</text>
+		<text>Crash site</text>
 	</string>
 	<string id="rad_secret_0003_description">
-		<text>Только конченный дурак мог лететь этим маршрутом, ну да ладно, надо пойти посмотреть, че там за хабарок...</text>
+		<text>Only a damn fool would fly in range of the Scorcher! To hell with him, I must check the place of the crash for goodies.</text>
 	</string>
 	<string id="rad_secret_0004_name">
-		<text>Запасы группы Данилы</text>
+		<text>Supplies of Danila's group</text>
 	</string>
 	<string id="rad_secret_0004_description">
-		<text>Еще когда никто сюда не мог и близко подойти, группа Данилы прорывалась под выжигателем, говорят, и Стрелок был с ними...</text>
+		<text>Back when nobody even dreamed of pushing through the Radar, Danila and his group were searching for ways into Pripyat. Some say Strelok was with them... Gotta check their stash!</text>
 	</string>
 	<string id="rad_secret_0005_name">
-		<text>Хабар лидера группировки</text>
+		<text>Goodies of a dead faction leader</text>
 	</string>
 	<string id="rad_secret_0005_description">
-		<text>Пацаны, там же пахан чей-то скопытнулся, надо все бросать и идти туда, пока всякие уроды не покоцали общак!</text>
+		<text>They say that the leader of some former faction croaked here. The faction is long gone but the stuff may still be there!</text>
 	</string>
 	
 <!-- Tayiniki na Rostke -->
 	<string id="ros_secret_0000_name">
-		<text>Нычка аптекаря</text>
+		<text>Pharmacist's stash</text>
 	</string>
 	<string id="ros_secret_0000_description">
-		<text>Говорят, ошивался тут хрен один, в аптеке работал, и кто-то его по доброте уработал к чертям...</text>
+		<text>A former pharmacist used to camp here. Who killed him, I wonder... Maybe he left something behind.</text>
 	</string>
 	<string id="ros_secret_0001_name">
-		<text>Тайник под крестом</text>
+		<text>Secret stash under the cross</text>
 	</string>
 	<string id="ros_secret_0001_description">
-		<text>Опаньки, замочили с пацанами одного с хорошим хабаром...</text>
+		<text>Nice stuff that guy had on him, may he rest in peace... But it's such a waste to bury him with useful gear, I'm gonna fix that!</text>
 	</string>
 	<string id="ros_secret_0002_name">
-		<text>Ящик под домиком</text>
+		<text>Chest under the small house</text>
 	</string>
 	<string id="ros_secret_0002_description">
-		<text>А тут хороший хабарок лежит, прям даже "спасибо" некому сказать...</text>
+		<text>Some nice stuff there, I think I'll help myself to some of it. Who can I thank for such a wonderful donation?</text>
 	</string>
 	<string id="ros_secret_0003_name">
-		<text>Рюкзак одного барана</text>
+		<text>Knucklehead's backpack</text>
 	</string>
 	<string id="ros_secret_0003_description">
-		<text>Только законченный идиот мог вот так просто хабар под лестницу кинуть...</text>
+		<text>Only a genuine fool would hide his stuff by simply putting it under some stairs!</text>
 	</string>
 	<string id="ros_secret_0004_name">
-		<text>Тайник за деревом</text>
+		<text>Stash behind the tree</text>
 	</string>
 	<string id="ros_secret_0004_description">
-		<text>Надо скинуть кое-что сюда, а то тяжело скакать тут, как зебре. Замочу того гада и вернусь, заберу...</text>
+		<text>I have to drop some of my things here. I'll pick them up after I deal with that shithead...</text>
 	</string>
 	<string id="ros_secret_0005_name">
-		<text>Аптечка в гараже</text>
+		<text>Medkit in the garage</text>
 	</string>
 	<string id="ros_secret_0005_description">
-		<text>Надо не забыть, что в гараже еще полная аптечка валяется, и переныкать, пока туда не добрались...</text>
+		<text>I must not forget about it and hide it somewhere else before somebody grabs it.</text>
 	</string>
 	<string id="ros_secret_0006_name">
-		<text>Могила ученого</text>
+		<text>An ecologist's grave</text>
 	</string>
 	<string id="ros_secret_0006_description">
-		<text>Видел, как наемники ученого грохнули... Надо отомстить</text>
+		<text>Saw some mercenaries murder an ecologist the other day... Strange that they didn't loot his body, they just buried him along with his stuff. Must dig it up, it's such a waste.</text>
 	</string>
 	<string id="ros_secret_0007_name">
-		<text>Рюкзак с экипировкой</text>
+		<text>Backpack with equipment</text>
 	</string>
 	<string id="ros_secret_0007_description">
-		<text>Не помню, что там и откуда... Хотя, раз отметил - барахло должно там валяться неплохое...</text>
+		<text>Don't remember shit about it... But I marked it down, so it's sure to be nice...</text>
 	</string>
 	<string id="ros_secret_0008_name">
-		<text>Ящик в укромном месте</text>
+		<text>Chest in a safe spot</text>
 	</string>
 	<string id="ros_secret_0008_description">
-		<text>Нормальный ствол там валяется, его Вася-Носорог оставил, сам видел. Надо позаботиться об оружии, чтоб не заржавело...</text>
+		<text>Nice gun in there, I saw Vasya Rhino himself stashing it. Should take care of it before it gets rusty...</text>
 	</string>
 	<string id="ros_secret_0009_name">
-		<text>Тайник под крышей</text>
+		<text>Stash under the roof</text>
 	</string>
 	<string id="ros_secret_0009_description">
-		<text>Хрен его знает, как туда залезть... А надо, и быстро...</text>
+		<text>God knows how to get there, but I must figure it out. Urgently!</text>
 	</string>
 	<string id="ros_secret_0010_name">
-		<text>Сейф в доме</text>
+		<text>Safe in the house</text>
 	</string>
 	<string id="ros_secret_0010_description">
-		<text>Неплохой тут хабарок валяется, даааа... Интересно, кто его сюда засунул...</text>
+		<text>Cool stuff here, indeed! Who put it here, I wonder?..</text>
 	</string>
 	<string id="ros_secret_0011_name">
-		<text>Освобожденная нычка</text>
+		<text>Possible hideaway</text>
 	</string>
 	<string id="ros_secret_0011_description">
-		<text>Какое-то название непонятное, надо позырить, че там валяется...</text>
+		<text>Strange place to be lingering around. Better check it out...</text>
 	</string>
 	<string id="ros_secret_0012_name">
-		<text>Хабар от Армани</text>
+		<text>Armani's stuff</text>
 	</string>
 	<string id="ros_secret_0012_description">
-		<text>Почему все самое лучшее растет за бугром? Вот буржуи! Надо все забрать!</text>
+		<text>Why do they always have better stuff?! Bastards! I must help them share it around!</text>
 	</string>
 	<string id="ros_secret_0013_name">
-		<text>Крестовая нычка</text>
+		<text>Club's stash</text>
 	</string>
 	<string id="ros_secret_0013_description">
-		<text>Всех убить! Все отнять! Мы рождены для войны!</text>
+		<text>Kill them all! Take everything from the stash! We've been born for war!</text>
 	</string>
 	<string id="ros_secret_0014_name">
-		<text>Тайник под бетоном</text>
+		<text>Concrete treasure</text>
 	</string>
 	<string id="ros_secret_0014_description">
-		<text>Надо приныкать новую винтовочку, Дядя Сэм ведь подогнал...</text>
+		<text>Must hide the gun. A real gift from Uncle Sam.</text>
 	</string>
 	<string id="ros_secret_0015_name">
-		<text>Снаряга Паши-Паровоза</text>
+		<text>Rookie's stuff</text>
 	</string>
 	<string id="ros_secret_0015_description">
-		<text>Пришел тут один тип мозги парить, да случайно на банановой кожуре поскользнулся и упал прямо на нож. И так 3 раза подряд...</text>
+		<text>Some newbie turned up here, fucking shit for brains... Tragically, he slipped on a banana peel and fell right on top of a sharp knife... About three or four times in a row...</text>
 	</string>
 	<string id="ros_secret_0016_name">
-		<text>Нычка на стройке</text>
+		<text>A stash at the construction site</text>
 	</string>
 	<string id="ros_secret_0016_description">
-		<text>Какая штуки тут валяются! Неужели их сюда таджики приперли?</text>
+		<text>Such cool shit here! Whoever brought it in has some real connections!</text>
 	</string>
 	<string id="ros_secret_0017_name">
-		<text>Тайник Вована</text>
+		<text>Vovan's stash</text>
 	</string>
 	<string id="ros_secret_0017_description">
-		<text>Тут Вован поссать отвалил, да так до сих пор там и стоит... Хрен его знает, мож, терпел долго, а мож, занят - имя пишет на стене</text>
+		<text>Vovan went off for a piss and stayed around there for a long time. I wonder what he was hiding...</text>
 	</string>
 	<string id="ros_secret_0018_name">
-		<text>Ящик с медикаментами</text>
+		<text>A chest with medicine</text>
 	</string>
 	<string id="ros_secret_0018_description">
-		<text>Необходимо было в создавшейся ситуации максимально эффективно распределить все ресурсы с целью избежать обширной диареи</text>
+		<text>In case of any critical emergencies, I've arranged for a backup stash of medication. Only to be accessed as a last resort.</text>
 	</string>
 	<string id="ros_secret_0019_name">
-		<text>Ящик на кране</text>
+		<text>Chest in the crane</text>
 	</string>
 	<string id="ros_secret_0019_description">
-		<text>Там Лось себе нычку делал, думал - всех обманул, отморозок. Угодил прям в Электру, салют был, как на День Победы</text>
+		<text>Elk arranged a stash for himself there. He thought he was being clever! Then walked right into an \"Electro\"! It was like a New Years Eve fireworks show!</text>
 	</string>
 	<string id="ros_secret_0020_name">
-		<text>Левый люк</text>
+		<text>Strange hatch</text>
 	</string>
 	<string id="ros_secret_0020_description">
-		<text>Черт его знает, кто сюда барахло сбрасывает, в его лице мировая психиатрия потеряла своего самого лучшего клиента...</text>
+		<text>The devil knows who this guy is, but he keeps putting stuff here. I'll wait till he fucks off, then I'll poke around!</text>
 	</string>
 	<string id="ros_secret_0021_name">
-		<text>Снаряжение охраны</text>
+		<text>Guard's equipment</text>
 	</string>
 	<string id="ros_secret_0021_description">
-		<text>Тут экспедиция ученых шла, долбаные наемники их всех положили вместе с охраной. Сахаров кому-то яйца оторвет!</text>
+		<text>Some scientists passed here on an expedition. The mercenaries wasted both them and their guards, dumped the equipment along with the bodies...</text>
 	</string>
 	<string id="ros_secret_0022_name">
-		<text>Ящичек под крышей</text>
+		<text>Small chest under the roof</text>
 	</string>
 	<string id="ros_secret_0022_description">
-		<text>Ну вот, теперь можно пойти и померяться с наемничками, а то что-то они офигевать стали не по делу...</text>
+		<text>Stashed the goods, now it's time to say hi to mercs! They've become too insolent lately...</text>
 	</string>
 	<string id="ros_secret_0023_name">
-		<text>Целая труба барахла</text>
+		<text>A hollow pipe</text>
 	</string>
 	<string id="ros_secret_0023_description">
-		<text>Реальную тему можно замутить, пацаны! Надо эту нычку по-тихому выставить, там охрененный ствол валяется!</text>
+		<text>I've got to rob this hide, there's a damn good gun there!</text>
 	</string>
 	<string id="ros_secret_0024_name">
-		<text>Нычка зомбаря</text>
+		<text>Personal stash</text>
 	</string>
 	<string id="ros_secret_0024_description">
-		<text>Ааааааа!!! Крашыыыыыыыыыыы!!! Мачиииииииииииииииии!!! Мамаааааа...</text>
+		<text>Gotta hide my stuff and make a note before I forget about it.</text>
 	</string>
 	<string id="ros_secret_0025_name">
-		<text>Рюкзак Индейца</text>
+		<text>Indian's backpack</text>
 	</string>
 	<string id="ros_secret_0025_description">
-		<text>Придется этому перцу поработать, снаряги заказал он себе по самые гланды. Если не сможет все сделать - пасть порву...</text>
+		<text>This goon made a lot of money - he ordered plenty of equipment. I'm gonna help him out with some of it.</text>
 	</string>
 	
 <!-- Tayiniki v Temnoy Doline -->
 	<string id="val_secret_0000_name">
-		<text>Тайник под крестом</text>
+		<text>Secret stash under the cross</text>
 	</string>
 	<string id="val_secret_0000_description">
-		<text>Ох, как мы вчера нажрались, башка болит, идти не могу, блевать хочется... Как хреново мне... И хабар скинул под крестом, а тяжко так...</text>
+		<text>How much did we drink yesterday, I wonder... Feeling SO bad today... Sick to the bones... Had to drop some goodies here...</text>
 	</string>
 	<string id="val_secret_0001_name">
-		<text>Заминированное бревно</text>
+		<text>A log with a trap</text>
 	</string>
 	<string id="val_secret_0001_description">
-		<text>Пришлось маленько барахла оставить, идти тяжело, а тут еще и гопоты навалом, поставлю растяжку, кто сунется - кирдык</text>
+		<text>Had to hide a part of my belongings. Placed a trap there. Whoever tries to poke his nose is sure to lose it.</text>
 	</string>
 	<string id="val_secret_0002_name">
-		<text>Рюкзак под мостом</text>
+		<text>Backpack under the bridge</text>
 	</string>
 	<string id="val_secret_0002_description">
-		<text>Надо зайти по-быстрому еще в одно место, скину малость барахла, буду идти назад - заберу. Если опять не нажрусь</text>
+		<text>Stuck the backpack under the bridge. Let it stay there until I get back.</text>
 	</string>
 	<string id="val_secret_0003_name">
-		<text>Машина с тайником</text>
+		<text>Car with the secret stash</text>
 	</string>
 	<string id="val_secret_0003_description">
-		<text>Вымутил я тут кое-что интересное у одного пьяного козла в баре, надо заныкать, возвращаться буду - заберу. Повезло, блин!</text>
+		<text>Lucky me! Got something special from the Boss. I'll pick it up on my way back.</text>
 	</string>
 	<string id="val_secret_0004_name">
-		<text>Конопляный пень</text>
+		<text>A weed stump</text>
 	</string>
 	<string id="val_secret_0004_description">
-		<text>Накурили мы тут с пацанами черта одного, его на ха-ха пробило и он хабар свой раздавать начал. Лох, а че делать?</text>
+		<text>Shared some booze with a rookie. He got so wasted that started giving out his stuff! Green as grass, that one! Put his shit in the usual place.</text>
 	</string>
 	<string id="val_secret_0005_name">
-		<text>Хабар из аптеки</text>
+		<text>Basement storage</text>
 	</string>
 	<string id="val_secret_0005_description">
-		<text>Наткнулись мы с напарником тут недалеко на аптеку заброшенную, а в подвале склад был, так мы там инвентаризацию провели...</text>
+		<text>My companion and me came across a well hidden storage in the basement. Hid some stuff there...</text>
 	</string>
 	<string id="val_secret_0006_name">
-		<text>Нычка одного лоха</text>
+		<text>Duty soldier's stash</text>
 	</string>
 	<string id="val_secret_0006_description">
-		<text>Видел, как один долговец-лошара че-то в трубу совал, думал - заныкал. Да мы с пацанчиками эту хрень щас заберем по-тихому...</text>
+		<text>Saw some dopey Duty meathead hide something in a pipe. He thinks himself clever... We'll empty his stash in no time!</text>
 	</string>
 	<string id="val_secret_0007_name">
-		<text>Растет рюкзак на елке</text>
+		<text>Pine tree backpack</text>
 	</string>
 	<string id="val_secret_0007_description">
-		<text>Курнул тут с одним типом маленько, так он кричит - на елке рюкзаки растут! Смотрю - ни фига себе! Надо пойти поближе позырить...</text>
+		<text>Saw some idiot tripping on acid around here when he started shouting: "Look! There's backpacks growing on this tree!" I thought he was hallucinating, but I'd better check...</text>
 	</string>
 	<string id="val_secret_0008_name">
-		<text>Правительственный ящик</text>
+		<text>Government chest</text>
 	</string>
 	<string id="val_secret_0008_description">
-		<text>Стырил тут один человек с какого-то склада ящик интересный, говорит, тяжелый, еле выволок. Грохнули его. За языком следить надо...</text>
+		<text>One guy stole some crate from a military warehouse. He said it had been very heavy... He had to leave it behind and hide it. One must keep his mouth shut about such things...</text>
 	</string>
 	<string id="val_secret_0009_name">
-		<text>Пацанская нычка</text>
+		<text>Personal goods chest</text>
 	</string>
 	<string id="val_secret_0009_description">
-		<text>Кочерга, сука, у своих же братанов все забирает, но с меня он ниче не снимет, нычка у меня крутая</text>
+		<text>Poker, damn him, keeps winning stuff from the guys in the group! He won't get anything from me, though, all my good stuff is stashed.</text>
 	</string>
 	<string id="val_secret_0010_name">
-		<text>Люк в канализацию</text>
+		<text>Hatch for sewage</text>
 	</string>
 	<string id="val_secret_0010_description">
-		<text>Поеду в отпуск, устал, а снарягу заныкаю, вернусь - и снова за дело, лишь бы не стырил никто</text>
+		<text>I'll keep my stuff here until I'm back from the expedition. I hope it's safe...</text>
 	</string>
 	<string id="val_secret_0011_name">
-		<text>Рюкзак сталкера</text>
+		<text>Stalker's backpack</text>
 	</string>
 	<string id="val_secret_0011_description">
-		<text>Какой-то козел заказик нехилый сделал, теперь можно будет купить компутер реальный!</text>
+		<text>Threw the backpack under a tree. Otherwise, I wouldn't have escaped the bandits.</text>
 	</string>
 	<string id="val_secret_0012_name">
-		<text>Хабар кинутого лоха</text>
+		<text>Stolen newbie's stuff</text>
 	</string>
 	<string id="val_secret_0012_description">
-		<text>Вчера одного лоха на хабар киданул, он ссать хотел, а я посторожить предложил, так он мне еще и бабла дал за это. Лошара!</text>
+		<text>Can't believe my luck! Some newbie wanted to do a number two and I promised to look after his stuff. He even gave me some money in advance!!! Sucker!</text>
 	</string>
 	<string id="val_secret_0013_name">
-		<text>Спрятанный сейф</text>
+		<text>Hidden safe</text>
 	</string>
 	<string id="val_secret_0013_description">
-		<text>Все кричат: Боров реальный пацан, а мне пофиг, я у него, у черта, ништяков натырил и приныкал. Надо еще че-нить хапнуть</text>
+		<text>Everybody says Borov is a cool cat. I don't care! I've been pinching goodies from him for ages and will continue to do so!</text>
 	</string>
 	<string id="val_secret_0014_name">
-		<text>Склад в вагончике</text>
+		<text>Warehouse hideaway</text>
 	</string>
 	<string id="val_secret_0014_description">
-		<text>Схрон для нашего снайпера из разведки, он должен тут нейтрализовать несколько особо опасных рецидивистов</text>
+		<text>Some equipment has been placed here for our sniper. He is to eliminate a number of very dangerous criminals.</text>
 	</string>
 	<string id="val_secret_0015_name">
-		<text>Нычка Дуплета</text>
+		<text>Doublet's stash</text>
 	</string>
 	<string id="val_secret_0015_description">
-		<text>Бармен, сука, отправил меня в эту сраную лабораторию, надо часть барахла скинуть, а то тяжко и кто знает, что там ученые замутили</text>
+		<text>Fucking Barkeep sent me to this damn lab! I must drop down some stuff to reduce weight. The devil only knows what kind of shit lurks down there.</text>
 	</string>
 	<string id="val_secret_0016_name">
-		<text>Ящик с добром</text>
+		<text>Chest with goods</text>
 	</string>
 	<string id="val_secret_0016_description">
-		<text>Оприходовали мы тут с пацанчиками козла одного, в натуре, а он, сучара, какой-то склад выставил, хабара при нем было до фига!</text>
+		<text>We clipped some kid the other day... Jesus! So many cool things he had on him! Ours now!</text>
 	</string>
 	<string id="val_secret_0017_name">
-		<text>Тайник мясника</text>
+		<text>Butcher's secret</text>
 	</string>
 	<string id="val_secret_0017_description">
-		<text>Был тут один мясник, нарезал хвосты и уши со всяких уродов лохматых, говорит, заказ у него такой был, но мне кажется - он просто чокнутый</text>
+		<text>There used to be a guy around here who collected mutant parts. Said he had orders placed for them. If he left anything behind, I can pawn it in Yantar!</text>
 	</string>
 	<string id="val_secret_0018_name">
-		<text>Тайник в электрощитке</text>
+		<text>Stash in the switchboard</text>
 	</string>
 	<string id="val_secret_0018_description">
-		<text>Надыбал тут тип один ствол буржуйский и ходил выкаблучивался, что круче него только вареные яйца. Ну че, наваляли ему, а он взял и скопытился</text>
+		<text>Some jerk stashed a sweet piece for himself. A little bashing up loosened his tongue, now it's time to go retrieve it.</text>
 	</string>
 	<string id="val_secret_0019_name">
-		<text>Ящик-тайник долговца</text>
+		<text>Chest for Vasya</text>
 	</string>
 	<string id="val_secret_0019_description">
-		<text>Оставил припасы для Васи-снайпера в ящике, как и условились, тяжелая ему работка предстоит, зато парой-тройкой уродов станет меньше</text>
+		<text>I've placed the necessary stuff for Vasya in the chest, just the way we had agreed. A hard job he's got! But there will be several goons less in this world.</text>
 	</string>
 	<string id="val_secret_0020_name">
-		<text>Рюкзак нашего лоха</text>
+		<text>Our rookie's backpack</text>
 	</string>
 	<string id="val_secret_0020_description">
-		<text>Прикололись с братанами - заныкали рюкзак нашего лоха молодого, до сих пор ищет. Ржем, как суки, без лоха и жизнь плоха!</text>
+		<text>The lads and I played a joke on our rookie - we hid his backpack. All of us laid out laughing as he still keeps searching for it!</text>
 	</string>
 	<string id="val_secret_0021_name">
-		<text>Моя снаряга</text>
+		<text>My equipment</text>
 	</string>
 	<string id="val_secret_0021_description">
-		<text>Еле-еле вылез тогда из той мясорубки, пришлось все обвесы скинуть, но хабар был дороже. Забрать бы надо</text>
+		<text>Hardly managed to get out of that slaughterhouse. Had to stash the stuff but the loot was worth it. I'll get the stuff back some day.</text>
 	</string>
 	<string id="val_secret_0022_name">
-		<text>Сейф на бензоколонке</text>
+		<text>Safe at the gas station</text>
 	</string>
 	<string id="val_secret_0022_description">
-		<text>Нашел неплохой сейф хабар ныкать, про это место еще говорят - знаменито оно чем-то. Хрен его знает, потом спрошу, может, у кого-нибудь</text>
+		<text>Found a safe at the gas station and hid my goods in it. Seems like nobody ever goes there. I should find out why...</text>
 	</string>
 	<string id="val_secret_0023_name">
-		<text>Ящик на цистерне</text>
+		<text>Chest on the cistern</text>
 	</string>
 	<string id="val_secret_0023_description">
-		<text>Думал-думал, куда бы все сныкать, и придумал. Глупая, конечно, идея, но на первый раз подойдет. А если кто стырит - маме нажалуюсь</text>
+		<text>Dragged the chest up the cistern. Please, Jesus, let nobody find it!..</text>
 	</string>
 	<string id="val_secret_0024_name">
-		<text>Нычка Desperados</text>
+		<text>Desperado's hide</text>
 	</string>
 	<string id="val_secret_0024_description">
-		<text>Вот это тема - Бандерас приезжал, хабаром хотел разжиться, да какому-то гопнику автограф не дал - получил бутылкой по голове и не выжил</text>
+		<text>Some Spaniard, Banderas himself, came for some artifacts right to our place!!! He didn't want to give us an autograph but shared the location of his stash...</text>
 	</string>
 	<string id="val_secret_0025_name">
-		<text>Охотничий тайник</text>
+		<text>Trappers' goods</text>
 	</string>
 	<string id="val_secret_0025_description">
-		<text>Да, нехило с пацанами поохотились, теперь мясо надо Васе-грузину сдать на шаурму. Вот и пришел конец местным кабанятам...</text>
+		<text>Nice hunting it was, I tell you! No more boars left there! We should take the bag to Ansor for him to cook it up... I'm craving his meat pie!</text>
 	</string>
 	<string id="val_secret_0026_name">
-		<text>Навороченный тайник</text>
+		<text>Nice stash</text>
 	</string>
 	<string id="val_secret_0026_description">
-		<text>Общался вчера с одним сержантом на блокпосту, сошлись за 500 все. Вот это я называю охренительной сделкой!</text>
+		<text>I've arranged a deal with some sergeant at the checkpoint - 500 for all. That's what I call a lucky day! Gotta stash it before others catch wind.</text>
 	</string>
 	<string id="val_secret_0027_name">
-		<text>Чей-то брошенный хабар</text>
+		<text>Abandoned habar</text>
 	</string>
 	<string id="val_secret_0027_description">
-		<text>Какой-то вояка оставил свой хабар, думал, тут все честные - никто ни хрена не возьмет...</text>
+		<text>Some soldier left his habar here... Maybe he thought we're all honest men!</text>
 	</string>
 	<string id="val_secret_0028_name">
-		<text>Тайник Борова</text>
+		<text>Borov's hide</text>
 	</string>
 	<string id="val_secret_0028_description">
-		<text>Скидывал барахло в сейф - какие-то уроды все порастащили! Никому верить нельзя, кругом одни воры!</text>
+		<text>Used to put stuff in a safe - some motherfuckers pilfered almost everything! Cannot trust anyone! Robbers and goons everywhere!</text>
 	</string>
 	<string id="val_secret_0029_name">
-		<text>Рюкзак в тайном месте</text>
+		<text>Backpack in a secret place</text>
 	</string>
 	<string id="val_secret_0029_description">
-		<text>Вчера с пацанами черту одному помогли. Слышим, орет - помогите, убивают! Ну, пошли, помогли, убили... Неплохо, да?</text>
+		<text>Assisted one moron yesterday. I was passing by and heard screams: "Help! I'm getting killed!" Went there and helped... Killed him. Hid his stuff for later.</text>
 	</string>
 	<string id="val_secret_0030_name">
-		<text>Незаметный ящик</text>
+		<text>Nondescript chest</text>
 	</string>
 	<string id="val_secret_0030_description">
-		<text>Прикинь, вчера нашел того черта, который у меня плащ стырил! Да, мы так давно никого не крошили, мне даже думать об этом больно!</text>
+		<text>Just imagine! I found the prick who stole my shit! I beat him to a pulp and he told me where he put my stuff before I choked him!</text>
 	</string>
 	<string id="val_secret_0031_name">
-		<text>Снычкованный хабар</text>
+		<text>Hidden rucksack</text>
 	</string>
 	<string id="val_secret_0031_description">
-		<text>Сегодня типа одного оприходовали, кричит - нету у меня ничего, ну, получил - все сразу появилось, как обычно, а там...</text>
+		<text>Hid the rucksack under the car, nobody will bother looking there. At least I hope so.</text>
 	</string>
 	<string id="val_secret_0032_name">
-		<text>Заначка в тачке</text>
+		<text>Lost stuff</text>
 	</string>
 	<string id="val_secret_0032_description">
-		<text>Вынес сегодня кучу хабара интересного, да поссать стал, а там псевдопес спал, я его и обоссал. Чуть член не откусил, сука, а хабар там и остался...</text>
+		<text>Decided to take a leak today... How would I know there was a pseudodog sleeping there?! And I pissed on it! Almost had my dick bitten off! Legged it so fast that I left my stuff behind...</text>
 	</string>
 	
 <!-- Tayiniki v X16 -->
 	<string id="x16_secret_0000_name">
-		<text>Электрощиток со снарягой</text>
+		<text>Goodies in the electrical outlets</text>
 	</string>
 	<string id="x16_secret_0000_description">
-		<text>Да, был у нас один разведчик, лазил туда, что-то заныкал, последнее, правда, что он сказал оттуда по рации - шыыыыыыы!!! мыыыыыы!!!</text>
+		<text>A scout of ours climbed in there, never came out. His stuff is probably pretty intact.</text>
 	</string>
 	<string id="x16_secret_0001_name">
-		<text>Хабар Призрака</text>
+		<text>Ghost's stuff</text>
 	</string>
 	<string id="x16_secret_0001_description">
-		<text>Слышал я, что Призрак добрался туда, но там такая хрень творилась, просто ужас. Да так, говорят, и помер он там, прям возле выхода...</text>
+		<text>The legendary stalker Ghost croaked here. I bet he stashed something for an emergency, and I think I know exactly where to look!</text>
 	</string>
 	
 <!-- Tayiniki v X18 -->
 	<string id="x18_secret_0000_name">
-		<text>Тайник Копченого</text>
+		<text>Smoke's abandoned stuff</text>
 	</string>
 	<string id="x18_secret_0000_description">
-		<text>Копченый, сука, ширнулся перед рейдом, его как поперло - кричит, бочки летают, ящики мне п**дюлей дали... Торчок, я ему нос отрежу!</text>
+		<text>Smoke obviously got high before the raid. When he got inside he started shouting: "Drums are flying! Crates keep hitting me!" He fled and left his stuff, now I have to go and get it!</text>
 	</string>
 	<string id="x18_secret_0001_name">
-		<text>Обоссаный рюкзак</text>
+		<text>Abandoned backpack</text>
 	</string>
 	<string id="x18_secret_0001_description">
-		<text>Что за уроды со мной в кваде служат? Как замес начался - двое обоссались, да прям на меня, пришлось рюкзак бросить, воняет!</text>
+		<text>Some moron I was with got incapacitated. As I carried him out, I realized he left his backpack behind... Should come back for it another time...</text>
 	</string>
 	
 <!-- Tayiniki na Yantare -->
 	<string id="yan_secret_0000_name">
-		<text>Схрон Экспедиции-2</text>
+		<text>Cache of Expedition-2</text>
 	</string>
 	<string id="yan_secret_0000_description">
-		<text>После начала проявления аномальной активности пришлось соорудить схрон и оставить там образцы.</text>
+		<text>After the anomalous activity has increased, had to return to base and leave supplies behind in storage.</text>
 	</string>
 	<string id="yan_secret_0001_name">
-		<text>Старый сейф</text>
+		<text>Old safe</text>
 	</string>
 	<string id="yan_secret_0001_description">
-		<text>Все бы хорошо, да снорки везде скачут, вот найду базуку - тогда и пойдем!</text>
+		<text>Fine stash if not for one thing: plenty of snorks there! Wait until I get a grenade launcher...</text>
 	</string>
 	<string id="yan_secret_0002_name">
-		<text>Ништяки в трубе</text>
+		<text>Pipe with goods</text>
 	</string>
 	<string id="yan_secret_0002_description">
-		<text>Сейчас пойду в лабораторию, а на обратном пути надо будет забрать хабарок, такого ни у кого нету!</text>
+		<text>I'm going to the lab now and must remember take the stuff on my way back. Nice things in there!</text>
 	</string>
 	<string id="yan_secret_0003_name">
-		<text>Рюкзак за гаражами</text>
+		<text>Backpack behind the garages</text>
 	</string>
 	<string id="yan_secret_0003_description">
-		<text>Что за место? Даже поспать негде, везде какие-то уроды скачут, хрен знает, че им надо?...</text>
+		<text>What is wrong with this place? Mutants all around! Had to dump by backpack and leg it!</text>
 	</string>
 	<string id="yan_secret_0004_name">
-		<text>Рюкзак с добычей</text>
+		<text>Backpack with the loot</text>
 	</string>
 	<string id="yan_secret_0004_description">
-		<text>Мля, с корешами хотели хапнуть, хабарок приныкали, а тут эти гады полезли - еле свалили оттуда!</text>
+		<text>We were just about to pick up the stuff when those jerks turned up... Had to get outta there quick!</text>
 	</string>
 	<string id="yan_secret_0005_name">
-		<text>Автобус хабара</text>
+		<text>A bus with goodies</text>
 	</string>
 	<string id="yan_secret_0005_description">
-		<text>Развели очкастого на капусту, так он хабаром отдал, да каким! Надо будет еще к нему зайти с пацанами, пусть взгреет, лошара!</text>
+		<text>Swindled an egghead out of his habar, stashed it for later. Must remember to come back for that one!</text>
 	</string>
 	<string id="yan_secret_0006_name">
-		<text>Машина хабара</text>
+		<text>The loot in the car</text>
 	</string>
 	<string id="yan_secret_0006_description">
-		<text>Кто его знает, кто на ней сюда приехал, но намерения у них явно были не добрые...</text>
+		<text>Hell knows who drove it here, but their intentions obviously had nothing to do with peace and love... Note to self, search it for leftovers.</text>
 	</string>
 	<string id="yan_secret_0007_name">
-		<text>Чей-то старый хабар</text>
+		<text>Old backpack</text>
 	</string>
 	<string id="yan_secret_0007_description">
-		<text>Неплохой там хабарок валяется, надо с братвой туда подтянуться, пока мусоров нету, а то ведь все заберут и пробухают!</text>
+		<text>They say there's some goods stashed there, but they can't get to it because of the radiation.</text>
 	</string>
 	<string id="yan_secret_0008_name">
-		<text>Тайник группировки</text>
+		<text>Mysterious stash</text>
 	</string>
 	<string id="yan_secret_0008_description">
-		<text>Что-то там есть, один тип рассказывал, надо лоха туда отправить, пусть позырит, говорят - волына там какая-то...</text>
+		<text>One dude mentioned this place, said there was a gun inside or something. Must check it out...</text>
 	</string>
 	<string id="yan_secret_0009_name">
-		<text>Рюкзак испытателя</text>
+		<text>Backpack of the daredevil</text>
 	</string>
 	<string id="yan_secret_0009_description">
-		<text>Говорят, помер там один военный сталкер, почти до конца дошел, да времени отключить выжигатель не хватило. Врут, наверно...</text>
+		<text>They say a military stalker went there and almost made it, but predictably he got wasted. Now how do I get his stuff without getting fried?</text>
 	</string>
 	<string id="yan_secret_0010_name">
-		<text>Схрон Экспедиции-1</text>
+		<text>Cache of Expedition-1</text>
 	</string>
 	<string id="yan_secret_0010_description">
-		<text>Очкастые че-то там надыбали такое, что даже когда их жрать начали, продолжали своей фигней заниматься, отморозки...</text>
+		<text>Those four-eyes from the lab found something really special there. Snorks are stopping them from retrieving it...</text>
 	</string>
 	<string id="yan_secret_0011_name">
-		<text>Тайник учёного</text>
+		<text>Scientist's gear</text>
 	</string>
 	<string id="yan_secret_0011_description">
-		<text>Там один ученый помер, говорят, достал что-то такое, чего раньше никто не видел. Надо пойти хоть глянуть, а там как получится...</text>
+		<text>They say a scientist died there with some interesting things on him. I should try to poke around...</text>
 	</string>
 	<string id="yan_secret_0012_name">
-		<text>Схрон экспериментатора</text>
+		<text>Researcher's storage</text>
 	</string>
 	<string id="yan_secret_0012_description">
-		<text>Вася-Шнырь говорил, там какой-то очкастый скопытнулся, опыты с артефактами проводил, надо пойти позырить, че там...</text>
+		<text>Vitya Tie said that some ecologist had kicked the bucket there. He was out there studying artifacts... Maybe he found something.</text>
 	</string>
 	<string id="yan_secret_0013_name">
-		<text>Схрон лаборанта</text>
+		<text>Assistant's stuff</text>
 	</string>
 	<string id="yan_secret_0013_description">
-		<text>Там один лаборант опыты ставил, ну и доставился - хрень какая-то вылезла и сожрала его, даже потрохов нету, а костюм целый!</text>
+		<text>This new scientist assistant was performing tests when something came out of the shrubbery and devoured him! Nothing left now but the outfit!</text>
 	</string>
 	<string id="yan_secret_0014_name">
-		<text>Хабар Томпсона</text>
+		<text>Thompson's gear</text>
 	</string>
 	<string id="yan_secret_0014_description">
-		<text>Живет на Янтаре зомби, вроде как бывший ученый, так ему зомбари всякое барахло тащат. Надо незабыть сходить туда, если излучение пропадет однажды! Хотя как попасть в этот лабиринт непонятно, но вроде по трубе можно пробраться.</text>
+		<text>A strange zombie dwells at Yantar. They say he used to be a scientist, then got too close to the emission. Gotta make sure to check his body once this emission dies down.</text>
 	</string>
 </string_table>

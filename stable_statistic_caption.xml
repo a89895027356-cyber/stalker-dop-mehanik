@@ -1,210 +1,210 @@
 	<string id="chimera_weak">
-		<text>химера</text>
+		<text>Chimera</text>
 	</string>
 	<string id="chimera_strong">
-		<text>электрохимера</text>
+		<text>Electro chimera</text>
 	</string>
 	<string id="tushkano_normal">
-		<text>тушкан</text>
+		<text>Rodent</text>
 	</string>
 
 	<string id="fracture_weak">
-		<text>излом</text>
+		<text>Fracture</text>
 	</string>
 
 	<string id="cat_weak">
-		<text>кот-баюн</text>
+		<text>Mutant cat</text>
 	</string>
 
 	<string id="bandit_experienced">
-		<text>бандит, опытный</text>
+		<text>Bandit, skilled</text>
 	</string>
 	<string id="bandit_master">
-		<text>бандит, мастер</text>
+		<text>Bandit, pro</text>
 	</string>
 	<string id="bandit_novice">
-		<text>бандит, новичок</text>
+		<text>Bandit, tyro</text>
 	</string>
 	<string id="bandit_veteran">
-		<text>бандит, ветеран</text>
+		<text>Bandit, master</text>
 	</string>
 	<string id="bloodsucker_normal">
-		<text>подземный кровосос</text>
+		<text>Sub bloodsucker</text>
 	</string>
 	<string id="bloodsucker_strong">
-		<text>чёрный кровосос</text>
+		<text>Dark bloodsucker</text>
 	</string>
 	<string id="bloodsucker_weak">
-		<text>кровосос</text>
+		<text>Bloodsucker</text>
 	</string>
 	<string id="boar_normal">
-		<text>взрослый кабан</text>
+		<text>Grown boar</text>
 	</string>
 	<string id="boar_strong">
-		<text>матёрый кабан</text>
+		<text>Mature boar</text>
 	</string>
 	<string id="boar_weak">
-		<text>молодой кабан</text>
+		<text>Young boar</text>
 	</string>
 	<string id="burer_weak">
-		<text>бюрер</text>
+		<text>Burer</text>
 	</string>
 	<string id="burer_strong">
-		<text>пси-бюрер</text>
+		<text>Psi-burer</text>
 	</string>
 	<string id="controller_weak">
-		<text>контроллёр</text>
+		<text>Controller</text>
 	</string>
 	<string id="dog_normal">
-		<text>пёс-крысодав</text>
+		<text>Rat hound</text>
 	</string>
 	<string id="dog_strong">
-		<text>собака-альбинос</text>
+		<text>Albino dog</text>
 	</string>
 	<string id="dog_weak">
-		<text>дикий пёс</text>
+		<text>Wild dog</text>
 	</string>
 	<string id="dolg_experienced">
-		<text>«Долг», опытный</text>
+		<text>Duty, experienced</text>
 	</string>
 	<string id="dolg_master">
-		<text>«Долг», мастер</text>
+		<text>Duty, expert</text>
 	</string>
 	<string id="dolg_veteran">
-		<text>«Долг», ветеран</text>
+		<text>Duty, veteran</text>
 	</string>
 	<string id="ecolog_experienced">
-		<text>учёный, опытный</text>
+		<text>Scientist, learned</text>
 	</string>
 	<string id="ecolog_novice">
-		<text>учёный, новичок</text>
+		<text>Scientist, assistant</text>
 	</string>
 	<string id="flesh_normal">
-		<text>лесная плоть</text>
+		<text>Forest flesh</text>
 	</string>
 	<string id="flesh_strong">
-		<text>болотная плоть</text>
+		<text>Swamp flesh</text>
 	</string>
 	<string id="flesh_weak">
-		<text>степная плоть</text>
+		<text>Prairie flesh</text>
 	</string>
 	<string id="freedom_experienced">
-		<text>«Свобода», опытный</text>
+		<text>Freedom, seedy</text>
 	</string>
 	<string id="freedom_master">
-		<text>«Свобода», мастер</text>
+		<text>Freedom, ace</text>
 	</string>
 	<string id="freedom_veteran">
-		<text>«Свобода», ветеран</text>
+		<text>Freedom, war-dog</text>
 	</string>
 	<string id="killer_experienced">
-		<text>наёмник, опытный</text>
+		<text>Merc, trained</text>
 	</string>
 	<string id="killer_master">
-		<text>наёмник, мастер</text>
+		<text>Merc, tough</text>
 	</string>
 	<string id="killer_veteran">
-		<text>наёмник, ветеран</text>
+		<text>Merc, old hand</text>
 	</string>
 	<string id="military_experienced">
-		<text>военный, сержант</text>
+		<text>Soldier, sergeant</text>
 	</string>
 	<string id="military_master">
-		<text>военный, капитан</text>
+		<text>Soldier, captain</text>
 	</string>
 	<string id="military_novice">
-		<text>военный, рядовой</text>
+		<text>Soldier, private</text>
 	</string>
 	<string id="military_veteran">
-		<text>военный, лейтенант</text>
+		<text>Soldier, lieutenant</text>
 	</string>
 	<string id="monolith_experienced">
-		<text>«Монолит», опытный</text>
+		<text>Monolithian, experienced</text>
 	</string>
 	<string id="monolith_master">
-		<text>«Монолит», мастер</text>
+		<text>Monolithian, expert</text>
 	</string>
 	<string id="monolith_novice">
-		<text>«Монолит», новичок</text>
+		<text>Monolithian, rookie</text>
 	</string>
 	<string id="monolith_veteran">
-		<text>«Монолит», ветеран</text>
+		<text>Monolithian, veteran</text>
 	</string>
 	<string id="neutral_experienced">
-		<text>сталкер, опытный</text>
+		<text>Stalker, trained</text>
 	</string>
 	<string id="neutral_master">
-		<text>сталкер, мастер</text>
+		<text>Stalker, skilled</text>
 	</string>
 	<string id="neutral_novice">
-		<text>сталкер, новичок</text>
+		<text>Stalker, lame</text>
 	</string>
 	<string id="neutral_veteran">
-		<text>сталкер, ветеран</text>
+		<text>Stalker, past master</text>
 	</string>
 	<string id="poltergeist_weak">
-		<text>полтергейст</text>
+		<text>Poltergeist</text>
 	</string>
 	<string id="pseudo_gigant_weak">
-		<text>псевдогигант</text>
+		<text>Pseudogiant</text>
 	</string>
 	<string id="pseudodog_normal">
-		<text>матёрая псевдособака</text>
+		<text>Mature pseudodog</text>
 	</string>
 	<string id="pseudodog_strong">
-		<text>серая псевдособака</text>
+		<text>Gray pseudodog</text>
 	</string>
 	<string id="pseudodog_weak">
-		<text>псевдособака</text>
+		<text>Pseudodog</text>
 	</string>
-	<string id="psy_dog_weak">
-		<text>чернобыльский пёс</text>
+	<string id="psy_dog">
+		<text>Dusky pseudodog</text>
 	</string>
 	<string id="snork_normal">
-		<text>снорк-падальщик</text>
+		<text>Scavenger snork</text>
 	</string>
 	<string id="snork_strong">
-		<text>снорк-людоед</text>
+		<text>Man-eating snork</text>
 	</string>
 	<string id="snork_weak">
-		<text>снорк</text>
+		<text>Snork</text>
 	</string>
 	<string id="tushkano_weak">
-		<text>тушкан</text>
+		<text>Rodent</text>
 	</string>
 	<string id="zombie_rusty">
-		<text>зомби-камикадзе</text>
+		<text>Zombie-kamikaze</text>
 	</string>
 	<string id="zombie_plague">
-		<text>чумной зомби</text>
+		<text>Plagued zombie</text>
 	</string>
 	<string id="zombie_strong">
-		<text>зомби, гражданский-призрак</text>
+		<text>Zombie, civil-ghost</text>
 	</string>
 	<string id="zombie_weak">
-		<text>зомби, гражданский</text>
+		<text>Zombie, civil</text>
 	</string>
 	<string id="zombied_experienced">
-		<text>зомбированный, опытный</text>
+		<text>Zombified stalker, experienced</text>
 	</string>
 	<string id="zombied_master">
-		<text>зомбированный, мастер</text>
+		<text>Zombified stalker, expert</text>
 	</string>
 	<string id="zombied_novice">
-		<text>зомбированный, новичок</text>
+		<text>Zombified stalker, rookie</text>
 	</string>
 	<string id="zombied_veteran">
-		<text>зомбированный, ветеран</text>
+		<text>Zombified stalker, veteran</text>
 	</string>
 	<string id="rat_weak">
-		<text>Крыса</text>
+		<text>Rat</text>
 	</string>
 	<string id="rat_normal">
-		<text>Крыса</text>
+		<text>Rat</text>
 	</string>
 	<string id="rat_strong">
-		<text>Чумная крыса</text>
+		<text>Plague rat</text>
 	</string>
 	<string id="rat_plague">
-		<text>Чумная крыса</text>
+		<text>Plague rat</text>
 	</string>

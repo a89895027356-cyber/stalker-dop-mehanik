@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="dialogs_darkvalley_0">
-  <text>Ну тогда считай, что ты один из нас. Добро пожаловать в воровскую жизнь.</text>
+  <text>Consider yourself one of us, lad. Welcome to the thieve's reality.</text>
   </string>
  <string id="dialogs_darkvalley_1">
-  <text>Что-ж. Раз ты помог нам, мы тебя сейчас не тронем. Но в будущем нам лучше не встречаться.</text>
+  <text>Well. You helped us, so we ain't break ya neck now. But better ya don't us again. Ever.</text>
   </string>
  <string id="dialogs_darkvalley_2">
-  <text>Знаю. Ты же уже сказал, что ты помог ему и помог Пуле, в смысле скорее умереть, хе-хе. Ты теперь наш человек.</text>
+  <text>I know. Ya've said ya had helped him and Bullet - to die, I mean, heh. Ya one of us, lad.</text>
   </string>
  </string_table>

@@ -2,63 +2,63 @@
 <string_table>
 
 <string id="military_trader_who">
-		<text>Ёлки-палки! А ты кто такой? Отвечай!</text>
+		<text>Oh, look at this, an army boy who knows his trigger discipline! How come you haven't tried to gun me down yet?? Well.. Speak up!!</text>
 	</string>
 	<string id="military_trader_about">
-		<text>Умерь свой пыл, сталкер, я... Торговец. Можешь называть меня "Торговец Военных". Кто я на самом деле, тебя не должно сейчас интересовать... Всё в своё время. У меня, скажем так, договорённость с военными сталкерами, а следовательно и с самими "солдатиками" и твои отношения с ними меня совершенно не интересуют! Тебе следует знать лишь то, что я торгую экипировкой и снаряжением военных. Ах да, ещё кое-что, ты ещё встретишь торговцев, подобных мне, так что не пугайся! Ну, мы будем делом заниматься или как?!</text>
+		<text>Curb your enthusiasm, stalker, I'm the... Just a trader. You can call me a military trader if you wish. Who I really am is none of your concern... Now look here, I'm not really interested in your relationship with the military and other stalker clans, so spare me the headache, alright? I'm just here to trade supplies and equipment with the military, they tolerate me because for them it's good business to offload excess frags and spare mags for some booze money. Oh yeah, one more thing, you may meet other traders like me around, so don't be afraid to chat with them but keep your finger off the trigger! Well, what are you staring at, are we gonna to do business or what?</text>
 	</string>
 	<string id="military_trader_buy">
-		<text>Будем.</text>
+		<text>Alright, let's get down to business.</text>
 	</string>
-	
+
 	<string id="bandit_trader_0">
-		<text>Здарова, ты должно быть один из "Торговцев", верно?</text>
+		<text>Hi man, you must be one of the local "traders", right?</text>
 	</string>
 	<string id="bandit_trader_1">
-		<text>Ну... если так хочешь, то "да". Вот, продаю их оружие, экипировку, иногда всякую дрянь, которую они мне тащат. Пусть тебя не смущает мой с ними нейтралитет - у нас с братом с ними договор: они нам хабар, мы им снарягу, продукты. Понял? Так, ты по делу? Брать что будешь, или как?</text>
+		<text>Well... If you want to put it that way, then "yes". They call me Profiteer. I'm selling weapons, equipment, anything my mates bring to me really. Don't be confused with my neutrality - I'm just a trader, I don't pick sides. As for my buddies around here... They're just here to protect me, and in return I throw a little something their way, everyone's happy. Got it? So, are you in? Trade what you want, and get out of here. I don't wanna see your funny face just for chit-chat, you're stinking up the place.</text>
 	</string>
 	<string id="bandit_trader_2">
-		<text>По делу, по делу.</text>
+		<text>Ok, I'm in.</text>
 	</string>
 
       <string id="merc_trader_lc_info_0">
-		<text>Слушай, подскажи, как отсюда пробраться на Дикую Территорию?</text>
+		<text>Listen, can you tell me how to get to the Wild Territory from here?</text>
 	</string>
 	<string id="merc_trader_lc_info_1">
-		<text>На Дикую Территорию лучше всего добираться через Мертвый Город, я тебе скину координаты. Таким путём ходят Наёмники, главное, берегись снайперов в городе!</text>
+		<text>The best way to the Wild Territory is through the Dead City, I'll send the coordinates to your PDA. A lot of mercs are holed up there, so beware of their snipers, they don't fire warning shots!</text>
 	</string>
 	<string id="merc_trader_0">
-		<text>Здравствуй, наёмник.</text>
+		<text>Hi, merc.</text>
 	</string>
 	<string id="merc_trader_1">
-		<text>Я не наёмник, и ты это знаешь, коли нет, тогда сходи к моим... хм-м... коллегам, они тебе растолкуют. Я предлагаю товары Наёмников, тебя что-нибудь интересует, сталкер?</text>
+		<text>Hi yourself, goner. I am not a mercenary and you know it, and if you don't - then go over to my ... Uhh ... colleagues, and they will explain it to you. I offer some of their gear though, surplus stuff mostly. Are you interested in something, stalker?</text>
 	</string>
 	<string id="merc_trader_2">
-		<text>Да, конечно.</text>
+		<text>Yes, of course I am.</text>
 	</string>
 
 	<string id="monlit_trader_lc_info_0">
-		<text>Ты здесь, видать, давно уже! Не подскажешь какие пути, покороче, с Радара на юг зоны? А то через Склады не всегда хочется ходить, не спокойно там...</text>
+		<text>Hey, so you've been around these parts for a while, right? I bet you know the area real well! Can you suggest any shortcuts from the Radar to the southern parts of the Zone? I'm tired of pushing through the Army base all the time, as you know it's not the pleasant walk in the park it used to be...</text>
 	</string>
 	<string id="monlit_trader_lc_info_1">
-		<text>Подскажу, я ведь заинтересован в сохранности клиентов, хе-хе! На юг Зоны есть два пути: один выведет тебя на Тёмную Долину, а другой на Янтарь - места тут опасные, так что следуй строго по вешкам! Будешь у Барыги, передавай от меня привет!</text>
+		<text>Sure, I can give you a few pointers, it's in my best interest to keep prospective customers alive and happy, heh, heh! So basically, there are two decent paths to the southern areas: the one towards the East will lead you to the Dark Valley, and the Western path leads to Yantar - dangerous place there, so stay sharp! By the way, if you see Profiteer, give him my regards!</text>
 		<action>ogsm_freeplay.set_lc6_rad_xy</action>
 	</string>
 
 	<string id="monlit_trader_0">
-		<text>Ты, должно быть, торговец Монолита?</text>
+		<text>I didn't realize Monolith had its own traders?</text>
 	</string>
 	<string id="monlit_trader_1">
-		<text>Верно, сталкер. Я торгую снаряжением группировки Монолит. Про то, как мне позволили тут оставаться, даже и не спрашивай. Просто намекну, что Монолит - совсем не те "фанатики", которыми кажутся. У них свои... покровители.</text>
+		<text>You are only partially correct, stalker. I trade all sorts of gear and supplies with the Monolithians, but I'm not one of them. Now, you're probably curious how it came to be that I was permitted to stay here and didn't get killed on sight, right? Don't ask, trust me.. Just a hint: these Monolith followers are not quite the "fanatics" that they seem. They just have their own ... patrons, is all. </text>
 	</string>
 	<string id="monlit_trader_2">
-		<text>А как же излучение? Тут же Радар под боком!</text>
+		<text>And what about the Brain Scorcher? The radar antennae are just down the road from here!</text>
 	</string>
 	<string id="monlit_trader_3">
-		<text>У меня есть специальный шлем от "друзей" за бугром. Не пытайся у меня его насильно отобрать - всё равно он самоуничтожится, как только ты попытаешься его снять, заодно и тебе руки оторвёт. Уж поверь, свои технологии "друзья" защищать умеют. Кстати, мой... наниматель попросил передать тебе чтобы ты был осторожен у Реактора. Он сам с тобой, возможно, свяжется, а пока просил передать: "Не всё что нам очевидно, таково на самом деле..."</text>
+		<text>I have this special helmet from my "friends" among the "big wigs" here. Don't go trying anything funny though - it will self-destruct as soon as you try to remove it, most likely tearing off your hands in the process. Oh, believe me, these "friends" of mine know how to defend their technology. By the way, my ... employer... has asked me to tell you that you should be careful near the reactor. He may contact you himself in the future, but for now he asked me to convey his message to you: "Not everything that seems obvious to us is obvious indeed"...</text>
 	</string>
 	<string id="monlit_trader_4">
-		<text>Хрен вас всех разберёшь!</text>
+		<text>Man, you traders really make me laugh, you'll infiltrate your way into any place, no matter how fucked up it is! I'm at a loss for words at this point!</text>
 	</string>
 
 </string_table>

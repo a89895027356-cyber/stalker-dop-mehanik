@@ -1,1218 +1,1282 @@
 <?xml version="1.0" encoding="windows-1251" ?>
+
 <string_table>
 
-<!-- zadaniya -->
-
-<!-- kvestovye predmety -->
+<!--
+	ITEMS
+-->
 
 	<string id="st_knife_m1">
-		<text>нож Сереги Маньяка</text>
+		<text>"Serega the Maniac's" Knife</text>
 	</string>
 	<string id="knife_m1_desc">
-		<text>Охотничий нож с острым как бритва лезвием и выгравированной на рукоятке надписью - "Серега Маньяк".</text>
+		<text>A hunting knife with a razor sharp blade. A curious engraving on the handle reads: "Serega the Maniac".\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="flash_01_name">
-		<text>Флэшка</text>
+		<text>Flash Drive</text>
 	</string>
 	<string id="flash_01_desc">
-		<text>Описание флэшки</text>
+		<text>An ordinary USB stick, compatible with the USB port on most PDAs used in the Zone.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="doc_01_name">
-		<text>Документы</text>
+		<text>ZNOY-13 Documents #1</text>
 	</string>
 	<string id="doc_01_desc">
-		<text>Исследования по проекту "ЗНОЙ-13". Графики, формулы и заметки, не позволяющие даже понять, что такое "ЗНОЙ-13".</text>
+		<text>A document pile titled "Project ZNOY-13", filled with various graphs, formulas and notes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="doc_02_name">
-		<text>Документы</text>
+		<text>ZNOY-13 Documents #2</text>
 	</string>
 	<string id="doc_02_desc">
-		<text>Это вторая часть документов по проекту "ЗНОЙ-13"</text>
+		<text>A document pile titled "Project ZNOY-13", filled with various graphs, formulas and notes.\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="case_01_name">
-		<text>Герметичный кейс</text>
+		<text>ZNOY-13 Hermetic Case #1</text>
+	</string>
+	<string id="case_02_name">
+		<text>ZNOY-13 Hermetic Case #2</text>
 	</string>
 	<string id="case_01_desc">
-		<text>Кейс с образцами вещества, разработанного в рамках проекта "ЗНОЙ-13"</text>
+		<text>A hermetically sealed case containing a number of test tube samples housing unknown substances. The inscription on the case reads "ZNOY-13".\n \n
+		I should show this to Zhuravlenko...
+		\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
-
 	<string id="case_02_desc">
-		<text>Второй кейс с образцами вещества, разработанного в рамках проекта "ЗНОЙ-13"</text>
+		<text>A hermetically sealed case containing a number of test tube samples housing unknown substances. The inscription on the case reads "ZNOY-13".\n \n
+		I should show this to Sakharov...
+		\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="pda_01_name">
-		<text>КПК</text>
+		<text>PDA</text>
 	</string>
 	<string id="pda_01_desc">
-		<text>От: капитана Барыкина\nКому: Поисковому отряду\nТема: Приказ\n \nОбнаружить и нейтрализовать беглых ученых\n \nПо оперативным данным известно, что уйти удалось двум ученым. Один из них смог скрыться в неизвестном направлении, а другой получил серьезное ранение. Он не мог уйти далеко, поэтому нужно прочесать местность в радиусе 1 км.</text>
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Capt. Barykin"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"Reconnaissance Squad"\n
+		%c[0,255,255,255]"Re: %c[0,170,170,170]Locate and neutralize the runaway scientists"\n \n
+		"According to personnel records, two scientists attached to the expeditionary force are currently unaccounted for. One of them managed to disappear in the wilderness during routine measurements. The other one got seriously wounded during the escape attempt but successfully evaded pursuit. The missing personnel are on foot, with limited equipment and no self-defense capability. It is likely they are still within the AO, so you are to conduct a sweep of the area. Ascertain their whereabouts. We need positive IDs on suspected bodies and termination should they be found alive. Rules of engagement are fire at will against the primaries and any collateral opposing forces."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="pda_02_desc">
-		<text>От: полковника Мусоренко\nКому: Поисковому отряду\nТема: Найти материалы по проекту "ЗНОЙ-13"\n \nВертолетом вы будете доставлены на Янтарь. Затем вам придется прорываться в лабораторию Х16. Пройти туда без помощи опытного сталкера просто невозможно поэтому я нанял проводника из "Свободы". Оказавшись в лаборатории вы должны будете найти все материалы по проекту "ЗНОЙ-13". После завершения операции выдвигайтесь к точке эвакуации.</text>
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Col. Musorenko"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"Reconnaissance Squad"\n
+		%c[0,255,255,255]"Re: %c[0,170,170,170]Obtain data on the "ZNOY-13" research project"\n \n
+		"You will be airdropped by helo in the vicinity of the Yantar area. Once you regroup on the ground, your objective will be to reach the X-16 clandestine complex. It is impossible to penetrate the vicinity of the lab without an experienced guide, so we have secured the cooperation of a Freedom operative who is familiar with the area and will RV with you at grid X-ray 215 Yankee 102. Once you breach the objective, conduct a search of the premises for any documentation related to the "ZNOY-13" research project. Once you are confident you have conducted a thorough sweep of the premises, return to the extraction point and send a long range encrypted radio transmission to notify HQ. Utilize red smoke to mark the landing site for evac."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="pda_03_desc">
-		<text>Для того, чтобы войти в систему введите правильные имя пользователя и пароль.\n \nИмя пользователя: ********\nПароль: ********</text>
+		<text>Enter correct login and password to access the terminal.\n \n
+		Login: ********\n
+		Password: ********
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="pda_04_desc">
-		<text>От: Константина Беспредела\nКому: Карателям\nТема: Показательная казнь\n \nВсе идет по плану. Военные верят нам и думают, что мы ничего не знаем о "ЗНОЙ-13". Скоро у нас будут деньги, а после того как военные увидят запись расстрела, база "Долга" перестанет существовать. После решения этих проблем можно будет задуматься и о Лукаше.\n \nСейчас же вы должны записать на видео жестокую расправу "Долговцев" над беспомощными солдатами. Не забудьте после казни сжечь долговские шмотки. Сами понимаете, что может быть если их найдут.\n \nЯ буду на Янтаре, у входа в лабораторию Х16. Вояки сообщили мне, что туда могут нагрянуть наемники. По всей видимости, в лаборатории что-то осталось. Также мне кажется, что Мусоренко мне явно что-то не договаривает. Откуда наемники узнали про "ЗНОЙ-13"?</text>
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Konstantin Outrage"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"The chastisers"\n
+		%c[0,255,255,255]Re: %c[0,170,170,170]"Public execution"\n \n
+		"Everything's falling into place. The Military believe us and are convinced we know nothing about "ZNOY-13". Soon, we will have the money and when the Military sees the execution video, the Duty base will be gone. After these matters have been dealt with we'll turn our attention over to Lukash as well.\n \n
+		Now, I need you to record some type of savage reprisal video involving "Duty" soldiers wasting a few helpless soldiers. Don't forget to burn the Duty uniform after the execution. I don't have to explain what may happen if it is found, do I?\n \n
+		I'll stay at Yantar, by the entrance to the X-16 lab. The Military informed me of a possible Merc raid inbound towards the facility. It seems that someone's offering big money to have something retrieved down there. No other explanation for Mercs knowing about "ZNOY-13". I also suspect Musorenko is not putting everything he knows into words."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
 	<string id="pda_05_desc">
-		<text>От: полковника Мусоренко\nКому: Штурмовому отряду\nТема: Захватить кейс с образцами "ЗНОЙ-13"\n \nПо данным полученным от сталкеров из группировки "Свобода" стало известно, что они не успели получить кейс от Плахова. Если верить им, Плахова на выходе из лаборатории Х16 встретила группа хорошо вооружённых наёмников, осведомлённых о его грузе. Угрожая оружием, они завладели образцами ЗНОЙ-13 и скрылись. Ваша задача состоит в том, чтобы перехватить и уничтожить их группу раньше, чем они успеют вывезти груз за пределы Зоны.\n\nСогласно свежим разведданным, группу наёмников, перехвативших груз, недавно видели на Дикой Территории. Приказываю груз захватить, а группу наёмников уничтожить. После захвата, вам следует как можно скорее доставить образцы ЗНОЙ-13 нашей научной группе в НИИ "Агропром".</text>
+		<text>%c[0,255,255,255]From: %c[0,170,170,170]"Col. Musorenko"\n
+		%c[0,255,255,255]To: %c[0,170,170,170]"Assault Detachment"\n
+		%c[0,255,255,255]Re: %c[0,170,170,170]"Capture the "ZNOY-13" samples case"\n \n
+		"According to the intel obtained from stalkers of the Freedom faction, they did not make it in time to retrieve the case from Plahov. They asserted that a group of well-armed mercenaries had intercepted Plahov at the exit from the X-16 lab, fully aware of the case retrieved from within. The mercs threatened Plahov to give up the case containing the "ZNOY-13" specimens and disappeared heading East. Your mission is to intercept and eliminate this squad before they exfiltrate from the Zone with the case.\n \n
+		As per latest intelligence data, a group of mercenaries has been spotted fairly recently around the Wild Territory with one of them reportedly carrying a case. It is imperative you seize the case by any means necessary. This is now your primary objective. All manner of lethal force is authorized and you're cleared hot against any op-for activity. Once you retrieve the case, evacuate the "ZNOY-13" samples to our science field team based at the Agroprom Research Institute ASAP."\n \n
+		%c[0,255,255,255]PROPERTIES:\n
+		%c[0,255,255,255] • %c[0,255,140,0]Quest Item\n \n
+		</text>
 	</string>
 
-<!-- imena geroev -->
+<!--
+	CHARACTER NAMES
+-->
 
 	<string id="killer_commander_name">
-		<text>Генерал Власов</text>
+		<text>General Vlasov</text>
 	</string>
 
 	<string id="ecolog_01_name">
-		<text>Замыслов</text>
+		<text>Zamyslov</text>
 	</string>
 
 	<string id="ecolog_02_name">
-		<text>Журавленко</text>
+		<text>Zhuravlenko</text>
 	</string>
 
 	<string id="neytral_02_name">
-		<text>Серега Маньяк</text>
+		<text>Serega the Maniac</text>
 	</string>
 
 	<string id="bespredel_name">
-		<text>Костя Беспредел</text>
+		<text>Kostya "Outrage"</text>
 	</string>
 
-<!-- dialogi s barmenom -->
+<!--
+	BARTENDER DIALOGUE
+-->
 
 	<string id="barmen_tell_0">
-		<text>Слышно чего нового за время моего отсутствия?</text>
+		<text>Did you hear any news during my absence?</text>
 	</string>
 	<string id="barmen_tell_1">
-		<text>Да. Я сам хотел тебе рассказать, но замотался и забыл. Помнишь, была у тебя заваруха с военными на "Агропроме"?</text>
+		<text>There's something I was going to tell you, but I got tied up with something. Do you remember the turmoil with the Military at "Agroprom"?</text>
 	</string>
 	<string id="barmen_tell_2">
-		<text>Ну?</text>
+		<text>Yes, I do. So what?</text>
 	</string>
 	<string id="barmen_tell_3">
-		<text>Так вот, теперь они опять там что-то ищут. Шныряют везде и житья сталкерам от них нет. Это один из нейтралов мне рассказал. А на днях наши, из "Долга", в подземелья сунулись, артефакты поискать, сам знаешь "Кисель" там хорошую "Слюду" рождает, а "Электра" - "Огнями бенгальскими" кидается, да похоже, вояки их и прижали. Троих сразу не стало, причем неплохих сталкеров. За ними отряд ушел, надо же похоронить парней по-человечески, и тоже - с концами... Я подумал, может сходишь, проверишь? Ты сталкер тёртый, ломом подпоясанный.</text>
+		<text>Well, they're back over there searching for something again. Keep darting about and annoying the stalkers. One of the neutrals stopped by and told me. The other day our guys from Duty attempted to poke their noses into the Agroprom tunnels for some artifacts... You know, the "Fruit punch" bears delicious "Micas", and "Electro" keeps throwing "Sparklers" all over... So, apparently, the military gave it to them hard over there. Three good guys got killed at once... A squad was sent to retrieve the bodies and give them a decent burial, out of respect, and they never made it back either. So, I'm thinking, how about you take a look over there and scope out the situation? You're the only reliable, experienced guy I have on hand right about now, and I need a decent pair of eyes over there.</text>
 	</string>
 	<string id="barmen_tell_4">
-		<text>Конечно проверю, мне бы только боеприпасов.</text>
+		<text>Sure, I will. But some ammo would come in handy.</text>
 	</string>
 	<string id="barmen_tell_5">
-		<text>Без проблем. Какие нужны?</text>
+		<text>Thank you, Stalker, I appreciate this! Of course, I can spare plenty of boxes, what caliber are you after?</text>
 	</string>
 	<string id="barmen_tell_6">
-		<text>НАТОвские, 5,56.</text>
+		<text>NATO, 5.56.</text>
 	</string>
 	<string id="barmen_tell_7">
-		<text>Наши родные, 5,45.</text>
+		<text>The local specialty, 5.45.</text>
 	</string>
 	<string id="barmen_tell_8">
-		<text>ПАБ или СП.</text>
+		<text>PAB or SP, 9x39.</text>
 	</string>
 	<string id="barmen_tell_9">
-		<text>Вот держи, семь коробок, на счастье. Значит так, иди на Агропром. Там на заводе "Долговцы" стоянку хотели устроить. Поговори с ними. Пусть объяснят ситуацию.</text>
+		<text>There you are, this enough? Ah, what the hell, take one more for good luck. So, head over to Agroprom, rendezvous with a Duty squad camped around there. They've been sent to conduct recon of the situation, talk to them. Let them fill you in on what they've observed and maybe they'll clarify the matter.</text>
 	</string>
 	<string id="barmen_tell_10">
-		<text>Понял.</text>
+		<text>Sir, yes sir!</text>
 	</string>
 	<string id="barmen_tell_11">
-		<text>Знаешь, бармен, давай в следующий раз, у меня и так дел полно.</text>
+		<text>You know, Barkeep, maybe some other time - I have my hands full now.</text>
 	</string>
 
 <!-- dialog s ohrannikom na stoyanke dolgovcev -->
 
 	<string id="agr_dolg_ohrannik_hello_0">
-		<text>Да иди ты...!</text>
+		<text>Fuck off!</text>
 	</string>
 
 <!-- dialog s novichkom na stoyanke dolgovcev -->
 
 	<string id="agr_dolg_molodoy_hello_0">
-		<text>Здорово сталкер! Ты как здесь оказался?</text>
+		<text>Hello, stalker! What are you doing out here?</text>
 	</string>
 	<string id="agr_dolg_molodoy_tell_0">
-		<text>Я по просьбе Бармена пришел. Выяснить, что здесь произошло.</text>
+		<text>I'm here on behalf of the Barkeep. He sent me to find out what the fuck's been going on around here.</text>
 	</string>
 	<string id="agr_dolg_molodoy_tell_1">
-		<text>А-ха-ха-ха-ха-ха... копец! Посмотри вокруг! Вояки перебили всех моих друзей... вот что здесь произошло! Ты слепой что ли, сука?</text>
+		<text>Ha-ha-ha... Damn, I feel safer already! Well, look around, Sherlock! Fuckin' starship troopers came over and wasted all my fellas... That's what the fuck is going on around here! Instead of reinforcements, all I get is some guy who's gonna ask a bunch of questions to confirm what is obvious?!</text>
 	</string>
 	<string id="agr_dolg_molodoy_tell_2">
-		<text>Ты за речью-то следи!</text>
+		<text>Watch your language, man!</text>
 	</string>
 	<string id="agr_dolg_molodoy_tell_3">
-		<text>Да пошел ты на ....!</text>
+		<text>Screw you! Get the fuck outta here, jack-off!</text>
 	</string>
 
 <!-- dialog s glavnym na stoyanke dolgovcev -->
 
 	<string id="agr_dolg_glavnyi_hello_0">
-		<text>Приветствую.</text>
+		<text>Greetings!</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_0">
-		<text>И я тебя.</text>
+		<text>Welcome, stalker.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_1">
-		<text>Ты не обижайся на них. Парни впервые попали в такую заварушку и просто хотят выжить. Это нормально.</text>
+		<text>Don't let the guys get to you. It's the first time they got in a mess like that and they are just doing their best to cope. Don't be surprised if they're a bit resentful and unsociable right now.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_2">
-		<text>И я тебя. Вы - тот самый отряд, который пришел за пропавшими сталкерами?</text>
+		<text>I suppose you're the recon squad that has been sent for the missing stalkers?</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_3">
-		<text>Да ладно, я понимаю. Вы же пришли за тремя пропавшими сталкерами?</text>
+		<text>That's ok, I understand. You have come for the missing squad, haven't you?</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_4">
-		<text>Да. Они спустились в подземелья, а вот мы не успели. Военные такой шухер навели.</text>
+		<text>Yes. They went down in there, military raid got them real good. We don't have the numbers around here to contend with them.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_5">
-		<text>Шухер? Почему? Они там ищут что-то?</text>
+		<text>Military raid? Why? Are they searching for something down there again?</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_6">
-		<text>Если по честному, то мне плевать. Выясняй сам, если хочешь. Мы возвращаемся на базу. Хотелось бы забрать тела погибших друзей, но не хочется рисковать выжившими. Вообщем, если решишь лезть в подземелья, поговори с моим снайпером. Он тут рядом.</text>
+		<text>To be perfectly frank with you, I don't give a shit what they're after. We only came here to get our boys back. You're welcome to poke around and find out, we ain't gonna stop you. We'll be heading back to base to resupply and get reinforcements anyway, but one sharpshooter will remain behind just to observe troop movements. Shame we couldn't manage to retrieve the bodies of our comrades, but I just don't want to risk any more of our lads at this point... \n \nRight, enough chatter, we've gotta make preparations. If you make up your mind to go into the tunnels, speak to my sniper first. He's around here somewhere.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_7">
-		<text>Я так и сделаю.</text>
+		<text>I will.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_8">
-		<text>Нет, спасибо.</text>
+		<text>Maybe later.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_9">
-		<text>Тогда я сообщу ему о том, что ты придешь. Он с чужими не разговаривает.</text>
+		<text>I'll let him know you're coming, then. He doesn't talk to strangers.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_10">
-		<text>Хорошо.</text>
+		<text>Good.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_11">
-		<text>Нифига это не нормально - старшим дерзить. Накостылять-бы щенкам, да руки марать не хочется.</text>
+		<text>No way! It ain't normal at all to be that impudent! I'd treat'em to a couple of punches, but don't want to soil my hands.</text>
 	</string>
 	<string id="agr_dolg_glavnyi_tell_12">
-		<text>Ты, я вижу, сталкер, тоже не в себе.</text>
+		<text>You are beside yourself too, as far as I see.</text>
 	</string>
 
 <!-- dialog so snayperom dolgovcev na Agroprome -->
 
 	<string id="agr_dolg_sniper_tell_0">
-		<text>Держи краба! Слушай, разговор есть... вы же вниз спускались?</text>
+		<text>What's up, man? Look, there's something I wanna chat about... You've skulked down into the tunnels recently, haven't you?</text>
 	</string>
 	<string id="agr_dolg_sniper_tell_1">
-		<text>В подземелья собрался?</text>
+		<text>Why, are you planning to go down there?</text>
 	</string>
 	<string id="agr_dolg_sniper_tell_2">
-		<text>Да.</text>
+		<text>Yes, I am.</text>
 	</string>
 	<string id="agr_dolg_sniper_tell_3">
-		<text>Я бы не советовал этого делать, если у вас нет надежной защиты от взрывчатых веществ. Все военные, выжившие после боя с нами, ушли именно туда. И еще... похоже на то, что они заминировали вход в колодец. Наши парни там пару зарядов на входе сняли, но могли остаться ещё.</text>
+		<text>I wouldn’t advise it unless you’ve got solid protection against explosives. All the remaining soldiers descended there after combat. And... they seem to have mined the entrance. Our guys cleared a couple of explosives, but still more could remain.</text>
 	</string>
 	<string id="agr_dolg_sniper_tell_4">
-		<text>Черт! Похоже, мне придется найти бронекостюм или какие-нибудь артефакты с взрывозащитой.</text>
+		<text>Damn it! Looks like I'll have to find an armoured suit or some artifacts with explosion resistance.</text>
 	</string>
 	<string id="agr_dolg_sniper_tell_5">
-		<text>Разве что так.</text>
+		<text>That's the only way.</text>
 	</string>
 
 <!-- dialog s uchenym v taynike Strelka -->
 
 	<string id="ecolog_01_hello_0">
-		<text>Не стреляйте! Не стреляйте в меня, пожалуйста!</text>
+		<text>Don't shoot! Don't shoot at me, please!</text>
 	</string>
 	<string id="ecolog_01_tell_0">
-		<text>Спокойно! Я вообще-то даже и не собирался.</text>
+		<text>Calm down! I wasn't planning on it.</text>
 	</string>
 	<string id="ecolog_01_tell_1">
-		<text>Слава Богу, в меня и так уже сегодня слишком часто стреляли... но как же солдаты внизу? Вы убили их?! Так вы спасли мне жизнь?! Спасибо! Спасибо огромное. Дайте я вас расцелую!</text>
+		<text>Thank God, I have been shot at too much already... W-What about all the soldiers down there? Have... Have you killed them? I heard a lot of shooting, and... Oh, man, you saved my life! Thank you, thank you so much! You're my hero, come closer, let me hold you!</text>
 	</string>
 	<string id="ecolog_01_tell_2">
-		<text>К чему такие необузданные желания? "Женщину красит скромность", хых.</text>
+		<text>Whoa there! Restrain your lust, darling! "Modesty is the policy for a lady", heh.</text>
 	</string>
 	<string id="ecolog_01_tell_3">
-		<text>Я просто хотел выразить благодарность.</text>
+		<text>No, I wasn't.. I mean, I just wanted to express my gratitude.</text>
 	</string>
 	<string id="ecolog_01_tell_4">
-		<text>"Спасибо" было бы вполне достаточно. Лучше расскажи, почему это вдруг военные хотели тебя убить?</text>
+		<text>A "thank you" is quite enough. You better tell me why the soldiers wanted to kill you.</text>
 	</string>
 	<string id="ecolog_01_tell_5">
-		<text>Честно говоря, я и сам не знаю...</text>
+		<text>I wondered that myself, to be honest...</text>
 	</string>
 	<string id="ecolog_01_tell_6">
-		<text>Это как?</text>
+		<text>What do you mean?</text>
 	</string>
 	<string id="ecolog_01_tell_7">
-		<text>Дело в том, что мы с коллегами и группой солдат прибыли в лабораторию Х-18 для выяснения некоторых обстоятельств по работе с одним препаратом. О цели экспедиции должны были знать только руководитель нашей группы и я. Затем часть солдат спустилась непосредственно в лабораторию, а остальная осталась с нами. А дальше началось странное. Я по случайности подслушал разговор нескольких солдат, и из обрывков их разговора мне стало ясно, что они тоже знают о препарате, потому что несколько раз прозвучало его название – Зной 13. Причем говорили они о нем исключительно оценивая его стоимость, цифра звучала фантастическая. Меня это насторожило и я пошел искать нашего руководителя, он куда то отошел за образцами. Я отошел уже достаточно далеко, когда услышал стрельбу в стороне ангара. Как можно быстрее я вернулся назад и осторожно заглянул в ангар. Боже... я никогда не забуду того что увидел... Солдаты расстреливали моих беззащитных коллег, добивая выстрелами в голову раненых... я запаниковал и бросился бежать, меня заметили. Далеко уйти я не смог, в таком скафандре сильно не побегаешь, и мне пришлось спрятался от них в здешних подземельях. С тех пор я отсиживаюсь тут, и жду пока они прекратят поиски. Я слышал разговор пары солдат, спустившихся сюда - они говорили что разыскивают двоих, и я понял что в живых остался еще кто-то из моих коллег, и его до сих пор не нашли. Если выживу, попробую найти его.</text>
+		<text>Well, here's the thing. I am... Or rather, I was... the head of a research team that was sent into the Zone to retrieve some type of classified scientific material. We were attached to a military escort and sent to a discreet underground facility called X-18. This was an official assignment recognized by the government and the military, objectives known only to myself and the commander of the task force. When we arrived on site, one squad of soldiers went down into the lab itself and the rest remained upstairs with us. \n \nThen, something happened that really creeped me out. I accidentally eavesdropped on a conversation between a few of the soldiers and from what I could gather, they repeatedly uttered the code name "ZNOY-13", you see, that was the name of the objective that only myself and the commander were supposed to be aware of! I moved closer and heard them discussing the price, mentioning fantastically huge sums. I became alerted and went off to speak to a senior colleague from the science team but he had gone off somewhere to take readings. I got rather far away looking for him when I heard gunfire back in the direction of the hangar. I rushed back and cautiously peeped inside... \n \nJesus, I will never forget that sight... The soldiers were executing my helpless colleagues, finishing off the wounded with head-shots... I panicked and tried to flee, but I must've made a noise or something because they spotted me. I ran like I've never ran before in my life! Despite the environmental suit I managed to make it far before I got out of breath. I dashed across a swamp and I think I miraculously made it through some type of anomaly, because the soldiers could not follow in their army uniforms. After a while, I just couldn't go any further in this environmental suit, it was hard to breathe and I was drowning in my own sweat. So, I jumped under a manhole cover near some industrial ruins and here I am. \n \nIt was here that I realized I took a shot to the arm, and what I thought to be my sweat was actually my blood, I felt no pain from all the adrenaline in my system. I have been sitting snug here since, licking my wounds with one of those fancy med kits they give to all science teams operating in the Zone while the military searched for me. Didn't take them long to come down into the tunnels after me, following a trail of blood, no doubt! There was a lot of shooting earlier, even before you came, and I heard a couple of soldiers through an air-vent mention that two scientists had escaped, so I knew that one of my colleagues at least had made it out alive besides me, and they hadn't got him either. It's got to be my friend who went off to take readings! I've got to find him, I won't leave him behind in this hell!</text>
 	</string>
 	<string id="ecolog_01_tell_14">
-		<text>Значит, долговцам просто не повезло и они оказались здесь в то время, когда военные искали тебя.</text>
+		<text>Alright, alright, relax. Well, that explains what happened to the guys from Duty, they happened to come down here at the same time as the military goons who were searching for you, shit luck...</text>
 	</string>
 	<string id="ecolog_01_tell_15">
-		<text>Каким "Долговцам"?</text>
+		<text>What do you mean? What guys are you talking about? "Duty", you said?</text>
 	</string>
 	<string id="ecolog_01_tell_8">
-		<text>Это неважно. Ты, кстати, заикался о деньгах?</text>
+		<text>I was sent here after some dudes, it doesn't matter. By the way, you mentioned something about money?</text>
 	</string>
 	<string id="ecolog_01_tell_9">
-		<text>Я вижу, вас только это заинтересовало!</text>
+		<text>Huh, that's it!? That's the only thing in my story that peaked your interest!?</text>
 	</string>
 	<string id="ecolog_01_tell_10">
-		<text>Ну... деньги всегда интересная тема для разговора.</text>
+		<text>Well... Money is always an interesting topic to follow.</text>
 	</string>
 	<string id="ecolog_01_tell_11">
-		<text>Все бы вам сталкерам только хабар да приварок. А я уж думал...</text>
+		<text>Money and loot is the only thing that matters to you stalkers, isn't it? And here I was beginning to believe you were different... You're no different from those military bastards!</text>
 	</string>
 	<string id="ecolog_01_tell_12">
-		<text>Да дело не в деньгах даже. Надоело мне топтать Зону. Домик у реки хочу и... в общем, пойду поищу этот ваш "ЗНОЙ-13".</text>
+		<text>Hey, relax, I was kidding, I'm not here because of the money. I was sent after those Duty guys, remember? Although, admittedly, I am getting sick and tired of running through the muck up and down the Zone. I dream of a house by the river and... Okay okay, just joking, damn! Look, I'm going to look into this affair for you, and this "ZNOY-13" of yours, alright?</text>
 	</string>
 	<string id="ecolog_01_tell_13">
-		<text>Понятно. Ладно, ещё раз спасибо за помощь. Только не советовал бы я вам с этим связываться, опасно это.</text>
+		<text>Ugh, if you say so... \n \nOk, well, thanks again for having helped me. Look, take my advice, don't get mixed up in all this, I lost most of my colleagues over this blasted project. Let the bastards take it and let them rot! I bet many parties are interested, it's clearly not a secret anymore and it's becoming dangerous to have anything to do with this case.</text>
 	</string>
 	<string id="ecolog_01_tell_16">
-		<text>Да мне с опасностью не впервой. Ну бывай здоров!</text>
+		<text>Don't worry, danger and I are old friends. Keep safe out there!</text>
 	</string>
 
 	<string id="ecolog_v_tainike_tell_second_9">
-		<text>Ладно, давай я начну с начала. Изначально "ЗНОЙ-13" был не боевым вирусом. Он разрабатывался в рамках программы по борьбе со СПИДом. Вообще "ЗНОЙ-13" представляет собой гибрид созданного человеком безвредного вируса и вируса СПИДа. Исходный вирус сам по себе не опасен. Иммунная система легко с ним борется в следствие того, что он был создан на основе существующего в природе и привычного для человеческого организма вируса, распространяемого воздушно-капельным путем. Но у исходного вируса есть исключительное свойство - он способен изменять структуры других вирусов делая их похожими на свою, а т.к. с ним легко борется имунная система, то теоретически с его помощью можно победить любую болезнь. Этот исходный вирус был получен случайно и ученые хотели поставить его на службу человека в мирных целях, но когда результаты опыта на крысах попали в руки военных, они перевели рельсы на военную колею. А результаты оказались неутешительными. "ЗНОЙ-13", попадая в организм, поражал определенные участки мозга и делал носителя не чувствительным к боли (именно это свойство военные хотели привить солдатам), но в большинстве случаев вирус подавлял практически всю мыслительную деятельность человека. У некоторых терялись даже основные инстинкты вроде потребности в еде. И к сожалению, вакцину от него ещё не создали, так как работы по проекту не были завершены до конца...</text>
+		<text>Well, let me start from the very beginning. Initially the "ZNOY-13" was not intended as a weaponized virus. It was being developed as part of a research project against HIV. Generally speaking, "ZNOY-13" is a hybrid between a genetically engineered, artificial virus and the HIV virus. The artificial virus is not dangerous by itself. The human immune system deals with it easily due to the primary structure of the virus being based on the common cold, very widespread in the natural environment. \n \nBut this engineered virus has got an outstanding feature added into its DNA - it can modify the structure of other viruses by means of genetic manipulation. The idea was simple, the engineered virus was exposed to the target virus in the lab in order to prime it, after which the hybrid was to be administered to the patient at which point it would migrate around the body and seek out the remainder of the target virus, changing it into a structure more reminiscent of the common cold. This would allow the patient's own immune system to terminate the hybrid virus with absolute effectiveness. \n \nIn theory, this hybrid would act as a form of advanced vaccine which would help the body to overcome any illness, but instead of affecting a person's macrophages, we would be affecting the target virus itself, eliminating any defensive capabilities it had! The primary virus was stumbled upon by accident in an obscure genetic engineering project with little to no funding, and it has since grown to enormous proportions, enough to gain the interest of the government. The project was seized and the direction of study directed towards military applications. As you can imagine, helping people is not on the military's agenda. They quickly forgot the original application and focused instead on a convenient side-effect. \n \nAfter penetrating into the human body, "ZNOY-13" had a tendency to accumulate around certain brain segments and parts of the central nervous system, binding with them chemically and inducing an insensitivity to pain, but without affecting sensation and motor control - the military applications of such an effect were obvious, and they cared little for long-term side effects, deciding at once that they should inoculate the forces with it. What they didn't realize was that in the vast majority of cases the virus heavily suppressed the mental performance and acuity of the carrier. \n \nHalf of the test subjects would lose even basic survival reflexes like the need to breathe, certain death without a ventilator. The remainder of survivors would gradually degrade into a state of severe mental handicap. A very small handful could escape with minor alterations to their nervous system and dulled pain, it is this group that had the military so interested. Unfortunately, whatever the outcome, there is no cure. The effect is neurodegenerative by nature and the alterations to the nervous system appear to be permanent and progressive...</text>
 	</string>
 	<string id="ecolog_v_tainike_tell_second_11">
-		<text>Ну... теоретически противоядием является ваш организм. Ведь опыты на людях показали следущие результаты - смертность составила около 50%, в 48% случаев подопытные теряли разум или начинали заболевать СПИДом и только 2% испытуемых выживали, но... все равно были обречены на гибель. Ведь вирусом была поражена центральная нервная система.</text>
+		<text>Well... Theoretically, the human immune system was supposed to be the cure. Initial tests on humanoids revealed the following: death rate reached up to 50%, another 48% lost their mind faculties, sometimes suffering secondary infections with HIV and only 2% of those tested survived relatively unscathed, but... still, their central nervous system had been affected and would continue to degrade over time.</text>
 	</string>
 	<string id="ecolog_v_tainike_tell_second_12">
-		<text>Хочешь сказать, что я попал в эти 2%?</text>
+		<text>Are you saying that I've been lucky to be one of those 2%?</text>
 	</string>
 	<string id="ecolog_v_tainike_tell_second_13">
-		<text>Похоже, что так. Но не думайте, что "ЗНОЙ-13" отвел вам такой уж короткий срок. Не теряйте надежду, судя по отчетам вы можете прожить еще десятки лет, а Зона - место необычное, тут даже обычные болезни проходят нестандартно. И вот еще, что я хотел вам сказать. Работами по "Зною-13" руководил мой научный руководитель, академик Шелестов, и я знаю, что он собирался приехать в Зону для проведения каких-то своих экспериментов. Если к этому времени я буду еще жив, то познакомлю вас с ним, возможно он сможет помочь. Вот только как вас найти?</text>
+		<text>As far as it seems to me - yes. But don't think the "ZNOY-13" shortened your life. Don't despair, the reports on the research state that you may stay alive for decades. Besides, the Zone itself is an unconventional area, even common diseases don't take their normal course here. One more thing I wanted to tell you: academician Shelestov was the one to lead the research on the "ZNOY-13" project before it was appropriated by the government, and he may be entering the Zone soon for a planned expedition. If I manage to stay alive until then, I'll acquaint you, maybe he will be able to help with your issue. But how will I find you?</text>
 	</string>	
 	<string id="ecolog_v_tainike_tell_second_14">
-		<text>За Свалкой есть бар "100 рентген", я оставлю документы бармену, через него и будем держать связь. Когда будешь говорить с ним упомяни слово "Зной", это будет условным сигналом. Ну бывай!</text>
+		<text>There's a bar named "100 Rads" over at the Rostok industrial complex. I'll give the documents to the Barkeep. Talk to him when you're ready to speak with me. Just mention the term "Znoy" when talking to him. This will be the signal so he knows who you are. So long!</text>
 	</string>	
 
 <!-- dialog s uchenym v temnoy doline -->
 
 	<string id="ecolog_02_hello_0">
-		<text>Пппомогите... пппожалуйста...</text>
+		<text>Ppppleeasee... Helppp...</text>
 	</string>
 
 	<string id="ecolog_02_tell_0">
-		<text>Ты как?</text>
+		<text>How are you?</text>
 	</string>
 
 <!-- dialog so stalkerom, kotoryy rasskajet o Serege Man'yake -->
 
 	<string id="neytral_01_hello_0">
-		<text>Приветствую тебя, сталкер!</text>
+		<text>Hail, stalker!</text>
 	</string>
 	<string id="neytral_01_tell_0">
-		<text>И я тебя! Слушай, не знаешь ли ты сталкера, который недавно ходил в лабораторию Х18?</text>
+		<text>Hello! Look, do you happen to know the stalker who went to the X18 lab recently?</text>
 	</string>
 	<string id="neytral_01_tell_1">
-		<text>Знаю, знаю! Ты, похоже, имеешь ввиду Серегу Маньяка. Я смотрю, после похода в Х18 он стал легендой.</text>
+		<text>I do, I do! I think you mean Serega the Maniac. He has become something of a local legend after his trip down to the X18 lab, you heard about that?</text>
 	</string>
 	<string id="neytral_01_tell_2">
-		<text>Наверное... и где же он?</text>
+		<text>Maybe... So, where is he now?</text>
 	</string>
 	<string id="neytral_01_tell_3">
-		<text>К Сидоровичу пошел. Ты с ним слегка разминулся.</text>
+		<text>He went to Sidorovich. You've missed each other.</text>
 	</string>
 	<string id="neytral_01_tell_4">
-		<text>Ясно. Ну, спасибо за информацию, сталкер.</text>
+		<text>I see. Thanks for the info, stalker.</text>
 	</string>
 
 <!-- dialog s Sidorovichem -->
 
 	<string id="sidorovich_tell_0">
-		<text>Сидорыч! К тебе заходил сталкер по прозвищу "Маньяк"?</text>
+		<text>Sidorovich! Has a stalker by the nickname "Maniac" stopped by here recently?</text>
 	</string>
 	<string id="sidorovich_tell_1">
-		<text>Да. Заходил недавно... а ты откуда об этом знаешь?</text>
+		<text>Yes, he has. Not too long ago... How did you know about that?</text>
 	</string>
 	<string id="sidorovich_tell_2">
-		<text>Это неважно. Он говорил, куда путь держит?</text>
+		<text>Doesn't matter. Did he say where he was heading?</text>
 	</string>
 	<string id="sidorovich_tell_3">
-		<text>Нет, конечно! С каких это пор сталкеры стали мне докладывать о том, куда собираются идти? Хотя он сказал, что собирается сделать привал... здесь... на Кордоне...</text>
+		<text>Of course not! Since when did stalkers begin to report to me about their intentions? He came here to trade and that's that, but... Wait. He mentioned he was going to halt... Here... At Cordon, somewhere north of the path to the Dark Valley, he's got a camp there.</text>
 	</string>
 	<string id="sidorovich_tell_4">
-		<text>Ну, вот видишь! А говоришь, что сталкеры тебе ничего не докладывают.</text>
+		<text>Wonderful! And you keep complaining nobody's telling you anything!</text>
 	</string>
 	<string id="sidorovich_tell_5">
-		<text>Это просто я такой внимательный. Ты лучше скажи, зачем он тебе понадобился?</text>
+		<text>Well, it's true, nobody tells me anything, I just happen to be very attentive, comes with the trade. Now, how about you, are you gonna tell me what you need him for?</text>
 	</string>
 	<string id="sidorovich_tell_6">
-		<text>Дело у меня к нему.</text>
+		<text>I have a deal I'd like to discuss with him, that is all. See you around!</text>
 	</string>
 
 <!-- dialog s Seregoy Man'yakom -->
 
 	<string id="neytral_02_hello_0">
-		<text>День добрый!</text>
+		<text>Good day!</text>
 	</string>
 	<string id="neytral_02_tell_0">
-		<text>Здравствуй. Маньяк?</text>
+		<text>Hello. Are you "the Maniac"?</text>
 	</string>
 	<string id="neytral_02_tell_1">
-		<text>Он самый. Искал меня, что ли?</text>
+		<text>That's exactly who I am. Have you been looking for me?</text>
 	</string>
 	<string id="neytral_02_tell_2">
-		<text>Искал...</text>
+		<text>I have...</text>
 	</string>
 	<string id="neytral_02_tell_3">
-		<text>И чем обязан?</text>
+		<text>And what's the point?</text>
 	</string>
 	<string id="neytral_02_tell_4">
-		<text>Есть у меня к тебе парочка вопросов по поводу Х18. Например, кто убил военных у входа в лабораторию?</text>
+		<text>I've got a couple of questions for you about your trip to the X18. For example: who killed the soldiers by the entrance?</text>
 	</string>
 	<string id="neytral_02_tell_5">
-		<text>А это я их убил... и секрета из этого не делаю.</text>
+		<text>I did... Why, are we gonna have a problem? You some type of military investigator sent to find out who wasted their precious squad?</text>
 	</string>
 	<string id="neytral_02_tell_6">
-		<text>Так просто?</text>
+		<text>No, not really. Interesting that you were so forthcoming about it, though.</text>
 	</string>
 	<string id="neytral_02_tell_7">
-		<text>Так просто.</text>
+		<text>Of-course, I don't keep that a secret.</text>
 	</string>
 	<string id="neytral_02_tell_8">
-		<text>И за что? Если не секрет.</text>
+		<text>And why did you waste them? If you don't keep THAT a secret?</text>
 	</string>
 	<string id="neytral_02_tell_9">
-		<text>Ну, не то чтобы это секрет, но и исповедоваться перед тобой я не собираюсь.</text>
+		<text>That ain't a secret either, but you're not a priest, and I don't intend to confess all of my sins to you just now.</text>
 	</string>
 	<string id="neytral_02_tell_10">
-		<text>Ясно. А про дверь с кодом можешь что-нибудь рассказать.</text>
+		<text>Evidently not... Can you at least tell me anything about the door with the combination lock?</text>
 	</string>
 	<string id="neytral_02_tell_11">
-		<text>Дверь вояки заперли. Они и часовых поставили, чтобы себя обезопасить... меня это, впрочем, не остановило.</text>
+		<text>The soldiers locked it. They set up a watch perimeter... But it didn't stop me, though.</text>
 	</string>
 	<string id="neytral_02_tell_12">
-		<text>Но...</text>
+		<text>So why waste them?</text>
 	</string>
 	<string id="neytral_02_tell_13">
-		<text>Что "но"? Ты бы еще не то сделал, если бы они твоего брата убили.</text>
+		<text>What do you mean: "Why"?! You would do the same if not more, had they killed YOUR brother!</text>
 	</string>
 	<string id="neytral_02_tell_14">
-		<text>Вот, значит в чем дело. В "Зоне" многие близких теряли, но маньяками при этом не становились.</text>
+		<text>Ahh, so that's the reason! Now I see. Well, many have lost their nearest and dearest, but none of them become maniacs, charging into military strong-points.</text>
 	</string>
 	<string id="neytral_02_tell_15">
-		<text>Если ты не знаешь сути дела, то лучше молчи. Или я тебе помогу замолчать.</text>
+		<text>You don't know anything about the matter, so how about you shut up. Or else I can make you shut up!</text>
 	</string>
 	<string id="neytral_02_tell_16">
-		<text>Послушай, сталкер, мне очень нужно попасть в эту лабораторию, а дверь закрыта. Нужен код.</text>
+		<text>Look, stalker, I need to get into that laboratory, but the door is locked. I need the combination.</text>
 	</string>
 	<string id="neytral_02_tell_17">
-		<text>Код? Про код я кое-что слышал. В тот момент, когда я спустился в лабораторию, один из офицеров как раз выставлял часовых. Он сказал, чтобы дверь закрывали только в экстренном случае и чтобы кто-то обязательно оставался снаружи. Код от двери - "невская битва". Я так понял, он дату битвы имел в виду... Вот, собственно, и все.</text>
+		<text>The combination... I've heard about that. When I got down into the lab, one of the officers was posting security watchmen. He told them to shut the door in extreme situations only and instructed that someone must be at the door at all times. As for the combination, he mentioned "Nevskaya Bitva". He meant the date of the battle, I guess... Something like day, month and year, most probably. 15th of July, 1240, if I'm not mistaken? That's all, I suppose.</text>
 	</string>
 	<string id="neytral_02_tell_18">
-		<text>"Невская битва" значит... попробуем...</text>
+		<text>"Battle of the Neva", you say... I'll check it out...</text>
 	</string>
 	<string id="neytral_02_tell_19">
-		<text>А чего ты там потерял-то?</text>
+		<text>What's in it for you down there anyway?</text>
 	</string>
 	<string id="neytral_02_tell_20">
-		<text>Да я и сам не знаю... пока...</text>
+		<text>I don't know that myself... Yet...</text>
 	</string>
 
 <!-- dialog s Saharovym -->
 
 	<string id="saharov_tell_0">
-		<text>Профессор, есть разговор.</text>
+		<text>Professor, there's something that's been bugging me.</text>
 	</string>
 	<string id="saharov_tell_1">
-		<text>Да, да...</text>
+		<text>I'm all ears, young man...</text>
 	</string>
 	<string id="saharov_tell_2">
-		<text>Откуда в округе столько зомби?</text>
+		<text>Why are there so many zombies around here?</text>
 	</string>
 	<string id="saharov_tell_3">
-		<text>Когда излучение на Янтаре было отключено, сюда потянулись сталкеры... за богатым хабаром, но... из лаборатории стали выбираться контроллёры. Поначалу, об этом никто не знал и многие путники жаловались на галлюцинации и мы решили, что это остаточное воздействие излучения, но позже стали появляться сообщения об участившихся стычках с контроллерами. Ну, и о последствиях догадаться несложно.</text>
+		<text>When the emissions at Yantar were switched off and the area became accessible, many stalkers were attracted here from all over the Zone, with tales of abundant loot and untapped seas of "rich swag" circulating around like a disease. They all came hunting after the artifacts which were now perfectly accessible and ripe for the taking, but... They were not alone, something began to crawl out of the underground complex out there, and it had an effect on the prospectors. Many of those initial artifact hunters complained of hallucinations and headaches, we thought it may have been some type of an electromagnetic "echo" of the emissions, didn't worry about it too much, the stalkers usually had a smoke and felt much better. It wasn't long before we received word of unwanted guests at the complex, and the situation became apparent very quickly after that. By the time we realized there were controllers crawling all over the ruins, it was too late, many stalkers succumbed to their psi-influence and lost their minds. Mind you, that hasn't stopped other Stalkers from trying their luck, many have since come to take their shot at pinching an artifact or two before their brains fry. Well, the consequences can be easily predicted... And observed...</text>
 	</string>
 	<string id="saharov_tell_17">
-		<text>Я вернулся, профессор.</text>
+		<text>Professor, I'm back.</text>
 	</string>
 	<string id="saharov_tell_18">
-		<text>Очень рад Вас видеть. Вы нашли ответы на свои вопросы?</text>
+		<text>It's a pleasure for me to see you in good health. Have you found the answers for those questions of yours?</text>
 	</string>
 	<string id="saharov_tell_19">
-		<text>Боюсь, что вопросов стало еще больше.</text>
+		<text>On the contrary, the number of questions has increased.</text>
 	</string>
 	<string id="saharov_tell_20">
-		<text>Вы ничего не нашли?</text>
+		<text>Haven't you found anything?</text>
 	</string>
 	<string id="saharov_tell_21">
-		<text>Нашёл...</text>
+		<text>Indeed I have...</text>
 	</string>
 	<string id="saharov_tell_22">
-		<text>Позволите взглянуть?</text>
+		<text>Would you allow me to take a look?</text>
 	</string>
 	<string id="saharov_tell_23">
-		<text>Да, пожалуйста.</text>
+		<text>Sure, help yourself.</text>
 	</string>
 	<string id="saharov_tell_24">
-		<text>Нет, это лишнее.</text>
+		<text>I don't think so.</text>
 	</string>
 	<string id="saharov_tell_25">
-		<text>Боже!</text>
+		<text>Oh, my God!</text>
 	</string>
 	<string id="saharov_tell_26">
-		<text>Что?</text>
+		<text>What?</text>
 	</string>
 	<string id="saharov_tell_27">
-		<text>"ЗНОЙ-13" - это страшное биологическое оружие. Только взгляните на фотографии!</text>
+		<text>"ZNOY-13" appears to be a dreadful biological weapon. Just take a look at those photos!</text>
 	</string>
 	<string id="saharov_tell_28">
-		<text>Его испытывали на людях?!</text>
+		<text>Whoa, this shit has been tested on human beings?!</text>
 	</string>
 	<string id="saharov_tell_29">
-		<text>Да... как сказано в протоколе - на заключенных.</text>
+		<text>Yes... On prisoners, according to the sample data in the notebook.</text>
 	</string>
 	<string id="saharov_tell_30">
-		<text>Гнилое дело.</text>
+		<text>What a rotten affair.</text>
 	</string>
 	<string id="saharov_tell_31">
-		<text>Послушайте, Меченый, эти документы не должны попасть в руки плохих людей. Отдайте их мне и я передам их властям.</text>
+		<text>Listen to me, Marked One. These documents must be protected at ALL cost, they can never fall into the wrong hands! I implore you, give them to me and I will hand them to the government.</text>
 	</string>
 	<string id="saharov_tell_32">
-		<text>Властям нельзя, потому что именно они интересовались "ЗНОЙ-13". Вот. Почитайте, что писал один из солдат в своем дневнике.</text>
+		<text>No, not to the government! No way! It was the government which became interested in the "ZNOY-13" in the first place. Here, take a look at these notes, right here.</text>
 	</string>
 	<string id="saharov_tell_33">
-		<text>Этого не может быть... военные хотели проводить испытания "ЗНОЙ-13" в Зоне? Они сошли с ума? Здесь же люди!</text>
+		<text>This.. This cannot be true!.. The Military intended to carry out field testing of the virus in the Zone! Are they insane?! There are people here, good people!</text>
 	</string>
 	<string id="saharov_tell_34">
-		<text>Много подопытных кроликов.</text>
+		<text>People, you say. To them we're just expendable guinea pigs.</text>
 	</string>
 	<string id="saharov_tell_35">
-		<text>В это невозможно поверить. Территория Чернобыльской зоны будет непригодна для жизни еще 24 000 лет, а различные испытания только усугубят положение...</text>
+		<text>It's too terrible to even think about! They think they'll be able to contain it within the Zone, but if this gets out to the outside world... Not only that, the Zone can have strange, unforeseen effects on this virus, mutation is likely, and who knows where it would progress from there!</text>
 	</string>
 	<string id="saharov_tell_36">
-		<text>Не отчаивайтесь профессор, ведь документы у нас.</text>
+		<text>Don't despair, Professor. It is us who have the documents.</text>
 	</string>
 	<string id="saharov_tell_37">
-		<text>Документы - да, но образцы, которые использовались во время испытаний, все еще покоятся в недрах Зоны. Их нужно найти раньше военных.</text>
+		<text>Yes, the documents... But the samples! The samples that were obtained during research - they are still hidden around field labs set up in the depths of the Zone! They must be acquired before the Military get them!</text>
 	</string>
 	<string id="saharov_tell_38">
-		<text>Мне кажется, я знаю человека, который мог бы помочь. Не появлялся ли у Вас до моего прихода сталкер из группировки "Свобода"?</text>
+		<text>I guess I know of a person who might be of help. Did a stalker from Freedom come to you not long before my visit?</text>
 	</string>
 	<string id="saharov_tell_39">
-		<text>Да, приходил. Как и Вы, интересовался активностью зомби.</text>
+		<text>Yes, he did. He also asked about the increased activity of the zombies.</text>
 	</string>
 	<string id="saharov_tell_40">
-		<text>Не знаете, куда он направился?</text>
+		<text>Do you have any idea where he went afterwards?</text>
 	</string>
 	<string id="saharov_tell_41">
-		<text>К сожалению нет... но мне показалось, он хотел спуститься в лабораторию.</text>
+		<text>Unfortunately, none... But it seemed to me he was going to the laboratory.</text>
 	</string>
 	<string id="saharov_tell_42">
-		<text>Сталкеров я там не встречал.</text>
+		<text>I met no stalkers down there.</text>
 	</string>
 	<string id="saharov_tell_43">
-		<text>Тогда, возможно, он все еще ищет вход в лабораторию.</text>
+		<text>Well, perhaps he never made it in? What if he's still looking for a way in then.</text>
 	</string>
 	<string id="saharov_tell_44">
-		<text>Возможно...</text>
+		<text>It's possible, I'll have a look.</text>
 	</string>
 
 <!-- dialogi s dolgovskim razvedchikom -->
 
 	<string id="mil_dolg_recon_tell_9">
-		<text>Нет. Для начала, можно расшарить их базу на предмет наличия бесхозно валяющейся электроники. Всяко бывает - кто-то забыл или оставил без присмотра свой компьютер. Если у тебя хорошие отношения со Свободой, то труда проникнуть на базу тебе не составит. Тем более, если тебя поймают за этим делом, то скорее всего решат, что ты просто хотел подзаработать на продаже, а если спалят меня - то разговор будет уже совсем другим.</text>
+		<text>No. First of all, one should check their base for some unattended electronic stuff. Shit happens - somebody may have left his computer unlocked or left a USB laying around. If you are on good terms with the Freedom guys, then I'm sure you can get into their base effortlessly. Not only that, they're so doped up over there, I bet they won't even notice you nosing around! Heh, they'll probably think you're searching for a stash of drugs and maybe they'll even help you search... Yeah, it's got to be you. If I went anywhere within sight of their base, they'd light me up first and not even bother to ask questions later.</text>
 	</string>
 	<string id="mil_dolg_recon_tell_0">
-		<text>Позволь заняться этим профессионалу. Так... Так... ларчик-то просто открывался. Поищем что-нибудь о Беспределе. Ждем и... о нем информации нет, но есть новость о сталкере из его группы, который оказался, как тут написано, долговской "шестеркой". Точного его местоположения нет, но известно, что он скрывается на территории Армейских Складов. Упоминается брошенная деревня, но подробностей нет. Видимо где-то там его в последний раз видели.</text>
+		<text>Let the pro handle the matter. Well now... There we go... Hah, nothing to it, like opening a can of cold beer. Let's check for any info about "Outrage". Wait... Hmmm... No info about him, but there's some news about a guy from his squad. This intel report states that this guy was found to be kissing Duty's ass. No exact location is given, but he is suspected to be hiding somewhere in the vicinity of the military base. Last known whereabouts and direction of travel suggest an abandoned village in the area... Yeah, I know that village, had a tangle with a bloodsucker over there one time, still gives me goosebumps thinking about it! Well, seems like as place to search for tracks, don't you think?</text>
 	</string>
 
 <!-- dialog so stalkerom iz Svobody, sbejavshim iz otryada Bespredela -->
 
 	<string id="mil_svoboda_wounded_tell_10">
-		<text>Не знаю. Сам бы хотел этого гада найти. Но есть мыслишка. Ты можешь разом двух зайцев убить. Не хочется помогать скотам из долга, но... Беспредел задумал спровоцировать атаку военных на бар. Для этого он взял в заложники несколько солдат, и переодевшись в долговцев решил их казнить. Это будет снято на видео и выслано воякам.</text>
+		<text>I don't know. I wish I could get a hold of that bastard myself. Hey, here's a suggestion. You can kill two birds with one stone. Look, I'm not too eager to help those morons from Duty, but... "Outrage" intends to provoke an Army attack on the bar. For that purpose he is going to disguise himself and his men in Duty uniforms and he will brutally execute several soldiers that he took as hostages. The execution will be recorded on video and the tape will be sent to the Military HQs to trigger a rapid, violent retaliation. Quite a good plan, we'd never do something like that but I bet if the roles were reversed, Duty would love to wipe us out and something like this wouldn't be beneath them.</text>
 	</string>
 
 <!-- dialogi s Kostey Bespredelom -->
 
 	<string id="yan_svoboda_bespredel_tell_13">
-		<text>Ты кина американского насмотрелся что-ли? Послушай, что я тебе скажу. Видишь этих парней? Если ты рыпнешься, они тебя с землей сравняют. Вот так-то. А кейс, что кейс… У вояк о нем спроси, им он тоже нужен, хочешь - догоняй, они в сторону Дикой территории двинули. Я сам бы пошел, да сил маловато, не одолеть их нам. И тебе не советую - завалят и не спросят как звали.
+		<text>Ya've seen too many low-grade Hollywood bullshit, or what? Listen to what I'm telling ya. See those fellas? Ya make a move they don't like n' they're gonna stuff you full of lead. That's how. As for the case... You may try askin' those jar-heads about it, they're looking for it too. If ya want - ya hurry up to the Wild Territory, the building with the crane next to it, they went ova' there not long ago. I'd whack 'em myself, but we lack the manpower. Let me give ya a heads up - they're most likely gonna waste you and not even give a rat's ass who you are!
 		</text>
 	</string>
 
 <!-- dialog so stalkerom iz Svobody, sbejavshim iz otryada Bespredela -->
 
 <!--	<string id="svoboda_04_hello_0">
-		<text>Здорова, сталкер.</text>
+		<text>Hi, stalker.</text>
 	</string>
 
 	<string id="svoboda_04_tell_0">
-		<text>Привет. А ведь я к тебе по делу.</text>
+		<text>Hey, man. I've come on business.</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>По какому делу?</text>
+		<text>What kind of business?</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Что ты знаешь о Васе Ангеле?</text>
+		<text>What do you know about Vasya "Angel"?</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Ах, об этом деле...</text>
+		<text>Heh, so that's "the business"...</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Мне интересно, как так получилось, что "Свобода" помогает военным?</text>
+		<text>I wonder, how did it come to be that Freedom is now eager to work with Army?</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Нужно было покончить с "Долгом".</text>
+		<text>Duty has to be destroyed.</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>С чего это вы вдруг решили, что военные вам в этом помогут?</text>
+		<text>What makes you think the Military would help you with that?</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>А у них не будет другого выбора, когда они узнают о захвате "ЗНОЙ-13" "Долгом".</text>
+		<text>There will be no other choice for them once they discover that Duty grabbed the "ZNOY-13" sample.</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Но долговцы даже не знают об этом проекте!</text>
+		<text>But... Duty isn't even aware of the project's existence!</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Ошибаешься. Они не только знают о "ЗНОЙ-13", но еще и устраивают засаду на возвращающихся из лаборатории Х16 военных.</text>
+		<text>You are wrong. Not only do they know about its existence, they've even began to lay ambushes against the soldiers on their way out from the X16 lab.</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Что за бред ты несешь?</text>
+		<text>It's all just ravings of a madman!</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Все это придумал Костя Беспредел. Когда военным понадобилась помощь сталкеров, откликнулся именно он. Еще он пронюхал о "ЗНОЙ-13" и о том, что эта гадость стоит миллионы. Вначале, он просто хотел на этом заработать, но потом смекнул, что одним выстрелом сможет убить двух зайцев. Он решил устроить засаду на военных, когда те будут возвращаться из Х16, а нападение списать на "Долг". После такого жеста долговцы окажутся в такой жопе, что...</text>
+		<text>Kostya "Outrage" contrived all this. When the Army came in need of outside help, it was him to respond. He managed to sniff out details about the "ZNOY-13" and its supposed value. He just wanted to cut a sweet profit at first, but later he realized there was a way to kill two birds with one stone. He decided to ambush the soldiers on their way back from the X16 and blame it on Duty. After a "beau geste" like that, man, those Duty wretches are gonna get wiped off the map for good!</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Какой паскудный план.</text>
+		<text>What a twisted plan!</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Согласен.</text>
+		<text>Sure.</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Почему же?</text>
+		<text>Why?</text>
 	</string>
 	<string id="svoboda_04_tell_0">
-		<text>Почему же?</text>
+		<text>Why?</text>
 	</string> -->
-<string id="megadeath_quest_deny_01">
-		<text>Нет, Бармен. Мне надоело совать свой нос глубоко в разное дерьмо ради тебя и Сидоровича. Военные, должно быть, уже назначили внушительную награду за мою голову.</text>
+	
+<!-- Pereneseno iz MEGADEATH_MOD_DIALOGS.XML; Filon, 13.02.2012 -->
+
+	<string id="megadeath_quest_deny_01">
+		<text>No, Barkeep. I'm sick and tired of poking my nose into every hornet's next around the Zone for you and Sidorovich. The Military must have set an impressive reward for my head already.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_0">
-		<text>Что здесь происходит? Почему военные напали на Бар?</text>
+		<text>What's happening here? Why did the Military attack the Bar?</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_1">
-		<text>Я понятия не имею. Я надеюсь, это не означает, что начинается война.</text>
+		<text>I have no idea. I hope it doesn't mean a war is starting.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_2">
-		<text>Это вполне возможно. Мы потратили впустую около батальона.</text>
+		<text>That's quite possible. We have probably wasted a whole battalion by now.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_3">
-		<text>Мы должны подождать, пока некоторые сталкеры вернутся из глубоких рейдов в Зоне - может быть, они слышали какие-то новости обо всем этом.</text>
+		<text>We should wait for some stalkers to get back from deep raids in the Zone - maybe they have heard some news about all this.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_4">
-		<text>Может быть, так оно и есть. Тем не менее, у меня есть кое-какая полезная информация. Доподлинно известно, что в последнее время у "Свободы" были какие-то общие дела с Военными.</text>
+		<text>Maybe they have. Still, I've got some useful info. I have it on good authority that "Freedom" had some common business with the Military lately.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_5">
-		<text>Чушь собачья! "Свобода" и Военные? Ни за что!</text>
+		<text>Bullshit! Freedom and the Military, cooperating!? No way!</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_6">
-		<text>Тебе лучше мне поверить. Сталкер, известный как "Беспредел", помог им проникнуть в лабораторию X-16, а может быть, и в некоторых других делах.</text>
+		<text>You'd better believe it. A stalker known as "Outrage" has helped them get into the X-16 lab, and maybe with other things as well.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_7">
-		<text>Черт возьми, это самая плохая новость на свете. Вместе "Свобода" и военные уничтожат нас так же легко, как подмигивают. Как если бы мы были слепыми котятами. Блядь...</text>
+		<text>Damn, that's just what we needed... Together, the Freedom guys and the Military will smear us off the map like swatting a fly. We'd be caught off guard, about as helpless as a litter of blind kittens... Fuck!</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_8">
-		<text>"Мы"? Ты всего лишь бармен! Я сомневаюсь, что кто-нибудь пойдет за тобой.</text>
+		<text>"Us"? You are just a barkeep! I doubt anyone will go after you.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_9">
-		<text>Ты хочешь, чтобы я сбежал?! Ни за что, чувак! Я не откажусь от своего бара!</text>
+		<text>Are you telling me to escape, to flee like a cowardly bandit?! Over my dead body! I'm not giving up my bar! I helped take this place from the bastard mutants, cleared it, built it up from nothing, this bar means everything to me!</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_10">
-		<text>Вау, прибыль, должно быть, потрясающая, я полагаю? Он-он... Ладно, давайте прекратим болтовню. Я иду к Лукашу, чтобы узнать всю информацию из первых рук.</text>
+		<text>Wow, are the profits that good, huh? He-he... Ok, let's cut the chatter, time's running out. I'm going to see Lukash to dig for some info about all this.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_11">
-		<text>Черта с два он тебе расскажет! Тебе лучше поговорить со скаутом на Складах. Он всегда публикует информацию о планах и новостях "Свободы". Если эти ублюдки действительно заодно с солдафонами, он, конечно, знает об этом.</text>
+		<text>Haa, as if he'd actually tell you anything, like hell he would! You're better off speaking to our scout over there, he's always been our go to guy for intel about Freedom's activities. In the past he's managed to dig up some pretty good stuff, maybe he has a way into their base or something, who knows. Either way, he's your man, he can point you in the right direction, give you tips on how to get the info we need. If these bastards are really joining forces with the grunts, he will certainly be able to help.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_12">
-		<text>Честно говоря, мне наплевать на ваши разборки с армией. Я охочусь за "Безобразием"... Но я обязательно заставлю его рассказать о Военных и обо всем остальном.</text>
+		<text>Frankly speaking, I don't care one bit about your showdown with the Army. I'm after "Outrage"... But, when I get him, I'll be sure to make him spill the beans on everything he's been up to.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_13">
-		<text>Зачем ты за ним гоняешься?</text>
+		<text>What are you chasing him for?</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_14">
-		<text>По частным делам.</text>
+		<text>On private business.</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_15">
-		<text>Я понял... Что ж, это зависит от тебя. Но проверь насчет солдафонов со "Свободой", ладно?</text>
+		<text>Fair enough... Well, it's your affair, I'm not gonna pry. Just try to dig up this link between the the jarheads and Freedom, alright? Sock him one for me if you catch up to him!</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_16">
-		<text>Это сделка. Как мне найти твоего разведчика?</text>
+		<text>It's a deal. How do I find that scout of yours?</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_17">
-		<text>Он должен быть в деревне к юго-западу от складов. У "Долга" там лагерь... Разве ты не знаешь?</text>
+		<text>He must be in the vicinity of the village to the south-west of the warehouses. Duty has got a campsite and observation post set up there... Didn't you know?</text>
 	</string>
 	<string id="mgd_dia_barmen_tell_second_ph_18">
-		<text>Я знаю.</text>
+		<text>I do now. Thanks for the info!</text>
 	</string>
 
 	<string id="mgd_dia_barmen_tell_third_ph_0">
-		<text>Послушай, Бармен. Могу я оставить кое-что из своих вещей в вашем баре?</text>
+		<text>Look, Barkeep. May I deposit some of my belongings at your bar?</text>
 	</string>
-	<string id="mgd_dia_barmen_tell_second_ph_1">
-		<text>Ты думаешь, я в большей безопасности, чем любой тайник?</text>
+	<string id="mgd_dia_barmen_tell_third_ph_1">
+		<text>What, ran out of stashes in the Zone? You really think I'm the safer option?</text>
 	</string>
-	<string id="mgd_dia_barmen_tell_second_ph_2">
-		<text>Конечно, так и есть.</text>
+	<string id="mgd_dia_barmen_tell_third_ph_2">
+		<text>Sure you are.</text>
 	</string>
-	<string id="mgd_dia_barmen_tell_second_ph_3">
-		<text>Что ж, вы можете внести все, что захотите. Но вы должны мне немного денег за беспокойство.</text>
+	<string id="mgd_dia_barmen_tell_third_ph_3">
+		<text>Well, you are welcome to deposit whatever you want, it won't get messed with over here. But it's gonna cost you, I'm gonna need a bit of a kickback as a fee for my services, you see. We're talking somewhere in the range of a couple grand, perhaps?</text>
 	</string>
-	<string id="mgd_dia_barmen_tell_second_ph_4">
-		<text>Вот 3 штуки, и я надеюсь, что ничего не пропало. И еще одно: возможно, меня ищет какой-нибудь ученый. Если он скажет пароль "зной" - напишите мне как можно скорее. Это очень важно для меня.</text>
+	<string id="mgd_dia_barmen_tell_third_ph_4">
+		<text>Here's 3 grand, and I hope nothing is missing when I return for it! One other thing: some scientist may come in here looking for me at some point. If he says the password "znoy", he's a friend of mine - message my PDA as soon as possible. That's very important to me.</text>
 	</string>
-	<string id="mgd_dia_barmen_tell_second_ph_6">
-		<text>Конечно, я буду весь внимание на пароль. Почему бы не помочь такому хорошему парню, как ты, верно? Я обязательно дам вам знать, если что-нибудь выяснится.</text>
+	<string id="mgd_dia_barmen_tell_third_ph_6">
+		<text>Sure, I'll keep my eyes open and my ears sharp. Why not help a good guy like you, right? I'll let you know by all means if anything turns up.</text>
 	</string>
-	<string id="mgd_dia_barmen_tell_second_ph_5">
-		<text>Я должен тебе? Я думал, мы друзья... Если нет, я ничего не буду вносить.</text>
+	<string id="mgd_dia_barmen_tell_third_ph_5">
+		<text>Oh, you want to charge me? I thought we were friends... If that's how it's gonna be, I'm not depositing anything. Screw being ripped off!</text>
 	</string>
 
 
 	<string id="mgd_dia_eco_v_tain_second_ph_0">
-		<text>Хорошо, что ты все еще здесь! Взгляните на эти документы.</text>
+		<text>It's good you're still here! Take a look at these documents.</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_1">
-		<text>Мне нужно тебе кое-что сказать!</text>
+		<text>I have something to tell you!</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_2">
-		<text>Сначала - документы!</text>
+		<text>First - the documents!</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_3">
-		<text>Хорошо, хорошо, как пожелаешь. Так... Хорошо... Это то, что полковник Мазуренко собирался продать... Хм, "вопрос на миллион долларов"...</text>
+		<text>Alright, alright, as you wish. So... Well... That's what colonel Musorenko was intending to sell... Hm, the "million dollar question"...</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_4">
-		<text>Это вирус, и я заражен. Мне нужна вакцина.</text>
+		<text>This is a virus, some type of biological weapon, and I am infected with it. I need a vaccine, or a cure, treatment, anything.</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_5">
-		<text>Может возникнуть проблема. Вирус был протестирован на людях в восьмидесятых годах, но, похоже, вскоре после этого проект был закрыт. Это сказано...</text>
+		<text>There may be a problem here. The virus was tested on humans in the eighties, but the project seems to have been closed soon after that. It is said...</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_6">
-		<text>Станьте ближе к бизнесу. Вы что-нибудь узнали из этих бумаг?</text>
+		<text>Let's get down to brass tacks. Did you get anything out of these papers?</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_7">
-		<text>Да, да, конечно. "ZNOY-13" - это мутировавший вирус СПИДа, предназначенный для боевого применения.</text>
+		<text>Yes, yes, certainly. "ZNOY-13" is a mutated HIV virus intended for combat use.</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_8">
-		<text>Простите меня?</text>
+		<text>Pardon me?</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_10">
-		<text>Ты хочешь сказать, что я обречен, не так ли?</text>
+		<text>You mean I'm doomed, don't you?</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_15">
-		<text>Подожди! Пожалуйста! Дело в том... что несколько хорошо вооруженных людей пришли сюда после того, как вы ушли и... Что ж, они знали о проекте и деньгах. Все это выглядит как чертов кошмар... Они угрожали убить меня...</text>
+		<text>Wait! Please! The thing is... Ahh, some armored brutes came in here after you had gone, armed to the teeth, and... Well, they knew about the project and the money. All this feels like a damn nightmare... They threatened to kill me, to break my legs if...</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_16">
-		<text>Какие люди, черт бы их побрал?</text>
+		<text>What did they look like?? Focus, man, spit it out!</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_17">
-		<text>Они были одеты в камуфлированную форму незнакомого дизайна. Они устроили засаду... здесь, в катакомбах. Они собираются убить тебя!</text>
+		<text>They were dressed in camouflaged uniform, I'm not familiar with the design patterns. They spoke about setting an ambush... here, in the catacombs. I think they're planning to kill you!</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_18">
-		<text>Что ж, поживем - увидим, кто здесь обязательно будет кормить червей.</text>
+		<text>Huh, we'll see, perhaps it'll be them feeding worms before the day's over.</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_19">
-		<text>А как насчет меня?</text>
+		<text>And what about me?</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_20">
-		<text>Убирайся отсюда и направляйся к своим товарищам. Скажите им, что какой-то зомби напал на вас в лаборатории X-18 и убил всех, но вам удалось сбежать. Валяй дурака.</text>
+		<text>Get out of here and head to your comrades. Tell them that some zombies attacked you in X-18 and overran your positions, killing everyone, but you managed to slip away. Play the fool, make something up, I don't care.</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_21">
-		<text>Хорошо, я понял.</text>
+		<text>Alright, I got it. I get it...</text>
 	</string>
 	<string id="mgd_dia_eco_v_tain_second_ph_22">
-		<text>Веди себя хорошо!</text>
+		<text>Be good!</text>
 	</string>
 
 	<string id="mgd_dia_uchen_v_td_ph_0">
-		<text>Помоги.... Пожалуйста...</text>
+		<text>Hel-l-lp.... Pl-lease...</text>
 	</string>
 
 
 	<string id="mgd_dia_eco2_tell_ph_0">
-		<text>Как ты?</text>
+		<text>How you feeling, buddy?</text>
 	</string>
 	<string id="mgd_dia_eco2_tell_ph_1">
-		<text>Плохо... очень плохо... Аптечка... сейчас же... У тебя есть?..</text>
+		<text>Bad... very bad... Medkit... now... You got one?..</text>
 	</string>
 	<string id="mgd_dia_eco2_tell_ph_2">
-		<text>Конечно. Вот ты где.</text>
+		<text>Sure. Here you are.</text>
 	</string>
 	<string id="mgd_dia_eco2_tell_ph_3">
-		<text>Нет. У меня они закончились.</text>
+		<text>None. I've run out of them.</text>
 	</string>
 	<string id="mgd_dia_eco2_tell_ph_4">
-		<text>Нет. Мне самому не хватает.</text>
+		<text>Nope. I lack it myself.</text>
 	</string>
 	<string id="mgd_dia_eco2_tell_ph_5">
-		<text>Да благословит вас Бог! Большое спасибо.</text>
+		<text>God bless you! Thank you very much.</text>
 	</string>
 	<string id="mgd_dia_eco2_tell_ph_6">
-		<text>Слишком плохо. Я умираю... скоро, я думаю...</text>
+		<text>Too bad. I'm dying... I don't have long...</text>
 	</string>
 
 
 	<string id="mgd_dia_eco2_6th_ph_0">
-		<text>Кто ты?</text>
+		<text>Who are you?</text>
 	</string>
 	<string id="mgd_dia_eco2_6th_ph_1">
-		<text>Я... я ученый. Я прибыл сюда с отрядом солдат...</text>
+		<text>I... I am a scientist. I arrived here with a squad of soldiers...</text>
 	</string>
 	<string id="mgd_dia_eco2_6th_ph_2">
-		<text>Странно... Но они стреляли в тебя. Почему они хотели убить тебя?</text>
+		<text>Strange... Looks like your soldier friends shot you up real good. Why did they want to kill you?</text>
 	</string>
 	<string id="mgd_dia_eco2_6th_ph_3">
-		<text>На самом деле не только я. В экспедиции нас было несколько человек... Я не знаю, почему власти решили нас ликвидировать.</text>
+		<text>Not only me in fact. There were several of us scientists in the expedition... I don't know why the soldiers decided to eliminate us, they were supposed to be our security detail.</text>
 	</string>
 	<string id="mgd_dia_eco2_6th_ph_4">
-		<text>Я слышал, что военные нашли в лаборатории что-то ценное, не так ли?</text>
+		<text>I've heard that the Military found something valuable down in the lab, is it true?</text>
 	</string>
 	<string id="mgd_dia_eco2_6th_ph_5">
-		<text>Возможный. Я ничего об этом не знаю.</text>
+		<text>It's possible. I don't know anything for certain, though..</text>
 	</string>
 	<string id="mgd_dia_eco2_6th_ph_6">
-		<text>Плохо. Хотел бы я знать, что искать. Веди себя хорошо!</text>
+		<text>Too bad. I wish I knew what to look for. You keep safe now!</text>
 	</string>
 
 
 	<string id="mgd_dia_eco2_2nd_ph_0">
-		<text>Теперь, когда вы были в составе экспедиционной команды, возможно, вы знаете код кодового замка в лаборатории. А ты?</text>
+		<text>Since you had something to do with that expedition team, do you know anything about the combination lock down in the lab? Maybe you overheard something?</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_1">
-		<text>Дверь заперта? Но солдаты спустились туда.</text>
+		<text>Is the door locked? I know teams of soldiers went down there.</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_2">
-		<text>Да, я полагаю, они спустились и нарочно закрыли дверь.</text>
+		<text>Yes, they went down and closed the door on purpose, I suppose.</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_3">
-		<text>Извините, но я не знаю комбинацию.</text>
+		<text>Sorry, but I don't know the combination. No one mentioned anything to us about the code.</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_4">
-		<text>Черт! Вот чего я боялся больше всего. Только стражники, должно быть, знали об этом, но кто-то убил их.</text>
+		<text>Damn! That's what I was afraid of. I bet some of the army boys over there knew the code, but they got shot up real bad, none left alive...</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_5">
-		<text>Кто-то убил их?! Вы хотите сказать, что это сделал человек, а не монстры?!</text>
+		<text>Somebody killed them?! You mean, it wasn't mutants?! How can you be sure, I doubt anyone would be foolish enough to go up against the soldiers, our expedition was well equipped!</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_6">
-		<text>Повсюду валяются использованные патроны, а тела лежат таким образом, что вы можете быть уверены, что это были не мутанты.</text>
+		<text>Well, let me put it this way. I found spent rifle cartridges scattered all over the place, and the bodies were torn up and deformed as if shot with high caliber rifle fire... No mutant claws or teeth can do damage like that, I can assure you of that.</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_7">
-		<text>Я понимаю. Был ли кто-нибудь еще на этом месте?</text>
+		<text>I see. Have you seen anybody else around here? Anyone lurking about? Maybe whoever shot up the military could still be around or they left traces...</text>
 	</string>
 	<string id="mgd_dia_eco2_2nd_ph_8">
-		<text>Нет, я полагаю, никто. Но...</text>
+		<text>No, place is dead silent, no one around. Hmm.. I suppose I'll take a look around for anything left behind. Be back later!</text>
 	</string>
 
 
 	<string id="mgd_dia_eco2_3rd_ph_0">
-		<text>Посмотри на эту штуку. Я нашел его у входа в лабораторию.</text>
+		<text>Check this thing out. I've found it by the entrance to the lab.</text>
 	</string>
 	<string id="mgd_dia_eco2_3rd_ph_1">
-		<text>Ну и что? Это всего лишь нож.</text>
+		<text>So what? It's just a knife.</text>
 	</string>
 	<string id="mgd_dia_eco2_3rd_ph_2">
-		<text>На его ручке выгравировано имя владельца.</text>
+		<text>Take a look at the engraving on the handle.</text>
 	</string>
 	<string id="mgd_dia_eco2_3rd_ph_3">
-		<text>"Серега-маньяк". Ты собираешься его искать?</text>
+		<text>"Serega the Maniac". Are you going to look for him?</text>
 	</string>
 	<string id="mgd_dia_eco2_3rd_ph_4">
-		<text>Это все равно что искать иголку в стоге сена. Но я надеюсь, что он не мог уйти далеко.</text>
+		<text>Heh, looking for a single Stalker in the Zone can be like searching for a needle in a haystack, except the stack is on fire and riddled with anomalies, and there's people shooting at you while you're doing it. Here's hoping he hasn't gotten too far, or worse, gotten himself clipped. I think the local southern farm is a good place to start looking.</text>
 	</string>
 
 
 	<string id="mgd_dia_eco2_4th_ph_0">
-		<text>Привет. Я был в лаборатории и посмотрите, что я там нашел.</text>
+		<text>Hey! Listen, I've been down in the lab and look what I've found there.</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_1">
-		<text>Что это такое? Похоже на какие-то исследовательские данные... образцы... Табличка "Не открывать", но контейнер есть...</text>
+		<text>What's that? Looks like some research data inside... bio-hazard warnings... sample specimens... mentions of infectivity... There's a "Do Not Open" sign, but the container seal is...</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_2">
-		<text>Просто я нашел его таким, каким нашел.</text>
+		<text>It's just the way I've found it.</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_3">
-		<text>Я имею в виду, что вы могли заразиться содержимым контейнера. Закатай рукав, чтобы я взял образец крови для анализа.</text>
+		<text>What I mean is that you could have gotten infected with something, these documents suggest the contents of the container may have posed a significant bio-hazard. Would you permit me to carry out a blood test? Roll up your sleeve for me to take a blood sample for analysis.</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_4">
-		<text>Да, конечно, вот вы где.</text>
+		<text>Yeah, sure, here you are.</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_5">
-		<text>Черт... Все прогнило. В твоей крови присутствует какой-то вирус. И он размножается очень быстро.</text>
+		<text>Alright, let me just run a quick test... \n \n... \n \nOkay, data's coming in... Oh dear... No matches, interesting... Damn... Look, I've got some bad news. There's some type of unidentified virus present in your blood. The system can't isolate an exact structure and origin for some reason but it is breeding at an exponential rate.</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_6">
-		<text>Какого х...?!</text>
+		<text>Fuck, do you know what it does or if it can harm me?</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_7">
-		<text>Вы должны что-то с этим сделать, срочно!</text>
+		<text>I don't know, hard to say without having the virus identified. These documents don't explain much either, it's just raw statistical data. It's strange though, this system can accurately identify all known viruses, pathogens, bacteria, you name it, yet it came back as a no hit. Never seen that before, it must mean the virus has been designed from scratch and is not yet on any known database. Considering that you found this case in a clandestine subterranean lab in the Zone, let's be realistic, it's safe to assume this probably isn't some miracle cure that boosts fertility! Who knows, could be a bio-weapon of some sort for all we know. I'd advise you to do something about it, and FAST!</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_8">
-		<text>Что делать? Какое "что-то"?</text>
+		<text>Do what? What is "something"!?</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_9">
-		<text>Ну, самое меньшее, с чего вы могли бы начать, - это изучить эти документы. Я там ничего не понимаю. Вам следует попросить ученого другой специализации проверить это. Вероятно, именно поэтому в экспедиции были ученые разных областей.</text>
+		<text>Well, at the very least, try to study those documents or find someone who can interpret them! I'm a smart guy but bio-chemistry isn't my field, so I don't understand anything in there. You need to find a scientist familiar with virology or biochemistry. We had a whole lot of science experts from a variety of fields in our expedition, but most of them ended up getting killed by the army, so I can't help you there. I'm sorry, man!</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_10">
-		<text>На озере Янтарь есть передвижная лаборатория, которой руководит профессор Сахаров.</text>
+		<text>There's a mobile science lab at Yantar, you think I should try with the brainiacs over there?</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_11">
-		<text>Тогда вам следует проконсультироваться с ним.</text>
+		<text>Yeah, go for it! I think the Zone is a little short on scientists nowadays, so no harm in going to ask those who remain.</text>
 	</string>
 	<string id="mgd_dia_eco2_4th_ph_12">
-		<text>Я понимаю.</text>
+		<text>I see.</text>
 	</string>
 
 	<string id="mgd_dia_eco2_5th_ph_0">
-		<text>Я заражен.</text>
+		<text>I'm infected.</text>
 	</string>
 
 
 	<string id="mgd_dia_sakh_1st_ph_4">
-		<text>Я понимаю. Ближе к делу - ознакомьтесь, пожалуйста, с этими документами.</text>
+		<text>I see. Right, down to business at hand - check out these documents, please.</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_5">
-		<text>Хорошо... Интересно... Откуда ты их взял?!</text>
+		<text>Well now... This is interesting... Where did you get these from?!</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_6">
-		<text>Не имеет значения, как... Вы нашли что-нибудь полезное?</text>
+		<text>It doesn't matter now... Did you find anything useful?</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_7">
-		<text>Да, я это сделал. Исследование "ZNOY-13" проводилось в лаборатории X-18.</text>
+		<text>Well, it would take time for me to process such quantities of statistical data in detail... It appears this data is all about something known as "ZNOY-13", a biological agent of some sort.. Ah, there, it mentions a field lab at X-18, that's beneath the Dark Valley..</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_8">
-		<text>Я это уже знаю!</text>
+		<text>I know that already!</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_11">
-		<text>А также в X-16!</text>
+		<text>Well, there's apparently another field lab at X-16, right under our noses!</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_12">
-		<text>Продолжайте...</text>
+		<text>Go on...</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_13">
-		<text>На данный момент невозможно понять, что именно представляет собой "ZNOY-13", но информация с X-16 может пролить свет на эту тайну.</text>
+		<text>At the moment I'm unable to identify what code-name "ZNOY-13" really is, not enough info to go on from this paper without further context. Perhaps the test site at X-16 will have more information?</text>
 	</string>
 	<string id="mgd_dia_sakh_1st_ph_14">
-		<text>Спасибо, профессор. Я скоро вернусь.</text>
+		<text>Thank you, Professor. I'll be back soon.</text>
 	</string>
 
 
 	<string id="mgd_dia_sakh_2nd_ph_0">
-		<text>Я наконец-то вернулся, профессор.</text>
+		<text>Done at last, Professor. I'm back!</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_1">
-		<text>Я очень рад вас видеть. Вы что-нибудь обнаружили?</text>
+		<text>I'm very pleased to see you. Have you discovered anything?</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_2">
 		<text>I have. Here you are...</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_3">
-		<text>о боже мой! Взгляните на эти фотографии! "ZNOY-13", похоже, вирус!</text>
+		<text>Oh my God! Take a look at these photos! "ZNOY-13" seems to be an experimental virus of some sort, a bio-weapon, perhaps!</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_4">
-		<text>Черт возьми! Это уже было проверено на людях?</text>
+		<text>Damn it! I take it human testing has already been carried out?</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_5">
-		<text>Да, так и есть... В записях упоминается, что ряд заключенных подверглись принудительному заражению. Это ужасно! И позвольте мне спросить, почему вы упомянули слово "уже"?</text>
+		<text>Hmm, let me check that... My god... Yes, it appears so... It is mentioned in the methodology section that a number of convicts underwent forced infection.. How unethical, if they'd heard about this at the institute, BAH! However, I need to ask, why did you mention human testing in the first place? Is there anything I should know?</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_6">
-		<text>Потому что я сам начал испытывать эту чертову штуку на себе.</text>
+		<text>Because I have been exposed to this damn thing myself.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_7">
-		<text>Господи, почему?!</text>
+		<text>Good Lord... How?? When?!</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_8">
-		<text>Хорошо... Поскольку никому из людей большого ума не удалось объяснить мне, что такое этот "ЗНОЙ-13", я решил выяснить это сам. И для этого оказалось не нужно никакой ученой степени. Профессор, есть ли что-нибудь упомянутое о лечении в записях?</text>
+		<text>Well... I found this container with a broken seal. I peeked inside and found some documents, I had no idea I was exposed to anything until a scientist took a blood sample and confirmed presence of an unidentified virus. Any word in these papers about a cure or vaccine or anything??</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_9">
-		<text>Кажется, что-то подобное существует, но я бы предпочел сначала проверить содержимое контейнера.</text>
+		<text>There are some mentions of something along those lines, but I would prefer to check the contents of the container first.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_10">
-		<text>Но ее нельзя открывать!</text>
+		<text>It's empty, I checked.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_11">
-		<text>Не этот, а второй. Из исследовательского центра X-16.</text>
+		<text>Not that one, the second one. From the X-16 field lab?</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_12">
-		<text>Но там внизу не было никакого контейнера! Только эта папка с документами.</text>
+		<text>I didn't find any container down there.. Only this document folder.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_13">
-		<text>Там должен быть еще один контейнер...</text>
+		<text>There must be one more container!</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_14">
-		<text>Я думаю, что знаю, кто мог бы помочь. Появлялись ли здесь в последнее время сталкеры из фракции "Свобода"?</text>
+		<text>Listen.. Have any stalkers been around recently, asking weird questions?</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_15">
-		<text>Да, был один преследователь. Он также спросил о возросшей активности зомби, как и вы.</text>
+		<text>Yes, there was one stalker. He was also asking unusual questions, much like yourself.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_16">
-		<text>У вас есть какие-нибудь идеи, куда он пошел потом?</text>
+		<text>Do you have any idea where he went?</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_17">
-		<text>К сожалению, ни одного... Но мне показалось, что он направлялся в лабораторию.</text>
+		<text>Unfortunately, none... But it seemed to me like he was planning on going to the laboratory.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_18">
-		<text>Я не встретил там никаких преследователей.</text>
+		<text>Well, I've been to the lab, but I met no stalkers down there.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_19">
-		<text>Вероятно, он все еще ищет выход.</text>
+		<text>Perhaps he is still planning his entry.</text>
 	</string>
 	<string id="mgd_dia_sakh_2nd_ph_20">
-		<text>Действительно, вполне вероятно.</text>
+		<text>Huh, very well, I'll keep an eye out.</text>
 	</string>
 
 
 	<string id="mgd_dia_sakh_3rd_ph_0">
-		<text>Профессор! Я наконец-то нашел второй кейс!</text>
+		<text>Professor! I have finally found the second case!</text>
 	</string>
 	<string id="mgd_dia_sakh_3rd_ph_1">
-		<text>Это замечательно! Позвольте мне взглянуть, пожалуйста... И все же, похоже, я не смогу вам помочь... Вам нужны люди, более компетентные в этом вопросе, чем я. Я мог бы...</text>
+		<text>That is wonderful news indeed! Let me take a look, please... Right, clamps detached... Curious... Well, I'm sorry young man, it seems that I won't be able to help you... You require people more competent in this matter than I could ever hope to be. Perhaps I could...</text>
 	</string>
 	<string id="mgd_dia_sakh_3rd_ph_2">
-		<text>Зажги свет! Это просто пришло мне в голову: Замыслов!</text>
+		<text>Wait, that's just it! Just had a name flash in my head: Zamyslov!</text>
 	</string>
 	<string id="mgd_dia_sakh_3rd_ph_3">
-		<text>Какой Замыслов?</text>
+		<text>What Zamyslov? Who's that??</text>
 	</string>
 	<string id="mgd_dia_sakh_3rd_ph_4">
-		<text>Мне нужно идти, извини.</text>
+		<text>The scientist I met in Agroprom Underground. I have to get moving, sorry!</text>
 	</string>
 
 
 	<string id="mgd_dia_yan_svoboda_inform_hello_0">
-		<text>Привет, мой друг!</text>
+		<text>Hi, my friend!</text>
 	</string>
 
 
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_0">
-		<text>И тебе привет! Военные передают вам свои наилучшие пожелания.</text>
+		<text>Hi yourself! The military send their regards.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_1">
-		<text>Я не понимаю, что ты имеешь в виду?!</text>
+		<text>I don't get what you mean?!</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_2">
-		<text>Ты действительно получаешь все... Но я здесь не из-за Военных. Ты "Беспредел"?</text>
+		<text>Sure you don't... Don't worry though, I'm not here on the Army's behalf. Are you "Outrage"?</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_3">
-		<text>Нет... Он в отъезде. Я вижу, ты много знаешь... Слишком. Разве вы не беспокоитесь о своем здоровье?</text>
+		<text>No... He's away. I see you know a lot... Too much, in fact. Aren't you worried about your health? People have accidents in the Zone all the time, maybe you'll fall into an anomaly some time, if you're not careful!</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_4">
-		<text>Еще бы! Я постоянно думаю о том, чтобы найти себе тихое местечко, чтобы пнуть ведро. Итак, где мне найти этого придурка?</text>
+		<text>You bet! I'm constantly thinking about finding myself a quiet place to kick the bucket. So, where do I find that asshole friend of yours?</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_5">
-		<text>Придурок?! Ты определенно дерзкий ублюдок! Но я полагаю, что лучше "Беспределом" заниматься вам, а не мне. Он на Армейских складах и жаждет тебя увидеть. Я дам ему знать, чтобы он встретил и поприветствовал тебя, хех.</text>
+		<text>Asshole?! You've got some balls, you know that?? But I suppose it'll be better to let "Outrage" deal with you, I ain't gonna waste my ammo on some fool. He's at the Army Warehouses right now. I'll let him know you're coming, he'll be eager for a meet and greet, heh!</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_inform_tell_ph_6">
-		<text>Ладно, ладно, посмотрим... Хм, я должен сообщить Бармену, что Свобода и Военные объединились...</text>
+		<text>I'll be looking forward to it!</text>
 	</string>
 
 
 	<string id="mgd_dia_dolg_recon_hello_0">
-		<text>Приветствую!</text>
+		<text>Greetings!</text>
 	</string>
 
 
 	<string id="mgd_dia_dolg_recon_1st_ph_0">
-		<text>Привет. Меня прислал бармен.</text>
+		<text>Hello. Barkeep has sent me.</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_1">
-		<text>Ну и что?</text>
+		<text>So what?</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_2">
-		<text>Я хочу узнать все, что вы знаете о "Свободе" и группе Мартинеса вместе.</text>
+		<text>I want to find out everything you know about Freedom and the military working together.</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_3">
-		<text>О чем, черт возьми, ты говоришь?! Свобода - анархисты, они не могут иметь никаких дел с армией!</text>
+		<text>What the hell are you talking about?! The Freedomers are anarchists and they love the Zone, they'd never work with the army! </text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_4">
-		<text>Когда вы в последний раз ходили на разведку?</text>
+		<text>When did you last go out scouting?</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_5">
-		<text>Если я скажу тебе, мне придется убить тебя.</text>
+		<text>If I tell you, I'll have to kill you.</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_6">
-		<text>Послушай, остряк, я не разведчик, и все же я это знаю. Я не в курсе подробностей, но Костя "Беспредел" мог бы пролить свет на этот вопрос. Но я не знаю, где он находится. И теперь у меня есть две причины пойти за ним.</text>
+		<text>Look, wiseguy, I'm not even a scout and I seem to know more than you! I'm not aware of the details yet, but Kostya "Outrage" could shed some light on the matter. Problem is, I don't know his current location. And now I have two reasons to go for him.</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_7">
-		<text>Я слышал о "Я слышал о "Беспределе", но я не могу помочь вам найти его. Вам следует проверить КПК свободовцев и проверить наличие некоторой информации в файлах. Они наверняка как-то общаются, как и мы.", но я не могу помочь вам найти его. Вам следует проверить КПК freedomers и проверить наличие некоторой информации в файлах. Они наверняка как-то общаются, как и мы.</text>
+		<text>I've heard about "Outrage", but I can't help you find him. You should obtain a Freedomer's PDA and dig around in the files, maybe you could find him in the contacts or check correspondence, anything that suggests current whereabouts. Hey, maybe you could even message him yourself and ask, couldn't hurt.</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_8">
-		<text>Хорошая идея! Вы хотите сказать, что я должен потратить один из них впустую?</text>
+		<text>Good idea! How do I get one, should I just waste one of them on patrol?</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_1st_ph_10">
-		<text>Верно. Что ж, я выхожу на охоту.</text>
+		<text>That's right, do what you gotta do. You'll get no complains from me if you take out one of those Freedom chumps, they deserve it. Well, so long, I'm out to hunt.</text>
 	</string>
 
 
 	<string id="mgd_dia_dolg_recon_2nd_ph_0">
-		<text>Я нашел КПК, но не могу извлечь из него никакой информации. Для этого требуется логин и пароль...</text>
+		<text>I've found a Freedom PDA, but I'm unable to get any information out of it. Requires a login and a password...</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_2nd_ph_2">
-		<text>Значит, единственный способ для меня - найти этого целующегося в задницу?</text>
+		<text>So, the only way for me to proceed is to find that ass-kisser?</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_2nd_ph_3">
-		<text>Да, я думаю. Но я о нем ничего не слышал. Это паршивая история... Скажи мне откровенно, почему тебя так волнует все это дерьмо? Хотите помочь "Долгу", или как?</text>
+		<text>Yep, I guess. But I haven't heard about him. That's a lousy story... Tell me honestly, why are you so concerned about all this shit? Loner like you, are you trying to help Duty to score brownie points or what?</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_2nd_ph_4">
-		<text>Я просто убиваю двух зайцев одним выстрелом. У "Беспредела" есть то, без чего я просто не могу обойтись.</text>
+		<text>I'm just killing two birds with one stone. "Outrage" has got something I just can't get on without.</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_2nd_ph_5">
-		<text>Ты потерял из-за него свое сердце?</text>
+		<text>Aww, did he steal your heart?</text>
 	</string>
 	<string id="mgd_dia_dolg_recon_2nd_ph_6">
-		<text>Хм... Это близко...</text>
+		<text>Hmm... Guess that isn't far from the truth...</text>
 	</string>
 
 
 	<string id="mgd_dia_mil_svoboda_wnd_hello_ph_0">
-		<text>Веди себя хорошо, парень!</text>
+		<text>Be good, man!</text>
 	</string>
 
 
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_0">
-		<text>Ты тоже, чувак.</text>
+		<text>You too, dude.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_1">
-		<text>Пожалуйста, помоги мне, братан...</text>
+		<text>Please, help me, bro...</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_2">
-		<text>Да, конечно. Но прежде всего, ты должен мне кое-что сказать. Ты из отряда "Беспредела", не так ли?</text>
+		<text>Yeah, sure. But first of all, you'll have to tell me something. You're part of a squad operating with "Outrage", aren't you?</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_3">
-		<text>Да, я.</text>
+		<text>Yes, I am. What of it??</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_4">
-		<text>...И вы шпионите для "Долга", не так ли?</text>
+		<text>...And you spy for Duty, don't you?</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_5">
-		<text>Черт возьми, нет! Блядь... О чем ты говоришь?!</text>
+		<text>Hell, no! Fuck... What are you talking about?!</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_6">
-		<text>"Беспредел" сбил вас с ног. Интересно, зачем это нужно?</text>
+		<text>"Outrage" has tried to put you down. What for, I wonder?</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_7">
-		<text>Это не твое дело...</text>
+		<text>That's none of your business...</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_8">
-		<text>Сохраняй спокойствие и даже не думай о своем пистолете. Я собираюсь прикончить тебя, как собаку. Где "Беспредел"?</text>
+		<text>Stay calm and don't go reaching for your gun. I don't have a problem with taking you out like a dog. Where's "Outrage"?</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_11">
-		<text>Слишком поздно... Бар уже подвергся нападению.</text>
+		<text>You're too late... The Bar has already been attacked.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_12">
-		<text>Как так получилось?! Это невозможно! Он получил приказ о расстреле всего минуту назад!</text>
+		<text>How come?! That's impossible! He received the order about the shooting execution merely a moment ago!</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_13">
-		<text>Ух ты! Уф-ф-ф-ф... Я почти сошел с ума из-за всего этого. Где будет происходить казнь?</text>
+		<text>Wow! Uf-f-f-f... I'm almost off my rocker because of all this. Where will the execution take place?</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_14">
-		<text>Здесь, на военной базе.</text>
+		<text>Here, at the Army Warehouses.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_15">
-		<text>Говори точнее!</text>
+		<text>Give me details!</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_16">
-		<text>Я не знаю более точно. Ищи сам. И какой в этом смысл, если Бар уже подвергся нападению? Итак, я помог тебе, теперь твоя очередь отплатить.</text>
+		<text>I don't know any precise details! Go look for yourself, you should be able to hear the shots. Anyway, what is the point if the Bar has already been attacked? Come on man, I have helped you, now it's your turn to pay back.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_17">
-		<text>Черта с два ты получишь аптечку! Я не помогаю "Свободе"!</text>
+		<text>Like hell you'll get the medkit! I ain't helping any of you Freedom morons!</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_18">
-		<text>Извини, братан, но лекарства почти закончились. Недостаточно даже для меня самого.</text>
+		<text>Sorry, bro, but I'm all out of meds. Not enough for myself even.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_19">
-		<text>Вот, возьми это. Раненый ни за что не выживет в Зоне.</text>
+		<text>Here, take it. I'm not about to leave you to the mutants...</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_20">
-		<text>Кстати, как ты здесь оказался? Деревня кишит кровососами.</text>
+		<text>By the way, how did you survive this long out here? The village is swarming with bloodsuckers.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_21">
-		<text>Мы просто разминулись друг с другом.</text>
+		<text>Maybe we just missed each other.</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_22">
-		<text>Ты счастливый ублюдок!</text>
+		<text>You lucky bastard!</text>
 	</string>
 	<string id="mgd_dia_mil_svoboda_wnd_1st_ph_23">
-		<text>Конечно, так и есть.</text>
+		<text>I sure am.</text>
 	</string>
 
 
 	<string id="mgd_dia_dolg_killer_hello_ph_0">
-		<text>Чего ты хочешь, сталкер?</text>
+		<text>What d'ya want, stalker?</text>
 	</string>
 
 
 	<string id="mgd_dia_dolg_killer_1st_ph_0">
-		<text>Что вы делаете, ребята?</text>
+		<text>What are you doing, guys?</text>
 	</string>
 	<string id="mgd_dia_dolg_killer_1st_ph_1">
-		<text>Какое тебе до этого дело?</text>
+		<text>What's it to you?</text>
 	</string>
 	<string id="mgd_dia_dolg_killer_1st_ph_2">
-		<text>Это подло, черт возьми!</text>
+		<text>Damn, you're a mean mutt, aren't you!?</text>
 	</string>
 	<string id="mgd_dia_dolg_killer_1st_ph_3">
-		<text>Отвали и сделай это быстро, пока наши маленькие друзья-лидеры не сказали тебе "Привет"!</text>
+		<text>Piss off and make it fast, before I introduce you to my little hollow-point friends over here!</text>
 	</string>
 	<string id="mgd_dia_dolg_killer_1st_ph_4">
-		<text>Солдаты не должны так умирать!</text>
+		<text>Sure, those still ought to be bigger than your shriveled excuse of a dick, right?</text>
 	</string>
 	<string id="mgd_dia_dolg_killer_1st_ph_5">
-		<text>Заткнись на хрен! Давайте, ребята, давайте убьем этого ублюдка - он действует мне на нервы...</text>
+		<text>Shut the fuck up! Come on, guys, lets waste the motherfucker - he's getting on my nerves...</text>
 	</string>
 	<string id="mgd_dia_dolg_killer_1st_ph_6">
-		<text>Дерьмо!</text>
+		<text>Ah shit..</text>
 	</string>
 
 
 	<string id="mgd_dia_yan_svoboda_bespr_hello_ph_0">
-		<text>Привет!</text>
+		<text>Hi!</text>
 	</string>
 
 
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_0">
-		<text>Привет. Ты "Беспредел"?</text>
+		<text>Greetings. Are you "Outrage"?</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_1">
-		<text>Куда? Он-он... Я вроде как шучу. Чего ты хочешь?</text>
+		<text>Me? No, I'm pretty calm actually, He-he... That was a joke, pal. How can I help?</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_2">
-		<text>Мне нужен контейнер из лаборатории Х-16.</text>
+		<text>I need the container from the X-16 lab.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_3">
-		<text>Мне он тоже нужно, чувак.</text>
+		<text>Oh yeah? Well, when you find it, let me know because I need it too, dude.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_4">
-		<text>Перестань морочить мне голову! Я знаю, что он у тебя есть.</text>
+		<text>Don't bullshit me! I know you have it.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_5">
-		<text>Ты случайно не представляешь, с кем ты разговариваешь, сучка?</text>
+		<text>Wow, it's been a long time since someone spoke to me like that... Do you even understand just who you're talking to right now, bitchie?</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_6">
-		<text>Я знаю, и я тщательно подбираю слова. И советую тебе сделать то же самое. Если бы дело не было таким серьезным, я бы никогда не обратился к тебе.</text>
+		<text>I do, and I'm choosing my words carefully. I'd advise you to do the same. Look, I wouldn't be over here wasting time with you if this wasn't important!</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_7">
-		<text>Мне плевать на тебя и на твое дело.</text>
+		<text>Too bad, man, I don't give a shit about you or your "important" matters. Go to hell, ask uncle Lucifer to help you out! Just quit wasting my time.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_8">
-		<text>Эй, "Беспредел"...</text>
+		<text>Hey, "Outrage"...</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_9">
-		<text>Я сказал тебе идти к черту, пока я не вспыхнул.</text>
+		<text>I thought I told ya to go to hell... What, you want me to arrange an express one way ticket downstairs for you? Afraid to go hang yourself? Get lost before I incinerate you...</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_10">
-		<text>Я никуда не пойду без контейнера.</text>
+		<text>I'm not going anywhere without that container.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_11">
-		<text>Только через мой труп!</text>
+		<text>Oh yeah!? How about I give you the barrel of my gun instead, will you go away when I shove that in your mouth and blow your stupid birdbrain into pink mist?? Fuck it, you were asking for it, draw your weapon! Let's go!</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_12">
-		<text>Как пожелаешь.</text>
+		<text>As you wish, hotshot.</text>
 	</string>
 	<string id="mgd_dia_yan_svoboda_bespr_1st_ph_14">
-		<text>Мне не из чего выбирать. Я все равно уже труп.</text>
+		<text>Don't have much of a choice. I'm a dead man walking either way.</text>
 	</string>
 </string_table>

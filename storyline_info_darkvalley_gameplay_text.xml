@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='windows-1251'?>
 <string_table>
  <string id="storyline_info_darkvalley_0">
-  <text>Вован признался в том, что хабар у него, но просит найти ему его старый ПДА, в котором обозначено местонахождение вещей. Сам он его не помнит. ПДА по его словам должен быть где-то за большим холмом, что на востоке Долины.</text>
+  <text>Vovan admitted that he has the swag, but the location of the stash is on his PDA which he recently lost, and he doesn't remember it precisely himself. The PDA, he said, must be somewhere beyond the big hill to the east of the Valley, right by the barbed wire boundary fence.</text>
   </string>
  <string id="storyline_info_darkvalley_1">
-  <text>Наемник Хитрюга попросил нас убить одного из диггеров по кличке Черный Археолог. Диггер хочет продать партию своего оружия "Долгу", а заказчики наемников в этом не заинтересованы.</text>
+  <text>The mercenary Sly asked me to kill one of the diggers named Black Archaeologist. This digger wants to sell a batch of his weapons to Duty, and for some specific reasons, the merc customers are not too keen on this idea.</text>
   </string>
  <string id="storyline_info_darkvalley_2">
-  <text>Необходимо встретиться с бандитами по кличке "Калигула" и "Нерон" на бандитской базе и обеспечить им безопасность во время "стрелки" со сталкерами-должниками.</text>
+  <text>You need to meet with the bandits named Caligula and Nero at the bandit base and ensure their safety during the fight with the stalkers-debtors.</text>
   </string>
  <string id="storyline_info_darkvalley_3">
-  <text>Бандит по кличке Мамай планирует убить главаря бандитов Борова с нашей помощью. Сделать это надо аккуратно. В указанном месте, недалеко от базы бандитов, Мамай спрятал снайперскую винтовку, с помощью которой мы должны устранить Борова. Главарь бандитов имеет привычку подходить к окну своего кабинета во время радиопереговоров, поэтому желательно воспользоваться моментом и застрелить его. Ни в коем случае нельзя приближаться к бандитской базе на близкое расстояние, поскольку у бандитов есть подозрение о том, что планируеться покушение на их лидера и они могут поднять тревогу. На фотографии, которую дал Мамай, обозначено окно, у которого будет находиться Боров. Один из сообщников Мамая на базе буде тдержать с нами связь через ПДА, давая подсказки.</text>
+  <text>A bandit named Mamai plans to kill the bandit leader Borov with our help. This should be done carefully. In the specified place, not far from the bandits' base, Mamai hid a sniper rifle, with which I must eliminate Borov. The leader of the bandits has a habit of approaching the window of his office during radio conversations, so it is advisable to take advantage of this fact to get a clear shot. The bandits may suspect that an attempt may be made on their boss so approaching the base is inadvisable. The photo that Mamai gave me shows the window where Borov will be located. One of Mamai's accomplices at the base will keep in touch with us through the PDA, giving us hints.</text>
   </string>
  </string_table>
