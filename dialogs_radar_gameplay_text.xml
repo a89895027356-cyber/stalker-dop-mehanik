@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='windows-1251'?>
-<string_table>
- <string id="dialogs_radar_0">
-  <text>What should I do?</text>
-  </string>
- <string id="dialogs_radar_1">
-  <text>I don't know. You chose your destiny.</text>
-  </string>
- </string_table>
