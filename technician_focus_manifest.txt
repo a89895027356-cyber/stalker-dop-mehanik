@@ -1,0 +1,8 @@
+﻿Focused technician source collection complete.
+Included: 408
+Source bytes: 6877643
+Skipped: 0
+
+Upload technician_focus_report.md and technician_focus_bundle.zip to the repository.
+The report contains source text; the ZIP preserves original relative paths.
+No game files were modified.
