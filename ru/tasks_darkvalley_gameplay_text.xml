@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_darkvalley_0">
+  <text>Убить Фраера</text>
+  </string>
+ <string id="tasks_darkvalley_1">
+  <text>Убить Фраера</text>
+  </string>
+ <string id="tasks_darkvalley_2">
+  <text>Убить Фраера.</text>
+  </string>
+ <string id="tasks_darkvalley_3">
+  <text>Фраер</text>
+  </string>
+ <string id="tasks_darkvalley_4">
+  <text>Вернуться к главарю бандитов за наградой</text>
+  </string>
+ <string id="tasks_darkvalley_5">
+  <text>Боров</text>
+  </string>
+ <string id="tasks_darkvalley_6">
+  <text>Найти тайник Пули</text>
+  </string>
+ <string id="tasks_darkvalley_7">
+  <text>Найти тайник Пули</text>
+  </string>
+ <string id="tasks_darkvalley_8">
+  <text>Найти тайник Пули</text>
+  </string>
+ <string id="tasks_darkvalley_9">
+  <text>Find Skull's SVD</text>
+  </string>
+ <string id="tasks_darkvalley_10">
+  <text>Skull's SVD</text>
+  </string>
+ <string id="tasks_darkvalley_11">
+  <text>Убить долговца Пулю.</text>
+  </string>
+ <string id="tasks_darkvalley_12">
+  <text>Убить долговца Пулю</text>
+  </string>
+ <string id="tasks_darkvalley_13">
+  <text>Убить долговца Пулю.</text>
+  </string>
+ <string id="tasks_darkvalley_14">
+  <text>Убить долговца Пулю.</text>
+  </string>
+ <string id="tasks_darkvalley_15">
+  <text>Пуля</text>
+  </string>
+ <string id="tasks_darkvalley_16">
+  <text>Принести документы Бармена главарю бандитов</text>
+  </string>
+ <string id="tasks_darkvalley_17">
+  <text>Найти документы в охраняемой комнате у бармена</text>
+  </string>
+ <string id="tasks_darkvalley_18">
+  <text>Найти документы в охраняемой комнате у Бармена</text>
+  </string>
+ <string id="tasks_darkvalley_19">
+  <text>Принести украденные у бармена документы главарю бандитов</text>
+  </string>
+ <string id="tasks_darkvalley_20">
+  <text>Пличко</text>
+  </string>
+ <string id="tasks_darkvalley_21">
+  <text>Найти КПК Вована</text>
+  </string>
+ <string id="tasks_darkvalley_22">
+  <text>Найти КПК Вована</text>
+  </string>
+ <string id="tasks_darkvalley_23">
+  <text>Найти КПК Вована</text>
+  </string>
+ <string id="tasks_darkvalley_24">
+  <text>КПК Вована</text>
+  </string>
+ <string id="tasks_darkvalley_25">
+  <text>Принести КПК Вовану</text>
+  </string>
+ <string id="tasks_darkvalley_26">
+  <text>Вован</text>
+  </string>
+ <string id="tasks_darkvalley_27">
+  <text>Убить "Черного археолога"</text>
+  </string>
+ <string id="tasks_darkvalley_28">
+  <text>Убить "Черного археолога"</text>
+  </string>
+ <string id="tasks_darkvalley_29">
+  <text>Убить диггера по кличке "Черный археолог"</text>
+  </string>
+ <string id="tasks_darkvalley_30">
+  <text>Dark Archaeologist</text>
+  </string>
+ <string id="tasks_darkvalley_31">
+  <text>Доложить Хитрюге о выполнении заказа.</text>
+  </string>
+ <string id="tasks_darkvalley_32">
+  <text>Хитрюга</text>
+  </string>
+ <string id="tasks_darkvalley_33">
+  <text>Пойти на "стрелку" с бандитами Борова</text>
+  </string>
+ <string id="tasks_darkvalley_34">
+  <text>Пойти на "стрелку" с бандитами Борова</text>
+  </string>
+ <string id="tasks_darkvalley_35">
+  <text>Встретиться с людьми Борова</text>
+  </string>
+ <string id="tasks_darkvalley_36">
+  <text>Калигула</text>
+  </string>
+ <string id="tasks_darkvalley_37">
+  <text>Отправиться с ними на место встречи со сталкерами</text>
+  </string>
+ <string id="tasks_darkvalley_38">
+  <text>Прикрыть бандитов во время стрелки</text>
+  </string>
+ <string id="tasks_darkvalley_39">
+  <text>Калигула</text>
+  </string>
+ <string id="tasks_darkvalley_40">
+  <text>Ликвидировать Борова</text>
+  </string>
+ <string id="tasks_darkvalley_41">
+  <text>Ликвидировать Борова</text>
+  </string>
+ <string id="tasks_darkvalley_42">
+  <text>Занять снайперскую позицию возле базы бандитов</text>
+  </string>
+ <string id="tasks_darkvalley_43">
+  <text>Снайперская позиция</text>
+  </string>
+ <string id="tasks_darkvalley_44">
+  <text>Убить Борова</text>
+  </string>
+ <string id="tasks_darkvalley_45">
+  <text>Доложить о выполнении Мамаю</text>
+  </string>
+ <string id="tasks_darkvalley_46">
+  <text>Мамай</text>
+  </string>
+ </string_table>

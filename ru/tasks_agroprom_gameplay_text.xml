@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_agroprom_0">
+  <text>Найти Крысолова</text>
+  </string>
+ <string id="tasks_agroprom_1">
+  <text>Найти крысолова и поговорить с ним насчет группы сталкеров, которым нужен Стрелок.</text>
+  </string>
+ <string id="tasks_agroprom_2">
+  <text>Найти крысолова и поговорить с ним насчет группы сталкеров, которым нужен Стрелок.</text>
+  </string>
+ <string id="tasks_agroprom_3">
+  <text>Крысолов</text>
+  </string>
+ <string id="tasks_agroprom_4">
+  <text>Найти агента группы неизвестных.</text>
+  </string>
+ <string id="tasks_agroprom_5">
+  <text>Найти агента группы неизвестных.</text>
+  </string>
+ <string id="tasks_agroprom_6">
+  <text>Найти "Ружжо" и ватник</text>
+  </string>
+ <string id="tasks_agroprom_7">
+  <text>Найти "Ружжо" и ватник</text>
+  </string>
+ <string id="tasks_agroprom_8">
+  <text>Найти "Ружжо" и ватник</text>
+  </string>
+ <string id="tasks_agroprom_9">
+  <text>Задов</text>
+  </string>
+ <string id="tasks_agroprom_10">
+  <text>Отдать "Ружжо" и ватник Махновцу</text>
+  </string>
+ <string id="tasks_agroprom_11">
+  <text>Махновец</text>
+  </string>
+ </string_table>

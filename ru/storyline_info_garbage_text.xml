@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="karas_infa_name">
+    <text>Пометки из блокнота Карася. Непонятный сон.</text>
+  </string>
+  <string id="ushastiy_infa_name">
+    <text>Записи Ушастого. Недовольство.</text>
+  </string>
+</string_table>

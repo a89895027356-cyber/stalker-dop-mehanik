@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="sleep_title_1">
+		<text>Спать до...</text>
+	</string>
+	<string id="sleep_warning_radiation">
+		<text>Вы не можете спать, когда у вас облучение.</text>
+	</string>
+	<string id="sleep_warning_surge">
+		<text>Ты не можешь спать во время выброса.</text>
+	</string>
+	<string id="sleep_warning_enemy">
+		<text>Ты не можешь спать, когда вокруг враги.</text>
+	</string>
+	<string id="sleep_warning_satiety_or_bleeding">
+		<text>Ты не можешь спать, когда умираешь от голода или сильно истекаешь кровью.</text>
+	</string>
+	<string id="st_sleep_hours">
+		<text>ч</text>
+	</string>
+	<string id="barman_sleep_dialog_1">
+		<text>У тебя найдется свободная кровать для меня?</text>
+	</string>
+	<string id="barman_sleep_dialog_2">
+		<text>Ну, в задней части есть место для сна, скажи охраннику, что я дал тебе разрешение. Вы можете использовать его в любое время, когда захотите.</text>
+	</string>
+	<string id="barman_sleep_dialog_3">
+		<text>Спасибо.</text>
+	</string>
+	<string id="guard_sleep_dialog_1_1">
+		<text>Здравствуйте, бармен разрешил мне войти.</text>
+	</string>
+	<string id="guard_sleep_dialog_1_2">
+		<text>Мне все равно. Никто туда не войдет. Конец разговора.</text>
+	</string>
+	<string id="guard_sleep_dialog_1_3">
+		<text>Ты ведь шутишь, да?</text>
+	</string>
+	<string id="guard_sleep_dialog_2_1">
+		<text>Впусти меня.</text>
+	</string>
+	<string id="guard_sleep_dialog_2_2">
+		<text>Опять ты?</text>
+	</string>
+	<string id="guard_sleep_dialog_2_3">
+		<text>Ага...</text>
+	</string>
+	
+</string_table>

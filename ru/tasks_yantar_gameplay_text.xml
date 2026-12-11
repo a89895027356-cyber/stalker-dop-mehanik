@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+ <string id="tasks_yantar_0">
+  <text>Принести Сахарову артефакт "Золотая рыбка"</text>
+  </string>
+ <string id="tasks_yantar_1">
+  <text>Найти артефакт "Золотая рыбка". Возможно, что зомбированный учёный Томпсон, возможно живущий на Янтаре, владеет редкими артефактами.</text>
+  </string>
+ <string id="tasks_yantar_2">
+  <text>Найти артефакт "Золотая рыбка".</text>
+  </string>
+ <string id="tasks_yantar_3">
+  <text>Принести Сахарову артефакт "Золотая рыбка".</text>
+  </string>
+ <string id="tasks_yantar_4">
+  <text>Найти артефакт "Рыбий глаз" на Янтаре.</text>
+  </string>
+ <string id="tasks_yantar_5">
+  <text>Найти артефакт "Рыбий глаз" на Янтаре.</text>
+  </string>
+ <string id="tasks_yantar_6">
+  <text>Выйти на след группы.</text>
+  </string>
+ <string id="tasks_yantar_7">
+  <text>Выйти на след группы.</text>
+  </string>
+ <string id="tasks_yantar_8">
+  <text>Распросить сталкеров на Армейских складах о группе незнакомцев.</text>
+  </string>
+ <string id="tasks_yantar_9">
+  <text>Найти лагерь неизвестных.</text>
+  </string>
+ <string id="tasks_yantar_10">
+  <text>Показать медальйон со странным символом Юрию.</text>
+  </string>
+ <string id="tasks_yantar_11">
+  <text>Показать медальйон со странным символом Юрию.</text>
+  </string>
+ <string id="tasks_yantar_12">
+  <text>Лидер Искателей</text>
+  </string>
+ <string id="tasks_yantar_13">
+  <text>Помочь группе Петрова</text>
+  </string>
+ <string id="tasks_yantar_14">
+  <text>Помочь группе Петрова</text>
+  </string>
+ <string id="tasks_yantar_15">
+  <text>Выяснить, что случилось с научной группой доктора Петрова</text>
+  </string>
+ <string id="tasks_yantar_16">
+  <text>Доктор Петров</text>
+  </string>
+ <string id="tasks_yantar_17">
+  <text>Рассказать о результатах профессору Сахарову</text>
+  </string>
+ <string id="tasks_yantar_18">
+  <text>Найти солдат из отряда майора Бачинского</text>
+  </string>
+ <string id="tasks_yantar_19">
+  <text>Найти солдат из отряда майора Бачинского</text>
+  </string>
+ <string id="tasks_yantar_20">
+  <text>Солдаты из охраны</text>
+  </string>
+ <string id="tasks_yantar_21">
+  <text>Вернуть ценный артефакт</text>
+  </string>
+ <string id="tasks_yantar_22">
+  <text>Вернуть ценный артефакт</text>
+  </string>
+ <string id="tasks_yantar_23">
+  <text>Найти сталкера, укравшего артефакт</text>
+  </string>
+ <string id="tasks_yantar_24">
+  <text>Забрать у сталкера артефакт "Прыгун"</text>
+  </string>
+ <string id="tasks_yantar_25">
+  <text>Вернуть артефакт доктору Петрову</text>
+  </string>
+ <string id="tasks_yantar_26">
+  <text>Доктор Петров</text>
+  </string>
+ </string_table>

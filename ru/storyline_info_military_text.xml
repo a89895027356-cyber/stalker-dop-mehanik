@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+<string id="mil_crazy_flash_info_name">
+  <text>Флешка Безумного сталкера</text>
+</string>
+<string id="mil_flash_ugrumy_name">
+  <text>Флешка Угрюмого сталкера</text>
+</string>
+<string id="mil_courier_doc_name">
+  <text>Документы курьера</text>
+</string>
+<string id="mil_flash_bandit_name">
+  <text>Флешка Бандита</text>
+</string>
+<string id="mil_flash_max_name">
+  <text>Флешка Макса</text>
+</string>
+  <string id="znahar_infa_name">
+    <text>Журнал Знахаря. Быть начеку.</text>
+  </string>
+  <string id="indian_infa_name">
+    <text>Блокнот Индейца. Огоньки.</text>
+  </string>
+  <string id="kapitan_infa_name">
+    <text>Дневник Капитана. Начало и конец.</text>
+  </string>
+  <string id="mikluha_infa_name">
+    <text>Даные из ПДА Миклухи</text>
+  </string>
+  <string id="cherep_shron_name">
+    <text>СВД Черепа</text>
+  </string>
+  <string id="voron_infa_name">
+    <text>Заметки сумасшедшего</text>
+  </string>
+  <string id="voron_notebook_info_name">
+    <text>Ноутбук Ворона. Золотой шар, вид1</text>
+  </string>
+  <string id="voron_notebook_info2_name">
+    <text>Ноутбук Ворона. Золотой шар, вид2</text>
+  </string>
+  <string id="voron_notebook_info3_name">
+    <text>Ноутбук Ворона. Послание Магистру.</text>
+  </string>
+  <string id="voron_notebook_info4_name">
+    <text>Ноутбук Ворона. Легенда.</text>
+  </string>
+  <string id="kapitan_map_name">
+    <text>Копия карты Капитана</text>
+  </string>
+  <string id="ahill_shron_name">
+    <text>Коллекция Ахилла</text>
+  </string>
+</string_table>
