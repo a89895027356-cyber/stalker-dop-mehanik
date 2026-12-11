@@ -1,78 +1,78 @@
-<?xml version='1.0' encoding='windows-1251'?>
+<?xml version='1.0' encoding="UTF-8"?>
 <string_table>
  <string id="bar_spawn_0">
-  <text>бандитов</text>
+  <text>Р±Р°РЅРґРёС‚РѕРІ</text>
   </string>
  <string id="bar_spawn_1">
-  <text>свободы</text>
+  <text>СЃРІРѕР±РѕРґС‹</text>
   </string>
  <string id="bar_spawn_2">
-  <text>зомбированных</text>
+  <text>Р·РѕРјР±РёСЂРѕРІР°РЅРЅС‹С…</text>
   </string>
  <string id="bar_spawn_3">
-  <text>наёмников</text>
+  <text>РЅР°С‘РјРЅРёРєРѕРІ</text>
   </string>
  <string id="bar_spawn_4">
-  <text>военных</text>
+  <text>РІРѕРµРЅРЅС‹С…</text>
   </string>
  <string id="bar_spawn_5">
-  <text>собак</text>
+  <text>СЃРѕР±Р°Рє</text>
   </string>
  <string id="bar_spawn_6">
-  <text>котов</text>
+  <text>РєРѕС‚РѕРІ</text>
   </string>
  <string id="bar_spawn_7">
-  <text>кабанов</text>
+  <text>РєР°Р±Р°РЅРѕРІ</text>
   </string>
  <string id="bar_spawn_8">
-  <text>плотей</text>
+  <text>РїР»РѕС‚РµР№</text>
   </string>
  <string id="bar_spawn_9">
-  <text>зомби</text>
+  <text>Р·РѕРјР±Рё</text>
   </string>
  <string id="bar_spawn_10">
-  <text>псевдособак</text>
+  <text>РїСЃРµРІРґРѕСЃРѕР±Р°Рє</text>
   </string>
  <string id="bar_spawn_11">
-  <text>бюреров</text>
+  <text>Р±СЋСЂРµСЂРѕРІ</text>
   </string>
  <string id="bar_spawn_12">
-  <text>снорков</text>
+  <text>СЃРЅРѕСЂРєРѕРІ</text>
   </string>
  <string id="bar_spawn_13">
-  <text>кровососов</text>
+  <text>РєСЂРѕРІРѕСЃРѕСЃРѕРІ</text>
   </string>
  <string id="bar_spawn_14">
-  <text>Свалки</text>
+  <text>РЎРІР°Р»РєРё</text>
   </string>
  <string id="bar_spawn_15">
-  <text>Ростока</text>
+  <text>Р РѕСЃС‚РѕРєР°</text>
   </string>
  <string id="bar_spawn_16">
-  <text>Армейских складов</text>
+  <text>РђСЂРјРµР№СЃРєРёС… СЃРєР»Р°РґРѕРІ</text>
   </string>
  <string id="bar_spawn_17">
-  <text>Внимание! Внимание! Группа &#8199;</text>
+  <text>Р’РЅРёРјР°РЅРёРµ! Р’РЅРёРјР°РЅРёРµ! Р“СЂСѓРїРїР° &#8199;</text>
   </string>
  <string id="bar_spawn_18">
-  <text>&#8199; идут от &#8199;</text>
+  <text>&#8199; РёРґСѓС‚ РѕС‚ &#8199;</text>
   </string>
  <string id="bar_spawn_19">
-  <text>! К оружию! Всем занять позиции!</text>
+  <text>! Рљ РѕСЂСѓР¶РёСЋ! Р’СЃРµРј Р·Р°РЅСЏС‚СЊ РїРѕР·РёС†РёРё!</text>
   </string>
  <string id="bar_spawn_20">
-  <text>Долг</text>
+  <text>Р”РѕР»Рі</text>
   </string>
  <string id="bar_spawn_21">
-  <text>Внимание! Внимание! Группа &#8199;</text>
+  <text>Р’РЅРёРјР°РЅРёРµ! Р’РЅРёРјР°РЅРёРµ! Р“СЂСѓРїРїР° &#8199;</text>
   </string>
  <string id="bar_spawn_22">
-  <text>&#8199; был замечен на подходе около</text>
+  <text>&#8199; Р±С‹Р» Р·Р°РјРµС‡РµРЅ РЅР° РїРѕРґС…РѕРґРµ РѕРєРѕР»Рѕ</text>
   </string>
  <string id="bar_spawn_23">
-  <text>! Всех, кто находится поблизости, просьба помочь Долгу уничтожить мутантов.</text>
+  <text>! Р’СЃРµС…, РєС‚Рѕ РЅР°С…РѕРґРёС‚СЃСЏ РїРѕР±Р»РёР·РѕСЃС‚Рё, РїСЂРѕСЃСЊР±Р° РїРѕРјРѕС‡СЊ Р”РѕР»РіСѓ СѓРЅРёС‡С‚РѕР¶РёС‚СЊ РјСѓС‚Р°РЅС‚РѕРІ.</text>
   </string>
  <string id="bar_spawn_24">
-  <text>Долг</text>
+  <text>Р”РѕР»Рі</text>
   </string>
  </string_table>
