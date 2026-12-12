@@ -237,4 +237,7 @@
 	<string id="st_mp_gsfilter">
 		<text>Фильтр:</text>
 	</string>
+	<string id="mm_mp_max_ping">
+		<text>Максимальный пинг</text>
+	</string>
 </string_table>

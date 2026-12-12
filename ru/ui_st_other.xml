@@ -350,4 +350,46 @@
 		<text>оПНХЦПШБЮРЭ ЮМХЛЮЖХЧ ОПХ МЮДЕБЮМХХ Х ЯМЪРХХ ЬКЕЛЮ ХКХ ЛЮЯЙХ. бШЙКЧВХРЕ, ВРНАШ МЮДЕБЮРЭ ЛЦМНБЕММН.</text>
 	</string>
 
+	<string id="it_is_your_companion_text">
+		<text>бЮЬ ЯОСРМХЙ</text>
+	</string>
+	<string id="ui_remkit_out_of_item">
+		<text>пюганп гюоюямшу вюяреи ≈ мер ондундъыху опедлернб</text>
+	</string>
+	<string id="ui_remkit_select_item">
+		<text>бшаепхре опедлер дкъ хяонкэгнбюмхъ б йювеярбе гюовюяреи</text>
+	</string>
+	<string id="ui_remkit_invalid_item">
+		<text>опедлер якхьйнл хгмньем ≈ бшаепхре анкее жекши</text>
+	</string>
+	<string id="ui_remkit_item_not_repaireble">
+		<text>опедлер анкэье мекэгъ нрпелнмрхпнбюрэ</text>
+	</string>
+	<string id="ui_remkit_item_not_wanted">
+		<text>пелнмр ме рпеасеряъ</text>
+	</string>
+	<string id="ui_remkit_repair_success">
+		<text>пелнмр сяоеьем ≈ янярнъмхе опедлерю сксвьемн</text>
+	</string>
+	<string id="ui_remkit_repair_without_changes">
+		<text>янярнъмхе опедлерю ме хглемхкняэ</text>
+	</string>
+	<string id="ui_remkit_repair_failure">
+		<text>пелнмр ме сдюкяъ ≈ янярнъмхе опедлерю сусдьемн</text>
+	</string>
+	<string id="ui_repair_success">
+		<text>опедлер сяоеьмн нрпелнмрхпнбюм</text>
+	</string>
+	<string id="ui_remkit_repair_nomoney">
+		<text>меднярюрнвмн демец</text>
+	</string>
+	<string id="ui_cartrade_nomoney">
+		<text>меднярюрнвмн демец</text>
+	</string>
+	<string id="ui_trunk_select_item">
+		<text>бшаепхре опедлер дкъ оепелеыемхъ</text>
+	</string>
+	<string id="ui_trunk_overweight">
+		<text>аюцюфмхй гюонкмем</text>
+	</string>
 </string_table>

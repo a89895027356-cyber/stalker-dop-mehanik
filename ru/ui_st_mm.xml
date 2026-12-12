@@ -1238,4 +1238,37 @@ Default &#x0441;&#x043B;&#x0435;&#x0434;&#x0443;&#x0435;&#x0442; &#x0437;&#x0430
 <string id="video_settings_desc_73"><text>&#x041F;&#x0440;&#x0438; &#x0432;&#x044B;&#x0431;&#x0440;&#x0430;&#x043D;&#x043D;&#x043E;&#x043C; XeGTAO &#x0432;&#x043A;&#x043B;&#x044E;&#x0447;&#x0430;&#x0435;&#x0442; &#x0438;&#x0437;&#x043E;&#x0433;&#x043D;&#x0443;&#x0442;&#x044B;&#x0435; &#x043D;&#x043E;&#x0440;&#x043C;&#x0430;&#x043B;&#x0438; &#x0434;&#x043B;&#x044F; &#x0431;&#x043E;&#x043B;&#x0435;&#x0435; &#x0442;&#x043E;&#x0447;&#x043D;&#x043E;&#x0433;&#x043E; &#x0437;&#x0430;&#x0442;&#x0435;&#x043D;&#x0435;&#x043D;&#x0438;&#x044F; &#x0440;&#x0430;&#x0441;&#x0441;&#x0435;&#x044F;&#x043D;&#x043D;&#x043E;&#x0433;&#x043E; &#x043E;&#x0441;&#x0432;&#x0435;&#x0449;&#x0435;&#x043D;&#x0438;&#x044F;. &#x0422;&#x0440;&#x0435;&#x0431;&#x0443;&#x0435;&#x0442; &#x043F;&#x0435;&#x0440;&#x0435;&#x0437;&#x0430;&#x043F;&#x0443;&#x0441;&#x043A;&#x0430; &#x0432;&#x0438;&#x0434;&#x0435;&#x043E; (vid_restart).</text></string>
 	<string id="st_opt_fsr3"><text>FSR 3</text></string>
 	<string id="ui_mm_r3_DX10_1"><text>MSAA DirectX 10.1</text></string>
+	<string id="start_new_game">
+		<text>Вы действительно хотите начать новую игру?</text>
+	</string>
+	<string id="ui_mm_dof_zoom_far">
+		<text>Максимальная дистанция глубины резкости</text>
+	</string>
+	<string id="ui_mm_r2_aa_mode">
+		<text>Режим сглаживания</text>
+	</string>
+	<string id="ui_mm_r2_aa">
+		<text>Сглаживание (R2)</text>
+	</string>
+	<string id="ui_mm_rs_mt_texload">
+		<text>Многопоточная загрузка текстур</text>
+	</string>
+	<string id="ui_mm_3d_scopes">
+		<text>3D-прицелы</text>
+	</string>
+	<string id="video_settings_name_18">
+		<text>Сглаживание при динамическом освещении — r2_aa</text>
+	</string>
+	<string id="video_settings_name_30">
+		<text>Тип объёмных лучей — r2_sunshafts_mode</text>
+	</string>
+	<string id="video_settings_desc_10">
+		<text>Эта настройка регулирует качество полноэкранного сглаживания на статическом освещении.</text>
+	</string>
+	<string id="video_settings_desc_18">
+		<text>Эта настройка включает сглаживание шейдеров при динамическом освещении.</text>
+	</string>
+	<string id="video_settings_desc_30">
+		<text>Эта настройка переключает тип объёмных лучей. Можно выбрать вариант из Crysis или из S.T.A.L.K.E.R.: Чистое небо. ВНИМАНИЕ! Объёмные лучи из «Чистого неба» могут значительно снизить производительность.</text>
+	</string>
 </string_table>
