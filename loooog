@@ -1,0 +1,1100 @@
+0:024> !address @rsi
+
+Usage:                  Stack
+Base Address:           00000009`7561d078
+End Address:            00000009`75620000
+Region Size:            00000000`00002f88 (  11.883 kB)
+State:                  <info not present at the target>
+Protect:                <info not present at the target>
+Type:                   <info not present at the target>
+Allocation Base:        <info not present at the target>
+Allocation Protect:     <info not present at the target>
+More info:              ~24k
+
+
+Content source: 3 (unknown), length: 6e0
+0:024> !address @rdi
+
+Usage:                  <unknown>
+Base Address:           00000191`1bddf400
+End Address:            00000191`1bddfc80
+Region Size:            00000000`00000880 (   2.125 kB)
+State:                  <info not present at the target>
+Protect:                <info not present at the target>
+Type:                   <info not present at the target>
+Allocation Base:        <info not present at the target>
+Allocation Protect:     <info not present at the target>
+
+
+Content source: 3 (unknown), length: 300
+0:024> !address poi(@rbp+0xa0)
+
+Usage:                  <unknown>
+Base Address:           0000018f`52ec8550
+End Address:            0000018f`98084910
+Region Size:            00000000`451bc3c0 (   1.080 GB)
+State:                  <info not present at the target>
+Protect:                <info not present at the target>
+Type:                   <info not present at the target>
+Allocation Base:        <info not present at the target>
+Allocation Protect:     <info not present at the target>
+
+
+Content source: 0 (invalid), length: 450db230
+0:024> .ecxr
+rax=0000000000000006 rbx=0000018f52e23010 rcx=0000018f52e23e00
+rdx=000001911bddf968 rsi=000000097561f920 rdi=000001911bddf980
+rip=0000003400000034 rsp=000000097561f8c8 rbp=0000018f52e23e00
+ r8=0000003400000034  r9=0000000000000000 r10=0000000000000000
+r11=000001911be0d400 r12=0000000000000000 r13=0000000000000000
+r14=0000018f52e233c0 r15=0000000000000000
+iopl=0         nv up ei ng nz na po cy
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00010283
+00000034`00000034 ??              ???
+0:024> ? poi(@rbp+0xa0)+0x4058
+Evaluate expression: 1715084121912 = 0000018f`52fad738
+0:024> dq poi(@rbp+0xa0)+0x4058 L4
+0000018f`52fad738  ????????`???????? ????????`????????
+0000018f`52fad748  ????????`???????? ????????`????????
+0:024> db @rdi-0x18 L0x30
+00000191`1bddf968  0b 08 06 00 00 00 01 00-60 1d 7b 63 90 01 00 00  ........`.{c....
+00000191`1bddf978  24 00 00 00 00 00 00 00-0a 00 06 00 39 00 00 00  $...........9...
+00000191`1bddf988  00 00 00 00 8f 01 00 00-20 dc 7a 63 90 01 00 00  ........ .zc....
+0:024> dw @rdi-0x18 L0x20
+00000191`1bddf968  080b 0006 0000 0001 1d60 637b 0190 0000
+00000191`1bddf978  0024 0000 0000 0000 000a 0006 0039 0000
+00000191`1bddf988  0000 0000 018f 0000 dc20 637a 0190 0000
+00000191`1bddf998  001e 0006 0000 0002 d230 50f1 0190 0000
+0:024> dq @rdi-0x18 L8
+00000191`1bddf968  00010000`0006080b 00000190`637b1d60
+00000191`1bddf978  00000000`00000024 00000039`0006000a
+00000191`1bddf988  0000018f`00000000 00000190`637adc20
+00000191`1bddf998  00020000`0006001e 00000190`50f1d230
+0:024> .ecxr
+rax=0000000000000006 rbx=0000018f52e23010 rcx=0000018f52e23e00
+rdx=000001911bddf968 rsi=000000097561f920 rdi=000001911bddf980
+rip=0000003400000034 rsp=000000097561f8c8 rbp=0000018f52e23e00
+ r8=0000003400000034  r9=0000000000000000 r10=0000000000000000
+r11=000001911be0d400 r12=0000000000000000 r13=0000000000000000
+r14=0000018f52e233c0 r15=0000000000000000
+iopl=0         nv up ei ng nz na po cy
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00010283
+00000034`00000034 ??              ???
+0:024> db @rdi-0x80 L0xA0
+00000191`1bddf900  90 cc 0c 98 8f 01 00 00-90 cc 0c 98 8f 01 00 00  ................
+00000191`1bddf910  90 cc 0c 98 8f 01 00 00-90 cc 0c 98 8f 01 00 00  ................
+00000191`1bddf920  90 cc 0c 98 8f 01 00 00-90 cc 0c 98 8f 01 00 00  ................
+00000191`1bddf930  90 cc 0c 98 8f 01 00 00-90 cc 0c 98 8f 01 00 00  ................
+00000191`1bddf940  90 cc 0c 98 8f 01 00 00-90 cc 0c 98 8f 01 00 00  ................
+00000191`1bddf950  90 cc 0c 98 8f 01 00 00-90 cc 0c 98 8f 01 00 00  ................
+00000191`1bddf960  90 cc 0c 98 8f 01 00 00-0b 08 06 00 00 00 01 00  ................
+00000191`1bddf970  60 1d 7b 63 90 01 00 00-24 00 00 00 00 00 00 00  `.{c....$.......
+00000191`1bddf980  0a 00 06 00 39 00 00 00-00 00 00 00 8f 01 00 00  ....9...........
+00000191`1bddf990  20 dc 7a 63 90 01 00 00-1e 00 06 00 00 00 02 00   .zc............
+0:024> dw @rdi-0x80 L0x50
+00000191`1bddf900  cc90 980c 018f 0000 cc90 980c 018f 0000
+00000191`1bddf910  cc90 980c 018f 0000 cc90 980c 018f 0000
+00000191`1bddf920  cc90 980c 018f 0000 cc90 980c 018f 0000
+00000191`1bddf930  cc90 980c 018f 0000 cc90 980c 018f 0000
+00000191`1bddf940  cc90 980c 018f 0000 cc90 980c 018f 0000
+00000191`1bddf950  cc90 980c 018f 0000 cc90 980c 018f 0000
+00000191`1bddf960  cc90 980c 018f 0000 080b 0006 0000 0001
+00000191`1bddf970  1d60 637b 0190 0000 0024 0000 0000 0000
+00000191`1bddf980  000a 0006 0039 0000 0000 0000 018f 0000
+00000191`1bddf990  dc20 637a 0190 0000 001e 0006 0000 0002
+0:024> dq @rdi-0x80 L0x14
+00000191`1bddf900  0000018f`980ccc90 0000018f`980ccc90
+00000191`1bddf910  0000018f`980ccc90 0000018f`980ccc90
+00000191`1bddf920  0000018f`980ccc90 0000018f`980ccc90
+00000191`1bddf930  0000018f`980ccc90 0000018f`980ccc90
+00000191`1bddf940  0000018f`980ccc90 0000018f`980ccc90
+00000191`1bddf950  0000018f`980ccc90 0000018f`980ccc90
+00000191`1bddf960  0000018f`980ccc90 00010000`0006080b
+00000191`1bddf970  00000190`637b1d60 00000000`00000024
+00000191`1bddf980  00000039`0006000a 0000018f`00000000
+00000191`1bddf990  00000190`637adc20 00020000`0006001e
+0:024> .dumpdebug
+----- User Mini Dump Analysis
+
+MINIDUMP_HEADER:
+Version         A793 (6C02)
+NumberOfStreams 11
+Flags           00041160
+                00000020 MiniDumpWithUnloadedModules
+                00000040 MiniDumpWithIndirectlyReferencedMemory
+                00000100 MiniDumpWithProcessThreadData
+                00001000 MiniDumpWithThreadInfo
+                00040000 MiniDumpWithTokenInformation
+
+Streams:
+Stream 0: type ThreadListStream (3), size 000010E4, RVA 0000026C
+  90 threads
+  RVA 00000270, ID 5078, Teb:000000096ECFD000
+  RVA 000002A0, ID 93C, Teb:000000096ED07000
+  RVA 000002D0, ID 9EC, Teb:000000096ED0D000
+  RVA 00000300, ID 40E4, Teb:000000096ED0F000
+  RVA 00000330, ID 3770, Teb:000000096ED11000
+  RVA 00000360, ID 4D94, Teb:000000096ED13000
+  RVA 00000390, ID 1744, Teb:000000096ED15000
+  RVA 000003C0, ID 2CAC, Teb:000000096ED17000
+  RVA 000003F0, ID 3598, Teb:000000096ED19000
+  RVA 00000420, ID BF4, Teb:000000096ED1B000
+  RVA 00000450, ID 1CF4, Teb:000000096ED1D000
+  RVA 00000480, ID 4A9C, Teb:000000096ED1F000
+  RVA 000004B0, ID 4B40, Teb:000000096ED21000
+  RVA 000004E0, ID 80C, Teb:000000096ED23000
+  RVA 00000510, ID 1AA8, Teb:000000096ED25000
+  RVA 00000540, ID 4FA8, Teb:000000096ED2F000
+  RVA 00000570, ID 52C8, Teb:000000096ED31000
+  RVA 000005A0, ID 51C0, Teb:000000096ED37000
+  RVA 000005D0, ID 45C4, Teb:000000096ED39000
+  RVA 00000600, ID 2C20, Teb:000000096ED3B000
+  RVA 00000630, ID 3100, Teb:000000096ED3D000
+  RVA 00000660, ID 40CC, Teb:000000096ED3F000
+  RVA 00000690, ID 3788, Teb:000000096ED41000
+  RVA 000006C0, ID 4638, Teb:000000096ED43000
+  RVA 000006F0, ID 5040, Teb:000000096ED45000
+  RVA 00000720, ID 26C0, Teb:000000096ED47000
+  RVA 00000750, ID 4210, Teb:000000096ED49000
+  RVA 00000780, ID 45E8, Teb:000000096ED4B000
+  RVA 000007B0, ID 4358, Teb:000000096ED4D000
+  RVA 000007E0, ID 894, Teb:000000096ED4F000
+  RVA 00000810, ID 4A28, Teb:000000096ED51000
+  RVA 00000840, ID 9CC, Teb:000000096ED53000
+  RVA 00000870, ID 5124, Teb:000000096ED55000
+  RVA 000008A0, ID 3590, Teb:000000096ED57000
+  RVA 000008D0, ID 36C8, Teb:000000096ED59000
+  RVA 00000900, ID 4348, Teb:000000096ED5B000
+  RVA 00000930, ID 4E18, Teb:000000096ED5D000
+  RVA 00000960, ID 5148, Teb:000000096ED5F000
+  RVA 00000990, ID 4D74, Teb:000000096ED61000
+  RVA 000009C0, ID 3664, Teb:000000096ED63000
+  RVA 000009F0, ID 3990, Teb:000000096ED65000
+  RVA 00000A20, ID 4BB8, Teb:000000096ED67000
+  RVA 00000A50, ID 75C, Teb:000000096ED69000
+  RVA 00000A80, ID 4D24, Teb:000000096ED6B000
+  RVA 00000AB0, ID 4D78, Teb:000000096ED6D000
+  RVA 00000AE0, ID 2624, Teb:000000096ED6F000
+  RVA 00000B10, ID 40E0, Teb:000000096ED71000
+  RVA 00000B40, ID 5174, Teb:000000096ED73000
+  RVA 00000B70, ID 2D50, Teb:000000096ED75000
+  RVA 00000BA0, ID 2304, Teb:000000096ED77000
+  RVA 00000BD0, ID DE4, Teb:000000096ED79000
+  RVA 00000C00, ID 3964, Teb:000000096ED7B000
+  RVA 00000C30, ID 53FC, Teb:000000096ED7D000
+  RVA 00000C60, ID 5224, Teb:000000096ED7F000
+  RVA 00000C90, ID A58, Teb:000000096ED81000
+  RVA 00000CC0, ID 4110, Teb:000000096ED83000
+  RVA 00000CF0, ID 494, Teb:000000096ED85000
+  RVA 00000D20, ID 4660, Teb:000000096ED87000
+  RVA 00000D50, ID EDC, Teb:000000096ED89000
+  RVA 00000D80, ID 5240, Teb:000000096ED8D000
+  RVA 00000DB0, ID 52CC, Teb:000000096ED8F000
+  RVA 00000DE0, ID 12D8, Teb:000000096ED91000
+  RVA 00000E10, ID 4948, Teb:000000096ED93000
+  RVA 00000E40, ID 4680, Teb:000000096ED95000
+  RVA 00000E70, ID 1C38, Teb:000000096ED97000
+  RVA 00000EA0, ID 42D4, Teb:000000096ED99000
+  RVA 00000ED0, ID 416C, Teb:000000096ED9B000
+  RVA 00000F00, ID 5018, Teb:000000096ED9D000
+  RVA 00000F30, ID 4E00, Teb:000000096EDA1000
+  RVA 00000F60, ID 38B4, Teb:000000096EDA3000
+  RVA 00000F90, ID 3A24, Teb:000000096EDA5000
+  RVA 00000FC0, ID 3654, Teb:000000096EDA7000
+  RVA 00000FF0, ID 4EA4, Teb:000000096EDAB000
+  RVA 00001020, ID 39C4, Teb:000000096EDAD000
+  RVA 00001050, ID 38BC, Teb:000000096EDB3000
+  RVA 00001080, ID 3CB8, Teb:000000096EDB5000
+  RVA 000010B0, ID 19F4, Teb:000000096EDB7000
+  RVA 000010E0, ID 1654, Teb:000000096EDB9000
+  RVA 00001110, ID 39D4, Teb:000000096EDBB000
+  RVA 00001140, ID 414C, Teb:000000096EDBD000
+  RVA 00001170, ID 3708, Teb:000000096EDBF000
+  RVA 000011A0, ID 4754, Teb:000000096EDC1000
+  RVA 000011D0, ID 3890, Teb:000000096EDC5000
+  RVA 00001200, ID 12C, Teb:000000096EDC7000
+  RVA 00001230, ID 52D8, Teb:000000096EDCB000
+  RVA 00001260, ID 3F48, Teb:000000096EDCD000
+  RVA 00001290, ID 5370, Teb:000000096EDCF000
+  RVA 000012C0, ID 41DC, Teb:000000096EDD1000
+  RVA 000012F0, ID 21C4, Teb:000000096EDD3000
+  RVA 00001320, ID 40A4, Teb:000000096EDD5000
+Stream 1: type ThreadInfoListStream (17), size 0000168C, RVA 00001350
+  RVA 0000135C, ID 5078
+  RVA 0000139C, ID 93C
+  RVA 000013DC, ID 9EC
+  RVA 0000141C, ID 40E4
+  RVA 0000145C, ID 3770
+  RVA 0000149C, ID 4D94
+  RVA 000014DC, ID 1744
+  RVA 0000151C, ID 2CAC
+  RVA 0000155C, ID 3598
+  RVA 0000159C, ID BF4
+  RVA 000015DC, ID 1CF4
+  RVA 0000161C, ID 4A9C
+  RVA 0000165C, ID 4B40
+  RVA 0000169C, ID 80C
+  RVA 000016DC, ID 1AA8
+  RVA 0000171C, ID 4FA8
+  RVA 0000175C, ID 52C8
+  RVA 0000179C, ID 51C0
+  RVA 000017DC, ID 45C4
+  RVA 0000181C, ID 2C20
+  RVA 0000185C, ID 3100
+  RVA 0000189C, ID 40CC
+  RVA 000018DC, ID 3788
+  RVA 0000191C, ID 4638
+  RVA 0000195C, ID 5040
+  RVA 0000199C, ID 26C0
+  RVA 000019DC, ID 4210
+  RVA 00001A1C, ID 45E8
+  RVA 00001A5C, ID 4358
+  RVA 00001A9C, ID 894
+  RVA 00001ADC, ID 4A28
+  RVA 00001B1C, ID 9CC
+  RVA 00001B5C, ID 5124
+  RVA 00001B9C, ID 3590
+  RVA 00001BDC, ID 36C8
+  RVA 00001C1C, ID 4348
+  RVA 00001C5C, ID 4E18
+  RVA 00001C9C, ID 5148
+  RVA 00001CDC, ID 4D74
+  RVA 00001D1C, ID 3664
+  RVA 00001D5C, ID 3990
+  RVA 00001D9C, ID 4BB8
+  RVA 00001DDC, ID 75C
+  RVA 00001E1C, ID 4D24
+  RVA 00001E5C, ID 4D78
+  RVA 00001E9C, ID 2624
+  RVA 00001EDC, ID 40E0
+  RVA 00001F1C, ID 5174
+  RVA 00001F5C, ID 2D50
+  RVA 00001F9C, ID 2304
+  RVA 00001FDC, ID DE4
+  RVA 0000201C, ID 3964
+  RVA 0000205C, ID 53FC
+  RVA 0000209C, ID 5224
+  RVA 000020DC, ID A58
+  RVA 0000211C, ID 4110
+  RVA 0000215C, ID 494
+  RVA 0000219C, ID 4660
+  RVA 000021DC, ID EDC
+  RVA 0000221C, ID 5240
+  RVA 0000225C, ID 52CC
+  RVA 0000229C, ID 12D8
+  RVA 000022DC, ID 4948
+  RVA 0000231C, ID 4680
+  RVA 0000235C, ID 1C38
+  RVA 0000239C, ID 42D4
+  RVA 000023DC, ID 416C
+  RVA 0000241C, ID 5018
+  RVA 0000245C, ID 4E00
+  RVA 0000249C, ID 38B4
+  RVA 000024DC, ID 3A24
+  RVA 0000251C, ID 3654
+  RVA 0000255C, ID 4EA4
+  RVA 0000259C, ID 39C4
+  RVA 000025DC, ID 38BC
+  RVA 0000261C, ID 3CB8
+  RVA 0000265C, ID 19F4
+  RVA 0000269C, ID 1654
+  RVA 000026DC, ID 39D4
+  RVA 0000271C, ID 414C
+  RVA 0000275C, ID 3708
+  RVA 0000279C, ID 4754
+  RVA 000027DC, ID 3890
+  RVA 0000281C, ID 12C
+  RVA 0000285C, ID 52D8
+  RVA 0000289C, ID 3F48
+  RVA 000028DC, ID 5370
+  RVA 0000291C, ID 41DC
+  RVA 0000295C, ID 21C4
+  RVA 0000299C, ID 40A4
+Stream 2: type ModuleListStream (4), size 000038F8, RVA 000029DC
+  135 modules
+  RVA 000029E0, 00007ff6`f66b0000 - 00007ff6`f85c0000: 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\xrEngine.exe', DllCharacteristics: 0, Timestamp: 6ab32899, CheckSum: 0
+  RVA 00002A4C, 00007fff`c44b0000 - 00007fff`c46c8000: 'C:\Windows\System32\ntdll.dll', DllCharacteristics: 0, Timestamp: ac55daa3, CheckSum: 2243e1
+  RVA 00002AB8, 00007fff`c32d0000 - 00007fff`c3394000: 'C:\Windows\System32\kernel32.dll', DllCharacteristics: 0, Timestamp: e4caca22, CheckSum: ce524
+  RVA 00002B24, 00007fff`c1870000 - 00007fff`c1c43000: 'C:\Windows\System32\KERNELBASE.dll', DllCharacteristics: 0, Timestamp: 5dcc5c14, CheckSum: 3e4356
+  RVA 00002B90, 00007fff`c3450000 - 00007fff`c3602000: 'C:\Windows\System32\user32.dll', DllCharacteristics: 0, Timestamp: fb78ab8e, CheckSum: 1bb261
+  RVA 00002BFC, 00007fff`c15c0000 - 00007fff`c15e6000: 'C:\Windows\System32\win32u.dll', DllCharacteristics: 0, Timestamp: b9672e49, CheckSum: 28fce
+  RVA 00002C68, 00007fff`c22f0000 - 00007fff`c2319000: 'C:\Windows\System32\gdi32.dll', DllCharacteristics: 0, Timestamp: 826ecf8e, CheckSum: 2bbcb
+  RVA 00002CD4, 00007fff`c1dc0000 - 00007fff`c1edb000: 'C:\Windows\System32\gdi32full.dll', DllCharacteristics: 0, Timestamp: 247892e7, CheckSum: 11fba2
+  RVA 00002D40, 00007fff`c1710000 - 00007fff`c17aa000: 'C:\Windows\System32\msvcp_win.dll', DllCharacteristics: 0, Timestamp: 8e0806c9, CheckSum: 9ce46
+  RVA 00002DAC, 00007fff`bcfb0000 - 00007fff`bcfdb000: 'C:\Windows\System32\msvfw32.dll', DllCharacteristics: 0, Timestamp: f81334fa, CheckSum: 3759c
+  RVA 00002E18, 00007fff`a0bd0000 - 00007fff`a0bf4000: 'C:\Windows\System32\avifil32.dll', DllCharacteristics: 0, Timestamp: 47b11827, CheckSum: 2f9dd
+  RVA 00002E84, 00007fff`b6540000 - 00007fff`b6574000: 'C:\Windows\System32\winmm.dll', DllCharacteristics: 0, Timestamp: 11b2f6eb, CheckSum: 40992
+  RVA 00002EF0, 00007fff`c15f0000 - 00007fff`c1701000: 'C:\Windows\System32\ucrtbase.dll', DllCharacteristics: 0, Timestamp: 10c46e71, CheckSum: 117e0c
+  RVA 00002F5C, 00007fff`c2e10000 - 00007fff`c31a1000: 'C:\Windows\System32\combase.dll', DllCharacteristics: 0, Timestamp: a2a181f8, CheckSum: 39768b
+  RVA 00002FC8, 00007fff`c3610000 - 00007fff`c36c1000: 'C:\Windows\System32\advapi32.dll', DllCharacteristics: 0, Timestamp: 2523d084, CheckSum: b7a84
+  RVA 00003034, 00007fff`c3ff0000 - 00007fff`c4191000: 'C:\Windows\System32\ole32.dll', DllCharacteristics: 0, Timestamp: 81f3b052, CheckSum: 1ac5a6
+  RVA 000030A0, 00007fff`c21d0000 - 00007fff`c22e8000: 'C:\Windows\System32\rpcrt4.dll', DllCharacteristics: 0, Timestamp: 130b1708, CheckSum: 1206a0
+  RVA 0000310C, 00007fff`c43c0000 - 00007fff`c4467000: 'C:\Windows\System32\msvcrt.dll', DllCharacteristics: 0, Timestamp: 657b2709, CheckSum: b47d5
+  RVA 00003178, 00007fff`c3c30000 - 00007fff`c3cd8000: 'C:\Windows\System32\sechost.dll', DllCharacteristics: 0, Timestamp: 3de51b78, CheckSum: b38c0
+  RVA 000031E4, 00007fff`c33a0000 - 00007fff`c33d1000: 'C:\Windows\System32\imm32.dll', DllCharacteristics: 0, Timestamp: fa580f06, CheckSum: 3f1d1
+  RVA 00003250, 00007fff`9dab0000 - 00007fff`9daf6000: 'C:\Windows\System32\dinput8.dll', DllCharacteristics: 0, Timestamp: dca48574, CheckSum: 42f93
+  RVA 000032BC, 00007fff`c2020000 - 00007fff`c2048000: 'C:\Windows\System32\bcrypt.dll', DllCharacteristics: 0, Timestamp: 3056f80e, CheckSum: 2db0c
+  RVA 00003328, 00007fff`c2480000 - 00007fff`c2d1c000: 'C:\Windows\System32\shell32.dll', DllCharacteristics: 0, Timestamp: 99a9ccca, CheckSum: 8ac69d
+  RVA 00003394, 00007fff`c1ee0000 - 00007fff`c201f000: 'C:\Windows\System32\WinTypes.dll', DllCharacteristics: 0, Timestamp: 73fd2e9a, CheckSum: 14a1c7
+  RVA 00003400, 00007fff`8fa40000 - 00007fff`8fa5e000: 'C:\Windows\System32\msacm32.dll', DllCharacteristics: 0, Timestamp: 88d52104, CheckSum: 26b8c
+  RVA 0000346C, 00007fff`9c3d0000 - 00007fff`9c58a000: 'C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.22621.6133_none_57fa9b2cce184d48\GdiPlus.dll', DllCharacteristics: 0, Timestamp: 386097d2, CheckSum: 1c8178
+  RVA 000034D8, 00007fff`a4470000 - 00007fff`a4477000: 'C:\Windows\System32\msimg32.dll', DllCharacteristics: 0, Timestamp: cba9bbea, CheckSum: 1571e
+  RVA 00003544, 00007fff`bd860000 - 00007fff`bd86a000: 'C:\Windows\System32\version.dll', DllCharacteristics: 0, Timestamp: 90a1b58a, CheckSum: 1a2f1
+  RVA 000035B0, 00007fff`c0410000 - 00007fff`c045d000: 'C:\Windows\System32\powrprof.dll', DllCharacteristics: 0, Timestamp: 8ba7fc09, CheckSum: 5e1ad
+  RVA 0000361C, 00000000`72ea0000 - 00000000`73036000: 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\dbghelp.dll', DllCharacteristics: 0, Timestamp: 4b673670, CheckSum: 187647
+  RVA 00003688, 00007fff`bc2b0000 - 00007fff`bc507000: 'C:\Windows\System32\d3d11.dll', DllCharacteristics: 0, Timestamp: 8dc1e372, CheckSum: 262518
+  RVA 000036F4, 00007ffe`bfec0000 - 00007ffe`c0342000: 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\OpenAL32.dll', DllCharacteristics: 0, Timestamp: 696efaa2, CheckSum: 3a31ac
+  RVA 00003760, 00007fff`bbab0000 - 00007fff`bbe96000: 'C:\Windows\System32\D3DCOMPILER_47.dll', DllCharacteristics: 0, Timestamp: ae2edaf5, CheckSum: 3e5d5f
+  RVA 000037CC, 00007fff`bec90000 - 00007fff`bed87000: 'C:\Windows\System32\dxgi.dll', DllCharacteristics: 0, Timestamp: 675ea67f, CheckSum: 10223a
+  RVA 00003838, 00007fff`9bc60000 - 00007fff`9bd13000: 'C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.22621.5983_none_b43eefe36389d177\comctl32.dll', DllCharacteristics: 0, Timestamp: 84b1bb5d, CheckSum: c0d3d
+  RVA 000038A4, 00007fff`a0ba0000 - 00007fff`a0bd0000: 'C:\Windows\System32\vcomp140.dll', DllCharacteristics: 0, Timestamp: 7e46328f, CheckSum: 39ed3
+  RVA 00003910, 00007fff`ba1b0000 - 00007fff`ba1bb000: 'C:\Windows\System32\avrt.dll', DllCharacteristics: 0, Timestamp: ced78cfb, CheckSum: 1a64c
+  RVA 0000397C, 00007fff`c0dd0000 - 00007fff`c0deb000: 'C:\Windows\System32\cryptsp.dll', DllCharacteristics: 0, Timestamp: e025490b, CheckSum: 2bfec
+  RVA 000039E8, 00007fff`c03f0000 - 00007fff`c0403000: 'C:\Windows\System32\umpdc.dll', DllCharacteristics: 0, Timestamp: e81c9ab6, CheckSum: 224c2
+  RVA 00003A54, 00007fff`c20d0000 - 00007fff`c214b000: 'C:\Windows\System32\bcryptprimitives.dll', DllCharacteristics: 0, Timestamp: 23a2a800, CheckSum: 81cb1
+  RVA 00003AC0, 00007fff`a45c0000 - 00007fff`a47d5000: 'C:\Windows\System32\inputhost.dll', DllCharacteristics: 0, Timestamp: 3f3b5b82, CheckSum: 21a2cb
+  RVA 00003B2C, 00007fff`bd9b0000 - 00007fff`bdae3000: 'C:\Windows\System32\CoreMessaging.dll', DllCharacteristics: 0, Timestamp: 919472df, CheckSum: 13b4a0
+  RVA 00003B98, 00007fff`beb10000 - 00007fff`bebc3000: 'C:\Windows\System32\uxtheme.dll', DllCharacteristics: 0, Timestamp: 56ad20c7, CheckSum: b2b23
+  RVA 00003C04, 00007fff`c0dc0000 - 00007fff`c0dcc000: 'C:\Windows\System32\CRYPTBASE.DLL', DllCharacteristics: 0, Timestamp: cac904c9, CheckSum: 18eb7
+  RVA 00003C70, 00007fff`c2da0000 - 00007fff`c2e09000: 'C:\Windows\System32\shlwapi.dll', DllCharacteristics: 0, Timestamp: b910c794, CheckSum: 6d9ae
+  RVA 00003CDC, 00007fff`c42b0000 - 00007fff`c43b4000: 'C:\Windows\System32\SHCore.dll', DllCharacteristics: 0, Timestamp: b3c6aa8a, CheckSum: 10c030
+  RVA 00003D48, 00007fff`be910000 - 00007fff`beac2000: 'C:\Windows\System32\WindowsCodecs.dll', DllCharacteristics: 0, Timestamp: 7eeb4ad6, CheckSum: 1c5115
+  RVA 00003DB4, 00007fff`c2320000 - 00007fff`c2480000: 'C:\Windows\System32\msctf.dll', DllCharacteristics: 0, Timestamp: 2c285aa8, CheckSum: 166a9c
+  RVA 00003E20, 00007fff`c0690000 - 00007fff`c06a8000: 'C:\Windows\System32\kernel.appcore.dll', DllCharacteristics: 0, Timestamp: 998d6161, CheckSum: 24007
+  RVA 00003E8C, 00007fff`a3e50000 - 00007fff`a3f95000: 'C:\Windows\System32\textinputframework.dll', DllCharacteristics: 0, Timestamp: 93d1522f, CheckSum: 1504b0
+  RVA 00003EF8, 00007fff`c3cf0000 - 00007fff`c3dc8000: 'C:\Windows\System32\oleaut32.dll', DllCharacteristics: 0, Timestamp: 23b8cbc, CheckSum: e0f30
+  RVA 00003F64, 00007fff`b9510000 - 00007fff`b987c000: 'C:\Windows\System32\CoreUIComponents.dll', DllCharacteristics: 0, Timestamp: 8e268e16, CheckSum: 376f45
+  RVA 00003FD0, 00007fff`c08f0000 - 00007fff`c0933000: 'C:\Windows\System32\sspicli.dll', DllCharacteristics: 0, Timestamp: e702b2a2, CheckSum: 46250
+  RVA 0000403C, 00007fff`c3ce0000 - 00007fff`c3ce8000: 'C:\Windows\System32\psapi.dll', DllCharacteristics: 0, Timestamp: 906b75a6, CheckSum: addd
+  RVA 000040A8, 00007fff`bfdf0000 - 00007fff`bfdfe000: 'C:\Windows\System32\hid.dll', DllCharacteristics: 0, Timestamp: eb86f0c2, CheckSum: 140a3
+  RVA 00004114, 00007fff`c37a0000 - 00007fff`c3c14000: 'C:\Windows\System32\setupapi.dll', DllCharacteristics: 0, Timestamp: a28394ab, CheckSum: 47f710
+  RVA 00004180, 00007fff`c1280000 - 00007fff`c12ce000: 'C:\Windows\System32\cfgmgr32.dll', DllCharacteristics: 0, Timestamp: b33d799, CheckSum: 5f720
+  RVA 000041EC, 00007fff`c12d0000 - 00007fff`c12fc000: 'C:\Windows\System32\devobj.dll', DllCharacteristics: 0, Timestamp: 53f5e575, CheckSum: 3103b
+  RVA 00004258, 00007fff`c2050000 - 00007fff`c20cc000: 'C:\Windows\System32\wintrust.dll', DllCharacteristics: 0, Timestamp: 5803663f, CheckSum: 89f72
+  RVA 000042C4, 00007fff`c1c50000 - 00007fff`c1db8000: 'C:\Windows\System32\crypt32.dll', DllCharacteristics: 0, Timestamp: 2ba350c7, CheckSum: 16f3cf
+  RVA 00004330, 00007fff`c0e20000 - 00007fff`c0e32000: 'C:\Windows\System32\msasn1.dll', DllCharacteristics: 0, Timestamp: 3d0f351, CheckSum: 153a0
+  RVA 0000439C, 00007fff`bf4d0000 - 00007fff`bfdea000: 'C:\Windows\System32\windows.storage.dll', DllCharacteristics: 0, Timestamp: 727e12a6, CheckSum: 92fef0
+  RVA 00004408, 00007fff`c36f0000 - 00007fff`c37a0000: 'C:\Windows\System32\clbcatq.dll', DllCharacteristics: 0, Timestamp: 8bfd4b9e, CheckSum: b82b2
+  RVA 00004474, 00007fff`bb200000 - 00007fff`bb29c000: 'C:\Windows\System32\MMDevAPI.dll', DllCharacteristics: 0, Timestamp: 357de866, CheckSum: a9b28
+  RVA 000044E0, 00007fff`979a0000 - 00007fff`97b8e000: 'C:\Windows\System32\AudioSes.dll', DllCharacteristics: 0, Timestamp: e6a6399, CheckSum: 1f376c
+  RVA 0000454C, 00007fff`bf0c0000 - 00007fff`bf0d5000: 'C:\Windows\System32\resourcepolicyclient.dll', DllCharacteristics: 0, Timestamp: 162c5c4d, CheckSum: 23ce8
+  RVA 000045B8, 00007fff`c14f0000 - 00007fff`c1515000: 'C:\Windows\System32\profapi.dll', DllCharacteristics: 0, Timestamp: 2ae89bd4, CheckSum: 2e88e
+  RVA 00004624, 00007fff`bee10000 - 00007fff`bee47000: 'C:\Windows\System32\DXCore.dll', DllCharacteristics: 0, Timestamp: ca535bd, CheckSum: 41545
+  RVA 00004690, 00007fff`ba0f0000 - 00007fff`ba139000: 'C:\Windows\System32\directxdatabasehelper.dll', DllCharacteristics: 0, Timestamp: 3fedc0d4, CheckSum: 4ca23
+  RVA 000046FC, 00007fff`b37b0000 - 00007fff`b3881000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvldumdx.dll', DllCharacteristics: 0, Timestamp: 6b0a8531, CheckSum: dd7c5
+  RVA 00004768, 00007fff`bd820000 - 00007fff`bd852000: 'C:\Windows\System32\cryptnet.dll', DllCharacteristics: 0, Timestamp: 7daac69f, CheckSum: 41069
+  RVA 000047D4, 00007fff`c0e90000 - 00007fff`c0ee0000: 'C:\Windows\System32\wldp.dll', DllCharacteristics: 0, Timestamp: d47e322, CheckSum: 56d18
+  RVA 00004840, 00007fff`bd4d0000 - 00007fff`bd62a000: 'C:\Windows\System32\drvstore.dll', DllCharacteristics: 0, Timestamp: 3b849bfa, CheckSum: 15ecca
+  RVA 000048AC, 00007fff`c21b0000 - 00007fff`c21cf000: 'C:\Windows\System32\imagehlp.dll', DllCharacteristics: 0, Timestamp: 84fcf073, CheckSum: 2e026
+  RVA 00004918, 00007fff`c05f0000 - 00007fff`c0627000: 'C:\Windows\System32\rsaenh.dll', DllCharacteristics: 0, Timestamp: 3a5c1444, CheckSum: 44f0e
+  RVA 00004984, 00007fff`ac6c0000 - 00007fff`b3517000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvgpucomp64.dll', DllCharacteristics: 0, Timestamp: 6b0a8300, CheckSum: 6e88c9b
+  RVA 000049F0, 00007fff`abe30000 - 00007fff`abf8f000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\NvMemMapStoragex.dll', DllCharacteristics: 0, Timestamp: 6b0a84d1, CheckSum: 162f06
+  RVA 00004A5C, 00007fff`a62e0000 - 00007fff`abbbf000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvwgf2umx.dll', DllCharacteristics: 0, Timestamp: 6b0a84f6, CheckSum: 58bec85
+  RVA 00004AC8, 00007fff`41b60000 - 00007fff`41cd0000: 'C:\Windows\System32\nvspcap64.dll', DllCharacteristics: 0, Timestamp: 6adf5f62, CheckSum: 1724cf
+  RVA 00004B34, 00007fff`c07a0000 - 00007fff`c07d4000: 'C:\Windows\System32\ntmarta.dll', DllCharacteristics: 0, Timestamp: f264e279, CheckSum: 3ad64
+  RVA 00004BA0, 00007fff`8b810000 - 00007fff`8bf3a000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvppex.dll', DllCharacteristics: 0, Timestamp: 6b0a8384, CheckSum: 7412f1
+  RVA 00004C0C, 00007fff`bcb90000 - 00007fff`bcde5000: 'C:\Windows\System32\dcomp.dll', DllCharacteristics: 0, Timestamp: 6d468eb7, CheckSum: 262bf2
+  RVA 00004C78, 00007fff`beda0000 - 00007fff`bedcb000: 'C:\Windows\System32\dwmapi.dll', DllCharacteristics: 0, Timestamp: 674bec05, CheckSum: 2c37b
+  RVA 00004CE4, 00007fff`4fbb0000 - 00007fff`4fbc1000: 'C:\Windows\System32\xinput1_4.dll', DllCharacteristics: 0, Timestamp: acb6c3e9, CheckSum: 1849c
+  RVA 00004D50, 00007fff`c0c00000 - 00007fff`c0c26000: 'C:\Windows\System32\gpapi.dll', DllCharacteristics: 0, Timestamp: f55e9418, CheckSum: 2c4c3
+  RVA 00004DBC, 00007fff`c0100000 - 00007fff`c012d000: 'C:\Windows\System32\IPHLPAPI.DLL', DllCharacteristics: 0, Timestamp: 6e557212, CheckSum: 3bc1d
+  RVA 00004E28, 00007fff`bedd0000 - 00007fff`beddd000: 'C:\Windows\System32\winnsi.dll', DllCharacteristics: 0, Timestamp: cc07e461, CheckSum: 19a77
+  RVA 00004E94, 00007fff`c3c20000 - 00007fff`c3c29000: 'C:\Windows\System32\nsi.dll', DllCharacteristics: 0, Timestamp: 2e2bf45, CheckSum: 137d8
+  RVA 00004F00, 00007ffe`ee370000 - 00007ffe`ee4e6000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\_nvngx.dll', DllCharacteristics: 0, Timestamp: 6b0a83a8, CheckSum: 16b2a2
+  RVA 00004F6C, 00007fff`b4b70000 - 00007fff`b4bf9000: 'C:\Windows\System32\nvapi64.dll', DllCharacteristics: 0, Timestamp: 6b0a81f5, CheckSum: 9077b
+  RVA 00004FD8, 00007fff`b4030000 - 00007fff`b45ce000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvapi64_impl.dll', DllCharacteristics: 0, Timestamp: 6b0a814b, CheckSum: 56ff19
+  RVA 00005044, 00007ffe`b2590000 - 00007ffe`b5de5000: 'E:\Cornevai papka\ogsr\Radiophobia 3\bin_x64\nvngx_dlss.dll', DllCharacteristics: 0, Timestamp: 6a9860be, CheckSum: 383ca8e
+  RVA 000050B0, 00007ffe`beb70000 - 00007ffe`bef80000: 'C:\ProgramData\NVIDIA\NGX\models\dlisp\versions\20316160\files\160_E658703.bin', DllCharacteristics: 0, Timestamp: 67512b55, CheckSum: 3f16d0
+  RVA 0000511C, 00007ffe`be6d0000 - 00007ffe`beb6c000: 'C:\Windows\System32\nvcuda.dll', DllCharacteristics: 0, Timestamp: 6b0a81f7, CheckSum: 4a245e
+  RVA 00005188, 00007ffe`af750000 - 00007ffe`b2585000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\ngx-builtins\nvngx_dlssd.dll', DllCharacteristics: 0, Timestamp: 6a855020, CheckSum: 2e22307
+  RVA 000051F4, 00007fff`a5c20000 - 00007fff`a60cb000: 'C:\Program Files\NVIDIA Corporation\NvTelemetry\NvTelemetryAPI64.dll', DllCharacteristics: 0, Timestamp: 6a7a485f, CheckSum: 4ace72
+  RVA 00005260, 00007fff`c3250000 - 00007fff`c32c1000: 'C:\Windows\System32\ws2_32.dll', DllCharacteristics: 0, Timestamp: a5e3aefa, CheckSum: 7b40c
+  RVA 000052CC, 00007fff`69b30000 - 00007fff`6a637000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvcuda64.dll', DllCharacteristics: 0, Timestamp: 6b0a8d7e, CheckSum: ad756f
+  RVA 00005338, 00007fff`9a310000 - 00007fff`9a3c0000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvdxgdmal64.dll', DllCharacteristics: 0, Timestamp: 6b0a8127, CheckSum: b1985
+  RVA 000053A4, 00007fff`699b0000 - 00007fff`69b21000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvdiagclt64.dll', DllCharacteristics: 0, Timestamp: 6b0a8186, CheckSum: 17d228
+  RVA 00005410, 00007fff`68a70000 - 00007fff`699ae000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\nvobjectloader64.dll', DllCharacteristics: 0, Timestamp: 6b0a834d, CheckSum: f40c92
+  RVA 0000547C, 00007fff`ac350000 - 00007fff`ac6b4000: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\Display.NvContainer\NvMessageBus.dll', DllCharacteristics: 0, Timestamp: 696f57f3, CheckSum: 369464
+  RVA 000054E8, 00007fff`ba4d0000 - 00007fff`ba53b000: 'C:\Program Files\NVIDIA Corporation\NvTelemetry\NvTelemetryBridge64.dll', DllCharacteristics: 0, Timestamp: 6a7a485d, CheckSum: 6b713
+  RVA 00005554, 00007fff`bb2a0000 - 00007fff`bb3a8000: 'C:\Windows\System32\propsys.dll', DllCharacteristics: 0, Timestamp: d0ac3f32, CheckSum: 119838
+  RVA 000055C0, 00007fff`bd780000 - 00007fff`bd817000: 'C:\Windows\System32\apphelp.dll', DllCharacteristics: 0, Timestamp: 802a9db3, CheckSum: a812c
+  RVA 0000562C, 00007fff`b7510000 - 00007fff`b764f000: 'C:\Windows\System32\Windows.System.Launcher.dll', DllCharacteristics: 0, Timestamp: 71236cdc, CheckSum: 14dc43
+  RVA 00005698, 00007fff`bbea0000 - 00007fff`bbf33000: 'C:\Windows\System32\msvcp110_win.dll', DllCharacteristics: 0, Timestamp: 3bcb53a2, CheckSum: 9df9f
+  RVA 00005704, 00007fff`b74f0000 - 00007fff`b750a000: 'C:\Windows\System32\windows.staterepositorycore.dll', DllCharacteristics: 0, Timestamp: b32f12b1, CheckSum: 292eb
+  RVA 00005770, 00007fff`93870000 - 00007fff`93898000: 'C:\Windows\System32\edputil.dll', DllCharacteristics: 0, Timestamp: 21215c28, CheckSum: 3220e
+  RVA 000057DC, 00007fff`a4120000 - 00007fff`a420b000: 'C:\Windows\System32\Windows.StateRepositoryPS.dll', DllCharacteristics: 0, Timestamp: 789b3ae4, CheckSum: f2301
+  RVA 00005848, 00007fff`b74b0000 - 00007fff`b74ed000: 'C:\Windows\System32\windows.staterepositoryclient.dll', DllCharacteristics: 0, Timestamp: 120da7c5, CheckSum: 4b506
+  RVA 000058B4, 00007fff`9d590000 - 00007fff`9d82c000: 'C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.6060_none_2712eda17382d24b\comctl32.dll', DllCharacteristics: 0, Timestamp: 111a1e68, CheckSum: 2a3bb4
+  RVA 00005920, 00007fff`b4970000 - 00007fff`b4b65000: 'C:\Windows\System32\urlmon.dll', DllCharacteristics: 0, Timestamp: 6c0c4b60, CheckSum: 1eda0d
+  RVA 0000598C, 00007fff`b45d0000 - 00007fff`b488f000: 'C:\Windows\System32\iertutil.dll', DllCharacteristics: 0, Timestamp: eebe3434, CheckSum: 2cdaeb
+  RVA 000059F8, 00007fff`b4890000 - 00007fff`b48b8000: 'C:\Windows\System32\srvcli.dll', DllCharacteristics: 0, Timestamp: 4f9262a6, CheckSum: 23d1a
+  RVA 00005A64, 00007fff`c0040000 - 00007fff`c004c000: 'C:\Windows\System32\netutils.dll', DllCharacteristics: 0, Timestamp: eeaa3672, CheckSum: 1a53c
+  RVA 00005AD0, 00007fff`94090000 - 00007fff`940a6000: 'C:\Windows\System32\virtdisk.dll', DllCharacteristics: 0, Timestamp: f04b6d86, CheckSum: 1b30a
+  RVA 00005B3C, 00007fff`94070000 - 00007fff`9408d000: 'C:\Windows\System32\smartscreenps.dll', DllCharacteristics: 0, Timestamp: 361eb115, CheckSum: 1f6d4
+  RVA 00005BA8, 00007fff`8fff0000 - 00007fff`90077000: 'C:\Windows\System32\shdocvw.dll', DllCharacteristics: 0, Timestamp: 87f006c0, CheckSum: 880d8
+  RVA 00005C14, 00007fff`be090000 - 00007fff`be1bc000: 'C:\Windows\System32\winhttp.dll', DllCharacteristics: 0, Timestamp: fe7ba3fc, CheckSum: 13f156
+  RVA 00005C80, 00007fff`b3a00000 - 00007fff`b402d000: 'C:\Windows\System32\OneCoreUAPCommonProxyStub.dll', DllCharacteristics: 0, Timestamp: 8700df9c, CheckSum: 643c80
+  RVA 00005CEC, 00007fff`97b90000 - 00007fff`97c65000: 'C:\Windows\System32\twinui.appcore.dll', DllCharacteristics: 0, Timestamp: 8e5affe, CheckSum: de117
+  RVA 00005D58, 00007fff`b9f80000 - 00007fff`ba096000: 'C:\Windows\System32\MrmCoreR.dll', DllCharacteristics: 0, Timestamp: a2ad4a84, CheckSum: 1255cb
+  RVA 00005DC4, 00007fff`baa10000 - 00007fff`baa42000: 'C:\Windows\System32\BCP47mrm.dll', DllCharacteristics: 0, Timestamp: a4ad5350, CheckSum: 430f7
+  RVA 00005E30, 00007fff`b9b80000 - 00007fff`b9cfe000: 'C:\Windows\System32\Windows.UI.dll', DllCharacteristics: 0, Timestamp: 7bfc2a05, CheckSum: 18e4cd
+  RVA 00005E9C, 00007fff`bb940000 - 00007fff`bb957000: 'C:\Windows\System32\usermgrcli.dll', DllCharacteristics: 0, Timestamp: 9f158929, CheckSum: 223b9
+  RVA 00005F08, 00007fff`a4000000 - 00007fff`a4112000: 'C:\Windows\System32\daxexec.dll', DllCharacteristics: 0, Timestamp: 3bb46e88, CheckSum: 11909e
+  RVA 00005F74, 00007fff`c0c60000 - 00007fff`c0c88000: 'C:\Windows\System32\userenv.dll', DllCharacteristics: 0, Timestamp: 29678987, CheckSum: 31c1c
+  RVA 00005FE0, 00007fff`a3900000 - 00007fff`a3944000: 'C:\Windows\System32\container.dll', DllCharacteristics: 0, Timestamp: aa00a5f5, CheckSum: 4ab5e
+  RVA 0000604C, 00007fff`a3540000 - 00007fff`a355f000: 'C:\Windows\System32\licensemanagerapi.dll', DllCharacteristics: 0, Timestamp: 2b361db6, CheckSum: 27fb9
+  RVA 000060B8, 00007fff`a2400000 - 00007fff`a2460000: 'C:\Windows\System32\capauthz.dll', DllCharacteristics: 0, Timestamp: 6df87d34, CheckSum: 6348c
+  RVA 00006124, 00007fff`a33a0000 - 00007fff`a33be000: 'C:\Windows\System32\mpr.dll', DllCharacteristics: 0, Timestamp: 63a31d27, CheckSum: 2224d
+  RVA 00006190, 00007fff`a24d0000 - 00007fff`a2582000: 'C:\Windows\System32\OneCoreCommonProxyStub.dll', DllCharacteristics: 0, Timestamp: b227b2b8, CheckSum: bfc50
+  RVA 000061FC, 00007fff`99c00000 - 00007fff`99c14000: 'C:\Windows\System32\execmodelproxy.dll', DllCharacteristics: 0, Timestamp: 563df667, CheckSum: 1e619
+  RVA 00006268, 00007fff`a33c0000 - 00007fff`a34bb000: 'C:\Windows\System32\Windows.ApplicationModel.dll', DllCharacteristics: 0, Timestamp: af6ffc33, CheckSum: 102aaf
+Stream 3: type UnloadedModuleListStream (14), size 0000009C, RVA 000062D4
+  6 unloaded modules
+  RVA 000062E0, 00007fff`baa90000 - 00007fff`babda000: 'AppxDeploymentClient.dll'
+  RVA 000062F8, 00007fff`baa90000 - 00007fff`babda000: 'AppxDeploymentClient.dll'
+  RVA 00006310, 00007fff`9a800000 - 00007fff`9a806000: 'StartAllBackLoaderX64.dll'
+  RVA 00006328, 00007fff`9a800000 - 00007fff`9a806000: 'StartAllBackLoaderX64.dll'
+  RVA 00006340, 00007ffe`ee1c0000 - 00007ffe`ee362000: 'vulkan-1.dll'
+  RVA 00006358, 00007ffe`bddc0000 - 00007ffe`be6c9000: 'nvngx_dlssg.dll'
+Stream 4: type TokenInformationStream (19), size 000003D0, RVA 00006370
+  1 Tokens
+    Token 50d0 for 19012
+Stream 5: type MemoryListStream (5), size 00002674, RVA 0002697A
+  615 memory ranges
+  range#    RVA      Address             Size
+       0 00028FEE    00000009`6ed37000   00000000`00054000
+       1 0007CFEE    00000216`800e13c0   00000000`00000840
+       2 0007D82E    00000218`7f0c11c0   00000000`000004d8
+       3 0007DD06    0000018f`447ff340   00000000`00000520
+       4 0007E226    00000009`7ba1f980   00000000`000000d8
+       5 0007E2FE    0000018f`4d402301   00000000`000005e7
+       6 0007E8E5    0000018f`4d403d30   00000000`00000400
+       7 0007ECE5    0000018f`4d404380   00000000`0000015e
+       8 0007EE43    0000018f`4d404e01   00000000`00000c3b
+       9 0007FA7E    0000018f`4d407c00   00000000`00000410
+      10 0007FE8E    00000190`4baebd00   00000000`00000400
+      11 0008028E    00000009`71dff860   00000000`000000d8
+      12 00080366    00000190`4baec180   00000000`00000400
+      13 00080766    00000216`81bd9b00   00000000`00000400
+      14 00080B66    0000018f`4d40d7b0   00000000`00000640
+      15 000811A6    00000009`6ed8d000   00000000`00012000
+      16 000931A6    00000009`7861fb60   00000000`000000d8
+      17 0009327E    00000218`3bf74008   00000000`00000400
+      18 0009367E    0000018f`f365a430   00000000`00000400
+      19 00093A7E    0000018f`4d413000   00000000`000003b0
+      20 00093E2E    0000018f`4d4134c0   00000000`00000700
+      21 0009452E    0000018f`4d413e80   00000000`00000400
+      22 0009492E    00000216`86ae2f00   00000000`00000400
+      23 00094D2E    00000009`6eda1000   00000000`00008000
+      24 0009CD2E    00000216`8704fdd4   00000000`0000050c
+      25 0009D23A    00000191`1bc9d0d0   00000000`00000400
+      26 0009D63A    00000009`7aa1f500   00000000`000000d8
+      27 0009D712    0000018f`993523b0   00000000`00000680
+      28 0009DD92    00000009`6edab000   00000000`00004000
+      29 000A1D92    00000218`677ffe28   00000000`00000400
+      30 000A2192    00000009`7c6df720   00000000`000000e8
+      31 000A227A    00000009`70dff4f0   00000000`000000d8
+      32 000A2352    00000009`6edb3000   00000000`00010000
+      33 000B2352    00000218`667e07c0   00000000`00000400
+      34 000B2752    0000018f`9935f488   00000000`00000400
+      35 000B2B52    0000018f`f78e7290   00000000`000005e0
+      36 000B3132    00000009`7761f960   00000000`000000d8
+      37 000B320A    0000018f`f78e7a70   00000000`00000400
+      38 000B360A    00000218`77a81580   00000000`000004d8
+      39 000B3AE2    0000018f`f78e8550   00000000`00000400
+      40 000B3EE2    0000018f`4d270000   00000000`00000300
+      41 000B41E2    0000018f`f78ecfc0   00000000`00000400
+      42 000B45E2    0000018f`4d43db20   00000000`00000400
+      43 000B49E2    0000018f`4d43e9e0   00000000`00000600
+      44 000B4FE2    0000018f`4d27396c   00000000`00000400
+      45 000B53E2    00000216`86773200   00000000`00000430
+      46 000B5812    0000018f`4ff55ff0   00000000`00000970
+      47 000B6182    0000018f`981794a0   00000000`00000400
+      48 000B6582    0000018f`4d443530   00000000`00000470
+      49 000B69F2    00000218`4fd5db00   00000000`00000400
+      50 000B6DF2    00000009`6edc5000   00000000`00004000
+      51 000BADF2    0000018f`98180b60   00000000`00000400
+      52 000BB1F2    00000009`7eadf6f0   00000000`000000d8
+      53 000BB2CA    00000009`731ff750   00000000`000000d8
+      54 000BB3A2    0000018f`f2a02530   00000000`00000470
+      55 000BB812    00000009`6edcb000   00000000`0000c000
+      56 000C7812    0000018f`993773a0   00000000`00000400
+      57 000C7C12    00000191`02387340   00000000`00000400
+      58 000C8012    0000018f`fc464050   00000000`00010000
+      59 000D8012    00000009`79a1fbf0   00000000`000000d8
+      60 000D80EA    0000018f`52e0ff01   00000000`00000577
+      61 000D8661    00007fff`c4550e04   00000000`000001a0
+      62 000D8801    00007fff`c45518d4   00000000`00000100
+      63 000D8901    00007fff`c4552c94   00000000`00000100
+      64 000D8A01    00007fff`c4554974   00000000`00000160
+      65 000D8B61    0000018f`4d458130   00000000`00001a60
+      66 000DA5C1    0000018f`4d45a020   00000000`00000820
+      67 000DADE1    0000018f`52e19eb0   00000000`00000400
+      68 000DB1E1    0000018f`4d45c610   00000000`000004c0
+      69 000DB6A1    0000018f`42ba3fc8   00000000`00000400
+      70 000DBAA1    0000018f`99386940   00000000`00000400
+      71 000DBEA1    0000018f`4d45dcc0   00000000`00000400
+      72 000DC2A1    00000009`7661fa60   00000000`000000d8
+      73 000DC379    0000018f`42ba5050   00000000`00000188
+      74 000DC501    0000018f`42ba55f0   00000000`00000188
+      75 000DC689    0000018f`4d45eb98   00000000`00000400
+      76 000DCA89    0000018f`42ba6310   00000000`00000188
+      77 000DCC11    0000018f`42ba66d0   00000000`00000188
+      78 000DCD99    00000218`771b0e00   00000000`00000400
+      79 000DD199    0000018f`995555b0   00000000`00000400
+      80 000DD599    0000018f`4cefe050   00000000`00000188
+      81 000DD721    0000018f`4cefe230   00000000`00000188
+      82 000DD8A9    0000018f`4cefe5f0   00000000`00000188
+      83 000DDA31    0000018f`4cefe7d0   00000000`00000188
+      84 000DDBB9    0000018f`4cefe9b0   00000000`00000188
+      85 000DDD41    0000018f`4cefeb90   00000000`00000188
+      86 000DDEC9    0000018f`4cefed70   00000000`00000188
+      87 000DE051    0000018f`4cefef50   00000000`00000188
+      88 000DE1D9    0000018f`4ceff130   00000000`00000188
+      89 000DE361    0000018f`4ceff310   00000000`00000188
+      90 000DE4E9    0000018f`4ceff4f0   00000000`00000188
+      91 000DE671    0000018f`4ceff6d0   00000000`00000188
+      92 000DE7F9    0000018f`4ceffa90   00000000`00000188
+      93 000DE981    0000018f`4ceffc70   00000000`00000188
+      94 000DEB09    0000018f`4d462778   00000000`000007b8
+      95 000DF2C1    0000018f`fc476050   00000000`00002000
+      96 000E12C1    0000018f`9938d250   00000000`00000400
+      97 000E16C1    0000018f`52e23000   00000000`000009c8
+      98 000E2089    0000018f`52e23d00   00000000`00000400
+      99 000E2489    0000018f`52e24610   00000000`00000400
+     100 000E2889    00000009`755ff9b8   00000000`00000400
+     101 000E2C89    0000018f`52e24eb0   00000000`00000400
+     102 000E3089    0000018f`4d466000   00000000`000007b0
+     103 000E3839    0000018f`fc47a050   00000000`00002000
+     104 000E5839    0000018f`4d466b00   00000000`00000610
+     105 000E5E49    00000191`198f7f00   00000000`00000400
+     106 000E6249    0000018f`45df0f50   00000000`00000400
+     107 000E6649    00000191`198f8a40   00000000`000006d0
+     108 000E6D19    0000018f`456c6eb0   00000000`00000400
+     109 000E7119    0000018f`52e2ae48   00000000`00000480
+     110 000E7599    00000190`115f27b0   00000000`00000432
+     111 000E79CB    00000216`801505e0   00000000`00000400
+     112 000E7DCB    0000018f`4d46feb0   00000000`00000630
+     113 000E83FB    00000218`67f71800   00000000`00000420
+     114 000E881B    00000218`67f71d20   00000000`00000400
+     115 000E8C1B    0000018f`4d471a00   00000000`00000730
+     116 000E934B    00000218`67f72ae0   00000000`00000400
+     117 000E974B    00000009`721ff840   00000000`000000d8
+     118 000E9823    0000018f`f83ea750   00000000`00000400
+     119 000E9C23    00000218`67f74f00   00000000`000004d0
+     120 000EA0F3    0000018f`f83eabb8   00000000`00000400
+     121 000EA4F3    00000218`67f757e0   00000000`00000870
+     122 000EAD63    00000218`773911c0   00000000`000004d8
+     123 000EB23B    0000018f`478eb6c0   00000000`00000d30
+     124 000EBF6B    00000218`67f77340   00000000`000004d0
+     125 000EC43B    00000009`75611000   00000000`00000300
+     126 000EC73B    00000218`67f77840   00000000`000004d0
+     127 000ECC0B    00000218`67f77d40   00000000`000004d0
+     128 000ED0DB    00000191`0fcdff00   00000000`00000100
+     129 000ED1DB    00000009`78a1fa40   00000000`000000d8
+     130 000ED2B3    00000218`67f78ec0   00000000`000004d0
+     131 000ED783    00000218`67f797a0   00000000`00000400
+     132 000EDB83    0000018f`ba357f00   00000000`00000400
+     133 000EDF83    00000218`67f7af60   00000000`00000400
+     134 000EE383    0000018f`478f14b0   00000000`00000400
+     135 000EE783    00000218`67f7cd40   00000000`00000890
+     136 000EF013    0000018f`4f134a70   00000000`00000410
+     137 000EF423    0000018f`993a6330   00000000`00000400
+     138 000EF823    00000218`67f7dec0   00000000`000004d0
+     139 000EFCF3    0000018f`478f3a00   00000000`00000400
+     140 000F00F3    00000218`67f7e8e0   00000000`00000400
+     141 000F04F3    0000018f`478f4ab0   00000000`00000410
+     142 000F0903    0000018f`4d47f810   00000000`00000400
+     143 000F0D03    0000018f`f822a0d0   00000000`00000400
+     144 000F1103    0000018f`4d481ef0   00000000`00000410
+     145 000F1513    0000018f`99577050   00000000`00002000
+     146 000F3513    00000009`7561cf78   00000000`00000100
+     147 000F3613    0000018f`4d482bb0   00000000`00000410
+     148 000F3A23    0000018f`4d64e5d4   00000000`00000400
+     149 000F3E23    0000018f`4d483570   00000000`000004d0
+     150 000F42F3    0000018f`4f13b0c0   00000000`00000400
+     151 000F46F3    00000218`7ffa1940   00000000`00000400
+     152 000F4AF3    0000018f`4befe050   00000000`00000188
+     153 000F4C7B    0000018f`4befe230   00000000`00000188
+     154 000F4E03    0000018f`4befe410   00000000`00000188
+     155 000F4F8B    0000018f`4befe5f0   00000000`00000188
+     156 000F5113    0000018f`4befe7d0   00000000`00000188
+     157 000F529B    0000018f`4befe9b0   00000000`00000188
+     158 000F5423    0000018f`4befeb90   00000000`00000188
+     159 000F55AB    0000018f`4befed70   00000000`00000188
+     160 000F5733    0000018f`4befef50   00000000`00000188
+     161 000F58BB    0000018f`4beff130   00000000`00000188
+     162 000F5A43    0000018f`4beff310   00000000`00000188
+     163 000F5BCB    0000018f`4beff4f0   00000000`00000188
+     164 000F5D53    0000018f`4beff6d0   00000000`00000188
+     165 000F5EDB    0000018f`4beff8b0   00000000`00000188
+     166 000F6063    0000018f`4beffa90   00000000`00000188
+     167 000F61EB    0000018f`4beffc70   00000000`00000188
+     168 000F6373    0000018f`993b7f00   00000000`000004d8
+     169 000F684B    0000018f`993b84c8   00000000`00000400
+     170 000F6C4B    00000191`19921900   00000000`00000400
+     171 000F704B    00000191`19922340   00000000`00000670
+     172 000F76BB    00000009`7ae1f9c0   00000000`000000d8
+     173 000F7793    0000018f`5119c998   00000000`00000400
+     174 000F7B93    0000018f`52e560a0   00000000`00000400
+     175 000F7F93    00000009`7cadf700   00000000`000000d8
+     176 000F806B    00000009`711ffc00   00000000`000000d8
+     177 000F8143    0000018f`52e59940   00000000`00000400
+     178 000F8543    0000018f`52e59de8   00000000`00000400
+     179 000F8943    0000018f`5272c1b0   00000000`00000400
+     180 000F8D43    0000018f`511a3fd0   00000000`00000400
+     181 000F9143    0000018f`5272efe0   00000000`00000400
+     182 000F9543    00000190`639d2220   00000000`00000400
+     183 000F9943    00000009`77a1fc20   00000000`000000d8
+     184 000F9A1B    00000190`12f493b0   00000000`00000400
+     185 000F9E1B    0000018f`52733cd0   00000000`00002000
+     186 000FBE1B    00000216`81545370   00000000`00000400
+     187 000FC21B    0000018f`52e63f70   00000000`000007e0
+     188 000FC9FB    0000018f`527383d8   00000000`00000410
+     189 000FCE0B    0000018f`527388e8   00000000`00000410
+     190 000FD21B    0000018f`52739701   00000000`00000400
+     191 000FD61B    0000018f`42f879b0   00000000`00000188
+     192 000FD7A3    0000018f`42f87d70   00000000`00000188
+     193 000FD92B    00000190`5f5a81a0   00000000`00000400
+     194 000FDD2B    0000018f`42f88130   00000000`00000188
+     195 000FDEB3    0000018f`42f884f0   00000000`00000188
+     196 000FE03B    00000218`68341940   00000000`00000400
+     197 000FE43B    0000018f`42f888b0   00000000`00000188
+     198 000FE5C3    00000218`683429a0   00000000`00000400
+     199 000FE9C3    00000218`68343600   00000000`000004d0
+     200 000FEE93    00000190`ffffff00   00000000`00000404
+     201 000FF297    0000018f`993d76e0   00000000`00002000
+     202 00101297    00000191`00000e88   00000000`00000400
+     203 00101697    0000018f`993d9d20   00000000`00000430
+     204 00101AC7    00000009`7eedf520   00000000`000000d8
+     205 00101B9F    0000018f`00000000   00000000`00000719
+     206 001022B8    00000009`735ff780   00000000`000000d8
+     207 00102390    0000018f`42bfdf40   00000000`00000410
+     208 001027A0    0000018f`993e04d0   00000000`00002350
+     209 00104AF0    0000018f`9bd2a050   00000000`00012000
+     210 00116AF0    00000009`79e1f8e0   00000000`000000d8
+     211 00116BC8    0000018f`00007eff   00000000`00000400
+     212 00116FC8    0000018f`47766050   00000000`00004000
+     213 0011AFC8    0000018f`51c8a7e0   00000000`00002000
+     214 0011CFC8    0000018f`52751850   00000000`00000400
+     215 0011D3C8    00000009`701ff452   00000000`000000c6
+     216 0011D48E    0000018f`4776c050   00000000`00006000
+     217 0012348E    0000018f`4c9fe050   00000000`00000188
+     218 00123616    0000018f`4c9fe230   00000000`00000188
+     219 0012379E    0000018f`4c9fe410   00000000`00000188
+     220 00123926    0000018f`4c9fe5f0   00000000`00000188
+     221 00123AAE    0000018f`4c9fe7d0   00000000`00000188
+     222 00123C36    0000018f`4c9fe9b0   00000000`00000188
+     223 00123DBE    0000018f`4c9feb90   00000000`00000188
+     224 00123F46    0000018f`4c9fed70   00000000`00000188
+     225 001240CE    0000018f`4c9fef50   00000000`00000188
+     226 00124256    0000018f`4c9ff130   00000000`00000188
+     227 001243DE    0000018f`4c9ff310   00000000`00000188
+     228 00124566    0000018f`4c9ff4f0   00000000`00000188
+     229 001246EE    0000018f`4c9ff6d0   00000000`00000188
+     230 00124876    0000018f`4c9ff8b0   00000000`00000188
+     231 001249FE    0000018f`4c9ffa90   00000000`00000188
+     232 00124B86    0000018f`4c9ffc70   00000000`00000188
+     233 00124D0E    00000009`76a1fbf0   00000000`000000d8
+     234 00124DE6    0000018f`47774050   00000000`00002000
+     235 00126DE6    0000018f`45abd640   00000000`00000400
+     236 001271E6    0000018f`4d4cb6f0   00000000`00000400
+     237 001275E6    0000018f`9bd3e050   00000000`00006000
+     238 0012D5E6    0000018f`4ffe0f40   00000000`00000400
+     239 0012D9E6    00000216`801aff08   00000000`00000400
+     240 0012DDE6    0000018f`47778050   00000000`0000a000
+     241 00137DE6    00000191`4d13ff00   00000000`00000400
+     242 001381E6    0000018f`52e93640   00000000`000005f0
+     243 001387D6    0000018f`9bd46050   00000000`00002000
+     244 0013A7D6    0000018f`52e94140   00000000`00000400
+     245 0013ABD6    00000216`801b8680   00000000`00000400
+     246 0013AFD6    0000018f`4ffed350   00000000`000004d0
+     247 0013B4A6    0000018f`4ffed890   00000000`00000410
+     248 0013B8B6    00000009`7be8f940   00000000`000000d8
+     249 0013B98E    0000018f`525a0000   00000000`00000300
+     250 0013BC8E    00000191`047f9750   00000000`00000400
+     251 0013C08E    00000009`7dedf680   00000000`000000b8
+     252 0013C146    00000009`725ff490   00000000`000000d8
+     253 0013C21E    0000018f`4d310000   00000000`00000940
+     254 0013CB5E    0000018f`4d311250   00000000`00000540
+     255 0013D09E    0000018f`9923a860   00000000`00000400
+     256 0013D49E    00000216`801bff00   00000000`00000448
+     257 0013D8E6    0000018f`511e4000   00000000`00000400
+     258 0013DCE6    0000018f`473f0920   00000000`000006e0
+     259 0013E3C6    0000018f`4d3122c0   00000000`00000510
+     260 0013E8D6    0000018f`4fff1e00   00000000`00000400
+     261 0013ECD6    00000216`86644cb0   00000000`00000400
+     262 0013F0D6    00000216`8157ff00   00000000`00000584
+     263 0013F65A    0000018f`4d313300   00000000`00000400
+     264 0013FA5A    00000216`90605900   00000000`00000518
+     265 0013FF72    0000018f`47955ad0   00000000`00000410
+     266 00140382    00000009`78e1f710   00000000`000000d8
+     267 0014045A    00000218`607a0540   00000000`00000400
+     268 0014085A    00000218`607a0a40   00000000`00000758
+     269 00140FB2    0000018f`4fff7220   00000000`00000400
+     270 001413B2    00000217`ffffff00   00000000`00000100
+     271 001414B2    00000009`6f1fb350   00000000`00000408
+     272 001418BA    00000218`607a3740   00000000`00000400
+     273 00141CBA    0000018f`99244d00   00000000`00000400
+     274 001420BA    0000018f`4fffbe90   00000000`00000400
+     275 001424BA    00000218`607a5f60   00000000`00000400
+     276 001428BA    0000018f`52ea72e0   00000000`00004010
+     277 001468CA    0000018f`45ca6cf0   00000000`000005f0
+     278 00146EBA    00000218`607a7200   00000000`000004d8
+     279 00147392    0000018f`995df040   00000000`0000e000
+     280 00155392    0000018f`fc4fea20   00000000`000004d8
+     281 0015586A    0000018f`473fe050   00000000`00000188
+     282 001559F2    0000018f`473fe230   00000000`00000188
+     283 00155B7A    0000018f`473fe410   00000000`00000188
+     284 00155D02    0000018f`473fe5f0   00000000`00000188
+     285 00155E8A    0000018f`473fe7d0   00000000`00000188
+     286 00156012    0000018f`473fe9b0   00000000`00000188
+     287 0015619A    0000018f`473feb90   00000000`00000188
+     288 00156322    0000018f`473fed70   00000000`00000188
+     289 001564AA    00000218`607a9f00   00000000`00000400
+     290 001568AA    0000018f`473ff130   00000000`00000188
+     291 00156A32    0000018f`473ff310   00000000`00000188
+     292 00156BBA    0000018f`473ff4f0   00000000`00000188
+     293 00156D42    0000018f`52eab6b0   00000000`00000408
+     294 0015714A    00000218`4c0fd380   00000000`00000400
+     295 0015754A    0000018f`473ff8b0   00000000`00000188
+     296 001576D2    0000018f`473ffa90   00000000`00000188
+     297 0015785A    0000018f`473ffc70   00000000`00000188
+     298 001579E2    0000018f`52eabe00   00000000`00000400
+     299 00157DE2    00000218`607ad4c0   00000000`000004d8
+     300 001582BA    0000018f`4d4f00b0   00000000`00000d70
+     301 0015902A    0000018f`4b10ae00   00000000`00000490
+     302 001594BA    00000216`902806c0   00000000`00000400
+     303 001598BA    00000216`90281380   00000000`00000400
+     304 00159CBA    00000216`90281ac0   00000000`00000400
+     305 0015A0BA    0000018f`4d4f29d0   00000000`00000408
+     306 0015A4C2    00000216`90282380   00000000`00000400
+     307 0015A8C2    00000218`3fd5e670   00000000`00000400
+     308 0015ACC2    00000216`90282b60   00000000`00000400
+     309 0015B0C2    00000216`90282fc0   00000000`00000400
+     310 0015B4C2    00000216`90285100   00000000`00000ae0
+     311 0015BFA2    0000018f`42fd4400   00000000`00000400
+     312 0015C3A2    00000216`90286020   00000000`00000400
+     313 0015C7A2    00000218`3f7fff00   00000000`00000400
+     314 0015CBA2    00000216`90286c40   00000000`00000400
+     315 0015CFA2    00000218`77b41d00   00000000`000004d8
+     316 0015D47A    00000216`902871a0   00000000`00000620
+     317 0015DA9A    00000216`90288060   00000000`00000400
+     318 0015DE9A    00000216`902884a0   00000000`00000480
+     319 0015E31A    0000018f`4d4f9490   00000000`00000400
+     320 0015E71A    00000216`90288d00   00000000`00000400
+     321 0015EB1A    0000018f`42fd83e0   00000000`00000400
+     322 0015EF1A    00000009`7b21f4c0   00000000`000000d8
+     323 0015EFF2    0000018f`4d4facb0   00000000`000006b0
+     324 0015F6A2    00000216`9028a600   00000000`00000400
+     325 0015FAA2    00000216`9028b480   00000000`00000400
+     326 0015FEA2    0000018f`47ed5350   00000000`00000400
+     327 001602A2    00000216`9028d140   00000000`00000400
+     328 001606A2    00000216`9028df20   00000000`00000400
+     329 00160AA2    00000218`75200680   00000000`00000400
+     330 00160EA2    0000018f`47ed69d0   00000000`00000400
+     331 001612A2    00000216`9028ea00   00000000`00000400
+     332 001616A2    00000216`9028eee0   00000000`00000400
+     333 00161AA2    00000218`75201940   00000000`00000400
+     334 00161EA2    00000216`9028fa60   00000000`00000400
+     335 001622A2    0000018f`4d501f00   00000000`00000400
+     336 001626A2    00000009`715ffa00   00000000`000000d8
+     337 0016277A    00000190`112f34e0   00000000`00000400
+     338 00162B7A    0000018f`527972b0   00000000`00000530
+     339 001630AA    0000018f`52797d30   00000000`00000470
+     340 0016351A    0000018f`527982d0   00000000`00002db0
+     341 001662CA    0000018f`52ec6f00   00000000`000004b8
+     342 00166782    0000018f`52ec77e0   00000000`00000548
+     343 00166CCA    00000218`76231bc0   00000000`000004d8
+     344 001671A2    00000009`77e1f940   00000000`000000d8
+     345 0016727A    0000018f`52ec8150   00000000`00000400
+     346 0016767A    0000018f`5279ca70   00000000`00000410
+     347 00167A8A    00000218`3f9e0620   00000000`00000400
+     348 00167E8A    0000018f`4d50d380   00000000`00000478
+     349 00168302    0000018f`5279e0f0   00000000`00000410
+     350 00168712    0000018f`42febf28   00000000`00000400
+     351 00168B12    0000018f`4d50d8a0   00000000`00000be8
+     352 001696FA    00000216`90634140   00000000`00000400
+     353 00169AFA    0000018f`42fec360   00000000`00000400
+     354 00169EFA    0000018f`4d511bd0   00000000`00000430
+     355 0016A32A    0000018f`4d513ea8   00000000`00000458
+     356 0016A782    00000218`3f9e9cc0   00000000`00000400
+     357 0016AB82    00000190`15e68f80   00000000`00000400
+     358 0016AF82    0000018f`ba22bfe0   00000000`000004d0
+     359 0016B452    0000018f`c2ff8050   00000000`000004c0
+     360 0016B912    0000018f`ba22c520   00000000`000004d0
+     361 0016BDE2    0000018f`98084910   00000000`00000400
+     362 0016C1E2    00000190`15e6c5c0   00000000`00000a90
+     363 0016CC72    00000009`7f2dfb08   00000000`000000a0
+     364 0016CD12    00000009`739ff9d0   00000000`000000d8
+     365 0016CDEA    00000009`7a21fc80   00000000`000000d8
+     366 0016CEC2    0000018f`4b13e030   00000000`00000400
+     367 0016D2C2    0000018f`98090720   00000000`00000408
+     368 0016D6CA    0000018f`98091f18   00000000`00000400
+     369 0016DACA    0000018f`527bb4b0   00000000`00002000
+     370 0016FACA    0000018f`98095090   00000000`00002000
+     371 00171ACA    00000009`705ff280   00000000`00000128
+     372 00171BF2    0000018f`98097be0   00000000`00000408
+     373 00171FFA    0000018f`98098410   00000000`00000428
+     374 00172422    00000009`76e1f6a0   00000000`000000d8
+     375 001724FA    0000018f`4d530050   00000000`000005d8
+     376 00172AD2    0000018f`4d530720   00000000`000004a8
+     377 00172F7A    0000018f`4d531280   00000000`000004c0
+     378 0017343A    0000018f`0007ff01   00000000`00000400
+     379 0017383A    0000018f`527c4050   00000000`00000400
+     380 00173C3A    0000018f`527c54f0   00000000`00000400
+     381 0017403A    0000018f`9809f1c0   00000000`00002000
+     382 0017603A    0000018f`527c8ce0   00000000`00000400
+     383 0017643A    0000018f`f2af0c80   00000000`00000400
+     384 0017683A    00000218`866a75c0   00000000`00000400
+     385 00176C3A    00000218`866a7e80   00000000`000004d0
+     386 0017710A    0000018f`980a6b80   00000000`00004010
+     387 0017B11A    00000218`866a97a0   00000000`00000400
+     388 0017B51A    00000191`38b00000   00000000`00000340
+     389 0017B85A    0000018f`45cfc560   00000000`00000400
+     390 0017BC5A    0000018f`47287360   00000000`00000400
+     391 0017C05A    00000191`38b01f00   00000000`00000710
+     392 0017C76A    00000191`38b034a0   00000000`000007a8
+     393 0017CF12    00007fff`c15cad04   00000000`00000100
+     394 0017D012    00000009`7e2dfba9   00000000`0000002f
+     395 0017D041    00000009`729ff990   00000000`000000d8
+     396 0017D119    0000018f`42ac2a40   00000000`00000400
+     397 0017D519    0000018f`4d1b0be0   00000000`0000005a
+     398 0017D573    00000009`6ecfc000   00000000`00000690
+     399 0017DC03    0000018f`47290488   00000000`00000400
+     400 0017E003    0000018f`4d1b2130   00000000`00000400
+     401 0017E403    00000009`6ecfd000   00000000`00002000
+     402 00180403    00000009`7921f4c0   00000000`000000d8
+     403 001804DB    0000018f`992a92b0   00000000`00000400
+     404 001808DB    00000191`38b0e224   00000000`00000400
+     405 00180CDB    0000018f`527ddc00   00000000`00000400
+     406 001810DB    00000191`38b0ef00   00000000`000006d4
+     407 001817AF    00000191`38b0fb88   00000000`00000778
+     408 00181F27    0000018f`45b43000   00000000`00000340
+     409 00182267    00000191`38b13000   00000000`00000340
+     410 001825A7    0000018f`45b438a0   00000000`00000400
+     411 001829A7    0000018f`980bcb30   00000000`000009c0
+     412 00183367    00000009`6f5ff592   00000000`000000c6
+     413 0018342D    0000018f`980bd660   00000000`00000580
+     414 001839AD    0000018f`980bdf00   00000000`00000400
+     415 00183DAD    00000191`38b14cb0   00000000`00000450
+     416 001841FD    0000018f`477fd5d0   00000000`000005a0
+     417 0018479D    00000191`38b15238   00000000`00000400
+     418 00184B9D    00000009`6ed07000   00000000`00002000
+     419 00186B9D    0000018f`4d555070   00000000`00000400
+     420 00186F9D    0000018f`4d555f28   00000000`00000b58
+     421 00187AF5    0000018f`980c1380   00000000`00000f20
+     422 00188A15    0000018f`4d557220   00000000`00000400
+     423 00188E15    0000018f`980c23d0   00000000`00000400
+     424 00189215    0000018f`fbc71e70   00000000`00000780
+     425 00189995    00000009`75e1f990   00000000`000000d8
+     426 00189A6D    0000018f`4d558640   00000000`00000400
+     427 00189E6D    0000018f`4d558c00   00000000`00000400
+     428 0018A26D    0000018f`4d559148   00000000`00000400
+     429 0018A66D    00000009`6ed0d000   00000000`0001a000
+     430 001A466D    0000018f`4d559f10   00000000`00000400
+     431 001A4A6D    0000018f`9bc02050   00000000`0001e000
+     432 001C2A6D    0000018f`980c79e8   00000000`00000400
+     433 001C2E6D    00000191`1bdd8100   00000000`00000400
+     434 001C326D    0000018f`479d8320   00000000`00000400
+     435 001C366D    0000018f`980cdca0   00000000`00000400
+     436 001C3A6D    00000009`7b61f930   00000000`000000d8
+     437 001C3B45    00000191`1bddd898   00000000`00000400
+     438 001C3F45    00000191`1bdded88   00000000`00000400
+     439 001C4345    00000191`1bddf400   00000000`00000880
+     440 001C4BC5    00000191`199f9e28   00000000`00000400
+     441 001C4FC5    00000191`1bddfd30   00000000`00000400
+     442 001C53C5    0000018f`980d5f10   00000000`00000400
+     443 001C57C5    0000018f`45ef43a0   00000000`00000400
+     444 001C5BC5    00000009`7d2df832   00000000`000000c6
+     445 001C5C8B    00000009`719ff840   00000000`000000d8
+     446 001C5D63    00000009`7821fbf0   00000000`000000d8
+     447 001C5E3B    00000190`13746b70   00000000`00000400
+     448 001C623B    0000018f`457cd110   00000000`000004c0
+     449 001C66FB    0000018f`457cd650   00000000`00000400
+     450 001C6AFB    0000018f`457cdc50   00000000`00000600
+     451 001C70FB    0000018f`47654000   00000000`00000300
+     452 001C73FB    00000009`6ed2f000   00000000`00004000
+     453 001CB3FB    0000018f`45d41680   00000000`00000400
+     454 001CB7FB    00000191`1ba64050   00000000`00002000
+     455 001CD7FB    00000009`7f6df798   00000000`000000a0
+     456 001CD89B    0000018f`4bffe050   00000000`00000188
+     457 001CDA23    0000018f`4bffe230   00000000`00000188
+     458 001CDBAB    0000018f`4bffe410   00000000`00000188
+     459 001CDD33    0000018f`4bffe5f0   00000000`00000188
+     460 001CDEBB    0000018f`4bffe7d0   00000000`00000188
+     461 001CE043    0000018f`4bffe9b0   00000000`00000188
+     462 001CE1CB    0000018f`4bffeb90   00000000`00000188
+     463 001CE353    0000018f`4bffed70   00000000`00000188
+     464 001CE4DB    0000018f`4bffef50   00000000`00000188
+     465 001CE663    00000190`fa1b9e00   00000000`00000400
+     466 001CEA63    0000018f`4bfff130   00000000`00000188
+     467 001CEBEB    0000018f`4bfff310   00000000`00000188
+     468 001CED73    0000018f`4bfff4f0   00000000`00000188
+     469 001CEEFB    0000018f`4bfff6d0   00000000`00000188
+     470 001CF083    0000018f`4bfff8b0   00000000`00000188
+     471 001CF20B    0000018f`4bfffa90   00000000`00000188
+     472 001CF393    0000018f`4bfffc70   00000000`00000188
+     473 001CF51B    00000190`fa1bbc01   00000000`0000047f
+     474 001CF99A    00000191`1ba6a050   00000000`00002000
+     475 001D199A    00000009`7a61f4b0   00000000`000000d8
+     476 001D1A72    0000018f`4d3c0000   00000000`00000758
+     477 001D21CA    0000018f`4d3c09c0   00000000`00000400
+     478 001D25CA    00000218`757f0f40   00000000`000004d8
+     479 001D2AA2    0000018f`45d4a300   00000000`00000488
+     480 001D2F2A    00000218`86534280   00000000`000004d0
+     481 001D33FA    00000191`38b55640   00000000`00000400
+     482 001D37FA    00000009`709ff992   00000000`000000c6
+     483 001D38C0    00000218`86535a40   00000000`00000400
+     484 001D3CC0    00000191`38b56830   00000000`00000400
+     485 001D40C0    00000218`865366e0   00000000`00000400
+     486 001D44C0    00000191`1be0d300   00000000`00000400
+     487 001D48C0    0000018f`ba2aa6d0   00000000`00000400
+     488 001D4CC0    00000009`7721f670   00000000`000000d8
+     489 001D4D98    0000018f`ba2ac050   00000000`00000188
+     490 001D4F20    0000018f`ba2ac4e0   00000000`000005a8
+     491 001D54C8    00000218`74f043c0   00000000`00000400
+     492 001D58C8    0000018f`f83453a0   00000000`00000400
+     493 001D5CC8    0000018f`44efcbb0   00000000`00000400
+     494 001D60C8    0000018f`fc5b8000   00000000`00000960
+     495 001D6A28    00000216`87c96a10   00000000`00000400
+     496 001D6E28    0000018f`4ce79110   00000000`00000400
+     497 001D7228    00000216`87c9b5a0   00000000`00000400
+     498 001D7628    00000009`7c68f852   00000000`000000c6
+     499 001D76EE    0000018f`45d6b000   00000000`00000340
+     500 001D7A2E    0000018f`474c0f28   00000000`00000400
+     501 001D7E2E    0000018f`4ac65660   00000000`00000780
+     502 001D85AE    00000009`72dff830   00000000`000000d8
+     503 001D8686    0000018f`4ac66bc0   00000000`00001950
+     504 001D9FD6    00000009`7961fc60   00000000`000000d8
+     505 001DA0AE    0000018f`4785e310   00000000`000012f0
+     506 001DB39E    0000018f`9bc5ea00   00000000`000005b0
+     507 001DB94E    0000018f`47862a30   00000000`00000650
+     508 001DBF9E    0000018f`47863330   00000000`00000410
+     509 001DC3AE    0000018f`9bc5f8d0   00000000`00000400
+     510 001DC7AE    0000018f`4ff02340   00000000`000004c0
+     511 001DCC6E    0000018f`9bc60080   00000000`00000400
+     512 001DD06E    00000009`6f9ff7f2   00000000`000000c6
+     513 001DD134    0000018f`98126650   00000000`00002000
+     514 001DF134    0000018f`9bc61fa0   00000000`00000400
+     515 001DF534    0000018f`47865a30   00000000`00000710
+     516 001DFC44    0000018f`47866c30   00000000`00000410
+     517 001E0054    0000018f`478677d0   00000000`00000410
+     518 001E0464    0000018f`47867cb0   00000000`00000410
+     519 001E0874    0000018f`510fa780   00000000`00000400
+     520 001E0C74    00000218`74630f40   00000000`000004d8
+     521 001E114C    00000009`7621fa00   00000000`000000d8
+     522 001E1224    0000018f`9bc68960   00000000`00000400
+     523 001E1624    0000018f`9812e100   00000000`00002000
+     524 001E3624    00000009`751ffbb0   00000000`00000098
+     525 001E36BC    00000009`6f1fcc28   00000000`000033d8
+     526 001E6A94    00000009`705ff3a8   00000000`00000c58
+     527 001E76EC    00000009`70dff5c8   00000000`00000a38
+     528 001E8124    00000009`711ffcd8   00000000`00000328
+     529 001E844C    00000009`715ffad8   00000000`00000528
+     530 001E8974    00000009`719ff918   00000000`000006e8
+     531 001E905C    00000009`71dff938   00000000`000006c8
+     532 001E9724    00000009`721ff918   00000000`000006e8
+     533 001E9E0C    00000009`725ff568   00000000`00000a98
+     534 001EA8A4    00000009`729ffa68   00000000`00000598
+     535 001EAE3C    00000009`72dff908   00000000`000006f8
+     536 001EB534    00000009`731ff828   00000000`000007d8
+     537 001EBD0C    00000009`735ff858   00000000`000007a8
+     538 001EC4B4    00000009`739ffaa8   00000000`00000558
+     539 001ECA0C    00000009`73dff1e8   00000000`00000e18
+     540 001ED824    00000009`741ff5d8   00000000`00000a28
+     541 001EE24C    00000009`745ff238   00000000`00000dc8
+     542 001EF014    00000009`751ffc48   00000000`000003b8
+     543 001EF3CC    00000009`755ff628   00000000`000009d8
+     544 001EFDA4    00000009`74dff838   00000000`000007c8
+     545 001F056C    00000009`6ebbf818   00000000`000007e8
+     546 001F0D54    00000009`6ebcf9b8   00000000`00000648
+     547 001F139C    00000009`6ebdf668   00000000`00000998
+     548 001F1D34    00000009`6ebefac8   00000000`00000538
+     549 001F226C    00000009`7561d078   00000000`00002f88
+     550 001F51F4    00000009`6ebffc08   00000000`000003f8
+     551 001F55EC    00000009`75a1fd28   00000000`000002d8
+     552 001F58C4    00000009`75e1fa68   00000000`00000598
+     553 001F5E5C    00000009`7621fad8   00000000`00000528
+     554 001F6384    00000009`7661fb38   00000000`000004c8
+     555 001F684C    00000009`76a1fcc8   00000000`00000338
+     556 001F6B84    00000009`76e1f778   00000000`00000888
+     557 001F740C    00000009`7721f748   00000000`000008b8
+     558 001F7CC4    00000009`7761fa38   00000000`000005c8
+     559 001F828C    00000009`77a1fcf8   00000000`00000308
+     560 001F8594    00000009`77e1fa18   00000000`000005e8
+     561 001F8B7C    00000009`7821fcc8   00000000`00000338
+     562 001F8EB4    00000009`7861fc38   00000000`000003c8
+     563 001F927C    00000009`78a1fb18   00000000`000004e8
+     564 001F9764    00000009`78e1f7e8   00000000`00000818
+     565 001F9F7C    00000009`7921f598   00000000`00000a68
+     566 001FA9E4    00000009`7961fd38   00000000`000002c8
+     567 001FACAC    00000009`79a1fcc8   00000000`00000338
+     568 001FAFE4    00000009`79e1f9b8   00000000`00000648
+     569 001FB62C    00000009`7a21fd58   00000000`000002a8
+     570 001FB8D4    00000009`7a61f588   00000000`00000a78
+     571 001FC34C    00000009`7aa1f5d8   00000000`00000a28
+     572 001FCD74    00000009`7ae1fa98   00000000`00000568
+     573 001FD2DC    00000009`7b21f598   00000000`00000a68
+     574 001FDD44    00000009`7b61fa08   00000000`000005f8
+     575 001FE33C    00000009`7ba1fa58   00000000`000005a8
+     576 001FE8E4    00000009`7ba2f678   00000000`00000988
+     577 001FF26C    00000009`7ba3f5e8   00000000`00000a18
+     578 001FFC84    00000009`7ba4f5f8   00000000`00000a08
+     579 0020068C    00000009`7ba5fab8   00000000`00000548
+     580 00200BD4    00000009`7ba6f8e8   00000000`00000718
+     581 002012EC    00000009`7ba7fb08   00000000`000004f8
+     582 002017E4    00000009`7ba8fce8   00000000`00000318
+     583 00201AFC    00000009`7be8fa18   00000000`000005e8
+     584 002020E4    00000009`7c68f918   00000000`000006e8
+     585 002027CC    00000009`7c69fc88   00000000`00000378
+     586 00202B44    00000009`7c6afc08   00000000`000003f8
+     587 00202F3C    00000009`7c6bfb28   00000000`000004d8
+     588 00203414    00000009`7c6cf778   00000000`00000888
+     589 00203C9C    00000009`7c6df808   00000000`000007f8
+     590 00204494    00000009`7be9f9c8   00000000`00000638
+     591 00204ACC    00000009`7cadf7d8   00000000`00000828
+     592 002052F4    00000009`7cedfde8   00000000`00000218
+     593 0020550C    00000009`7d6dfb98   00000000`00000468
+     594 00205974    00000009`7dadf6f8   00000000`00000908
+     595 0020627C    00000009`7dedf738   00000000`000008c8
+     596 00206B44    00000009`7e2dfbd8   00000000`00000428
+     597 00206F6C    00000009`7eadf7c8   00000000`00000838
+     598 002077A4    00000009`7eedf5f8   00000000`00000a08
+     599 002081AC    00000009`7460f938   00000000`000006c8
+     600 00208874    00000009`7461fa28   00000000`000005d8
+     601 00208E4C    00000009`7462f7e8   00000000`00000818
+     602 00209664    00000009`7463f6f8   00000000`00000908
+     603 00209F6C    00000009`7464f798   00000000`00000868
+     604 0020A7D4    00000009`7465f918   00000000`000006e8
+     605 0020AEBC    00000009`7466fcc8   00000000`00000338
+     606 0020B1F4    00000009`7467fc78   00000000`00000388
+     607 0020B57C    00000009`6f9ff8b8   00000000`00000748
+     608 0020BCC4    00000009`6f5ff658   00000000`000009a8
+     609 0020C66C    00000009`701ff518   00000000`00000ae8
+     610 0020D154    00000009`709ffa58   00000000`000005a8
+     611 0020D6FC    00000009`7d2df8f8   00000000`00000708
+     612 0020DE04    00000009`7e6df678   00000000`00000988
+     613 0020E78C    00000009`7f2dfba8   00000000`00000458
+     614 0020EBE4    00000009`7f6df838   00000000`000007c8
+  Total memory: 1e63be
+Stream 6: type ExceptionStream (6), size 000000A8, RVA 000001C4
+  ThreadID 20544
+  ExceptionCode C0000005
+  ExceptionRecord 0
+  ExceptionAddress 3400000034
+  Context record RVA 9908, size 4d0
+Stream 7: type SystemInfoStream (7), size 00000038, RVA 000000A4
+  ProcessorArchitecture   0009 (PROCESSOR_ARCHITECTURE_AMD64)
+  ProcessorLevel          0019
+  ProcessorRevision       5000
+  NumberOfProcessors      0C
+  MajorVersion            0000000A
+  MinorVersion            00000000
+  BuildNumber             00005867 (22631)
+  PlatformId              00000002 (VER_PLATFORM_WIN32_NT)
+  CSDVersionRva           00006740
+                            Length: 0
+  Product: WinNt, suite: SingleUserTS
+Stream 8: type MiscInfoStream (15), size 000000E8, RVA 000000DC
+Stream 9: type UnusedStream (0), size 00000000, RVA 00000000
+Stream 10: type UnusedStream (0), size 00000000, RVA 00000000
