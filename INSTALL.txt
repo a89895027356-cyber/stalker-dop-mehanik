@@ -1,10 +1,13 @@
 Radiophobia 3 — Russian localization package
 
-Install:
-1. Extract this GitHub archive.
-2. Open the extracted folder and copy its "gamedata" folder into the Radiophobia 3 game root.
-3. Allow overwrite only in gamedata/config/text/rus.
+INSTALLATION
+1. Make a backup of: gamedata/config/localization.ltx
+2. Extract this archive into the Radiophobia 3 game root.
+3. Allow overwrite of:
+   - gamedata/config/text/rus/
+   - gamedata/config/localization.ltx
+4. Start the game again (the localization is read on launch).
 
-This package contains Russian files only. It does not replace localization.ltx, system.ltx, fonts.ltx, the eng folder, or root-level shared text files.
+The included localization.ltx explicitly selects language = rus and keeps the standard Russian font-prefix setting. The config file is included because copying Russian XML files alone does not force the engine to load the rus text folder.
 
-Encoding repair: menu/UI string tables were converted to Windows-1251 to match the original game resource encoding declarations. Other XML files retain their original UTF-8 declarations.
+This package does not replace system.ltx, fonts.ltx, the eng folder, saves, or other game files.
