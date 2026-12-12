@@ -1073,10 +1073,10 @@
     </string>
 
 <string id="st_knifebf4_descr">
-        <text>Developed at the Tula Central Design Research Bureau in the late 80s for the special forces of the Ministry of Internal Affairs. Featuring a serrated blade, the handle is made of polymer and has a distinctive “grenade” texture.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Cuts Thick Skin?: %c[0,0,255,0]YES\n
+        <text>Разработан в Тульском центральном конструкторско-исследовательском бюро в конце 1980-х годов для спецподразделений МВД. Нож имеет серрейторную заточку, а полимерная рукоять покрыта характерным рельефом, напоминающим поверхность гранаты.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Пробивает толстую шкуру?: %c[0,0,255,0]ДА\n
 		</text>
     </string>
 
@@ -1085,10 +1085,10 @@
     </string>
 
 <string id="st_kukri_descr">
-        <text>The national weapon of Nepal, the Kukri has a distinct recurve in its blade and serves multiple purposes as a melee weapon and cutting tool.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Gorkha Kingdom\n
-		%c[0,255,255,255] • Cuts Thick Skin?: %c[0,0,255,0]YES\n
+        <text>Национальный нож Непала. Кукри отличается характерным изогнутым клинком и используется как оружие ближнего боя и универсальный режущий инструмент.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Gorkha Kingdom\n
+		%c[0,255,255,255] • Пробивает толстую шкуру?: %c[0,0,255,0]ДА\n
 		</text>
 	</string>
 
@@ -1097,10 +1097,10 @@
 	</string>
 
 <string id="st_wpn_laugo_alien_descr">
-		<text>The Laugo Alien pistol is a revolutionary firearm known for its innovative design and exceptional performance. Featuring a low bore axis and a unique gas pedal-style grip, the Alien offers reduced muzzle rise and improved control, allowing for quick and accurate follow-up shots. Its sleek profile and futuristic appearance make it stand out among other handguns, while its precision engineering and top-notch materials ensure reliability and durability. Nobody knows why it is in the zone of all places or how Nimble even managed to get his hands on one, and even less have even thought about purchasing it, for no stalker would dare spend this much on a 9mm pistol.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Czech Republic\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Laugo Arms\n
+		<text>Пистолет Laugo Alien известен необычной конструкцией и высокими характеристиками. Низкая ось ствола и оригинальная опорная площадка для большого пальца помогают уменьшить подброс и лучше контролировать оружие. Его футуристичный внешний вид выделяет его среди других пистолетов. Никто не знает, как он оказался в Зоне и каким образом Шустрому удалось его достать. Мало кто решится купить такую дорогую девятимиллиметровую игрушку.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Czech Republic\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Laugo Arms\n
 		</text>
 	</string>
 
@@ -1109,10 +1109,10 @@
 	</string>
 
 <string id="st_wpn_colt_python_descr">
-		<text>The Colt Python is a legendary double-action revolver introduced in 1955, renowned for its precision and power. Known as the "Rolls-Royce of revolvers," it features a full underlug barrel for stability and reduced muzzle flip, typically chambered in .357 Magnum. Its sleek design, ventilated rib, and hand-finished craftsmanship make it exceptionally accurate and aesthetically appealing. Favored by law enforcement and enthusiasts alike, the Colt Python is celebrated for its smooth trigger pull and outstanding accuracy.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Colt's Manufacturing Company\n
+		<text>Легендарный револьвер Colt Python, представленный в 1955 году, прославился точностью и мощностью. Его нередко называют «Роллс-Ройсом среди револьверов». Полноразмерная нижняя часть кожуха ствола повышает устойчивость, а тщательно обработанные детали, вентилируемая планка и плавный спуск сделали эту модель известной среди полицейских и любителей оружия.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Colt's Manufacturing Company\n
 		</text>
 	</string>
 
@@ -1129,9 +1129,7 @@
 	</string>
 
 <string id="st_st_deagle_niger_descr">
-		<text>Desert Eagle is a large-caliber semi-automatic pistol. Marketed primarily as a hunting weapon for civilians, it was developed in 1983 by Magnum Research (USA) with subsequent refinements by Israel Military Industries. Based on the Mark VII model, the Desert Eagle Mark XIX is produced in configurations chambered for .357 Magnum, .44 Magnum, and .50 Action Express cartridges, with barrel lengths of 6 or 10 inches. There have also been mentions of a .440 Cor-bon variant, though it remains rare. Due to its precision engineering, the Desert Eagle is highly sensitive to maintenance and has never been tested in harsh field conditions—it was designed as a specialized hunting sidearm rather than a duty weapon.\n 
-		%c[ui_gray_2]ATTACHMENTS: \n
-		%c[d_purple] • %c[d_green] Sights: %c[0,250,250,0]some sights for the %c[d_cyan]"picatinny rail"\n \n</text>
+		<text>Desert Eagle — крупнокалиберный самозарядный пистолет. Изначально его продвигали как охотничье оружие для гражданского рынка. Разработка началась в 1983 году в американской компании Magnum Research, позднее конструкцию дорабатывали специалисты Israel Military Industries. Версия Mark XIX выпускалась под разные мощные патроны и с несколькими вариантами длины ствола. Из-за сложной конструкции пистолет требователен к обслуживанию и плохо подходит для суровых полевых условий: это специализированное охотничье оружие, а не армейский табельный пистолет.\n \n</text>
 	</string>
 
 <string id="st_deagle_super_niger">
@@ -1139,10 +1137,7 @@
 	</string>
 
 <string id="st_st_deagle_super_niger_descr">
-		<text>According to Nimble, this pistol belonged to a mercenary nicknamed "Black". It comes equipped with a custom grip and suppressor, along with modified internals for full-auto fire. A great piece for self defense or just scaring the hell out of your enemies.\n 
-		%c[ui_gray_2]ATTACHMENTS: \n
-		%c[d_purple] • %c[d_green] Sights: %c[0,250,250,0]some sights for the %c[d_cyan]"picatinny rail"\n
-		%c[d_purple] • %c[d_green] Integrated silencer\n \n</text>
+		<text>По словам Шустрого, этот пистолет принадлежал наёмнику по кличке «Чёрный». Он оснащён нестандартной рукоятью и глушителем, а также переделан для стрельбы очередями. Вещь впечатляющая — годится и для самообороны, и чтобы всерьёз напугать противника.\n \n</text>
 	</string>
 
 <string id="st_wpn_cz52">
@@ -1150,10 +1145,10 @@
 	</string>
 
 <string id="st_wpn_cz52_descr">
-		<text>A short recoil-operated, single-action, semi-automatic pistol designed by brothers, Jan and Jaroslav Kratochvil for the Czechoslovak military. Originally designed for 9x19mm, due to political pressures the CZ-52 was re-chambered to use the 7.62x25mm Tokarev cartridge.\n \n		
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Tula Arms Plant\n
+		<text>Самозарядный пистолет с коротким ходом ствола и одинарным действием УСМ, разработанный братьями Яном и Ярославом Кратохвилами для армии Чехословакии. Изначально его проектировали под патрон 9×19 мм, однако по политическим причинам оружие переделали под патрон 7,62×25 мм Токарева.\n \n		
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Tula Arms Plant\n
 		</text>
 	</string>
 
@@ -1166,10 +1161,10 @@
 	</string>
 
 <string id="st_wpn_fnp45_descr">
-		<text>A recoil-operated, polymer-framed pistol that provides good accuracy, outstanding reliability and versatility in a weapon that is comfortable to handle. Created as a homage to John Browning of the M1911 in .45 ACP, it offers an impressive amount of ambidextrous features, even when compared to modern pistols.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States, Belgium\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]FNH USA\n
+		<text>Пистолет с полимерной рамкой и отдачей подвижного ствола. Он сочетает хорошую точность, высокую надёжность и универсальность с удобством обращения. Созданный как дань уважения Джону Браунингу и его M1911 под патрон .45 ACP, FNP-45 получил множество двусторонних органов управления — даже по сравнению с современными моделями.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States, Belgium\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]FNH USA\n
 		</text>
 	</string>
 
@@ -1186,10 +1181,10 @@
 	</string>
 
 <string id="st_wpn_fnx45_descr">
-		<text>Improving on the FNP-45, the FNX-45 is the latest in technological advancements in handgun engineering, offering .45 ACP performance and a host of unique features that no other handgun can match. The cold hammer-forged stainless steel barrel has a threaded muzzle and the stainless steel slide comes with high-profile combat night sights.\n \n		
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States, Belgium\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]FNH USA\n
+		<text>FNX-45 стал дальнейшим развитием FNP-45 и воплотил современные достижения в конструировании короткоствольного оружия. Он рассчитан на патрон .45 ACP. Ствол из нержавеющей стали изготовлен методом холодной ковки и имеет резьбу на дульной части; затвор оснащён высокими ночными прицельными приспособлениями.\n \n		
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States, Belgium\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]FNH USA\n
 		</text>
 	</string>
 
@@ -1198,10 +1193,10 @@
 	</string>
 
 <string id="st_wpn_fn509_descr">
-		<text>FN 509 is a polymer frame striker-fired semi-automatic pistol manufactured by FN America, a division of FN Herstal. It is chambered in 9?19mm Parabellum featuring double-action operation and a Venom Red Dot sights from Vortex Optics. As part of the XM17 Modular Handgun System competition (MHS) initiated in September 2015, FN Herstal entered a polymer-framed, striker-fired pistol, derived from the FN FNS. After SIG Sauer won the competition in January 2017 with a modified version of the P320, FN America brought a version of their entry, now known as the FN 509, to the commercial market.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States, Belgium\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]FNH USA\n
+		<text>FN 509 — самозарядный ударниковый пистолет с полимерной рамкой, выпускаемый компанией FN America, подразделением FN Herstal. Он рассчитан на патрон 9×19 мм и в описанной комплектации оснащён коллиматорным прицелом Vortex Venom. Модель создана на основе разработки FN для конкурса Modular Handgun System армии США. После победы SIG Sauer в 2017 году FN America вывела собственный вариант на гражданский рынок под обозначением FN 509.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States, Belgium\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]FNH USA\n
 		</text>
 	</string>
 
@@ -1210,10 +1205,10 @@
 	</string>
 
 <string id="st_wpn_oc33_descr">
-		<text>OTs-33 "Pernach" [Russian for multivaned mace] is a recent entry into the small class of Russian automatic pistols. The OTs-33 is a blowback-operated weapon firing the 9x18mm Makarov pistol cartridge in automatic and semi-automatic mode. The Pernach was developed in 1995 to replace the Stetchkin APS pistol in special paramilitary units. Designed in 1995 by Igor Stetchkin at the TSKIB SOO, Central Design Bureau for Sporting and Hunting arms, Tula, Russia, the same designer who developed the APS.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]KPB Instrument Design Bureau\n
+		<text>ОЦ-33 «Пернач» — российский автоматический пистолет, работающий по принципу свободного затвора и использующий патрон 9×18 мм Макарова. Его разработали в 1995 году для замены пистолета Стечкина АПС в специальных подразделениях. Проект создан Игорем Стечкиным в Тульском ЦКИБ СОО — том же конструкторском бюро, где разрабатывался АПС.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]KPB Instrument Design Bureau\n
 		</text>
 	</string>
 
@@ -1222,10 +1217,10 @@
 	</string>
 
 <string id="st_wpn_grach_descr">
-		<text>The MP-443 is a short recoil operated, locked breech pistol that was developed for the Russian Army trials, codenamed "Grach" (rook). These trials were started by issuing initial requirements for a new military pistol in 1993. Several designs were submitted to the trials and the winner was the pistol designed at the state Izhevsk Mchanical Plant by Vladimir Yarygin. This pistol, initially known as the GP35 military index during trials or the MP-443 "Grach" manufacturer's designation, is adopted by the Russian Government for military and law enforcement use under the PYa designation, and already issued to some Russian Army units.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]HK\n
+		<text>МП-443 — пистолет с коротким ходом ствола и запиранием канала ствола, созданный для конкурса на новый армейский пистолет России. Конкурс начался в 1993 году. Победила разработка Владимира Ярыгина, созданная на Ижевском механическом заводе. Во время испытаний она имела индекс ГП-35, а заводское обозначение — МП-443 «Грач». Позднее пистолет приняли на вооружение под обозначением ПЯ.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]HK\n
 		</text>
 	</string>
 
@@ -1234,10 +1229,10 @@
 	</string>
 
 <string id="st_wpn_usp_descr">
-		<text>Originally designed for the American market, the USP, Universal Self Loading Pistol, is known as an accurate and reliable handgun. U.S. law enforcement and military provided much of the design criteria for the USP. The controls are uniquely American, influenced by famous designs like the Government Model 1911 pistol. All USPs are a fibre-reinforced polymer frame stiffened by stainless steel inserts at areas subject to stress and friction. Incorperating several successful handgun design elements, the USP Compact .45 is a part of the USP family of handguns designed by H&K. Able to withstandextreme punishment and adverse conditions, it is used by several countries' police and special forces units.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]America\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhevsk Mechanical Plant\n
+		<text>USP — универсальный самозарядный пистолет, изначально разработанный для американского рынка. Он известен точностью и надёжностью; требования к его конструкции во многом сформировали полиция и вооружённые силы США. Рамка выполнена из армированного волокном полимера и усилена стальными вставками в наиболее нагруженных местах. Компактная версия калибра .45 ACP входит в семейство пистолетов Heckler & Koch USP и рассчитана на эксплуатацию в тяжёлых условиях.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]America\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhevsk Mechanical Plant\n
 		</text>
 	</string>
 
@@ -1250,10 +1245,10 @@
 	</string>
 
 <string id="st_wpn_usp_match_descr">
-		<text>An enhanced USP by HK with distinct characteristics that make it more attractive to the target shooter. With the O-Ring barrel first seen in the Mark 23, the Match includes a compensator that helps reduce the relatively mild kick of the 9x19. The Match also features polygonal rifling, a trigger stop, and a fully adjustable rear sight.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]America\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]HK\n
+		<text>Усовершенствованная версия USP от Heckler & Koch, созданная с учётом требований спортивной стрельбы. Как и в Mark 23, здесь используется ствол с уплотнительным кольцом. Модель Match оснащена компенсатором, уменьшающим отдачу, полигональной нарезкой, ограничителем хода спускового крючка и полностью регулируемым целиком.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]America\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]HK\n
 		</text>
 	</string>
 
@@ -1266,10 +1261,10 @@
 	</string>
 
 <string id="st_wpn_glock_descr">
-		<text>The Glock 19 is a smaller version of the Glock 17. Its reduced size made the Glock 19 easier to conceal and carry by military and police forces. The pistol was debuted by Glock GbmH of Austria in 1988. When compared to the Glock 17, the Glock 19 retains the weight of its slide to keep the short recoil operation in check while at the same time shortening the grip and barrel. Many components of the Glock 19 were made interchangeable with the Glock 17, including the magazine. Simply put, the Glock 19 is a compact version of the 17.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Austria\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Glock Ges.m.b.H.\n
+		<text>Glock 19 — укороченная версия Glock 17. Благодаря меньшим размерам пистолет удобнее скрытно носить, поэтому его используют военные и полицейские подразделения. Модель представила австрийская компания Glock GmbH в 1988 году. По сравнению с Glock 17 у неё укорочены рукоять и ствол, но сохранена масса затвора, необходимая для надёжной работы автоматики. Многие детали, включая магазин, взаимозаменяемы с Glock 17.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Austria\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Glock Ges.m.b.H.\n
 		</text>
 	</string>
 
@@ -1282,10 +1277,10 @@
 	</string>
 
 <string id="st_wpn_hs2000_descr">
-		<text>The HS2000 is a Croatian-made pistol, manufactured by HS Produkt. It has a polymer frame and fires based on a Striker, which is similar to the Glock pistols. Although despite being a HS2000, this is actually a HS-9 4.0 G2, which is a civilian version of the HS2000 itself out for the market. This is due to Black Market manufacturing, the internals are clearly HS2000 while the rest is simply marked as HS-9, it also comes with an ambidextrous setup. This pistol was being manufactured in 1995, until it got released in 1999. After 2001, the Police and Army of Croatia deecided to adopt it, becoming their national gun. In USA, it is known as the "Springfield XD".  \n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Croatia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]HS Produkt\n
+		<text>HS2000 — хорватский пистолет компании HS Produkt с полимерной рамкой и ударниковым УСМ, сходным по принципу работы с пистолетами Glock. В данном случае перед нами фактически HS-9 4.0 G2 — гражданская версия HS2000. Судя по внутренним деталям, это HS2000, тогда как на внешних элементах нанесена маркировка HS-9. Пистолет выпускается с 1995 года и поступил в продажу в 1999-м. Позднее его приняли на вооружение полиция и армия Хорватии. В США он известен как Springfield XD.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Croatia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]HS Produkt\n
 		</text>
 	</string>
 
@@ -1294,10 +1289,10 @@
 	</string>
 
 <string id="st_wpn_pm_custom_descr">
-		<text>This Soviet legacy is one of the best compact self-defence handguns available. Small, highly reliable, easy to use and easy to maintain, the Pistol Makarova was selected because of its simplicity, easy manufacturing, accuracy and reasonable stopping power. This model features a threaded barrel.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhevsk Mechanical Plant\n
+		<text>Наследие советской эпохи и один из лучших компактных пистолетов для самообороны. Небольшой, надёжный, простой в обращении и обслуживании, ПМ получил распространение благодаря незамысловатой конструкции, дешевизне производства, точности и достаточному останавливающему действию. У этой модели ствол с резьбой.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhevsk Mechanical Plant\n
 		</text>
 	</string>
 
@@ -1310,10 +1305,10 @@
 	</string>
 
 <string id="st_wpn_pb_descr">
-		<text>The PB (Pistolet Besshumnyj or Silent Pistol) was developed in 1967 for Spetsnaz units of the Soviet Army and KGB operatives. The pistol is based on a modified Makarov PM and features a unique integrated two-part suppressor that reduces bullet velocity to below subsonic levels.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]	Izhevsk Mechanical Plant\n
+		<text>ПБ — бесшумный пистолет, разработанный в 1967 году для подразделений специального назначения Советской армии и сотрудников КГБ. В его основе лежит доработанный пистолет Макарова ПМ. Главная особенность — интегрированный двухсекционный глушитель, снижающий скорость пули до дозвуковой.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]	Izhevsk Mechanical Plant\n
 		</text>
 	</string>
 
@@ -1322,10 +1317,10 @@
 	</string>
 
 <string id="st_wpn_p320_descr">
-		<text>The SIG Sauer P320 is a modular semi-automatic pistol manufactured by the American subsidiary of SIG Sauer Inc. This is a further development of the SIG Sauer P250, which uses a striker-type trigger. The P320 can use 9x19mm Parabellum, .357 SIG, .40 S&W, .45 ACP and 10mm Auto cartridges. The P320 chambered in 9x19mm Parabellum was introduced to the US market on January 15, 2014, followed by a compact model chambered in .45 ACP introduced at the SHOT Show in January 2015. On January 19, 2017, a modified SIG Sauer version was announced The P320 won the US Army's XM17 Modular Pistol System competition. Adopted into service under the designation M17.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]West Germany, Switzerland\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]SIG Sauer\n
+		<text>SIG Sauer P320 — модульный самозарядный пистолет, выпускаемый американским подразделением компании SIG Sauer. Он стал дальнейшим развитием SIG Sauer P250 и использует ударниковый УСМ. Пистолет выпускался под несколько распространённых пистолетных патронов. Вариант под 9×19 мм появился на американском рынке в январе 2014 года, а компактная версия под .45 ACP была представлена в 2015-м. В 2017 году модификация P320 победила в конкурсе XM17 Modular Pistol System армии США и была принята на вооружение под обозначением M17.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]West Germany, Switzerland\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]SIG Sauer\n
 		</text>
 	</string>
 
@@ -1334,11 +1329,11 @@
 	</string>
 
 <string id="st_wpn_sig226_226sig_kit_descr">
-		<text>The P226R set the standard by which all other combat handguns are measured. Serving alongside the U.S. Navy SEALs for decades and seeing action around the globe, its accuracy and reliability have earned its reputation as the premiere combat pistol. This custom model features a threaded barrel, ergonomic grip plates and optical sight with mounting plate.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Germany, Switzerland\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]SIG Sauer\n
-		%c[0,255,255,255] • Tactical Kit Upgrade\n
+		<text>SIG Sauer P226R стал одним из эталонов боевых пистолетов. Десятилетиями он служил в подразделениях ВМС США SEAL и применялся в разных странах. Точность и надёжность принесли ему заслуженную репутацию. Эта кастомная версия оснащена стволом с резьбой, эргономичными накладками на рукоять и оптическим прицелом на монтажной площадке.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Germany, Switzerland\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]SIG Sauer\n
+		%c[0,255,255,255] • Тактический комплект улучшений\n
 		</text>
 	</string>
 
@@ -1355,10 +1350,10 @@
 	</string>
 
 <string id="st_wpn_eft_pb_descr">
-		<text>The PB silenced pistol (Pistolet Besshumnyy - "Silenced Pistol", GRAU Index 6?9) was designed with a two-part suppressor, the main suppressor and a section built into the barrel, which allows the weapon to be operated without problems even without the main suppressor attached, but operating the weapon this way will not mitigate the sound or muzzle flash. It was intended for army reconnaissance groups and USSR KGB personnel and introduced into service in 1967. Still operated nowadays by FSB special forces and internal troops of Ministry of Internal Affairs.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhevsk Mechanical Plant\n
+		<text>Бесшумный пистолет ПБ (индекс ГРАУ 6П9) разработан с двухсекционным глушителем: основная часть съёмная, а другая встроена в ствол. Благодаря этому пистолет может работать и без основного глушителя, хотя в таком случае звук выстрела и дульная вспышка не подавляются. Его приняли на вооружение в 1967 году для армейских разведывательных подразделений и сотрудников КГБ СССР. ПБ до сих пор используется отдельными подразделениями спецслужб и внутренних войск.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhevsk Mechanical Plant\n
 		</text>
 	</string>
 
@@ -1367,18 +1362,18 @@
 	</string>
 
 <string id="st_wpn_pm_actor_descr">
-		<text>This Soviet legacy is one of the best compact self-defence handguns available. Small, highly reliable, easy to use and easy to maintain, the Pistol Makarova was selected because of its simplicity, easy manufacturing, accuracy and reasonable stopping power. Some say this pistol was manufactured as a limited run of PMs. Others say its a handcrafted upgrade. Regardless of the truth, it is a fine weapon and comes with a pre-threaded barrel for easy suppressor installation.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhevsk Mechanical Plant\n
+		<text>Наследие советской эпохи и один из лучших компактных пистолетов для самообороны. Небольшой, надёжный, простой в обращении и обслуживании, ПМ получил распространение благодаря незамысловатой конструкции, дешевизне производства, точности и достаточному останавливающему действию. Говорят, что эта модель выпущена ограниченной серией или представляет собой мастерскую доработку обычного ПМ. Как бы то ни было, это добротный пистолет с заранее нарезанной резьбой на стволе для установки глушителя.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhevsk Mechanical Plant\n
 		</text>
 	</string>
 
 <string id="st_wpn_eft_pm_descr">
-		<text>The time-proven PM pistol (Pistolet Makarova - "Makarov Pistol", GAU Index - 56-A-125). Due to the ubiquitous spread of both the pistol and its ammunition, as well as its exceptional reliability, light weight, and compact size, the PM still sees wide service in both police, military, and security forces. Although the damage makes you wish for the best.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhevsk Mechanical Plant\n
+		<text>Проверенный временем пистолет ПМ (пистолет Макарова, индекс ГАУ 56-А-125). Благодаря широкому распространению самого пистолета и его боеприпасов, высокой надёжности, небольшому весу и компактным размерам он до сих пор широко используется полицией, армией и охранными структурами. Правда, останавливающее действие оставляет желать лучшего.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhevsk Mechanical Plant\n
 		</text>
 	</string>
 
@@ -1387,8 +1382,8 @@
 	</string>
 
 <string id="st_wpn_mp7_descr_new">
-		<text>The Heckler & Koch MP7 (Maschinenpistole 7) is a German personal defence weapon (PDW) designed and manufactured by Heckler & Koch (H&K) and chambered for the HK 4.6x30mm cartridge. It was designed with the new cartridge to meet NATO requirements published in 1989, as these requirements call for a personal defense weapon (PDW) class firearm, with a greater ability to penetrate body armor than current weapons limited to conventional pistol cartridges. The MP7 went into production in 2001.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
+		<text>Heckler & Koch MP7 (Maschinenpistole 7) — немецкое оружие индивидуальной самообороны класса PDW под патрон HK 4,6×30 мм. Его разработала и выпускает компания Heckler & Koch. Новая система создавалась с учётом требований НАТО, опубликованных в 1989 году: оружие этого класса должно лучше пробивать бронежилеты, чем обычные пистолетные системы. Серийное производство MP7 началось в 2001 году.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
 		%c[0,255,255,255] • %c[0,255,255,255] Origin: %c[0,170,170,170]Germany\n
 		%c[0,255,255,255] • %c[0,255,255,255] Manufacturer: %c[0,170,170,170]Heckler & Koch\n
 		</text>
@@ -1399,8 +1394,8 @@
 	</string>
 
 <string id="st_wpn_vityaznew_descr">
-		<text>A 9x19mm Parabellum submachine gun developed from the PP-19 Bizon, made in 2004 by Russian small arms manufacturer Izhmash. Based on the AK-74 and even sharing most of its parts, it is considered to be the "MP5 of the Russian Federation", and rightfully so, since it's used by the Spetsnaz units of the Interior Ministry, the Federal Security Service and the Federal Guard Service. This is the "SN" variant, which means it has a railed dust cover but no dove-tail side rail, meaning it can use NATO scopes but no Warsaw Pact scopes, it also comes with its own aftermarket foregrip. \n \n
-		%c[0,255,255,255]PROPERTIES:\n
+		<text>Пистолет-пулемёт «Витязь» под патрон 9×19 мм разработан на базе ПП-19 «Бизон» российским производителем Ижмаш в 2004 году. Он создан на основе автомата АК-74 и использует многие его детали. За сходство с MP5 его иногда называют «русским MP5». Оружие состоит на вооружении подразделений спецназа МВД, ФСБ и Федеральной службы охраны. Это вариант СН: крышка ствольной коробки оснащена планкой, но боковой крепёж типа «ласточкин хвост» отсутствует. В комплекте также имеется дополнительная передняя рукоять.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
 		%c[0,255,255,255] • %c[0,255,255,255] Origin: %c[0,170,170,170]Russia\n
 		%c[0,255,255,255] • %c[0,255,255,255] Manufacturer: %c[0,170,170,170]Kalashnikov Concern\n
 		</text>
@@ -1411,8 +1406,8 @@
 	</string>
 
 <string id="st_wpn_storm_descr">
-		<text>The Beretta Cx4 Storm is a pistol-calibre semi-automatic carbine aimed at the sporting, personal defense and law enforcement markets. It was designed to accept magazines from different Beretta pistol platforms (92/96, 8000 "Cougar" series, Px4) using adapters. The CX4 is available in 9x19mm Parabellum, .45 ACP, and 9x21mm models. The .45 model can only use 8000 "Cougar" magazines.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
+		<text>Beretta Cx4 Storm — самозарядный карабин под пистолетные патроны, предназначенный для спорта, самообороны и правоохранительных органов. Его конструкция позволяет использовать магазины от нескольких семейств пистолетов Beretta с помощью переходников. Карабин выпускается под патроны 9×19 мм, .45 ACP и 9×21 мм. Версия под .45 ACP совместима только с магазинами серии 8000 Cougar.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
 		%c[0,255,255,255] • %c[0,255,255,255] Origin: %c[0,170,170,170]Italy\n
 		%c[0,255,255,255] • %c[0,255,255,255] Manufacturer: %c[0,170,170,170]Beretta\n
 		</text>
@@ -1423,11 +1418,7 @@
 	</string>
 
 <string id="st_wpn_kriss_descr">
-		<text>The KRISS Vector[4] is a series of weapons based upon the parent submachine gun design developed by the American company KRISS USA, formerly Transformational Defense Industries (TDI). They use an unconventional delayed blowback system combined with in-line design to reduce perceived recoil and muzzle climb. \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • %c[0,255,255,255] Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • %c[0,255,255,255] Manufacturer: %c[0,170,170,170]Kriss USA, Inc\n
-		</text>
+		<text>KRISS Vector — семейство оружия, созданное американской компанией KRISS USA, ранее известной как Transformational Defense Industries (TDI). В конструкции используется необычная система замедления отдачи со смещённой вниз подвижной группой. Такое решение призвано уменьшить ощущаемую отдачу и подброс ствола.</text>
 	</string>
 
 <string id="st_wpn_eft_sr1mp">
@@ -1435,10 +1426,10 @@
 	</string>
 
 <string id="st_wpn_eft_sr1mp_descr">
-		<text>The SR-1MP pistol (GRAU index - 6P53), also known as "Gyurza" (Viper) or SPS ("Samozaryadnyy Pistolyet Serdyukova" - Serdyukov Semiautomatic Pistol), was designed by P. Serdyukov and I. Belyaev with the powerful 9x21 cartridge to replace the APS machine pistol used by the special forces of the Russian Federation. This model can be fitted with a set of mounts to attach additional equipment, as well as work as a base for installing a suppressor.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]TsNIITochMash Institute\n
+		<text>Пистолет СР-1МП (индекс ГРАУ 6П53), также известный как «Гюрза» или СПС — самозарядный пистолет Сердюкова. Его разработали Пётр Сердюков и Игорь Беляев под мощный патрон 9×21 мм для замены пистолета-пулемёта АПС в подразделениях специального назначения России. Эта версия допускает установку дополнительного оборудования и служит базой для крепления глушителя.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]TsNIITochMash Institute\n
 		</text>
 	</string>
 
@@ -1447,10 +1438,10 @@
 	</string>
 
 <string id="st_wpn_mp510_descr">
-		<text>The MP5/10 is chambered in 10mm Auto (10?25mm), available in various stock/trigger group configurations. The 10mm Auto is a round developed to have better ballistic performance than the iconic 9mm and .45 ACP rounds, but despite becoming the service round of the FBI in 1989 and having some success with special forces, it never quite caught on the way its variant, .40 S&W, did. Meanwhile, weapons like the MP5/10 were produced in expectation of the 10mm Auto's success. Unfortunately for the producers, the 10mm Auto did not become popular with any of its markets. The MP5/10 was produced from 1992 to 2000, having a very limited production run and its usage in the real world also being very limited. \n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]West Germany\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Heckler &amp; Koch\n \n
+		<text>MP5/10 — вариант семейства MP5 под патрон 10 мм Auto (10×25 мм), выпускавшийся с разными прикладами и спусковыми механизмами. Этот боеприпас создавался как более мощная альтернатива популярным патронам 9 мм и .45 ACP. В 1989 году его приняло на вооружение ФБР, однако широкого распространения он не получил. MP5/10 выпускался с 1992 по 2000 год небольшой серией и встречается довольно редко.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]West Germany\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Heckler &amp; Koch\n \n
 		</text>
 	</string>
 
@@ -1459,10 +1450,10 @@
 	</string>
 
 <string id="st_wpn_us12_descr">
-		<text>The Daewoo Precision Industries USAS-12 (Universal Sports Automatic Shotgun 12 gauge) is an automatic shotgun designed for combat manufactured in South Korea by Daewoo Precision Industries in 1980s. How a Korean gun made it into Ukraine is something stalkers would very much like to know. Maybe there's a K2 rifle out there.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]South Korea\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Daewoo Precision Industries\n
+		<text>Daewoo USAS-12 (Universal Sports Automatic Shotgun) — автоматическое ружьё 12-го калибра, разработанное южнокорейской компанией Daewoo Precision Industries в 1980-х годах. Как корейское оружие попало на Украину — загадка, над которой сталкеры ломают голову. Может, где-то найдётся и автомат K2.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]South Korea\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Daewoo Precision Industries\n
 		</text>
 	</string>
 
@@ -1471,10 +1462,10 @@
 	</string>
 
 <string id="st_wpn_vr80_descr">
-		<text>The VR80 shotgun is a dynamic and feature-packed firearm that seamlessly blends modern design with rugged performance. Engineered with precision, this 12-gauge shotgun delivers an unparalleled shooting experience. Its durable construction and ergonomic design ensure comfortable handling, while its ambidextrous controls and adjustable gas system offer enhanced versatility. The VR80 boasts a detachable magazine and a Picatinny rail for accessory attachments, allowing users to customize their setup to suit their needs. With its exceptional reliability, accuracy, and a reputation for delivering consistent performance, the Rock Island VR80 shotgun is a top choice for enthusiasts and professionals alike, seeking a reliable and powerful shotgun option. \n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Turkey\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Rock Island Armory and Armscor\n
+		<text>Ружьё VR80 сочетает современную конструкцию и практичность. Оно выполнено под 12-й калибр, имеет прочную конструкцию и эргономичную компоновку. Двусторонние органы управления и регулируемая газовая система делают его удобным в обращении. Съёмный магазин и планка Пикатинни позволяют устанавливать дополнительное оборудование. Модель выпускается компанией Rock Island Armory и известна стабильной работой.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Turkey\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Rock Island Armory and Armscor\n
 		</text>
 	</string>
 
@@ -1483,10 +1474,10 @@
 	</string>
 
 <string id="st_wpn_beretta_1301_descr">
-		<text>The Beretta 1301 is a gas-operated semi-automatic shotgun produced by Beretta, and imported by Beretta USA in the United States. The firearm has two separate designs. One is intended for tactical self-defense and law enforcement applications whereas the other is designed for target shooting sports.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Italy\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Beretta\n
+		<text>Beretta 1301 — самозарядное газоотводное ружьё, выпускаемое компанией Beretta и поставляемое на рынок США подразделением Beretta USA. Существуют две основные версии: тактическая, предназначенная для самообороны и правоохранительных органов, и спортивная — для стрельбы по мишеням.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Italy\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Beretta\n
 		</text>
 	</string>
 
@@ -1495,10 +1486,9 @@
 	</string>
 
 <string id="st_wpn_raptr_descr">
-		<text>
-		The RAPTR is an automatic mag-fed shotgun born in the Zone and tailored to the specific needs of that dangerous part of the world. The RAPTR is often called "Bloosuckers Killer" by stalkers. Indeed, its high rate of fire, large magazine and unparalled ergonomics makes it the perfect weapon to kill the fast moving and invisible targets that the bloodsuckers are. Considered mainly as a fancy gun-nut weapon in the past few years, the RAPTR popularity among stalkers started to raise during the recent bloodsuckers nests blooming. It is now considered as one of the finest 12x70 gun in the Zone.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]The Zone\n
+		<text>RAPTR — автоматическое магазинное ружьё, созданное в самой Зоне с учётом её специфических условий. Сталкеры прозвали его «убийцей кровососов». Высокий темп стрельбы, вместительный магазин и удобная компоновка делают его грозным оружием против быстрых и почти невидимых мутантов. Когда-то это была скорее дорогая игрушка для любителей необычного оружия, но после появления новых гнёзд кровососов популярность RAPTR резко выросла. Теперь его считают одним из лучших ружей 12×70 в Зоне.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]The Zone\n
 		</text>
 	</string>
 
@@ -1507,7 +1497,7 @@
 	</string>
 
 <string id="st_wpn_eft_saiga_12k_descr">
-		<text>A semi-automatic 12-gauge shotgun with a folding stock, equipped with a firing mechanism safety lock that only allows firing from extended stock position. Features a short 430mm barrel. This weapon is a modification of the Saiga-12K smoothbore shotgun, enabling fully automatic fire. Hell of a beast.</text>
+		<text>Самозарядное ружьё 12-го калибра со складным прикладом и блокировкой спускового механизма, допускающей стрельбу только при разложенном прикладе. Оснащено укороченным стволом длиной 430 мм. Эта версия гладкоствольной «Сайги-12К» переделана под автоматический режим огня. Настоящий зверь.</text>
 	</string>
 
 <string id="st_wpn_m3super">
@@ -1515,10 +1505,10 @@
 	</string>
 
 <string id="st_wpn_m3super_descr">
-		<text>The Benelli M3 S90 is a dual-mode shotgun designed and manufactured by Benelli. The M3 is notable for allowing the user to choose between semi-automatic or pump-action operation. Benelli shotguns show excellent ballistic performance, and the finish and fine workmanship are the epitome of traditional Italian style. Yet this shotgun is stuck on semi-auto mode for some reason. Looks like stalker that used it before broke something.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Itally\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Benelli Armi SpA\n
+		<text>Benelli M3 S90 — ружьё с двумя режимами работы, разработанное и выпускаемое компанией Benelli. Его особенность — возможность переключаться между самозарядным режимом и помповым перезаряжанием. Ружья Benelli славятся хорошими характеристиками, качественной отделкой и традиционным итальянским исполнением. Однако этот экземпляр почему-то работает только в самозарядном режиме. Похоже, предыдущий владелец что-то сломал.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Itally\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Benelli Armi SpA\n
 		</text>
 	</string>
 
@@ -1527,10 +1517,10 @@
     </string>
 
 <string id="st_wpn_mossberg_descr">
-		<text>A Western smoothbore shotgun that is extremely popular around the world thanks to its amazing reliability and faster reloading speed. Particularly valued for its functionality by the Zone's hunters. All of its parts are coated with an anti-corrosion compound.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]O.F. Mossberg & Sons\n
+		<text>Западное помповое ружьё, получившее широкое распространение благодаря надёжности и высокой скорости перезаряжания. Охотники Зоны особенно ценят его за практичность. Все металлические детали покрыты антикоррозионным составом.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]O.F. Mossberg & Sons\n
 		</text>
     </string>
 
@@ -1539,10 +1529,10 @@
 	</string>
 
 <string id="st_wpn_am17_descr">
-		<text>AM-17 is an assault rifle that uses standard intermediate cartridge 5.45?39mm 7N10 cartridge. It was developed and manufactured by in the late 2010s by Kalashnikov Concern based on the Yevgeny Dragunov MA Compact Rifle. The weapon is intended for use as a close quarters weapon.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Kalashnikov Concern\n
+		<text>АМ-17 — автомат под промежуточный патрон 5,45×39 мм 7Н10. Он был разработан концерном «Калашников» в конце 2010-х годов на основе малогабаритного автомата Евгения Драгунова МА. Оружие предназначено прежде всего для действий на коротких дистанциях.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Kalashnikov Concern\n
 		</text>
 	</string>
 
@@ -1551,10 +1541,10 @@
 	</string>
 
 <string id="st_wpn_fn2000_descr">
-		<text>From the late 1980s to early 1990s, FN Herstal began to develop a new rifle. The aim was to produce a modern and modular weapon resulting in the FN F2000 rifle, first displayed to the public in 2001. The F2000 offers all of the popular features of the modern assault rifle such as a compact bullpup layout, ambidextrous handling and a modular design with plenty of options and addons available. So far, the FN F2000 rifle has found only a few buyers, including the Armed Forces of Slovenia and Belgian Special Operations Forces.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Belgium\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]FN Herstal\n
+		<text>В конце 1980-х — начале 1990-х годов компания FN Herstal приступила к разработке новой винтовки. Задачей было создать современное модульное оружие. Результатом стала FN F2000, впервые представленная публике в 2001 году. Компоновка булл-пап, двустороннее управление и модульная конструкция с множеством вариантов оснащения сделали её характерным представителем современных автоматических винтовок. Среди немногих пользователей — вооружённые силы Словении и бельгийские подразделения специального назначения.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Belgium\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]FN Herstal\n
 		</text>
 	</string>
 
@@ -1563,10 +1553,10 @@
 	</string>
 
 <string id="st_wpn_ak74_n1_descr">
-		<text>Developed in the early 1970s by Mikhail Kalashnikov to replace the AKM, the AK-74 is an adaptation of the 7.62x39mm AKM assault rifle and features several important design improvements including the use of the newer, high velocity 5.45x39mm round. Compared with the preceding AKM, it has better effective firing range, accuracy and reliability.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhmash\n
+		<text>АК-74 разработан Михаилом Калашниковым в начале 1970-х годов в качестве замены АКМ. Он сохранил общую схему предшественника, но был адаптирован под новый высокоскоростной патрон 5,45×39 мм. По сравнению с АКМ автомат получил улучшенные дальность эффективной стрельбы, точность и надёжность.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhmash\n
 		</text>
 	</string>
 
@@ -1575,10 +1565,10 @@
 	</string>
 
 <string id="st_wpn_vintorez_tac_descr">
-		<text>The VSSM is the most modern iteration of the VSS rifle featuring an aluminum buttstock with an adjustable cheek and butt pad. Additionally it is fitted with Picatinny rail on the top of the dust cover and sides and bottom of the suppressor. Issued primarily to Spetsnaz units for undercover operations.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Tula Arms Plant\n
+		<text>ВССМ — наиболее современная модификация винтовки ВСС. Она оснащена алюминиевым прикладом с регулируемой щекой и затыльником. Планки Пикатинни установлены сверху на крышке ствольной коробки, а также по бокам и снизу глушителя. В первую очередь такие винтовки поступают в подразделения спецназа для скрытных операций.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Tula Arms Plant\n
 		</text>
 	</string>
 
@@ -1587,10 +1577,10 @@
 	</string>
 
 <string id="st_wpn_fal_aus_kit_sa5x_spec_descr">
-		<text>A assault-carbine variant of the paratrooper model FAL able to use any metric-measurement FAL magazines. Notable changes are the 21 inch barrel, Austrian foregrip and Nylon furniture. While civilians are limited to semi-automatic, military and law enforcement variants are equipped with a full-auto option.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]David Selvaggio Arms\n
+		<text>Штурмовой карабин на базе десантной версии FAL, совместимый с магазинами метрического стандарта для этой винтовки. От исходной модели он отличается стволом длиной 21 дюйм, австрийской передней рукоятью и нейлоновыми деталями ложи. Гражданские варианты ограничены самозарядным режимом, тогда как военные и полицейские версии могут вести автоматический огонь.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]David Selvaggio Arms\n
 		</text>
 	</string>
 
@@ -1599,10 +1589,10 @@
 	</string>
 
 <string id="st_wpn_fal_aus_kit_fal_leup_descr">
-		<text>A assault-carbine variant of the paratrooper model FAL able to use any metric-measurement FAL magazines. Notable changes are the 21 inch barrel, Austrian foregrip and Nylon furniture. While civilians are limited to semi-automatic, military and law enforcement variants are equipped with a full-auto option.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]David Selvaggio Arms\n
+		<text>Штурмовой карабин на базе десантной версии FAL, совместимый с магазинами метрического стандарта для этой винтовки. От исходной модели он отличается стволом длиной 21 дюйм, австрийской передней рукоятью и нейлоновыми деталями ложи. Гражданские варианты ограничены самозарядным режимом, тогда как военные и полицейские версии могут вести автоматический огонь.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]David Selvaggio Arms\n
 		</text>
 	</string>
 
@@ -1611,18 +1601,18 @@
 	</string>
 
 <string id="st_wpn_fal_aus_kit_aus_tri_descr">
-		<text>A assault-carbine variant of the paratrooper model FAL able to use any metric-measurement FAL magazines. Notable changes are the 21 inch barrel, Austrian foregrip and Nylon furniture. While civilians are limited to semi-automatic, military and law enforcement variants are equipped with a full-auto option.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]David Selvaggio Arms\n
+		<text>Штурмовой карабин на базе десантной версии FAL, совместимый с магазинами метрического стандарта для этой винтовки. От исходной модели он отличается стволом длиной 21 дюйм, австрийской передней рукоятью и нейлоновыми деталями ложи. Гражданские варианты ограничены самозарядным режимом, тогда как военные и полицейские версии могут вести автоматический огонь.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]David Selvaggio Arms\n
 		</text>
 	</string>
 
 <string id="st_wpn_aug_a1_reanim_descr">
-		<text>Steyr AUG A1 in standard Austrian Army rifle configuration (tan colour). The AUG is an Austrian bullpup 5.56mm assault rifle, designed in the 1960s by Steyr Mannlicher GmbH &amp; Co KG (formerly Steyr-Daimler-Puch). The AUG (Armee-Universal-Gewehr "universal army rifle") was adopted by the Austrian Army as the StG 77 (Sturmgewehr 77) in 1978, where it replaced the 7.62mm StG 58 automatic rifle (a licence-built FN FAL). In production since 1978, it is the standard small arm of the Austrian Bundesheer and various national police units. Gun enthusiasts are fond of this rifle simply for the integrated scope.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Austria\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Steyr Arms\n
+		<text>Steyr AUG A1 в стандартной комплектации австрийской армии, песочного цвета. AUG — австрийский автомат калибра 5,56 мм с компоновкой булл-пап, разработанный в 1960-х годах компанией Steyr Mannlicher. Название Armee-Universal-Gewehr переводится как «универсальная армейская винтовка». В 1978 году австрийская армия приняла его на вооружение под обозначением StG 77 вместо винтовки StG 58 на базе FN FAL. С тех пор AUG остаётся штатным оружием австрийской армии и ряда полицейских подразделений. Любители ценят эту модель за встроенный оптический прицел.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Austria\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Steyr Arms\n
 		</text>
 	</string>
 
@@ -1631,10 +1621,10 @@
 	</string>
 
 <string id="st_wpn_aug_a3_9mm_bas_descr">
-		<text>Also known as the Steyr AUG Para, although that would be for the original variant that had no Picatinny rails, a different barrel as well as integrated scope &amp;d foregrip. The AUG 9mm is, simply, a sub-machinegun variant chambered in 9x19 Parabellum of the AUG, produced since 1988. It comes with a different unique barrel, bolt and magazine, although a TMP magazine can fit with it. This weapon was made for, as the name would tell, Paratroopers. Kits exist to turn any AUG A3 into the AUG 9mm and viceversa. It is a reliable sub-machinegun, in bullpup format, which is why it's popular amongst Freedomers.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Austria\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Steyr Arms\n
+		<text>Эту модель также называют Steyr AUG Para, хотя первоначальный вариант имел другую конструкцию ствола, не оснащался планками Пикатинни и комплектовался встроенным прицелом и передней рукоятью. AUG 9mm — пистолет-пулемёт на базе AUG под патрон 9×19 мм, выпускаемый с 1988 года. Он получил особые ствол, затвор и магазин; при этом подходит и магазин от TMP. Оружие создавалось для десантников. Существуют комплекты для переоборудования AUG A3 в девятимиллиметровую версию и обратно. Благодаря надёжности и компоновке булл-пап модель популярна среди бойцов «Свободы».\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Austria\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Steyr Arms\n
 		</text>
 	</string>
 
@@ -1643,10 +1633,10 @@
 	</string>
 
 <string id="st_wpn_aug_a2_bas_descr">
-		<text>The AUG A2 is an improvement of the A1, introduced in 1997, one of the key differences is the replacement of the integral scope with a Picatinny rail, allowing all sorts of iron and reflex sights, as well as scopes, to be added. It is a common rifle to find in the black market, and a very reliable one.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Austria\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Steyr Arms\n
+		<text>AUG A2 — усовершенствованная версия A1, представленная в 1997 году. Главное отличие — замена встроенного оптического прицела на планку Пикатинни, позволяющую устанавливать различные механические, коллиматорные и оптические прицелы. Эта модель нередко встречается на чёрном рынке и отличается высокой надёжностью.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Austria\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Steyr Arms\n
 		</text>
 	</string>
 
@@ -1655,10 +1645,10 @@
 	</string>
 
 <string id="st_wpn_aug_a3_reanim_bas_descr">
-		<text>Steyr AUG A3 is a further improvement of both the A1 and A2, introduced in 2005. It is also the current standard rifle of the Austrian Army, replacing both A1 and A2. Having the same Picatinny Rail integration as the A2 in full-length, as well as coming with an external bolt release located above the magwell, the rifle is easily able to fit any ironsight or reflex sight, including any scope. It is the modern iteration of the AUG, hence the most common rifle, but that doesn't make it a commodity in The Zone.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Austria\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Steyr Arms\n
+		<text>Steyr AUG A3 — дальнейшее развитие моделей A1 и A2, представленное в 2005 году. Это современная штатная винтовка австрийской армии, пришедшая на смену предыдущим версиям. Полноразмерная планка Пикатинни позволяет устанавливать любые механические, коллиматорные и оптические прицелы. Дополнительно предусмотрен внешний рычаг затворной задержки над шахтой магазина. AUG A3 — наиболее современная и распространённая версия семейства, хотя в Зоне она всё равно остаётся редкой находкой.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Austria\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Steyr Arms\n
 		</text>
 	</string>
 
@@ -1667,10 +1657,10 @@
 	</string>
 
 <string id="st_wpn_sr25camo_descr">
-		<text>The SR-25 Precision Carbine is equally adept at putting rounds on target past 800 meters or rapid multishot engagement at close range, with a barrel and bolt life to support the training regimen necessary to master these skills. An ambidextrous bolt release, selector, and magazine release offers the left-handed user the ergonomic advantages inherent to AR15 based controls, as well as giving right-handed users alternate methods of manipulation to increase efficiency of movement. The Drop-In 2-Stage Trigger serves double duty as an aid to long range precision marksmanship while enabling surgical speed shooting at close range.  This is one of the few rifles found in service with Freedom, specifically carried by Veteran Sharpshooters. Only a couple dozen are said to be used by the entire faction due to their high cost. Kitted with an MLOK Handguard that mounts a Zenitco RK-1 Foregrip and AN/PEQ-15 Laser Designator for surgical percision in close quarters engagements and a Daniel Defense DDWAVE Muzzle Brake and Suppressor for long range percision shooting.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Knight's Armament Company\n
+		<text>Высокоточная винтовка SR-25 Precision Carbine подходит как для стрельбы по удалённым целям, так и для быстрого поражения нескольких целей на короткой дистанции. Органы управления — затворная задержка, переводчик огня и защёлка магазина — выполнены с учётом удобства как правшей, так и левшей. Двухступенчатый спуск помогает вести точную стрельбу на дальних дистанциях и быстро работать на ближних. Это одна из немногих винтовок, встречающихся у «Свободы», преимущественно у опытных снайперов. Из-за высокой стоимости во всей группировке их всего несколько десятков. Эта версия оснащена цевьём M-LOK, передней рукоятью Zenitco RK-1, лазерным целеуказателем AN/PEQ-15 и дульным устройством Daniel Defense DDWAVE.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Knight's Armament Company\n
 		</text>
 	</string>
 
@@ -1679,10 +1669,10 @@
     </string>
 
 <string id="st_wpn_sr25_pmc_descr">
-        <text>The SR-25 is a semi-automatic sniper rifle designed by Eugene Stoner and manufactured by Knight's Armament Company. It is based on the AR-10 platform and uses a gas-operated rotating bolt system. The SR-25 is chambered in 7.62x51mm NATO and has a maximum effective range of 800 meters. It features a free-floating barrel, adjustable gas system, and a match-grade trigger. The SR-25 is used by various military and law enforcement units around the world, including the United States Navy SEALs. On this version of the rifle, almost all modules were replaced for the sake of greater ergonomics, including the butt, its tube, pistol grip and forearm, on which the tactical handle was installed. \n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]United States\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Knight's Armament Company\n
+        <text>SR-25 — самозарядная снайперская винтовка, разработанная Юджином Стоунером и выпускаемая компанией Knight's Armament Company. Она создана на платформе AR-10 и использует газоотводную автоматику с поворотным затвором. Винтовка рассчитана на патрон 7,62×51 мм НАТО, а её эффективная дальность достигает 800 метров. Конструкция включает вывешенный ствол, регулируемую газовую систему и матчевый спусковой механизм. Эту версию серьёзно доработали ради эргономики: заменили приклад, трубу приклада, пистолетную рукоять и цевьё, установив на него тактическую рукоять.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]United States\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Knight's Armament Company\n
 		</text>
     </string>
 
@@ -1691,10 +1681,10 @@
     </string>
 
 <string id="st_wpn_ak12_mono_kit_descr">
-		<text>The standard service assault rifle of the Russian army, designed to replace older AK-74M and AK-100 series rifles. This model is the pinnacle of AK system development, different from the previous generations by its elaborate ergonomics, all-day usability and increased accuracy and precision. This model is very rarely encountered and is often found in the hands of high ranking Monolith. Featuring a giant magazine, ACOG scope, laser aim module and a tablet's worth of internal modifications, the "Monolith's Light" is the pinnacle of Monolithian weaponry.\n \n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Izhmash\n
-		%c[0,255,255,255] • Tactical Kit Upgrade\n
+		<text>Современный штатный автомат российской армии, созданный для замены устаревающих АК-74М и автоматов сотой серии. Эта модель представляет собой дальнейшее развитие системы Калашникова: улучшенная эргономика, удобство длительного ношения и повышенная точность отличают её от предыдущих поколений. В Зоне автомат встречается крайне редко и обычно находится у высокопоставленных бойцов «Монолита». Огромный магазин, прицел ACOG, лазерный модуль и многочисленные внутренние доработки сделали «Свет Монолита» вершиной оружейного оснащения группировки.\n \n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Izhmash\n
+		%c[0,255,255,255] • Тактический комплект улучшений\n
 		</text>
     </string>
 
@@ -1719,10 +1709,10 @@
 	</string>
 
 <string id="st_wpn_vssk_descr">
-		<text>The VSSK is a Russian bullpup, straight-pull bolt-action sniper rifle chambered for the 12.7x55mm subsonic round. The weapon is also known by its other name, Vykhlop. It was developed in 2002 for special forces units of FSB.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Central Design Bureau of Sporting and Hunting Weapons\n
+		<text>ВССК «Выхлоп» — российская крупнокалиберная снайперская винтовка с компоновкой булл-пап и продольно-скользящим затвором. Она использует дозвуковой патрон 12,7×55 мм. Разработка началась в 2002 году для подразделений специального назначения ФСБ.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Central Design Bureau of Sporting and Hunting Weapons\n
 		</text>
 	</string>
 
@@ -1731,10 +1721,10 @@
 	</string>
 
 <string id="st_wpn_svu_descr">
-		<text>The OTs-03 SVU is a rare, compact version of the SVD sniper rifle, created for use by the airborne infantry, but later employed mainly by the Russian Ministry of Internal Affairs. The main difference between it and the SVD is it's compact size and thus improved handling, thanks to a bullpup configuration and shortened barrel, making it sought after by stalkers in the Zone.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]KBP Instrument Design Bureau\n
+		<text>ОЦ-03 СВУ — редкая укороченная версия снайперской винтовки СВД. Изначально её создавали для воздушно-десантных войск, однако позднее она получила распространение преимущественно в подразделениях МВД России. Компоновка булл-пап и укороченный ствол сделали винтовку компактнее и удобнее в обращении, благодаря чему она ценится сталкерами Зоны.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]KBP Instrument Design Bureau\n
 		</text>
 	</string>
 
@@ -1743,10 +1733,10 @@
 	</string>
 
 <string id="st_wpn_svu_pmc_descr">
-		<text>An exceedingly rare gun built in the zone. This weapon has been modified using a tactical chasis that has a combination of picatinny rails and M-LOK attachment points for further personalization. Internal modifications were done to give this weapon a high rate of fire, as well as an automatic firing mod for supression of enemy stalkers.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Russia\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]KBP Instrument Design Bureau\n
+		<text>Крайне редкая винтовка, собранная и доработанная в самой Зоне. Она получила тактическое шасси с планками Пикатинни и креплениями M-LOK для установки дополнительного оборудования. Внутренние механизмы также изменены: темп стрельбы повышен, а автоматический режим позволяет подавлять огнём вражеских сталкеров.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Russia\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]KBP Instrument Design Bureau\n
 		</text>
 	</string>
 
@@ -1755,18 +1745,18 @@
 	</string>
 
 <string id="st_wpn_mjolnir_descr">
-		<text>The MK 18 Mjolnir rifle is a formidable weapon known for its exceptional performance and versatility. Engineered with precision and combat effectiveness in mind, this rifle combines cutting-edge technology with rugged durability. The MK 18 Mjolnir boasts a compact and ergonomic design, allowing for ease of maneuverability in various environments. Its robust construction and advanced materials ensure reliability even in the harshest conditions. Equipped with a powerful and accurate barrel, this rifle delivers impressive firepower and effective range. It features customizable attachments, enabling the user to tailor the weapon to their specific needs and preferences. The MK 18 Mjolnir rifle is a favored choice among tactical professionals and enthusiasts seeking a reliable and high-performance firearm for a range of mission profiles. \n \n
-		%c[0,255,255,255]PROPERTIES:\n
+		<text>Винтовка MK 18 «Мьёльнир» известна своей универсальностью и высокими характеристиками. Компактная эргономичная конструкция облегчает обращение в самых разных условиях, а прочные материалы обеспечивают надёжность даже в тяжёлой обстановке. Точный ствол обеспечивает хорошую кучность и эффективную дальность. Благодаря возможности установки дополнительного оборудования пользователь может настроить оружие под свои задачи. Эту модель ценят специалисты, которым нужна надёжная и производительная винтовка.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
 		%c[0,255,255,255] • %c[0,255,255,255] Origin: %c[0,170,170,170]United States\n
 		%c[0,255,255,255] • %c[0,255,255,255] Manufacturer: %c[0,170,170,170]SWORD Defense\n
 		</text>
 	</string>
 
 <string id="st_wpn_vintorez_m2_alt_descr">
-		<text>Intended for various Spetsnaz troops of the Soviet Army, KGB and MVD, the VSS is quite popular among its users for its stealthy capabilities, integral suppressor and the great lethality of the heavy 9x39mm round. This model is an early prototype. This model includes a laser aim module and was made and extensively modified on request for an unknown member of the mercenaries. The workmanship is absolutely exceptional.\n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]Soviet Union\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Tula Arms Plant\n
+		<text>ВСС создавалась для различных подразделений спецназа Советской армии, КГБ и МВД. Винтовка получила известность благодаря малошумной работе, интегрированному глушителю и мощному патрону 9×39 мм. Перед нами ранний прототип. По заказу неизвестного наёмника на него установили лазерный целеуказатель и выполнили ряд серьёзных доработок. Качество работы исключительное.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]Soviet Union\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Tula Arms Plant\n
 		</text>
 	</string>
 
@@ -1775,10 +1765,10 @@
 	</string>
 
 <string id="st_wpn_m32_mgl_descr">
-		<text>The M32 Grenade Launcher is a versatile and powerful shoulder-fired weapon system used by military and law enforcement agencies worldwide. Also known as the M32 Multiple Grenade Launcher (MGL), it is renowned for its rapid firepower and effectiveness in combat situations. Designed to swiftly deliver a barrage of explosive firepower, the M32 can hold multiple 40mm grenades in a revolving cylinder, allowing for quick succession of shots without the need for manual reloading. Its lightweight and portable design make it suitable for various tactical operations, including infantry support, crowd control, and perimeter defense. With a simple yet efficient mechanism, the M32 Grenade Launcher provides military personnel and law enforcement officers with a reliable and potent tool for engaging enemies and ensuring the safety of personnel in the field. \n \n
-		%c[0,255,255,255]PROPERTIES:\n
-		%c[0,255,255,255] • Origin: %c[0,170,170,170]South Africa\n
-		%c[0,255,255,255] • Manufacturer: %c[0,170,170,170]Milkor (pty) Ltd\n
+		<text>M32 — многоствольный гранатомёт, известный также как MGL. Он использует вращающийся барабан на несколько гранат калибра 40 мм, что позволяет производить несколько выстрелов подряд без перезаряжания после каждого из них. Система применяется военными и правоохранительными подразделениями разных стран. Благодаря сравнительно компактной конструкции её используют для огневой поддержки и выполнения специальных задач.\n \n
+		%c[0,255,255,255]ХАРАКТЕРИСТИКИ:\n
+		%c[0,255,255,255] • Страна происхождения: %c[0,170,170,170]South Africa\n
+		%c[0,255,255,255] • Производитель: %c[0,170,170,170]Milkor (pty) Ltd\n
 		</text>
 	</string>
 
